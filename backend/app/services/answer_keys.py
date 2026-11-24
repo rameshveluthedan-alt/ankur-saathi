@@ -72,10 +72,22 @@ def compute_answer_keys(ws: dict) -> list:
     return log
 
 
-def compute_plan_answer_keys(plan: dict) -> list:
-    """compute_answer_keys for each group's worksheet; lines start with the group."""
-    log = []
+def fix_plan_answer_keys(plan: dict) -> list:
+    """compute_answer_keys for each group's worksheet, in place. Returns what was changed as records, for the plan to keep (handover item 10):
+    [{group, problem, problem_hi, model_answer, computed_answer}], empty when every key was already right."""
+    fixes = []
     for g, ws in ((plan or {}).get("worksheets") or {}).items():
-        if isinstance(ws, dict):
-            log += [f"{g} {l}" for l in compute_answer_keys(ws)]
-    return log
+        if not isinstance(ws, dict):
+            continue
+        before = {id(p): p.get("answer") for p in ws.get("problems") or [] if isinstance(p, dict)}
+        compute_answer_keys(ws)
+        for p in ws.get("problems") or []:
+            if isinstance(p, dict) and id(p) in before and before[id(p)] != p.get("answer"):
+                fixes.append({"group": g, "problem": p.get("number"), "problem_hi": p.get("problem_hi"),
+                              "model_answer": before[id(p)], "computed_answer": p.get("answer")})
+    return fixes
+
+
+def compute_plan_answer_keys(plan: dict) -> list:
+    """The same, as one log line per change (the group first)."""
+    return [f"{f['group']} problem {f['problem']}: answer {f['model_answer']!r} -> {f['computed_answer']} (computed)" for f in fix_plan_answer_keys(plan)]

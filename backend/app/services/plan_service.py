@@ -23,7 +23,7 @@ from app.services.model_json import parse_model_json, ModelJSONError
 from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
-from app.services.answer_keys import compute_plan_answer_keys
+from app.services.answer_keys import fix_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
 # Import the orchestration module (copied from prompts/ into services/ or added to path)
@@ -1580,8 +1580,10 @@ async def generate_dainik_yojana(
         print(f"   Worksheet repair skipped: {type(e).__name__}: {e}")
     try:                                    # the answer key of every plain or missing-number sum is computed, never the model's (handover item 10)
         if served_from in ("ai", "library"):
-            for line in compute_plan_answer_keys(plan_json):
-                print(f"   Answer key: {line}")
+            fixes = fix_plan_answer_keys(plan_json)
+            plan_json["answer_key_fixes"] = fixes            # kept with the plan: what the model wrote and what the code computed ([] = every key was right)
+            for f in fixes:
+                print(f"   Answer key: {f['group']} problem {f['problem']}: {f['model_answer']!r} -> {f['computed_answer']} (computed)")
     except Exception as e:      # never let a repair break plan generation
         print(f"   Answer key step skipped: {type(e).__name__}: {e}")
 

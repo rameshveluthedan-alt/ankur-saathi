@@ -18,7 +18,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT / "backend"), str(ROOT / "prompts")]
 os.environ.setdefault("ANTHROPIC_API_KEY", "dummy")
-from app.services.answer_keys import solve, compute_answer_keys, compute_plan_answer_keys
+from app.services.answer_keys import solve, compute_answer_keys, compute_plan_answer_keys, fix_plan_answer_keys
 from app.services import library_pieces
 
 failures = []
@@ -62,6 +62,11 @@ plan = {"worksheets": {"beginner": {"problems": [{"number": 1, "problem_hi": "12
 log = compute_plan_answer_keys(plan)
 check("each group's sheet is fixed and the line names the group", len(log) == 1 and log[0].startswith("beginner problem 1") and plan["worksheets"]["beginner"]["problems"][0]["answer"] == "25", log)
 check("an odd plan does nothing", compute_plan_answer_keys({}) == [] and compute_plan_answer_keys(None) == [])
+plan = {"worksheets": {"beginner": {"problems": [{"number": 2, "problem_hi": "12 + 13", "answer": "26"}, {"number": 3, "problem_hi": "10 + 10", "answer": "20"}]}}}
+fx = fix_plan_answer_keys(plan)
+check("the changes come back as records to keep with the plan (group, problem, the question, the model's answer, the computed one); right keys leave none",
+      fx == [{"group": "beginner", "problem": 2, "problem_hi": "12 + 13", "model_answer": "26", "computed_answer": "25"}], fx)
+check("a plan with every key right gives an empty list; odd plans too", fix_plan_answer_keys(plan) == [] and fix_plan_answer_keys({}) == [] and fix_plan_answer_keys(None) == [])
 
 print("the block library uses the same rules")
 check("library_pieces.compute_answer_keys is the shared function", library_pieces.compute_answer_keys is compute_answer_keys)
