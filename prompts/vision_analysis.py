@@ -339,6 +339,49 @@ def apply_copy_checks(child_result: dict, key_problems: Optional[list]) -> list:
     return found
 
 
+def _computed_answer(problem_hi):
+    """The answer arithmetic gives for a plain or missing-number problem (backend/app/services/answer_keys.py), else None. Imported where it is used:
+    this file stands alone, and without the backend on the path the check simply does not run."""
+    try:
+        from app.services.answer_keys import solve
+    except ImportError:
+        return None
+    return solve(problem_hi)
+
+
+def apply_answer_key_checks(child_result: dict, key_problems: Optional[list]) -> list:
+    """
+    For a plain sum or a missing-number problem, CODE decides whether the child's answer is right (handover item 10, part 2): the AI reads the
+    digits, arithmetic judges them. The AI's is_correct is replaced when it differs from the code's. Left to the AI: word problems, Hindi text,
+    writing tasks; an answer the AI could not read (blank, unreadable, needs_verification, low confidence, not made of digits); and a problem the
+    child copied differently (apply_copy_checks has already set that aside; run this AFTER it).
+    When code turns a "wrong" into "right", the AI's diagnosed mistake for that problem is cleared (a right answer has no mistake).
+    Returns one record per override: {problem, problem_hi, extracted_answer, computed_answer, model_is_correct, code_is_correct}.
+    """
+    keys = {kp.get("number"): kp.get("problem_hi") for kp in key_problems or [] if isinstance(kp, dict)}
+    out = []
+    for p in child_result.get("problems") or []:
+        if not isinstance(p, dict) or p.get("copy_error") is True or p.get("checklist_met"):
+            continue
+        n = p.get("number")
+        want = _computed_answer(keys.get(n)) if n in keys else None
+        if want is None or p.get("confidence") in ("needs_verification", "low") or p.get("attempted") is False:
+            continue
+        ans = re.sub(r"[\s,]", "", str(p.get("extracted_answer") or ""))
+        if not re.fullmatch(r"[0-9]{1,5}", ans):
+            continue
+        code_right = int(ans) == want
+        if p.get("is_correct") is code_right:
+            continue
+        out.append({"problem": n, "problem_hi": keys.get(n), "extracted_answer": ans, "computed_answer": want,
+                    "model_is_correct": p.get("is_correct"), "code_is_correct": code_right})
+        p["is_correct"] = code_right
+        p["is_correct_by"] = "code"
+        if code_right:
+            p["diagnosed_misconception"] = None
+    return out
+
+
 def sheet_mismatch(per_child: list) -> Optional[dict]:
     """Several sheets with the SAME different numbers on the same questions: children copying carelessly do not all make the same slip, so these
     sheets are most likely from another version of the worksheet (16 Nov, MPT101: three sheets with 36 + 27, 48 + 25, 54 + 36, 28 + 39, 45 + 29,
@@ -530,6 +573,7 @@ async def process_vision_results(
         "copy_errors_excluded": 0,
         "retake": [],
         "sheet_mismatch": None,
+        "answer_overrides": [],     # the problems where code's judgement of a plain sum differed from the AI's (kept in each child's evidence too)
         "pending": {},              # roll -> the AI's reading of a new sheet for a child already marked today (kept for "use the new photo")
     }
 
@@ -577,6 +621,10 @@ async def process_vision_results(
             continue
 
         copy_errors = apply_copy_checks(child_result, problems)
+        answer_overrides = apply_answer_key_checks(child_result, problems)        # code, not the AI, judges a plain sum's answer (item 10, part 2)
+        if answer_overrides:
+            results_summary["answer_overrides"].extend({"roll_number": roll, **o} for o in answer_overrides)
+            print(f"   Answer check: roll {roll}: " + "; ".join(f"problem {o['problem']} {o['extracted_answer']} vs {o['computed_answer']}: AI {o['model_is_correct']} -> code {o['code_is_correct']}" for o in answer_overrides))
         summary = rescore(child_result, required_count)
         detected = recompute_misconceptions(child_result)
         summary["detected_misconceptions"] = detected
@@ -624,7 +672,7 @@ async def process_vision_results(
             VALUES ($1, $2, $3, 'written_photo', $4, $5, $6, $7, $8, 'daily', $9)
         """,
             child_id, competency_id, teacher_id, status,
-            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors,
+            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors, "answer_overrides": answer_overrides,
                         "scoring": {"accuracy": accuracy, "status": status, "model_status": model_status}}, ensure_ascii=False),
             [m['misconception_id'] for m in detected] or None,
             'high' if all(p.get('confidence') == 'high' for p in child_result.get('problems', [])) else 'medium',
