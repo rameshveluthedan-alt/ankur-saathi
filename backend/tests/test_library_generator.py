@@ -23,7 +23,7 @@ ROOT = Path(HERE).parents[1]
 import _scratch
 sys.path.insert(0, str(ROOT / "scripts"))
 import generate_library as gl
-from app.services import library_pieces as lp, plan_service
+from app.services import answer_keys, library_pieces as lp, plan_service
 
 failures = []
 
@@ -66,7 +66,7 @@ async def main():
         r = lp.check_teach_piece(fresh(), skill, mistakes, "long", plan_service)
         check("a real Progressor block and sheet pass", r["ok"], r)
         p = fresh()
-        plain = next(x for x in p["worksheet"]["problems"] if lp._PLAIN.match(str(x.get("problem_hi") or "")))
+        plain = next(x for x in p["worksheet"]["problems"] if answer_keys.solve(x.get("problem_hi")) is not None)
         plain["answer"] = "999"
         p["talking_points"]["i_do_hi"] += " कहें: 'मैं अब जोड़ूँगी।'"
         p["worksheet"]["problems"][0]["diagnostic_for_misconception"] = "N9.9.9-M1"

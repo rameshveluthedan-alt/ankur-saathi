@@ -23,6 +23,7 @@ from app.services.model_json import parse_model_json, ModelJSONError
 from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
+from app.services.answer_keys import compute_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
 # Import the orchestration module (copied from prompts/ into services/ or added to path)
@@ -1577,6 +1578,12 @@ async def generate_dainik_yojana(
             print(f"   Wording repair: {line}")
     except Exception as e:      # never let a repair break plan generation
         print(f"   Worksheet repair skipped: {type(e).__name__}: {e}")
+    try:                                    # the answer key of every plain or missing-number sum is computed, never the model's (handover item 10)
+        if served_from in ("ai", "library"):
+            for line in compute_plan_answer_keys(plan_json):
+                print(f"   Answer key: {line}")
+    except Exception as e:      # never let a repair break plan generation
+        print(f"   Answer key step skipped: {type(e).__name__}: {e}")
 
     # Each sheet's diagnostic mistake IDs must be its OWN group's: photo marking classifies a child's errors against the mistakes of the
     # group's skill, so an ID borrowed from another group (the v1 prompt listed only the Progressors' mistakes) would mislead it
