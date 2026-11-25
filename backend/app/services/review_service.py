@@ -181,6 +181,12 @@ async def record_orf_assessment(db, teacher_id: str, session_date: date, entry: 
         "error_types": entry.get('error_types', []),
     }
     
+    # A score sent twice (a reply lost on a weak connection, or a queued one sent after the same child was heard again) replaces that day's entry
+    # for this child and skill, as an observed mark does: the newest reading of the day is the only one the app ever reads (item 11)
+    await db.execute("""
+        DELETE FROM assessment_evidence
+        WHERE child_id = $1 AND competency_id = $2 AND session_date = $3 AND channel = 'oral_reading'
+    """, child['id'], skill, session_date)
     await db.execute("""
         INSERT INTO assessment_evidence
             (child_id, competency_id, teacher_id, channel, status,

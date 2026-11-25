@@ -114,7 +114,7 @@ check('in the group\'s colour, with the same pointer to Progress', () => {
 console.log('\nwhen a save fails');
 check('a failed Observed save shows no block, only its error in place', () => {
   assert.ok(/catch \(e\) \{ setObservedSaved\(null\); setObservedError\(/.test(review), 'the block is cleared on an error');
-  assert.ok(/setObservedSaved\(\{ level: sheetLevel, items: observedItems, result: res \}\); setObservedError\(''\)/.test(review), 'a success sets exactly this save (with the server\'s answer), and clears an old error');
+  assert.ok(/setObservedSaved\(\{ level: sheetLevel, items: observedItems, result: res, queued: r\.queued \}\); setObservedError\(''\)/.test(review), 'a success sets exactly this save (with the server\'s answer), and clears an old error');
 });
 check('a failed Reading-aloud save shows no block, only its error in place', () => {
   assert.ok(/catch \(e\) \{ setOrfSaved\(null\); setOrfError\(/.test(review));

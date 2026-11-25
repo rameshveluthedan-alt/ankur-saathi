@@ -48,8 +48,9 @@ export function ObservedSaved({ saved, onOpenProgress }) {
   const changed = done.filter((i) => i.outcome === 'changed');
   const nSame = done.filter((i) => i.outcome === 'unchanged').length;
   const naRolls = done.filter((i) => i.status === 'not_achieved').map((i) => i.roll_number).sort((a, b) => a - b);
-  // the header says what happened: recorded, updated, both, or no change
-  const head = nNew === 0 && changed.length === 0 ? { hi: 'कोई बदलाव नहीं', en: 'No change', kind: 'unchanged' }
+  // the header says what happened: kept on the phone (no connection), recorded, updated, both, or no change
+  const head = saved.queued ? { hi: `📴 ${n} अवलोकन फ़ोन पर सहेजे गए; इंटरनेट आते ही भेजे जाएँगे`, en: `${n} ${obsEn(n)} saved on this phone; sent when the internet is back`, kind: 'queued' }
+    : nNew === 0 && changed.length === 0 ? { hi: 'कोई बदलाव नहीं', en: 'No change', kind: 'unchanged' }
     : changed.length === 0 ? { hi: `✓ ${nNew} अवलोकन ${recordedHi(nNew)}`, en: `${nNew} ${obsEn(nNew)} recorded`, kind: 'new' }
     : nNew === 0 ? { hi: `✓ ${changed.length} अवलोकन ${changedHi(changed.length)}`, en: `${changed.length} ${obsEn(changed.length)} updated`, kind: 'changed' }
     : { hi: `✓ ${nNew + changed.length} अवलोकन: ${nNew} ${newHi(nNew)}, ${changed.length} ${changedHi(changed.length)}`, en: `${nNew + changed.length} observations: ${nNew} new, ${changed.length} updated`, kind: 'mixed' };
@@ -58,7 +59,7 @@ export function ObservedSaved({ saved, onOpenProgress }) {
       <div style={{ fontWeight: 600, color: 'var(--tier-ink)' }} data-testid="observed-saved-count" data-n={n} data-kind={head.kind}>
         <Bi hi={head.hi} en={head.en} inline />
       </div>
-      {changed.length > 0 && (
+      {changed.length > 0 && !saved.queued && (
         <div style={{ ...grey, marginTop: 4 }} data-testid="saved-changes">
           <Bi hi="बदले" en="Changed" inline />: {changed.map((i) => `रोल ${i.roll_number} ${OBS_CODE[i.previous] || '?'} → ${OBS_CODE[i.status]}`).join(', ')}
         </div>
@@ -96,6 +97,16 @@ export function ObservedSaved({ saved, onOpenProgress }) {
 export function ReadingSaved({ saved, left, onOpenProgress }) {
   if (!saved || !saved.result) return null;
   const r = saved.result;
+  if (r.queued) {         // no connection: the level is the server's to work out, so only what the teacher entered is shown
+    return (
+      <div className={`saved-block tier-${saved.level}`} data-testid="reading-saved" role="status">
+        <div style={{ fontWeight: 600, color: 'var(--tier-ink)' }} data-testid="reading-saved-line" data-classification="queued">
+          <Bi hi={`📴 रोल ${r.roll_number}: ${r.cwpm} सही शब्द/मिनट फ़ोन पर सहेजा गया; भेजे जाने पर नतीजा दिखेगा`} en={`Roll ${r.roll_number}: ${r.cwpm} correct words a minute saved on this phone; the result shows once it is sent`} inline />
+        </div>
+        {left > 0 && <div style={{ ...grey, marginTop: 4 }} data-testid="reading-left" data-left={left}><Bi hi={`इस समूह में ${left} और बच्चे बाकी`} en={`${left} more children in this group to go`} inline /></div>}
+      </div>
+    );
+  }
   const word = RESULT_WORD[r.classification];
   const entry = saved.entry || { cwpm: r.cwpm, errors: 0 };
   return (

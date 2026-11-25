@@ -92,6 +92,11 @@ async def main():
                 assert r.status_code == 200, r.text
             rec = coverage("progressor", "orf", "r1_literacy").get("recorded", {})
             check("scored twice: the newest entry is shown, with its two numbers (42 correct, 3 errors) and its status", rec.get("3", {}).get("cwpm") == 42 and rec["3"].get("errors") == 3 and rec["3"].get("status"), rec)
+            rows = lambda: db.fetchval("""SELECT count(*) FROM assessment_evidence e JOIN children c ON c.id = e.child_id
+                                          WHERE c.teacher_id = $1 AND c.roll_number = 3 AND e.channel = 'oral_reading' AND e.session_date = $2""", teacher_id, TODAY)
+            check("...and only ONE entry is kept for that child, skill and day (a score sent again replaces it: item 11, a queued score may be sent twice)", await rows() == 1, await rows())
+            r = c.post(f"/api/review/orf?teacher_id={teacher_id}", json={"session_date": str(TODAY), "roll_number": 3, "passage_id": ps["id"], "cwpm": 42, "error_count": 3, "competency_id": "L2.5.1"})
+            check("the same score sent a third time (a retry) changes nothing: still one entry", r.status_code == 200 and await rows() == 1, await rows())
     finally:
         await db.execute("DELETE FROM assessment_evidence WHERE teacher_id = $1", teacher_id)
         await db.execute("DELETE FROM daily_plans WHERE teacher_id = $1", teacher_id)

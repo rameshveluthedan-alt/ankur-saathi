@@ -1,6 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useAuth } from '../App';
-import { recordDecisions, recordObserved, recordORF, analysePhotos, replaceResults, getSavedAnalyses, getReviewCoverage, getReviewChannels, getCachedPlan } from '../services/api';
+import { analysePhotos, replaceResults, getSavedAnalyses, getCachedPlan } from '../services/api';
+// decisions, observation marks and reading scores are saved on the phone when there is no connection and sent later (offline/reviewQueue.js, item 11);
+// the screen's readings of the server (the groups' ways, who is done today) come from the phone's copy then. Photos still need the internet.
+import { saveDecisions, saveObserved, saveOrf, loadChannels, loadCoverage, useReviewPending } from '../offline/reviewQueue';
 import { placeKey, loadPlace, savePlace } from '../services/reviewPlace';
 import { historyState, pushMarks, replaceMarks } from '../services/backHistory';
 import { compressImage } from '../utils/imageCompress';
@@ -27,6 +30,9 @@ import Hint from '../components/Hint';
 
 // an English translation on the same line, after its Hindi (hidden by the "Hindi only" setting)
 const SAVE_FAILED = { hi: 'सहेजा नहीं जा सका', en: 'Could not save' };
+// what a save with no connection says (item 11): it is on the phone, and goes to the server by itself
+const QUEUED_HI = '📴 इंटरनेट नहीं है: यह फ़ोन पर सहेज लिया गया है और इंटरनेट आते ही अपने आप भेज दिया जाएगा।';
+const QUEUED_EN = 'No internet: saved on this phone, and sent by itself when the internet is back.';
 const OBS_CODE = { achieved: 'A', partially_achieved: 'PA', not_achieved: 'NA' };
 
 const En = ({ children }) => <span className="en en-inline" lang="en">{children}</span>;
@@ -49,7 +55,8 @@ function GroupCards({ groups, channelsInfo, teacher, today, domain, tick, select
   useEffect(() => {
     let cancelled = false;
     levels.forEach((l) => {
-      getReviewCoverage(teacher.teacher_id, today, domain, l.level, { channel: l.channel }).then((c) => {
+      loadCoverage(teacher.teacher_id, today, domain, l.level, { channel: l.channel, competencyId: l.competency_id }).then((r) => {
+        const c = r && r.value;
         if (!cancelled && c) setCounts((prev) => ({ ...prev, [l.level]: c }));
       }).catch(() => {});
     });
@@ -130,6 +137,7 @@ export default function ReviewScreen() {
   const [keptEarlier, setKeptEarlier] = useState(false); // she chose to keep all the earlier results: the card closes
   const [childView, setChildView] = useState('day');      // the children's cards: 'day' = everyone with a result today (17 Nov), 'round' = this round
   const online = useOnline();            // sending photos for analysis needs the internet (they go to the AI); the chosen photos stay on the screen
+  const pendingReview = useReviewPending(teacher.teacher_id);        // decisions, marks and scores saved on this phone, not yet sent
   const [observedItems, setObservedItems] = useState([]);
   const [orfEntry, setOrfEntry] = useState({ roll_number: '', cwpm: '', error_count: '' });
   const fileInput = useRef(null);
@@ -189,7 +197,7 @@ export default function ReviewScreen() {
   useEffect(refreshSaved, [teacher?.teacher_id, selectedDomain, today]);
   useEffect(() => {
     if (!teacher?.teacher_id || !selectedDomain) return;
-    getReviewChannels(teacher.teacher_id, today, selectedDomain).then(setChannelsInfo).catch(() => setChannelsInfo(null));
+    loadChannels(teacher.teacher_id, today, selectedDomain).then((r) => setChannelsInfo(r ? r.value : null)).catch(() => setChannelsInfo(null));
   }, [teacher?.teacher_id, selectedDomain, today]);
   const ALL_CHANNELS = ['observed', 'photo', 'orf'];
   // the teacher chooses the way and the group herself: when she asked for the other ways, or when today's ways are not known (no group cards then)
@@ -215,7 +223,8 @@ export default function ReviewScreen() {
   const refreshCoverage = () => {
     setCoverageTick((t) => t + 1);          // the group cards count again
     if (!teacher?.teacher_id || !selectedDomain) return;
-    getReviewCoverage(teacher.teacher_id, today, selectedDomain, sheetLevel, { absent, channel: activeChannel }).then(setCoverage).catch(() => setCoverage(null));
+    loadCoverage(teacher.teacher_id, today, selectedDomain, sheetLevel, { absent, channel: activeChannel, competencyId: (levelInfo(activeChannel) || {}).competency_id })
+      .then((r) => setCoverage(r ? r.value : null)).catch(() => setCoverage(null));
   };
   useEffect(() => { setAbsent([]); }, [sheetLevel]);
   useEffect(refreshCoverage, [teacher?.teacher_id, selectedDomain, today, sheetLevel, savedAnalyses.length, absent.join(','), activeChannel]);
@@ -255,7 +264,8 @@ export default function ReviewScreen() {
   const submitDecisions = async () => {
     setLoading(true);
     try {
-      await recordDecisions(teacher.teacher_id, today, selectedDomain, decisions, 'first');
+      const r = await saveDecisions(teacher.teacher_id, today, selectedDomain, decisions, 'first');
+      if (r.queued) notify(bi(QUEUED_HI, QUEUED_EN));
       goView('2');
     } catch (e) { notify(friendlyError(e, { hi: 'निर्णय दर्ज नहीं हो सके', en: 'The decisions could not be recorded' }), 'error'); }
     setLoading(false);
@@ -334,8 +344,9 @@ export default function ReviewScreen() {
     if (!observedItems.length) return;
     setLoading(true);
     try {
-      const res = await recordObserved(teacher.teacher_id, today, observedItems);
-      setObservedSaved({ level: sheetLevel, items: observedItems, result: res }); setObservedError('');    // exactly the children of this save, and what the server did with each
+      const r = await saveObserved(teacher.teacher_id, today, observedItems);
+      const res = r.result;                                  // null when it was kept on the phone: the server has not answered yet
+      setObservedSaved({ level: sheetLevel, items: observedItems, result: res, queued: r.queued }); setObservedError('');    // exactly the children of this save, and what the server did with each
       setObservedItems([]);
       refreshCoverage();
     } catch (e) { setObservedSaved(null); setObservedError(friendlyError(e, SAVE_FAILED)); }
@@ -346,13 +357,15 @@ export default function ReviewScreen() {
     if (!orfEntry.roll_number || !orfEntry.cwpm) return;
     setLoading(true);
     try {
-      const result = await recordORF(teacher.teacher_id, {
+      const saved = await saveOrf(teacher.teacher_id, {
         session_date: today, roll_number: parseInt(orfEntry.roll_number),
         passage_id: (orfLevel && orfLevel.passage && orfLevel.passage.id) || null,       // the text the screen showed; none when it showed none (never a made-up id)
         cwpm: parseInt(orfEntry.cwpm),
         error_count: parseInt(orfEntry.error_count || 0),
         competency_id: orfLevel?.competency_id,        // the skill on today's plan (before, the server always read the score against L2.5.1)
       });
+      // kept on the phone: the level is the server's to work out, so only the two numbers are shown until it is sent
+      const result = saved.queued ? { queued: true, roll_number: parseInt(orfEntry.roll_number), cwpm: parseInt(orfEntry.cwpm) } : saved.result;
       setOrfSaved({ level: sheetLevel, skill: orfLevel?.competency_id, result,                 // the server's own result, never worked out here,
                     entry: { cwpm: parseInt(orfEntry.cwpm), errors: parseInt(orfEntry.error_count || 0) } });   // and the two numbers the teacher entered
       setOrfError('');
@@ -384,6 +397,12 @@ export default function ReviewScreen() {
           <button type="button" className="btn btn-secondary btn-small" data-testid="review-to-plan" onClick={() => navigate('/yojana')}>📋 <Bi hi="आज की योजना" en="Today's plan" inline /></button>
         )}
       </div>
+      {pendingReview > 0 && (
+        <div role="status" data-testid="review-pending" style={{ fontSize: '0.75rem', color: '#26405A', background: '#E8EEF4', border: '1px solid #C9D6E3', borderRadius: 8, padding: '6px 10px', margin: '0 0 8px' }}>
+          <Bi hi={`📴 ${pendingReview} प्रविष्टि इस फ़ोन पर सहेजी है; इंटरनेट आते ही सर्वर पर अपने आप भेज दी जाएगी।`}
+              en={`📴 ${pendingReview} ${pendingReview === 1 ? 'entry is' : 'entries are'} saved on this phone and will be sent by itself when the internet is back.`} />
+        </div>
+      )}
       {fromPlan && step === 2 && (
         <div data-testid="from-plan" className={`in-class-bar tier-${fromPlan.level}`}>
           <GroupMark group={fromPlan.level} name /> · <Bi hi={channelOf(fromPlan.channel)?.hi || ''} en={channelOf(fromPlan.channel)?.en || ''} inline />
@@ -1023,7 +1042,8 @@ export default function ReviewScreen() {
           setLoading(true);
           try {
             const chosen = Object.fromEntries(needed.map((g) => [g.label, finals[g.label]]));
-            await recordDecisions(teacher.teacher_id, today, selectedDomain, chosen, 'final');
+            const r = await saveDecisions(teacher.teacher_id, today, selectedDomain, chosen, 'final');
+            if (r.queued) notify(bi(QUEUED_HI, QUEUED_EN));
             setFinalDone(true);
             setPlanInfo((p) => ({ ...(p || {}), final_decisions: chosen, decisions: { ...((p && p.decisions) || {}), ...chosen } }));
           } catch (e) { notify(friendlyError(e, { hi: 'अंतिम निर्णय दर्ज नहीं हो सके', en: 'The final decisions could not be recorded' }), 'error'); }

@@ -22,6 +22,7 @@ import ChangePinScreen from './screens/ChangePinScreen';
 import ConsentGate from './screens/ConsentGate';
 import { getNames, getToken, setToken, getCachedPlan } from './services/api';
 import { prepareOffline, sendOffline, clearOfflineOutbox, SENT_EVENT } from './offline/prepareNow';
+import { sendReviewRecords } from './offline/reviewQueue';
 import Bi from './components/Bi';
 
 export const AuthContext = createContext(null);
@@ -109,8 +110,9 @@ export default function App() {
   useEffect(() => {
     if (!ready || !getToken()) return undefined;
     const id = teacher.teacher_id;
-    sendOffline(id);
-    return subscribe(() => { if (isOnline()) sendOffline(id); });
+    const sendAll = () => { sendOffline(id); sendReviewRecords(id); };       // plans, then the Review's decisions, marks and scores saved with no connection (item 11)
+    sendAll();
+    return subscribe(() => { if (isOnline()) sendAll(); });
   }, [ready, teacher && teacher.teacher_id]);
   // once sent, the screen holding that plan shows the STORED one (the server's copy, with which the review works)
   const planRef = useRef(currentPlan);

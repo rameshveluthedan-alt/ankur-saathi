@@ -158,7 +158,7 @@ check("the browser's own deviceMemory is what is used when nothing is passed", i
 console.log('\nthe offline notice');
 setNavigator(false);
 const off = ReactDOMServer.renderToStaticMarkup(React.createElement(OfflineBanner));
-check('offline: the notice appears, in Hindi and English, and says what still works and what needs the internet', /data-testid="offline-banner"/.test(off) && /इंटरनेट नहीं है/.test(off) && /Offline\. Plans and worksheets you already opened are available/.test(off) && /need the internet/.test(off), off.slice(0, 120));
+check('offline: the notice appears, in Hindi and English, and says what still works and what needs the internet', /data-testid="offline-banner"/.test(off) && /इंटरनेट नहीं है/.test(off) && /Offline\. Plans and worksheets you already opened are available/.test(off) && /needs the internet/.test(off) && /saved on the phone and sent later/.test(off), off.slice(0, 120));
 setNavigator(true); net.markNetworkOk();
 check('online: nothing is shown', ReactDOMServer.renderToStaticMarkup(React.createElement(OfflineBanner)) === '');
 check('the hook the screens use is exported', typeof bannerMod.useOnline === 'function' && typeof bannerMod.NEEDS_INTERNET === 'string');
