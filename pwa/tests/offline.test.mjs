@@ -147,6 +147,36 @@ deleted.length = 0; api.setToken(null); await new Promise(r => setTimeout(r, 0))
 check('SIGNING OUT (or being signed out) clears them, so they cannot be read on a shared phone', deleted.length === 2 && api.getToken() === null, JSON.stringify(deleted));
 deleted.length = 0; api.setToken(null); await new Promise(r => setTimeout(r, 0));
 check('signing out when already signed out does nothing', deleted.length === 0);
+
+console.log('\nthe session fix (25 Nov): a sign-in that ended, a renewed session, the same teacher signing in again');
+store.clear(); deleted.length = 0;
+api.setToken('t1', 'TEACHER-A'); await new Promise(r => setTimeout(r, 0)); deleted.length = 0;
+api.renewToken('t1-renewed'); await new Promise(r => setTimeout(r, 0));
+check('a RENEWED session changes the token and removes nothing', api.getToken() === 't1-renewed' && deleted.length === 0, JSON.stringify(deleted));
+api.setToken('t2', 'TEACHER-A'); await new Promise(r => setTimeout(r, 0));
+check('the SAME teacher signing in again (a new token) keeps her plans and her waiting entries: nothing removed', api.getToken() === 't2' && deleted.length === 0, JSON.stringify(deleted));
+api.setToken('t3', 'TEACHER-B'); await new Promise(r => setTimeout(r, 0));
+check('a DIFFERENT teacher signing in on the phone removes the earlier teacher copies', deleted.length === 2, JSON.stringify(deleted));
+deleted.length = 0; api.setToken('t4'); await new Promise(r => setTimeout(r, 0));
+check('a token set with no teacher named (as before) clears, to be safe', deleted.length === 2, JSON.stringify(deleted));
+deleted.length = 0; api.setToken(null); await new Promise(r => setTimeout(r, 0));
+check('signing out clears and forgets whose the copies were: the same teacher signing in next time starts clean', deleted.length === 2 && store.has('ankur_owner') === false, JSON.stringify(deleted));
+const heardEv = []; for (const t of ['ankur-session-expired', 'ankur-auth-ended']) fakeWindow.addEventListener(t, () => heardEv.push(t));
+api.setToken('live', 'TEACHER-A'); await new Promise(r => setTimeout(r, 0));
+fetchImpl = async () => reply(401, { detail: { code: 'expired', message: 'Your session has ended.' } });
+err = null; try { await api.getMe(); } catch (x) { err = x; }
+check('a 401 "expired" says only that the session ended (the plans stay): "ankur-session-expired", NOT "ankur-auth-ended"', JSON.stringify(heardEv) === '["ankur-session-expired"]' && err && err.status === 401, JSON.stringify(heardEv));
+heardEv.length = 0;
+fetchImpl = async () => reply(401, { detail: { code: 'pin_changed', message: 'Your PIN was changed.' } });
+err = null; try { await api.getMe(); } catch (x) { err = x; }
+check('a 401 for any other reason (a password changed or reset, an unknown account) still ends the session as before', JSON.stringify(heardEv) === '["ankur-auth-ended"]', JSON.stringify(heardEv));
+heardEv.length = 0;
+fetchImpl = async () => reply(401, { detail: 'plain text reason' });
+err = null; try { await api.getMe(); } catch (x) { err = x; }
+check('a 401 with no code ends the session too (never silently kept)', JSON.stringify(heardEv) === '["ankur-auth-ended"]', JSON.stringify(heardEv));
+fetchImpl = async () => reply(200, { renewed: true, token: 'new' });
+check('the renewal call is POST /auth/refresh', (await api.refreshSession()).token === 'new' && calls.at(-1) === '/api/auth/refresh');
+api.setToken(null); await new Promise(r => setTimeout(r, 0)); fetchImpl = async () => reply();
 delete globalThis.caches;
 
 console.log('\nthe photos');

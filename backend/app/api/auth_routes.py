@@ -66,6 +66,21 @@ async def me(request: Request):
             _raise(e)
 
 
+@auth_router.post("/auth/refresh", tags=["Auth"])
+async def refresh(request: Request):
+    """Renew a session that is still valid (the phone calls this while online, at most twice a day), so a teacher who uses the app is not signed out in the
+    middle of a week with no signal. {"renewed": true, "token": ...}, or {"renewed": false, "reason": "session_max"} once the password is due again."""
+    header = request.headers.get("authorization", "")
+    if getattr(request.state, "session", None) is None:
+        raise HTTPException(401, {"message": "Please sign in.", "code": "no_token"})
+    async with get_db() as db:
+        try:
+            claims = auth_service.read_token(header[7:].strip()) if header.lower().startswith("bearer ") else {}
+            return await auth_service.refresh(db, request.state.session.teacher_id, claims)
+        except auth_service.AuthError as e:
+            _raise(e)
+
+
 @auth_router.post("/auth/change-pin", response_model=LoginResponse, tags=["Auth"])
 async def change_pin(req: ChangePinRequest, request: Request):
     """Choose a new PIN (also the only thing a teacher can do after an admin reset). Returns a fresh session."""

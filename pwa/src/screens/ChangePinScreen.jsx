@@ -25,7 +25,7 @@ export function PinChangeForm({ forced = false, onDone }) {
     setLoading(true); setError('');
     try {
       const res = await changePin(current, next);
-      setToken(res.token);
+      setToken(res.token, res.teacher_id);
       const { token, join_code, ...profile } = res;
       setTeacher({ ...teacher, ...profile });
       setCurrent(''); setNext(''); setAgain('');

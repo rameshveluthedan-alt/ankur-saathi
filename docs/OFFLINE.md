@@ -46,6 +46,13 @@ Measured in a real browser (a mobile-sized window, the service worker active) ag
 
 **Changed on the server:** a reading score sent twice (or entered again the same day) now replaces the earlier one for that child, skill and day. Before, it added a second row (only the newest was ever read).
 
+## When the sign-in ends (25 Nov 2026, the session fix)
+A sign-in lasts a week on the live app. Before, the first request after the week returned a 401, the app signed the teacher out, and her prepared plans and waiting entries were removed; with no signal she could not sign in again. Now:
+- **While online the session is renewed** (`services/session.js`, at most twice a day, at opening, on reconnection and when she returns to the app), so a teacher who uses the app does not meet the end of the week. The server stops renewing 30 days after the password was last entered.
+- **If the week does end** (`expired` only), the plans prepared on the phone and the entries waiting to be sent are **kept**. A banner says the sign-in has ended and that what is on the phone still works offline; "साइन इन / Sign in" opens the sign-in screen, with a way back. The same teacher signing in again keeps everything, and the waiting entries and plans are sent at once; a different teacher removes the earlier teacher's copies.
+- A password change or reset, or an unknown account, still ends the session at once and removes the copies.
+- Opening the app offline never needed a sign-in check: the stored session is used (the phone never checks the date; the server does, when a request reaches it).
+
 ## How the app knows it is offline
 A phone can show signal bars and still get nothing through, and the service worker answers many requests from its saved copies, so most requests succeed even when the server cannot be reached. So the app uses three signals (`pwa/src/services/network.js`):
 1. the browser's own online/offline flag (airplane mode);
