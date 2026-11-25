@@ -19,6 +19,7 @@ import {
 // called through the module, so a test that stubs the API with only the calls it uses still builds
 const API = {
   recordDecisions: (...a) => api.recordDecisions(...a), recordObserved: (...a) => api.recordObserved(...a), recordORF: (...a) => api.recordORF(...a),
+  markSheets: (...a) => api.markSheets(...a), getSkillMistakes: (...a) => api.getSkillMistakes(...a),
   getReviewChannels: (...a) => api.getReviewChannels(...a), getReviewCoverage: (...a) => api.getReviewCoverage(...a),
 };
 
@@ -38,6 +39,9 @@ export const saveDecisions = (teacherId, date, domain, decisions, stage = 'first
 export const saveObserved = (teacherId, date, items) => save('observed', { teacherId, date, payload: { items } });
 /** entry: the reading score as sent to the server (session_date, roll_number, passage_id, cwpm, error_count, competency_id) */
 export const saveOrf = (teacherId, entry) => save('orf', { teacherId, date: entry.session_date, payload: entry });
+
+/** One child's worksheet marked by the teacher (item 25). body: { domain_id, competency_id, worksheet_level, children: [ONE child] }; sent now, or kept on the phone with no connection. */
+export const saveMarks = (teacherId, date, body) => save('marks', { teacherId, date, domain: body.domain_id, payload: body });
 
 let sending = null;
 /** Send the records waiting on the phone while online. Tells the teacher what happened; never throws. */
@@ -74,6 +78,14 @@ export async function reviewWaitingCount(teacherId) {
 /** The records the server refused, for the notice on the Review screen. */
 export async function reviewRefusedCount(teacherId) {
   try { return (await refusedRecords(await appStore(), teacherId)).length; } catch { return 0; }
+}
+
+/** The mistakes of a skill (the list she picks from when she marks a wrong answer), kept on the phone for the day. { value, stale } or null. */
+export async function loadMistakes(teacherId, date, competencyId) {
+  try {
+    const store = await appStore();
+    return await withSnapshot({ store, key: snapKey(date, teacherId, 'mistakes', competencyId), date, fetch: () => API.getSkillMistakes(competencyId) });
+  } catch { return null; }
 }
 
 /** The groups' ways of checking today. { value, stale } or null. */

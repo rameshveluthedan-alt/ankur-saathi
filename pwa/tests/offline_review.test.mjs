@@ -38,6 +38,7 @@ function fakeApi() {
     recordDecisions: (...a) => api._do('decisions', a, { status: 'recorded' }),
     recordObserved: (...a) => api._do('observed', a, { status: 'recorded', items_recorded: a[2].length, not_found: [] }),
     recordORF: (...a) => api._do('orf', a, { status: 'recorded', roll_number: a[1].roll_number, classification: 'achieved' }),
+    markSheets: (...a) => api._do('marks', a, { children_analysed: 1, per_child: [{ roll_number: a[0].children[0].roll_number, accuracy: 1, status: 'achieved' }] }),
   };
   return api;
 }
@@ -178,6 +179,29 @@ check('...a reading score on the phone shows its two numbers', o.recorded[7].cwp
 check('...the sample\'s done and left follow', o.sample.done.join() === '1,3,7' && o.sample.left.join() === '5', o.sample);
 check('...the reading kept from the server is not changed', JSON.stringify(cov) === copy);
 check('nothing waiting: the same reading', m.overlayCoverage(cov, [], { competencyId: 'N2.3.2' }) === cov && m.overlayCoverage(null, waiting) === null);
+
+console.log('\nworksheets the teacher marked herself (item 25)');
+store = m.memoryStore(); api = fakeApi();
+const marked = (roll, result = 'right', comp = 'N2.3.2') => ({ domain_id: 'numeracy', competency_id: comp, worksheet_level: 'progressor', children: [{ roll_number: roll, problems: [{ number: 1, result }, { number: 2, result }, { number: 3, result }] }] });
+await m.submitRecord({ ...base, kind: 'marks', payload: marked(3, 'wrong'), api, store, online: () => false });
+await m.submitRecord({ ...base, kind: 'marks', payload: marked(3, 'right'), api, store, online: () => false });
+await m.submitRecord({ ...base, kind: 'marks', payload: marked(4), api, store, online: () => false });
+const mk = await m.pendingRecords(store, T);
+check('one record per child: marking a child again replaces her earlier sheet', mk.length === 2 && mk.find((x) => x.payload.children[0].roll_number === 3).payload.children[0].problems[0].result === 'right', mk.map((x) => x.key));
+check('the same child on another skill is a separate record', (await m.submitRecord({ ...base, kind: 'marks', payload: marked(3, 'right', 'N9.9.9'), api, store, online: () => false })).status === 'queued' && (await m.pendingRecords(store, T)).length === 3);
+await store.del('outbox', (await m.pendingRecords(store, T)).find((x) => x.payload.competency_id === 'N9.9.9').key);
+const covM = { group_rolls: [2, 3, 4, 5], analysed_rolls: [2], pending_rolls: [3, 4, 5], recorded: {}, sample: { rolls: [3, 4, 5], done: [], left: [3, 4, 5] } };
+const oM = m.overlayCoverage(covM, await m.pendingRecords(store, T), { competencyId: 'N2.3.2' });
+check('children marked on the phone count as done on the list', oM.analysed_rolls.join() === '2,3,4' && oM.pending_rolls.join() === '5' && oM.sample.done.join() === '3,4' && oM.sample.left.join() === '5', oM);
+res = await m.sendRecords({ teacherId: T, api, store });
+const sentMarks = api.calls.filter((c) => c[0] === 'marks').map((c) => c[1]);
+check('sent when the connection is back: the child\'s marks with the teacher, the day and the subject; the phone is emptied', res.length === 2 && res.every((x) => x.status === 'sent') && sentMarks.length === 2
+  && sentMarks.every((b) => b.teacher_id === T && b.session_date === D && b.domain_id === 'numeracy' && b.competency_id === 'N2.3.2') && (await store.all('outbox')).length === 0, sentMarks);
+check('a refusal by the server (a 4xx) is thrown to the screen as before and nothing is kept', await (async () => {
+  const a2 = fakeApi(); a2.failOn = () => true; const s2 = m.memoryStore(); let e = null;
+  try { await m.submitRecord({ ...base, kind: 'marks', payload: marked(7), api: a2, store: s2, online: () => true }); } catch (x) { e = x; }
+  return !!e && e.status === 400 && (await s2.all('outbox')).length === 0;
+})());
 
 if (failures) { console.log(`\nFAILED (${failures})`); process.exit(1); }
 console.log('\nOK: decisions, marks and reading scores are kept on the phone with no connection, sent oldest first when it is back, never lost or doubled; the screen\'s readings are kept for offline use.');

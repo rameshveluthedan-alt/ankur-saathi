@@ -261,6 +261,8 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
         return summary
 
     def blank(p):
+        if p.get("marked_by") == "teacher":          # marked by the teacher: there is no written answer to read, only whether she saw one
+            return p.get("attempted") is False
         a = p.get("extracted_answer")
         return p.get("attempted") is False or a is None or str(a).strip() == ""
 
@@ -540,6 +542,7 @@ async def process_vision_results(
     on_duplicate: str = "skip",             # a child already analysed today: 'skip' keeps the earlier result, 'replace' overwrites
     replace_rolls: Optional[list] = None,   # ...or only these roll numbers are overwritten
     expected_rolls: Optional[list] = None,  # the group's roll numbers, to flag a sheet from another group
+    teacher_marked: bool = False,           # the TEACHER marked the sheets (review_service.mark_worksheets): no copy or answer check from digits an AI read
 ) -> dict:
     """
     Takes Claude Vision's structured output and:
@@ -620,8 +623,13 @@ async def process_vision_results(
             results_summary["pending"][str(roll)] = json.loads(json.dumps(child_result, default=str))
             continue
 
-        copy_errors = apply_copy_checks(child_result, problems)
-        answer_overrides = apply_answer_key_checks(child_result, problems)        # code, not the AI, judges a plain sum's answer (item 10, part 2)
+        if teacher_marked:                    # her marks are the record: nothing was read from a photo, so nothing is re-judged; a problem she says was copied wrongly is left out
+            copy_errors = [{"problem": p.get("number"), "written": None, "answer": None, "correct_for_written": None, "by": "teacher"}
+                           for p in child_result.get("problems") or [] if p.get("copy_error") is True]
+            answer_overrides = []
+        else:
+            copy_errors = apply_copy_checks(child_result, problems)
+            answer_overrides = apply_answer_key_checks(child_result, problems)        # code, not the AI, judges a plain sum's answer (item 10, part 2)
         if answer_overrides:
             results_summary["answer_overrides"].extend({"roll_number": roll, **o} for o in answer_overrides)
             print(f"   Answer check: roll {roll}: " + "; ".join(f"problem {o['problem']} {o['extracted_answer']} vs {o['computed_answer']}: AI {o['model_is_correct']} -> code {o['code_is_correct']}" for o in answer_overrides))
@@ -672,7 +680,7 @@ async def process_vision_results(
             VALUES ($1, $2, $3, 'written_photo', $4, $5, $6, $7, $8, 'daily', $9)
         """,
             child_id, competency_id, teacher_id, status,
-            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors, "answer_overrides": answer_overrides,
+            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors, "answer_overrides": answer_overrides, **({"marked_by": "teacher"} if teacher_marked else {}),
                         "scoring": {"accuracy": accuracy, "status": status, "model_status": model_status}}, ensure_ascii=False),
             [m['misconception_id'] for m in detected] or None,
             'high' if all(p.get('confidence') == 'high' for p in child_result.get('problems', [])) else 'medium',

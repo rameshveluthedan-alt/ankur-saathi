@@ -3,7 +3,8 @@ import { useAuth } from '../App';
 import { analysePhotos, replaceResults, getSavedAnalyses, getCachedPlan } from '../services/api';
 // decisions, observation marks and reading scores are saved on the phone when there is no connection and sent later (offline/reviewQueue.js, item 11);
 // the screen's readings of the server (the groups' ways, who is done today) come from the phone's copy then. Photos still need the internet.
-import { saveDecisions, saveObserved, saveOrf, loadChannels, loadCoverage, useReviewPending } from '../offline/reviewQueue';
+import { saveDecisions, saveObserved, saveOrf, loadChannels, loadCoverage, loadMistakes, useReviewPending } from '../offline/reviewQueue';
+import MarkSheets from '../components/MarkSheets';
 import { placeKey, loadPlace, savePlace } from '../services/reviewPlace';
 import { historyState, pushMarks, replaceMarks } from '../services/backHistory';
 import { compressImage } from '../utils/imageCompress';
@@ -227,6 +228,20 @@ export default function ReviewScreen() {
       .then((r) => setCoverage(r ? r.value : null)).catch(() => setCoverage(null));
   };
   useEffect(() => { setAbsent([]); }, [sheetLevel]);
+  // The OPTIONAL way beside the photo (item 25): she marks the worksheets herself, problem by problem. The photo stays the default; the choice is made each time.
+  const [markMode, setMarkMode] = useState(false);
+  const [skillMistakes, setSkillMistakes] = useState([]);
+  const photoLevel = levelInfo('photo');
+  const markSkill = (photoLevel && photoLevel.competency_id) || ((groups.find((x) => x.label === sheetLevel) || {}).target_competency_id) || null;
+  const markSheet = plan && plan.plan && plan.plan.worksheets ? plan.plan.worksheets[sheetLevel] : null;
+  // only a sheet of ordinary problems with one answer each: a writing task (a checklist) or a practice sheet is checked another way
+  const canMark = !!(markSheet && Array.isArray(markSheet.problems) && markSheet.problems.length && !markSheet.sheet_kind && !markSheet.practice
+                     && !markSheet.problems.some((p) => p && (p.checklist || String(p.answer || '').trim().toUpperCase() === 'CHECKLIST')));
+  useEffect(() => {
+    if (!markMode || !markSkill || !teacher?.teacher_id) return;
+    loadMistakes(teacher.teacher_id, today, markSkill).then((r) => setSkillMistakes((r && r.value && r.value.mistakes) || [])).catch(() => setSkillMistakes([]));
+  }, [markMode, markSkill, teacher?.teacher_id]);
+  useEffect(() => { if (!canMark) setMarkMode(false); }, [canMark, sheetLevel]);
   useEffect(refreshCoverage, [teacher?.teacher_id, selectedDomain, today, sheetLevel, savedAnalyses.length, absent.join(','), activeChannel]);
   const openSaved = (a) => { setAnalysisResult({ ...a.result, analysis_id: a.id }); setReplaceOff([]); setKeptEarlier(false); setChildView('day'); setSheetLevel(a.worksheet_level); goView('a'); };
   // "Use the new photos" (16 Nov): the AI already read these sheets in this round; their readings replace the earlier results, no new AI call
@@ -681,6 +696,21 @@ export default function ReviewScreen() {
                   </div>
                 );
               })()}
+              {canMark && (
+                <div style={{ display: 'flex', gap: 6, margin: '0 0 8px' }} data-testid="mark-switch">
+                  <button type="button" data-testid="way-photo" aria-pressed={!markMode} onClick={() => setMarkMode(false)} className={`tier-option ${!markMode ? 'selected' : ''}`} style={{ flex: 1, minHeight: 44 }}>
+                    🤖 <Bi hi="फ़ोटो से (AI)" en="By photo (AI)" inline />
+                  </button>
+                  <button type="button" data-testid="way-mark" aria-pressed={markMode} onClick={() => setMarkMode(true)} className={`tier-option ${markMode ? 'selected' : ''}`} style={{ flex: 1, minHeight: 44 }}>
+                    ✍️ <Bi hi="मैं खुद जाँचूँगी" en="I'll mark them myself" inline />
+                  </button>
+                </div>
+              )}
+              {markMode && canMark ? (
+                <MarkSheets teacherId={teacher.teacher_id} date={today} domain={selectedDomain} level={sheetLevel} competencyId={markSkill} sheet={markSheet} mistakes={skillMistakes}
+                  rolls={coverage && coverage.group_rolls ? ((coverage.group_rolls.length > 8 && coverage.sample && sampleMode === 'sample') ? coverage.sample.rolls : coverage.group_rolls) : ((photoLevel && photoLevel.rolls) || [])}
+                  done={(coverage && coverage.analysed_rolls) || []} names={names} onSaved={() => refreshCoverage()} />
+              ) : (<>
               <div className="capture-area" onClick={() => fileInput.current?.click()}>
                 <div className="capture-icon">📷</div>
                 <p className="hi">वर्कशीट की फ़ोटो लें या चुनें: एक बार में 6 तक (और फ़ोटो अगली बार भेजें)</p>
@@ -707,6 +737,7 @@ export default function ReviewScreen() {
                   </button>
                 </div>
               )}
+              </>)}
             </div>
           )}
 

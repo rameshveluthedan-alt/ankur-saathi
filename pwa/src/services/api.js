@@ -264,6 +264,12 @@ export const analysePhotos = async (teacherId, formData) => {
   return res.json();
 };
 
+// The teacher marks the worksheets herself, the optional way beside the photo (handover item 25). body: { teacher_id, session_date, domain_id, competency_id, worksheet_level,
+// children: [{ roll_number, problems: [{ number, result: 'right' | 'wrong' | 'blank', mistake }] }] }; mistake: a mistake id of the skill, 'copied', or none. No photo, no AI.
+export const markSheets = (body) => request('/review/mark-sheets', { method: 'POST', body: JSON.stringify(body) });
+// The mistakes of a skill, in the knowledge base's order: the list she picks from when she marks a wrong answer
+export const getSkillMistakes = (competencyId) => request(`/review/mistakes/${encodeURIComponent(competencyId)}`);
+
 // "Use the new photos" for children already marked today (16 Nov): the AI's readings kept by that analysis replace their earlier results.
 // No photos are sent and the AI is not called again.
 export const replaceResults = (teacherId, analysisId, rolls) =>

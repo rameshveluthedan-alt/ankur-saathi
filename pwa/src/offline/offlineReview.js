@@ -14,7 +14,7 @@
  */
 
 export const REVIEW_PREFIX = 'review|';
-export const KINDS = ['decisions', 'observed', 'orf'];
+export const KINDS = ['decisions', 'observed', 'orf', 'marks'];
 
 export const isNetworkError = (e) => !!e && (e.offline === true || e.name === 'NetworkError');
 
@@ -23,6 +23,7 @@ export function recordKey(kind, { date, domain, stage, competency, roll } = {}) 
   if (kind === 'decisions') return `${REVIEW_PREFIX}decisions|${date}|${domain}|${stage === 'final' ? 'final' : 'first'}`;
   if (kind === 'observed') return `${REVIEW_PREFIX}observed|${date}`;
   if (kind === 'orf') return `${REVIEW_PREFIX}orf|${date}|${competency || ''}|${roll}`;
+  if (kind === 'marks') return `${REVIEW_PREFIX}marks|${date}|${domain}|${competency || ''}|${roll}`;       // one child's marked sheet: marking her again replaces it
   throw new Error(`unknown review record: ${kind}`);
 }
 
@@ -45,8 +46,8 @@ export async function refusedRecords(store, teacherId = null) {
  * merge child by child, a reading score replaces the earlier one. Returns the stored record.
  */
 export async function queueRecord(store, { kind, teacherId, date, domain = null, stage = 'first', payload, now = () => new Date().toISOString() }) {
-  const roll = kind === 'orf' ? payload.roll_number : undefined;
-  const competency = kind === 'orf' ? payload.competency_id : undefined;
+  const roll = kind === 'orf' ? payload.roll_number : (kind === 'marks' ? payload.children[0].roll_number : undefined);
+  const competency = (kind === 'orf' || kind === 'marks') ? payload.competency_id : undefined;
   const key = recordKey(kind, { date, domain, stage, competency, roll });
   const before = await store.get('outbox', key);
   let body = payload;
@@ -69,6 +70,7 @@ export function sendOne(record, teacherId, api) {
   if (record.kind === 'decisions') return api.recordDecisions(teacherId, record.date, record.domain_id, p.decisions, record.stage || 'first');
   if (record.kind === 'observed') return api.recordObserved(teacherId, record.date, p.items);
   if (record.kind === 'orf') return api.recordORF(teacherId, { ...p, session_date: record.date });
+  if (record.kind === 'marks') return api.markSheets({ ...p, teacher_id: teacherId, session_date: record.date, domain_id: record.domain_id });
   throw new Error(`unknown review record: ${record.kind}`);
 }
 
@@ -174,6 +176,12 @@ export function overlayCoverage(cov, records, { competencyId = null } = {}) {
   for (const r of records || []) {
     if (r.kind === 'observed') for (const i of (r.payload && r.payload.items) || []) {
       if ((!competencyId || i.competency_id === competencyId) && inGroup.has(Number(i.roll_number))) marks.set(Number(i.roll_number), { status: i.status, queued: true });
+    }
+    if (r.kind === 'marks') {          // a sheet marked on the phone: the child is done (her level is the server's to work out once it is sent)
+      const p = r.payload || {};
+      if ((!competencyId || p.competency_id === competencyId) && (p.children || []).length) {
+        for (const ch of p.children) if (inGroup.has(Number(ch.roll_number))) marks.set(Number(ch.roll_number), { status: null, marked_sheet: true, queued: true });
+      }
     }
     if (r.kind === 'orf') {
       const p = r.payload || {};
