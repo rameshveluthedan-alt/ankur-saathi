@@ -52,8 +52,8 @@ export default function UpdateBanner() {
     <div role="status" data-testid={state === 'required' ? 'update-required-notice' : 'update-ready'} style={{ background: '#E8F1FB', color: '#1B3A5C', fontSize: '0.75rem', padding: '6px 10px', borderBottom: '1px solid #B7CFE8', display: 'flex', gap: 8, alignItems: 'center' }}>
       <span style={{ flex: 1 }}>
         {state === 'required'
-          ? <Bi hi="🔄 ऐप का पुराना संस्करण अब नहीं चलेगा।" en="🔄 This version of the app will no longer work." inline />
-          : <Bi hi="🔄 ऐप का नया संस्करण तैयार है।" en="🔄 A new version of the app is ready." inline />}
+          ? <Bi hi="🔄 ऐप का पुराना संस्करण अब नहीं चलेगा। अपडेट के लिए रीफ़्रेश दबाएँ।" en="🔄 This version of the app will no longer work. Tap Refresh to update." inline />
+          : <Bi hi="🔄 ऐप का नया संस्करण तैयार है। अपडेट के लिए रीफ़्रेश दबाएँ।" en="🔄 A new version of the app is ready. Tap Refresh to update." inline />}
         {warn}
       </span>
       <button type="button" className="btn btn-primary btn-small" data-testid="update-refresh" onClick={go} style={{ whiteSpace: 'nowrap' }}><Bi hi="रीफ़्रेश" en="Refresh" inline /></button>
