@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useUnsaved } from '../services/unsaved';
+import { extrasNote } from '../services/scoreLine';
 import Bi from './Bi';
 import { RESULT_WORD } from './ReviewConfirm';
 import { saveMarks } from '../offline/reviewQueue';
@@ -62,7 +63,7 @@ export default function MarkSheets({ teacherId, date, domain, level, competencyI
       const child = r.result && (r.result.per_child || []).find((c) => Number(c.roll_number) === Number(roll));
       const word = child && RESULT_WORD[child.status];
       const line = r.queued ? bi('📴 फ़ोन पर सहेजा गया; इंटरनेट आते ही भेजा जाएगा', 'Saved on this phone; sent when the internet is back')
-        : child && child.accuracy != null ? `✓ ${Math.round(child.accuracy * 100)}%${word ? ` · ${bi(word.hi, word.en)}` : ''}${(child.copy_errors || []).length ? ` · ${bi(`${child.copy_errors.length} सवाल गिना नहीं गया (गलत उतारा)`, `${child.copy_errors.length} not counted (copied wrongly)`)}` : ''}`
+        : child && child.accuracy != null ? `✓ ${Math.round(child.accuracy * 100)}% ${bi('मुख्य सवाल', 'core')}${word ? ` · ${bi(word.hi, word.en)}` : ''}${extrasNote(child) ? ` · ${extrasNote(child)}` : ''}${(child.copy_errors || []).length ? ` · ${bi(`${child.copy_errors.length} सवाल गिना नहीं गया (गलत उतारा)`, `${child.copy_errors.length} not counted (copied wrongly)`)}` : ''}`
         : bi('✓ सहेजा गया', '✓ Saved');
       setSaved((s) => ({ ...s, [roll]: line }));
       setOpen(null);

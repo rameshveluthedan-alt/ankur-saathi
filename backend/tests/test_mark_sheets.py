@@ -103,7 +103,10 @@ async def main():
             r = mark([{"roll_number": 5, "problems": P(R, R, B) + [{"number": 4, "result": "blank"}]}]); j = r.json()
             check("a blank CORE problem counts as not right (2 of 3); a blank extra is skipped", j["per_child"][0]["accuracy"] == round(2 / 3, 3), j["per_child"][0])
             r = mark([{"roll_number": 5, "problems": P(R, R, R) + [{"number": 4, "result": "wrong"}]}]); j = r.json()
-            check("a wrong EXTRA never lowers the result (extras can only help)", j["per_child"][0]["accuracy"] == 1.0, j["per_child"][0])
+            check("a wrong EXTRA never lowers the result, and is reported beside it (1 tried, 0 right)", j["per_child"][0]["accuracy"] == 1.0 and (j["per_child"][0]["extras_attempted"], j["per_child"][0]["extras_correct"]) == (1, 0), j["per_child"][0])
+            r = mark([{"roll_number": 5, "problems": P(R, W, B) + [{"number": 4, "result": "right"}]}]); j = r.json()
+            check("core only (26 Nov): 1 of 3 core with the extra right is 33%, NOT lifted to 2 of 4 = 50%; the extra is reported (1 tried, 1 right)",
+                  j["per_child"][0]["accuracy"] == round(1 / 3, 3) and (j["per_child"][0]["extras_attempted"], j["per_child"][0]["extras_correct"]) == (1, 1), j["per_child"][0])
 
             print("\nmarking again replaces the day's result")
             mark([{"roll_number": 2, "problems": P(W, W, W)}])

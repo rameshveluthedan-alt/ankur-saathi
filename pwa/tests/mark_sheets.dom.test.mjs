@@ -41,8 +41,8 @@ let worksheet = sheetOf();
 const plan = () => ({ plan_date: TODAY, domain_id: 'numeracy', selected_competency_id: 'N2.3.2', served_from: 'ai',
   groups: [{ label: 'beginner', count: 0, target_competency_id: 'N2.3.1' }, { label: 'progressor', count: 4, target_competency_id: 'N2.3.2', target_competency_name_hi: 'जोड़' }, { label: 'proficient', count: 0, target_competency_id: 'N3.3.1' }],
   plan: { worksheets: { progressor: worksheet }, anchor: {}, rotation_schedule: { blocks: [teach('progressor')] } }, decisions: {}, first_judgments: {}, final_decisions: {}, today_evidence: {} });
-const CH = { has_plan: true, channels: { photo: ['progressor'] }, levels: [{ channel: 'photo', level: 'progressor', competency_id: 'N2.3.2', name_hi: 'जोड़', rolls: [2, 3, 4, 5] }] };
-const COV = () => ({ group_rolls: [2, 3, 4, 5], analysed_rolls: [], pending_rolls: [2, 3, 4, 5], labels: {}, recorded: {}, sample: { mode: 'all', size: 4, group_size: 4, rolls: [2, 3, 4, 5], done: [], left: [2, 3, 4, 5], margin_points: 0, absent: [] } });
+const CH = { has_plan: true, channels: { photo: ['progressor'] }, levels: [{ channel: 'photo', level: 'progressor', competency_id: 'N2.3.2', name_hi: 'जोड़', rolls: [2, 3, 4, 5, 6] }] };
+const COV = () => ({ group_rolls: [2, 3, 4, 5, 6], analysed_rolls: [], pending_rolls: [2, 3, 4, 5, 6], labels: {}, recorded: {}, sample: { mode: 'all', size: 5, group_size: 5, rolls: [2, 3, 4, 5, 6], done: [], left: [2, 3, 4, 5, 6], margin_points: 0, absent: [] } });
 const MISTAKES = [{ id: 'N2.3.2-M1', name_hi: 'हासिल जोड़ना भूले', name_en: 'Forgot to carry' }, { id: 'N2.3.2-M2', name_hi: 'इकाई-दहाई उल्टे', name_en: 'Swapped ones and tens' }];
 const netError = () => { const e = new Error('इंटरनेट नहीं है'); e.name = 'NetworkError'; e.offline = true; return e; };
 let down = false; const sent = []; let replyBase = null;
@@ -55,7 +55,7 @@ globalThis.__api = {
     if (down) throw netError();
     sent.push(body);
     const c = body.children[0]; const right = c.problems.filter((p) => p.number <= 3 && p.result === 'right').length;
-    return { children_analysed: 1, children_scored: 1, per_child: [{ roll_number: c.roll_number, accuracy: right / 3, status: right === 3 ? 'achieved' : 'partially_achieved', misconceptions: [], assessed_problems: 3, copy_errors: c.problems.filter((p) => p.mistake === 'copied').map((p) => ({ problem: p.number, by: 'teacher' })), needs_check: [] }],
+    return { children_analysed: 1, children_scored: 1, per_child: [{ roll_number: c.roll_number, accuracy: right / 3, status: right === 3 ? 'achieved' : 'partially_achieved', misconceptions: [], assessed_problems: 3, extras_attempted: c.problems.filter((p) => p.number > 3 && p.result !== 'blank').length, extras_correct: c.problems.filter((p) => p.number > 3 && p.result === 'right').length, copy_errors: c.problems.filter((p) => p.mistake === 'copied').map((p) => ({ problem: p.number, by: 'teacher' })), needs_check: [] }],
              misconceptions_detected: [], skipped_duplicates: [], misconception_names: {}, today_group: {}, group_accuracy: right / 3 };
   },
   recordDecisions: async () => ({}), recordObserved: async () => ({}), recordORF: async () => ({}), analysePhotos: async () => ({}), replaceResults: async () => ({}),
@@ -114,16 +114,21 @@ check('sent as three right answers; the extra is left out', sent.length === 2 &&
 await click(q('[data-testid="mark-child-5"]'));
 await click(mk(5, 1, 'right')); await click(mk(5, 2, 'right')); await click(mk(5, 3, 'wrong'));
 await click(q('[data-testid="mark-save-5"]'));
+check('no extra tried: the saved line shows the core score only', !/अतिरिक्त/.test(q('[data-testid="mark-saved-4"]').textContent) && /मुख्य सवाल/.test(q('[data-testid="mark-saved-4"]').textContent), q('[data-testid="mark-saved-4"]').textContent);
+await click(q('[data-testid="mark-child-6"]'));
+await click(mk(6, 1, 'right')); await click(mk(6, 2, 'wrong')); await click(mk(6, 3, 'blank')); await click(mk(6, 4, 'right'));
+await click(q('[data-testid="mark-save-6"]'));
+check('core only: 1 of 3 core with an extra right shows the CORE score (33%) and the extra beside it, "not in the score"', /33%/.test(q('[data-testid="mark-saved-6"]').textContent) && /अतिरिक्त सवाल \(स्कोर में नहीं\): 1 में से 1 सही/.test(q('[data-testid="mark-saved-6"]').textContent), q('[data-testid="mark-saved-6"]').textContent);
 check('a wrong answer with no mistake chosen is a careless slip: sent with no mistake', sent[2].children[0].problems[2].result === 'wrong' && sent[2].children[0].problems[2].mistake === undefined);
 
 console.log('\nwith no connection');
 down = true; await M.sendReviewRecords('T1');
 await click(q('[data-testid="mark-child-2"]'));
 await click(q('[data-testid="mark-all-right-2"]')); await click(q('[data-testid="mark-save-2"]'));
-check('the sheet is kept on the phone, and the line says so; nothing is lost', /फ़ोन पर सहेजा गया/.test(q('[data-testid="mark-saved-2"]').textContent) && (await M.reviewWaitingCount('T1')) === 1 && sent.length === 3, (q('[data-testid="mark-saved-2"]') || { textContent: 'none' }).textContent);
+check('the sheet is kept on the phone, and the line says so; nothing is lost', /फ़ोन पर सहेजा गया/.test(q('[data-testid="mark-saved-2"]').textContent) && (await M.reviewWaitingCount('T1')) === 1 && sent.length === 4, (q('[data-testid="mark-saved-2"]') || { textContent: 'none' }).textContent);
 check('...and the notice on the Review counts it', !!q('[data-testid="review-pending"]'));
 down = false; const r = await M.sendReviewRecords('T1'); await flush();
-check('when the connection is back it is sent once, as that child\'s marks, and the phone is empty again', r.length === 1 && r[0].status === 'sent' && sent.length === 4 && sent[3].children[0].roll_number === 2 && (await M.reviewWaitingCount('T1')) === 0, JSON.stringify(r.map((x) => x.status)));
+check('when the connection is back it is sent once, as that child\'s marks, and the phone is empty again', r.length === 1 && r[0].status === 'sent' && sent.length === 5 && sent[4].children[0].roll_number === 2 && (await M.reviewWaitingCount('T1')) === 0, JSON.stringify(r.map((x) => x.status)));
 
 console.log('\nsheets that are not marked problem by problem');
 worksheet = sheetOf({ sheet_kind: 'writing' }); globalThis.__auth.currentPlan = null; await mount();

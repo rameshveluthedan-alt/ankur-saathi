@@ -42,6 +42,7 @@ Expected failures: `test_submission_check` only (and possibly `test_demo_seed`, 
 
 - **Plans:** make the quick plan at 45 and 60 minutes. At 45 the blocks read 5, 16, 2, 14, 1, 7 and add up to the session. Make one AI plan; the server log should show no "Minutes:" or "Answer key:" lines unless something was fixed.
 - **Photo path (regression):** run one real batch with answers you know. "Answer check:" lines in the log mean the code overrode a mark; the child's evidence holds `answer_overrides`.
+- **Scoring (core only):** mark one child with 1 of 3 core right and an extra right: the line shows 33% core with "Extras (not in the score): 1 of 1 right", not 50%. Levels of children who relied on extras may now come out one level lower; old results keep their scores.
 - **Teacher marking:** mark one child with a wrong answer and a picked mistake. Open Progress, the class summary and the next plan's re-teach suggestion.
 - **Offline Review:** repeat check 1 from the lab list on the live app.
 - **Session:** `POST /api/auth/refresh` appears in the logs after a sign-in. The live token life is still 168 h.

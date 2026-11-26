@@ -185,7 +185,9 @@ class ChildAnalysisResult(BaseModel):
     accuracy: Optional[float] = None         # None when nothing could be scored (every problem copied differently or blank)
     status: str
     misconceptions: list[str]
-    assessed_problems: Optional[int] = None  # how many problems the accuracy is out of
+    assessed_problems: Optional[int] = None  # how many problems the accuracy is out of (the CORE problems only, since 26 Nov)
+    extras_attempted: int = 0                # the optional extras the child tried: shown beside the score, never in it (26 Nov)
+    extras_correct: int = 0
     copy_errors: list[dict] = []             # problems the child copied differently: shown to the teacher, not scored
     needs_check: list[int] = []              # problems the AI was not sure it read: check them in the notebook
     reason: Optional[str] = None             # 'too_few_marked': under half the sheet's points could be marked; no level saved, photograph again (16 Nov)

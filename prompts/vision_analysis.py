@@ -136,9 +136,9 @@ def build_vision_prompt(
 ## WHICH PROBLEMS COUNT
 Children were told to solve problems 1-{required_count}. Problems {required_count + 1}-{len(problems)} are OPTIONAL EXTRAS for fast finishers.
 - A BLANK extra problem is NOT an error. Leave it out of `problems`, or mark it `"attempted": false`. Never count it as incorrect.
-- An extra the child DID attempt counts normally, right or wrong.
+- Still mark every extra the child DID attempt, right or wrong (the teacher sees them), but the SCORE counts only the required problems.
 - A blank REQUIRED problem counts as not correct. Do not diagnose a misconception from a blank answer.
-- `total_problems` = {required_count} + the number of extras the child attempted. `correct` counts only attempted problems. `accuracy` = correct / total_problems.
+- `total_problems` = {required_count} (the required problems only). `correct` counts the required problems that are right. `accuracy` = correct / total_problems.
 """
 
     prompt = f"""Analyse the attached photograph(s) of completed worksheets.
@@ -246,11 +246,10 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
     A required problem the model left out counts as not correct. A problem the child COPIED
     DIFFERENTLY (copy_error) is not scored at all: the child did not attempt the printed problem,
     so it is neither right nor wrong. A blank extra is not an error.
-    EXTRAS CAN ONLY HELP (decided 21 Oct): the result is the better of (a) the required problems
-    alone and (b) the required problems plus the extras the child attempted. Before, an attempted extra
-    that was wrong counted against the child, so a child who got all 6 required problems right and tried
-    two extras wrong was "partly achieved" (6 of 8 = 75%): it punished the children who try more.
-    correct / total_problems / accuracy always describe the SAME basis, and score_basis says which.
+    CORE ONLY (decided 26 Nov, replacing the 21 Oct rule "extras can only help"): the score, and so the level, come from the REQUIRED problems alone. The extras a child
+    attempted are never counted, for or against her; they are kept as extras_attempted / extras_correct for the teacher to see beside the score. (Before, the result was the
+    better of the required problems alone and the required problems plus the extras, so a child who missed a core problem could be lifted over a level line by extras.)
+    correct / total_problems / accuracy always describe the SAME basis (the core), and score_basis says so.
     Without a required_count the model's own summary is kept.
     A WRITING TASK (a composition sheet, 12 Nov) is marked against its checklist: it counts as one point per checklist item, and the child earns the
     items met (checklist_met). Before, the task was one problem among the short items, right or wrong, so the skill itself weighed least.
@@ -290,16 +289,13 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
             extras_attempted += weight
             extras_correct += right
     req_total = required_count - excluded_required + extra_weight
-    all_total, all_correct = req_total + extras_attempted, req_correct + extras_correct
-    # extras can only help: take whichever basis gives the child the better score (the required problems alone win a tie)
-    use_all = extras_attempted > 0 and all_total > 0 and (req_total <= 0 or all_correct * req_total > req_correct * all_total)
-    correct, total = (all_correct, all_total) if use_all else (req_correct, req_total)
+    correct, total = req_correct, req_total          # core only: the extras are reported beside the score, never in it
     # the sheet's required points and how many of them could be marked (a copied-wrongly problem cannot): under half marked, the child is not
     # given a level from this photo (16 Nov: three sheets with 1 of 6 sums marked each became three "not achieved" and a "Teach again")
     summary.update(sheet_points=required_count + extra_weight, marked_points=req_total)
     summary.update(correct=correct, total_problems=total, incorrect=max(total - correct, 0), copy_excluded=copy_excluded,
                    accuracy=round(correct / total, 3) if total > 0 else None,
-                   extras_attempted=extras_attempted, extras_correct=extras_correct, score_basis="required+extras" if use_all else "required")
+                   extras_attempted=extras_attempted, extras_correct=extras_correct, score_basis="required")
     return summary
 
 
@@ -729,6 +725,8 @@ async def process_vision_results(
             "status": status,
             "misconceptions": [m['misconception_id'] for m in detected],
             "assessed_problems": summary.get('total_problems'),
+            "extras_attempted": summary.get('extras_attempted') or 0,         # beside the score, never in it (rescore: core only)
+            "extras_correct": summary.get('extras_correct') or 0,
             "copy_errors": copy_errors,
             "needs_check": needs_check,
         })
@@ -798,6 +796,7 @@ async def today_group_result(db, teacher_id: str, session_date, competency_id: s
         # each child's latest card, as a round shows it (17 Nov: after "use the new photos" the page showed only the child replaced)
         per_child.append({"roll_number": r["roll_number"], "accuracy": (ed.get("scoring") or {}).get("accuracy", s.get("accuracy")),
                           "status": r["status"], "misconceptions": mids, "assessed_problems": s.get("total_problems"),
+                          "extras_attempted": s.get("extras_attempted") or 0, "extras_correct": s.get("extras_correct") or 0,
                           "copy_errors": ed.get("copy_errors") or [], "needs_check": _needs_check(ed)})
     if not total:
         return {"children": 0, "rolls": [], "group_accuracy": None, "ai_recommendation": None, "per_child": [], "misconceptions_detected": []}

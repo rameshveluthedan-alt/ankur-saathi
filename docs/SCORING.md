@@ -5,10 +5,13 @@ A photographed worksheet becomes a **score** and then a **status** (achieved / p
 
 ## What counts toward the score
 - **Required problems** (the first N on the sheet: 5 Beginner, 6 Progressor, 8 Proficient) are always scored. One left blank counts as wrong.
-- **Extras** (the rest) count only if the child attempted them. A blank extra is not an error.
-- **EXTRAS CAN ONLY HELP** (decided 21 Oct). The result is the better of the required problems alone and the required problems plus the attempted extras, so a wrong extra never lowers it and right extras can raise it.
-  Before, an attempted extra counted whether right or wrong: a child with all 6 required problems right and 2 extras wrong scored 6 of 8 = 75% and was "partly achieved".
-  `summary.score_basis` says which basis was used, and `correct`, `total_problems` and `accuracy` always describe that same basis.
+- **Extras** (the rest) are optional. A blank extra is not an error.
+- **CORE ONLY** (decided 26 Nov, replacing the rule of 21 Oct that "extras can only help"). The score, and so the level, come from the **required problems alone**. The extras a child
+  attempted are never counted, for or against her; the app shows them beside the score ("Extras (not in the score): 1 of 2 right") for the teacher's information
+  (`summary.extras_attempted` / `extras_correct`, and the same two fields on each child of the result). `summary.score_basis` is always `required`.
+  Why: the core problems are the skill; a child who missed a core problem should not be lifted over a level line by extras (a child with 2 of 6 core and 3 extras right was lifted to 5 of 9 and
+  "partly achieved"; now 2 of 6 = 33%, not achieved). A wrong extra still never lowers anything (the 21 Oct fix stays). Results saved before 26 Nov keep the score they had.
+  The same rule applies to a photo's results and to the teacher's own marking.
 - A problem the child **copied wrongly** is left out of the score (neither right nor wrong).
 - An answer the app **cannot read** counts as not correct, and is listed on the result screen for the teacher to check in the notebook.
 

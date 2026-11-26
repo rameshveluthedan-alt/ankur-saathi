@@ -10,6 +10,7 @@ import { historyState, pushMarks, replaceMarks } from '../services/backHistory';
 import { compressImage } from '../utils/imageCompress';
 import { useOnline } from '../components/OfflineBanner';
 import { useUnsaved } from '../services/unsaved';
+import { extrasNote } from '../services/scoreLine';
 import { GROUP_LABELS, GROUP_ORDER } from '../tiers';
 import Bi from '../components/Bi';
 import PilotFlag from '../components/PilotFlag';
@@ -1023,7 +1024,7 @@ export default function ReviewScreen() {
                         ? <span data-testid={`too-few-${c.roll_number}`}><Bi hi={`${c.sheet_points} में से सिर्फ़ ${c.marked_points} सवाल जाँचे जा सके (बाकी अलग उतारे गए), इसलिए कोई स्तर दर्ज नहीं हुआ। आज की वर्कशीट की शीट की दोबारा फ़ोटो लें।`}
                             en={`Only ${c.marked_points} of ${c.sheet_points} questions could be marked (the others were copied wrongly), so no level was saved. Photograph a sheet from today's worksheet again.`} inline /></span>
                         : <Bi hi="आँका नहीं गया" en="Not marked" inline />)
-                      : <><Bi hi="शुद्धता" en="Score" inline />: {Math.round(c.accuracy * 100)}%{c.assessed_problems ? <> <Bi hi={`(${c.assessed_problems} में से ${Math.round(c.accuracy * c.assessed_problems)} सही)`} en={`(${Math.round(c.accuracy * c.assessed_problems)} of ${c.assessed_problems} right)`} inline /></> : null}</>}
+                      : <><Bi hi="मुख्य सवालों में शुद्धता" en="Core score" inline />: {Math.round(c.accuracy * 100)}%{c.assessed_problems ? <> <Bi hi={`(${c.assessed_problems} में से ${Math.round(c.accuracy * c.assessed_problems)} सही)`} en={`(${Math.round(c.accuracy * c.assessed_problems)} of ${c.assessed_problems} right)`} inline /></> : null}{extrasNote(c) ? <span data-testid={`extras-${c.roll_number}`}> · {extrasNote(c)}</span> : null}</>}
                     {c.misconceptions?.length > 0 && <> · <Bi hi="गलती" en="Mistake" inline />: {c.misconceptions.map((id) => { const nm = (analysisResult.misconception_names || {})[id]; return nm ? (bi(nm.hi, nm.en) || id) : id; }).join('; ')}</>}
                   </div>
                   {c.copy_errors?.length > 0 && (
