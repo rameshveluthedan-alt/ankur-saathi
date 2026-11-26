@@ -4,6 +4,7 @@
  */
 
 import { NetworkError, markNetworkFailed } from './network';
+import { noteResponse } from './version';
 import { clearPrivateCaches, clearOfflineStore } from './offlineCache';
 
 const BASE = '/api';
@@ -36,6 +37,7 @@ export async function authFetch(url, options = {}) {
   if (token) headers.Authorization = `Bearer ${token}`;
   let res;
   try { res = await fetch(url, { ...options, headers }); } catch { markNetworkFailed(); throw new NetworkError(); }      // no connection: say so plainly instead of the browser's "Failed to fetch"
+  noteResponse(res);      // the server names the oldest app build it accepts (version.js)
   // (an answer does NOT clear a failure: the service worker may have answered from its saved copy; only a probe does, see network.js)
   if (res.status === 401 && token) {
     // 'expired' only means the week is up: the plans and entries on the phone are kept and she signs in again when she has a signal (App.jsx). Anything else

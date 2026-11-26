@@ -8,6 +8,8 @@
  * So the app is "online" when the browser says so AND the last probe or real request did not fail. A page request that succeeds does NOT clear a failure (it may have come from a saved copy):
  * only a probe that gets an answer, or the browser saying "online" followed by a probe that gets an answer, does. While offline the app probes every 15 seconds to notice when it is back.
  */
+import { noteResponse } from './version';
+
 export const OFFLINE_MESSAGE =
   'इंटरनेट नहीं है या बहुत धीमा है। यह काम इंटरनेट से होता है; जो पहले खोला था वही दिखता है। ' +
   '(No internet, or it is too slow. This needs the internet; what you opened before is still shown.)';
@@ -60,7 +62,8 @@ export function markNetworkOk() {
 export async function probe(fetchFn = (typeof fetch === 'function' ? fetch : null)) {
   if (!fetchFn) return true;
   try {
-    await fetchFn(PROBE_PATH, { cache: 'no-store' });
+    const res = await fetchFn(PROBE_PATH, { cache: 'no-store' });
+    noteResponse(res);            // the server names the oldest app build it accepts: an old phone is asked to update, on the sign-in screen too (version.js)
     markNetworkOk();
     return true;
   } catch {

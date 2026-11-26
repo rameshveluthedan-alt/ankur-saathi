@@ -7,6 +7,7 @@ import GroupSkillsDrawer from '../components/GroupSkillsDrawer';
 import { initialRows, buildGenerateOptions, summarize, panelStatus } from '../services/groupSkills';
 import { TAB_RESELECT_EVENT } from '../services/tabs';
 import { useOnline } from '../components/OfflineBanner';
+import { useUnsaved } from '../services/unsaved';
 import { GROUP_LABELS } from '../tiers';
 import Bi from '../components/Bi';
 import { bi } from '../services/language';
@@ -53,6 +54,7 @@ export default function PlanScreen() {
   const [selectedId, setSelectedId] = useState(null);
   const [loading, setLoading] = useState(false);
   const [generating, setGenerating] = useState(false);
+  useUnsaved('plan', generating);           // a plan being made (up to a minute): a refresh would stop waiting for it (services/unsaved.js)
   const [aiDown, setAiDown] = useState(false);                    // the AI could not be reached (its limit, a key problem, an outage): a banner offers the quick plan, in place
   const [quick, setQuick] = useState(false);                     // the plan being made is the "⚡" quick plan (seconds, not a minute)
   const pendingSource = useRef(null);                            // the "⚡" choice survives the "replace?" / "could not check" question

@@ -23,6 +23,8 @@ import ConsentGate from './screens/ConsentGate';
 import { getNames, getToken, setToken, renewToken, refreshSession, getCachedPlan } from './services/api';
 import { renewIfDue } from './services/session';
 import SessionBanner from './components/SessionBanner';
+import UpdateBanner from './components/UpdateBanner';
+import { watchForUpdates } from './services/version';
 import { prepareOffline, sendOffline, clearOfflineOutbox, SENT_EVENT } from './offline/prepareNow';
 import { sendReviewRecords } from './offline/reviewQueue';
 import Bi from './components/Bi';
@@ -59,11 +61,11 @@ function BottomNav() {
 
 function AppShell() {
   const { teacher, reauth, setReauth } = useAuth();
-  if (!teacher || !getToken()) return <><OfflineBanner /><LangSwitch /><LoginScreen /></>;
+  if (!teacher || !getToken()) return <><UpdateBanner /><OfflineBanner /><LangSwitch /><LoginScreen /></>;
   // the sign-in ended but her plans are kept (services/session.js): she chose to sign in again now; "back" returns to the phone as it was, offline use and all
   if (reauth) return (
     <>
-      <OfflineBanner /><LangSwitch />
+      <UpdateBanner /><OfflineBanner /><LangSwitch />
       <div style={{ padding: '8px 16px 0' }}>
         <button type="button" className="btn btn-secondary btn-small" data-testid="session-back" onClick={() => setReauth(false)}>
           ← <Bi hi="बिना साइन इन के फ़ोन की योजनाएँ देखें" en="Back to the plans on this phone" inline />
@@ -72,12 +74,13 @@ function AppShell() {
       <LoginScreen />
     </>
   );
-  if (teacher.must_change_pin) return <><LangSwitch /><ChangePinScreen forced /></>;       // a first sign-in or a reset by the school leader: choose a new password first
-  if (teacher.consent_needed) return <><LangSwitch /><ConsentGate /></>;                   // the school leader confirms the consent statement, once, before anything else
+  if (teacher.must_change_pin) return <><UpdateBanner /><LangSwitch /><ChangePinScreen forced /></>;       // a first sign-in or a reset by the school leader: choose a new password first
+  if (teacher.consent_needed) return <><UpdateBanner /><LangSwitch /><ConsentGate /></>;                   // the school leader confirms the consent statement, once, before anything else
   return (
     <>
       <LangSwitch />
       <div style={{ position: 'sticky', top: 0, zIndex: 30 }}>
+        <UpdateBanner />
         <OfflineBanner />
         <SessionBanner />
         {teacher.is_demo && (
@@ -121,6 +124,7 @@ export default function App() {
     window.addEventListener('ankur-session-expired', expired);
     return () => window.removeEventListener('ankur-session-expired', expired);
   }, []);
+  useEffect(() => { const w = watchForUpdates(); return () => w.stop(); }, []);      // ask for a new copy of the app on opening and whenever she comes back to it (services/version.js)
   useEffect(() => { probe(); }, []);            // on opening: can the server be reached? (a service worker can open the app with no network at all)
   const [selectedDomain, setSelectedDomain] = useState('numeracy');
   const [names, setNames] = useState({});        // {class number: name}: the teacher's own screens only, never sent to the AI

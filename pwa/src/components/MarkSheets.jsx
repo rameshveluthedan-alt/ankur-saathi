@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useUnsaved } from '../services/unsaved';
 import Bi from './Bi';
 import { RESULT_WORD } from './ReviewConfirm';
 import { saveMarks } from '../offline/reviewQueue';
@@ -41,6 +42,8 @@ export default function MarkSheets({ teacherId, date, domain, level, competencyI
   const [saved, setSaved] = useState({});                 // { roll: the line shown after her save }
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  // marks tapped for a child and not yet saved are what a refresh would lose (services/unsaved.js)
+  useUnsaved('marks', Object.entries(marks).some(([roll, m]) => !saved[roll] && Object.values(m || {}).some(Boolean)));
   const problems = (sheet && sheet.problems) || [];
   const core = coreNumbers(sheet);
   const doneSet = new Set((done || []).map(Number));

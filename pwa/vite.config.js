@@ -2,7 +2,11 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+// The build stamp (UTC, YYYYMMDDHHMM): the app compares it with the server's X-Min-Client-Build (src/services/version.js)
+const BUILD = new Date().toISOString().replace(/\D/g, '').slice(0, 12);
+
 export default defineConfig({
+  define: { __APP_BUILD__: JSON.stringify(BUILD) },
   plugins: [
     react(),
     VitePWA({

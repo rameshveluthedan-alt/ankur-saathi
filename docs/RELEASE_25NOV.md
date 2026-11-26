@@ -2,7 +2,7 @@
 
 Builds on `docs/RELEASE_PROMPT_V2.md` (steps 1–8). This release is **7 commits on top of `main` (`516e1f3`)** with **no changes** to `db/`, `deploy/`, `scripts/`, requirements or the Dockerfile. Nothing new goes into the settings file.
 
-What is in it: answer keys computed by code (and kept with the plan), code judging plain-sum photo answers, the offline Review (decisions, marks, reading scores), the session fix (renewal, no wipe on expiry), and teacher self-marking.
+What is in it (and, added 26 Nov: the app-update notice with a minimum build): answer keys computed by code (and kept with the plan), code judging plain-sum photo answers, the offline Review (decisions, marks, reading scores), the session fix (renewal, no wipe on expiry), and teacher self-marking.
 
 ## Before the merge: on the lab, with a real phone
 
@@ -46,6 +46,7 @@ Expected failures: `test_submission_check` only (and possibly `test_demo_seed`, 
 - **Offline Review:** repeat check 1 from the lab list on the live app.
 - **Session:** `POST /api/auth/refresh` appears in the logs after a sign-in. The live token life is still 168 h.
 - **First sign-in after the update** clears a phone's prepared plans once; they download again.
+- **App update notice:** leave `MIN_CLIENT_BUILD` unset (0, no limit) for this release. After deploy, open the app on a phone that has the OLD version: close and reopen it twice to get the new one (the old copy has no update notice). From then on a later release shows "a new version is ready". `/health` shows no `X-Min-Client-Build` header while the limit is 0.
 - **Jobs:** `gcloud run jobs execute ankur-usage --region=$REGION --wait`, then read its log.
 - **AI key:** a plan with the real AI works, or the "AI is not available" banner shows.
 
@@ -60,6 +61,7 @@ Roll back by traffic revision as in the old note, with this caution:
 
 - `git push origin main`.
 - First hour: check the logs for `httpRequest.status>=500`, and the `auth_events` table for the pilot sign-ins.
+- **Tell every teacher:** after the update, close the app and open it again twice (a phone keeps running the old copy until then).
 - **Tell Vaishnavi:** the optional marking-yourself way; saving offline; the "sign-in has ended" banner; and that the first sign-in after the update re-downloads plans.
 
 ## Confirm first

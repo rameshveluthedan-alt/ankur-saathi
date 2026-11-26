@@ -9,6 +9,7 @@ import { placeKey, loadPlace, savePlace } from '../services/reviewPlace';
 import { historyState, pushMarks, replaceMarks } from '../services/backHistory';
 import { compressImage } from '../utils/imageCompress';
 import { useOnline } from '../components/OfflineBanner';
+import { useUnsaved } from '../services/unsaved';
 import { GROUP_LABELS, GROUP_ORDER } from '../tiers';
 import Bi from '../components/Bi';
 import PilotFlag from '../components/PilotFlag';
@@ -230,6 +231,8 @@ export default function ReviewScreen() {
   useEffect(() => { setAbsent([]); }, [sheetLevel]);
   // The OPTIONAL way beside the photo (item 25): she marks the worksheets herself, problem by problem. The photo stays the default; the choice is made each time.
   const [markMode, setMarkMode] = useState(false);
+  // what a refresh would lose (services/unsaved.js): photos chosen and not analysed, observation marks not saved, a reading score typed and not saved
+  useUnsaved('review', (photos.length > 0 && !analysisResult) || observedItems.length > 0 || !!(orfEntry.cwpm || orfEntry.error_count));
   const [skillMistakes, setSkillMistakes] = useState([]);
   const photoLevel = levelInfo('photo');
   const markSkill = (photoLevel && photoLevel.competency_id) || ((groups.find((x) => x.label === sheetLevel) || {}).target_competency_id) || null;

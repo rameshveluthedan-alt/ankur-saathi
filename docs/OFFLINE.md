@@ -53,6 +53,13 @@ A sign-in lasts a week on the live app. Before, the first request after the week
 - A password change or reset, or an unknown account, still ends the session at once and removes the copies.
 - Opening the app offline never needed a sign-in check: the stored session is used (the phone never checks the date; the server does, when a request reaches it).
 
+## Updating the app on a phone (26 Nov, handover item 26)
+The service worker fetches a new copy of the app by itself, but the page already open keeps running the old one until it is closed and opened again (so a phone can still run an old copy after a release). Now:
+- **The app asks for a new copy** when it opens and whenever the teacher comes back to it (at most every 10 minutes).
+- **A new version is ready:** a notice with a Refresh button. If something on screen is unsaved (photos chosen, marks tapped and not saved, a reading score typed, a plan being made) it says so first: a refresh loses those; what is saved on the phone or the server is safe.
+- **A minimum build:** the server's `MIN_CLIENT_BUILD` (the stamp in `X-Min-Client-Build`; 0 = no limit). A phone older than that sees a full-screen "update now" (on the sign-in screen too); it removes only the app's own saved copy, never the plans, worksheets, waiting entries or the sign-in. With unsaved work on screen it stays a notice until she has saved.
+- To require an update after a release: set `MIN_CLIENT_BUILD` to the new build's stamp (shown by the build: UTC `YYYYMMDDHHMM`) and redeploy. Leave it at 0 normally.
+
 ## How the app knows it is offline
 A phone can show signal bars and still get nothing through, and the service worker answers many requests from its saved copies, so most requests succeed even when the server cannot be reached. So the app uses three signals (`pwa/src/services/network.js`):
 1. the browser's own online/offline flag (airplane mode);
