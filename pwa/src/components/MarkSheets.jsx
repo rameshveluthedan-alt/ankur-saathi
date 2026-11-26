@@ -62,7 +62,7 @@ export default function MarkSheets({ teacherId, date, domain, level, competencyI
       const child = r.result && (r.result.per_child || []).find((c) => Number(c.roll_number) === Number(roll));
       const word = child && RESULT_WORD[child.status];
       const line = r.queued ? bi('📴 फ़ोन पर सहेजा गया; इंटरनेट आते ही भेजा जाएगा', 'Saved on this phone; sent when the internet is back')
-        : child && child.accuracy != null ? `✓ ${Math.round(child.accuracy * 100)}%${word ? ` · ${bi(word.hi, word.en)}` : ''}`
+        : child && child.accuracy != null ? `✓ ${Math.round(child.accuracy * 100)}%${word ? ` · ${bi(word.hi, word.en)}` : ''}${(child.copy_errors || []).length ? ` · ${bi(`${child.copy_errors.length} सवाल गिना नहीं गया (गलत उतारा)`, `${child.copy_errors.length} not counted (copied wrongly)`)}` : ''}`
         : bi('✓ सहेजा गया', '✓ Saved');
       setSaved((s) => ({ ...s, [roll]: line }));
       setOpen(null);
@@ -119,7 +119,7 @@ export default function MarkSheets({ teacherId, date, domain, level, competencyI
                     <select data-testid={`mk-why-${open}-${p.number}`} value={(why[open] || {})[p.number] || ''} onChange={(e) => setWhyOf(open, p.number, e.target.value)}
                       style={{ display: 'block', width: '100%', minHeight: 44, marginTop: 2, fontSize: '0.875rem' }}>
                       <option value="">{bi('लापरवाही की चूक / पक्का नहीं', 'A careless slip / not sure')}</option>
-                      <option value={COPIED}>{bi('बच्चे ने सवाल गलत उतारा', 'The child copied the question wrongly')}</option>
+                      <option value={COPIED}>{bi('बच्चे ने सवाल गलत उतारा (स्कोर में नहीं गिना जाएगा)', 'The child copied the question wrongly (not counted in the score)')}</option>
                       {ordered.map((m) => <option key={m.id} value={m.id}>{bi(m.name_hi || m.name_en, m.name_en || m.name_hi)}{m.id === hint ? ` ★` : ''}</option>)}
                     </select>
                   </label>

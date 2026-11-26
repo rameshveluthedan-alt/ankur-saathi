@@ -55,7 +55,7 @@ globalThis.__api = {
     if (down) throw netError();
     sent.push(body);
     const c = body.children[0]; const right = c.problems.filter((p) => p.number <= 3 && p.result === 'right').length;
-    return { children_analysed: 1, children_scored: 1, per_child: [{ roll_number: c.roll_number, accuracy: right / 3, status: right === 3 ? 'achieved' : 'partially_achieved', misconceptions: [], assessed_problems: 3, copy_errors: [], needs_check: [] }],
+    return { children_analysed: 1, children_scored: 1, per_child: [{ roll_number: c.roll_number, accuracy: right / 3, status: right === 3 ? 'achieved' : 'partially_achieved', misconceptions: [], assessed_problems: 3, copy_errors: c.problems.filter((p) => p.mistake === 'copied').map((p) => ({ problem: p.number, by: 'teacher' })), needs_check: [] }],
              misconceptions_detected: [], skipped_duplicates: [], misconception_names: {}, today_group: {}, group_accuracy: right / 3 };
   },
   recordDecisions: async () => ({}), recordObserved: async () => ({}), recordORF: async () => ({}), analysePhotos: async () => ({}), replaceResults: async () => ({}),
@@ -89,7 +89,7 @@ check('...the extra problem says so, and saving is off until every core problem 
 await click(mk(3, 1, 'right')); await click(mk(3, 2, 'wrong'));
 check('a wrong answer asks "what was the mistake?" with the skill\'s own list', !!q('[data-testid="mk-why-3-2"]') && [...q('[data-testid="mk-why-3-2"]').options].some((o) => o.value === 'N2.3.2-M1') && !q('[data-testid="mk-why-3-1"]'));
 const opts = [...q('[data-testid="mk-why-3-2"]').options].map((o) => o.value);
-check('...the generic ones too: a careless slip (empty), the child copied the question wrongly', opts[0] === '' && opts[1] === 'copied', JSON.stringify(opts));
+check('...the generic ones too: a careless slip (empty), the child copied the question wrongly (and the option says it is not counted in the score)', opts[0] === '' && opts[1] === 'copied' && /नहीं गिना जाएगा/.test([...q('[data-testid="mk-why-3-2"]').options][1].textContent), JSON.stringify(opts));
 check('...and this problem\'s own mistake comes first in the skill\'s list, starred', opts[2] === 'N2.3.2-M2' && /★/.test([...q('[data-testid="mk-why-3-2"]').options][2].textContent), JSON.stringify(opts));
 await choose(q('[data-testid="mk-why-3-2"]'), 'N2.3.2-M1');
 await click(mk(3, 3, 'wrong')); await choose(q('[data-testid="mk-why-3-3"]'), 'copied');
@@ -102,6 +102,7 @@ check('what is sent: the child, her skill and group, and each problem with its r
 check('...the mistake picked is sent with the wrong answer (M1); "copied" is sent as copied; no mistake with a right or blank one', b.children[0].problems[1].mistake === 'N2.3.2-M1' && b.children[0].problems[2].mistake === 'copied'
   && b.children[0].problems[0].mistake === undefined && b.children[0].problems[3].mistake === undefined, JSON.stringify(b.children[0].problems));
 check('after the save the child shows a result line (the server\'s level), and her card closes', !q('[data-testid="mark-card-3"]') && /33%/.test((q('[data-testid="mark-saved-3"]') || { textContent: '' }).textContent) && /आंशिक/.test(q('[data-testid="mark-saved-3"]').textContent), (q('[data-testid="mark-saved-3"]') || { textContent: 'none' }).textContent);
+check('a problem marked "copied wrongly" is SAID to be left out of the score (a child with one such problem showed 100% with a wrong answer marked, unexplained)', /गिना नहीं गया/.test(q('[data-testid="mark-saved-3"]').textContent)  , q('[data-testid="mark-saved-3"]').textContent);
 check('...and the screen is not taken over (the group list stays)', !!q('[data-testid="mark-child-4"]'));
 
 console.log('\nall right, in one tap; a slip has no mistake');
