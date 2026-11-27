@@ -1,6 +1,6 @@
 # Release checklist: lab/prompt-v2 → main (25 Nov 2026)
 
-Builds on `docs/RELEASE_PROMPT_V2.md` (steps 1–8). This release is **7 commits on top of `main` (`516e1f3`)** with **no changes** to `db/`, `deploy/`, `scripts/`, requirements or the Dockerfile. Nothing new goes into the settings file.
+Builds on `docs/RELEASE_PROMPT_V2.md` (steps 1–8). This release is **12 commits on top of `main` (`516e1f3`)** with **no changes** to `db/`, `deploy/`, requirements or the Dockerfile. `scripts/` gains one file, `scripts/pilot_daily.py` (the read-only pilot day report, `docs/PILOT_DAILY.md`): it is not part of the image and is run by hand. Nothing new goes into the settings file.
 
 What is in it (and, added 26 Nov: the app-update notice with a minimum build): answer keys computed by code (and kept with the plan), code judging plain-sum photo answers, the offline Review (decisions, marks, reading scores), the session fix (renewal, no wipe on expiry), and teacher self-marking.
 
@@ -9,9 +9,11 @@ What is in it (and, added 26 Nov: the app-update notice with a minimum build): a
 1. **Offline Review.** In airplane mode mark a few children (A / PA / NA) and enter one reading score. Reopen the app, reconnect, and check each entry arrives once. Enter the same child's reading score twice: only the newest should show in Progress.
 2. **Teacher marking.** On a worksheet group switch to "I'll mark them myself". Mark one child online and one in airplane mode, with a wrong answer and a picked mistake. Check the child counts as done, then look at the class summary and Progress.
 3. **Session ending.** Make an expired token for a lab teacher:
-   - From `backend`: `venv\Scripts\python -c "from app.services import auth_service as a; print(a.make_token({'tid':'<teacher id>','pv':0}, hours=-1))"`
-   - In the browser console: `localStorage.setItem('ankur_token','<that token>')`, reload, tap anything online.
-   - **Expect:** the "sign-in has ended" banner, prepared plans still there. Same teacher signs in again: nothing lost. A different teacher signs in: the first one's plans are gone.
+   - The lab backend must have `SESSION_SECRET` set in `backend\.env` (any made-up lab value; restart it, then sign in again). Without it each process signs with its own key and the server rejects the token as invalid, not expired.
+   - Sign in as the lab teacher first and let the plans prepare. Find the teacher's `pin_version` (`pv`; 1 for the lab accounts so far).
+   - From `backend`, with the same `SESSION_SECRET` in the environment: `venv\Scripts\python -c "import time; from app.services import auth_service as a; print(a.make_token({'tid':'<teacher id>','role':'teacher','pv':1,'mcp':False,'auth_at':int(time.time())-3600*200}, hours=-1))"`
+   - In the browser console: `localStorage.setItem('ankur_token','<that token>')`, reload, open the Review (a tab that asks the server; a plan already cached makes no request).
+   - **Expect:** a 401 with `"code":"expired"` and the "sign-in has ended" banner, prepared plans still there (offline too). Same teacher signs in again: nothing lost. A different teacher signs in: the first one's plans are gone.
 4. **Session renewal.** Sign in and watch the Network tab. `POST /api/auth/refresh` should return 200 soon after opening, and not again within 12 hours.
 
 ## 1–2. Merge and gate
