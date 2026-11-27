@@ -52,6 +52,16 @@ check('what A / PA / NA look like for this task, in that order', () => {
   const a = h.indexOf('बिना मदद एक ही नियम से'), pa = h.indexOf('मदद से छाँटता है'), na = h.indexOf('नियम बीच में बदल');
   assert.ok(a > -1 && pa > a && na > pa);
 });
+check('the A / PA / NA badges never shrink or wrap (27 Nov: "P" over "A" pushed the text out of line on a phone), all one width', () => {
+  for (const compact of [false, true]) {
+    const h = html(React.createElement(ObservePanel, { observe: OBS, compact }));
+    for (const code of ['A', 'PA', 'NA']) {
+      const m = h.match(new RegExp(`data-testid="observe-panel-${code}-badge"[^>]*style="([^"]*)"`));
+      assert.ok(m, `${code} badge`);
+      assert.ok(/flex:0 0 auto/.test(m[1]) && /white-space:nowrap/.test(m[1]) && /width:40px/.test(m[1]), `${code}: ${m[1]}`);
+    }
+  }
+});
 check('compact (after class): only what to look for, not the task or materials again', () => {
   const h = html(React.createElement(ObservePanel, { observe: OBS, compact: true }));
   assert.ok(h.includes('क्या देखें') && !h.includes('रंगीन ब्लॉक') && !h.includes('चीज़ों को रंग के हिसाब से छाँटें'));
