@@ -163,6 +163,24 @@ with TestClient(app) as c:
     r = c.get(f"/api/plan/groups/{ida1}/numeracy", headers=H(a._b64(b'{"tid":"%s","role":"school_admin","pv":0,"exp":9999999999}' % ida1.encode()) + "." + sig)); check("a forged payload is refused", r.status_code == 401)
     r = c.get(f"/api/plan/groups/{ida1}/numeracy", headers=H(a.make_token({"tid": ida1, "pv": 0}, hours=-1))); check("an expired token is refused", r.status_code == 401 and code(r) == "expired")
 
+    print("5b. a session in use is renewed (the session fix, 25 Nov)")
+    cl = a.read_token(tA1)
+    r = c.post("/api/auth/refresh", headers=H(tA1)); nt = r.json().get("token")
+    check("a valid session is renewed: a new token, renewed true, the profile with it", r.status_code == 200 and r.json().get("renewed") is True and nt and nt != tA1 and r.json().get("teacher_id") == ida1, r.text[:120])
+    check("the renewed token works on an ordinary route", c.get(f"/api/plan/groups/{ida1}/numeracy", headers=H(nt)).status_code == 200)
+    check("...and keeps the ORIGINAL sign-in time (so renewing cannot go on for ever)", a.read_token(nt)["auth_at"] == cl["auth_at"], (a.read_token(nt).get("auth_at"), cl.get("auth_at")))
+    r = c.post("/api/auth/refresh", headers=H(a.make_token({"tid": ida1, "pv": cl["pv"], "auth_at": int(time.time()) - 31 * 86400}, hours=48)))
+    check("a session whose password was entered more than 30 days ago is NOT renewed: renewed false, 'session_max', no token", r.status_code == 200 and r.json().get("renewed") is False and r.json().get("reason") == "session_max" and "token" not in r.json(), r.text[:160])
+    r = c.post("/api/auth/refresh", headers=H(a.make_token({"tid": ida1, "pv": cl["pv"], "auth_at": int(time.time()) - 29 * 86400}, hours=48)))
+    check("29 days ago: still renewed", r.status_code == 200 and r.json().get("renewed") is True)
+    r = c.post("/api/auth/refresh", headers=H(a.make_token({"tid": ida1, "pv": cl["pv"]}, hours=48)))
+    check("a token made before auth_at existed is renewed too (its issue time is worked out)", r.status_code == 200 and r.json().get("renewed") is True and a.read_token(r.json()["token"]).get("auth_at"))
+    r = c.post("/api/auth/refresh", headers=H(a.make_token({"tid": ida1, "pv": cl["pv"], "auth_at": int(time.time())}, hours=-1)))
+    check("an EXPIRED session cannot be renewed: 401 'expired' (the password is needed)", r.status_code == 401 and code(r) == "expired")
+    check("no token: 401", c.post("/api/auth/refresh").status_code == 401)
+    r = c.post("/api/auth/refresh", headers=H(a.make_token({"tid": ida1, "pv": cl["pv"] + 5}, hours=48)))
+    check("a token from before a password change is not renewed: 401 'pin_changed'", r.status_code == 401 and code(r) == "pin_changed", r.text[:100])
+
     print("6. changing a PIN")
     r = c.post("/api/auth/change-pin", json={"current_pin": "0000", "new_pin": "847215"}, headers=H(tA2)); check("a wrong current PIN is refused", r.status_code == 401)
     r = c.post("/api/auth/change-pin", json={"current_pin": "593715", "new_pin": "1234"}, headers=H(tA2)); check("a weak new password is refused", r.status_code == 400)
@@ -172,6 +190,8 @@ with TestClient(app) as c:
     check("a valid change returns a fresh session", r.status_code == 200 and tA2n)
     check("the OLD session now stops working (401)", c.get(f"/api/plan/groups/{ida2}/numeracy", headers=H(tA2)).status_code == 401)
     check("the new session works", c.get(f"/api/plan/groups/{ida2}/numeracy", headers=H(tA2n)).status_code == 200)
+    r = c.post("/api/auth/refresh", headers=H(tA2)); check("the OLD session cannot be renewed after a password change: 401 'pin_changed'", r.status_code == 401 and code(r) == "pin_changed")
+    check("a password change counts as entering the password: the new session's sign-in time is now", abs(a.read_token(tA2n)["auth_at"] - time.time()) < 60)
     check("the old PIN no longer signs in, the new one does", login("a2", "593715").status_code == 401 and login("a2", "847215").status_code == 200)
     tA2 = tA2n
 

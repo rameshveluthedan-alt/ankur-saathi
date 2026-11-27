@@ -185,7 +185,9 @@ class ChildAnalysisResult(BaseModel):
     accuracy: Optional[float] = None         # None when nothing could be scored (every problem copied differently or blank)
     status: str
     misconceptions: list[str]
-    assessed_problems: Optional[int] = None  # how many problems the accuracy is out of
+    assessed_problems: Optional[int] = None  # how many problems the accuracy is out of (the CORE problems only, since 26 Nov)
+    extras_attempted: int = 0                # the optional extras the child tried: shown beside the score, never in it (26 Nov)
+    extras_correct: int = 0
     copy_errors: list[dict] = []             # problems the child copied differently: shown to the teacher, not scored
     needs_check: list[int] = []              # problems the AI was not sure it read: check them in the notebook
     reason: Optional[str] = None             # 'too_few_marked': under half the sheet's points could be marked; no level saved, photograph again (16 Nov)
@@ -197,6 +199,29 @@ class ReplaceResultsRequest(BaseModel):
     teacher_id: str
     analysis_id: int
     rolls: list[int]
+
+class MarkedProblem(BaseModel):
+    number: int
+    result: str = Field(..., pattern="^(right|wrong|blank)$")
+    mistake: Optional[str] = None            # for a wrong answer: a mistake id of the group's skill, 'copied' (the child copied the question wrongly), or None (a slip, or not sure)
+
+
+class MarkedChild(BaseModel):
+    roll_number: int
+    problems: list[MarkedProblem]
+
+
+class MarkSheetsRequest(BaseModel):
+    """The teacher marked these children's worksheets herself (no photo, no AI): the optional way beside the photo (handover item 25)."""
+    teacher_id: str
+    session_date: date
+    domain_id: str
+    competency_id: str
+    worksheet_level: str
+    children: list[MarkedChild] = Field(..., min_length=1, max_length=40)
+    teacher_pre_judgment: Optional[str] = None
+    on_duplicate: str = "replace"             # marking a sheet again replaces the day's result: she opened it again on purpose
+
 
 class PhotoAnalysisResponse(BaseModel):
     children_analysed: int

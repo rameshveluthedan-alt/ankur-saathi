@@ -136,9 +136,9 @@ def build_vision_prompt(
 ## WHICH PROBLEMS COUNT
 Children were told to solve problems 1-{required_count}. Problems {required_count + 1}-{len(problems)} are OPTIONAL EXTRAS for fast finishers.
 - A BLANK extra problem is NOT an error. Leave it out of `problems`, or mark it `"attempted": false`. Never count it as incorrect.
-- An extra the child DID attempt counts normally, right or wrong.
+- Still mark every extra the child DID attempt, right or wrong (the teacher sees them), but the SCORE counts only the required problems.
 - A blank REQUIRED problem counts as not correct. Do not diagnose a misconception from a blank answer.
-- `total_problems` = {required_count} + the number of extras the child attempted. `correct` counts only attempted problems. `accuracy` = correct / total_problems.
+- `total_problems` = {required_count} (the required problems only). `correct` counts the required problems that are right. `accuracy` = correct / total_problems.
 """
 
     prompt = f"""Analyse the attached photograph(s) of completed worksheets.
@@ -246,11 +246,10 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
     A required problem the model left out counts as not correct. A problem the child COPIED
     DIFFERENTLY (copy_error) is not scored at all: the child did not attempt the printed problem,
     so it is neither right nor wrong. A blank extra is not an error.
-    EXTRAS CAN ONLY HELP (decided 21 Oct): the result is the better of (a) the required problems
-    alone and (b) the required problems plus the extras the child attempted. Before, an attempted extra
-    that was wrong counted against the child, so a child who got all 6 required problems right and tried
-    two extras wrong was "partly achieved" (6 of 8 = 75%): it punished the children who try more.
-    correct / total_problems / accuracy always describe the SAME basis, and score_basis says which.
+    CORE ONLY (decided 26 Nov, replacing the 21 Oct rule "extras can only help"): the score, and so the level, come from the REQUIRED problems alone. The extras a child
+    attempted are never counted, for or against her; they are kept as extras_attempted / extras_correct for the teacher to see beside the score. (Before, the result was the
+    better of the required problems alone and the required problems plus the extras, so a child who missed a core problem could be lifted over a level line by extras.)
+    correct / total_problems / accuracy always describe the SAME basis (the core), and score_basis says so.
     Without a required_count the model's own summary is kept.
     A WRITING TASK (a composition sheet, 12 Nov) is marked against its checklist: it counts as one point per checklist item, and the child earns the
     items met (checklist_met). Before, the task was one problem among the short items, right or wrong, so the skill itself weighed least.
@@ -261,6 +260,8 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
         return summary
 
     def blank(p):
+        if p.get("marked_by") == "teacher":          # marked by the teacher: there is no written answer to read, only whether she saw one
+            return p.get("attempted") is False
         a = p.get("extracted_answer")
         return p.get("attempted") is False or a is None or str(a).strip() == ""
 
@@ -288,16 +289,13 @@ def rescore(child_result: dict, required_count: Optional[int]) -> dict:
             extras_attempted += weight
             extras_correct += right
     req_total = required_count - excluded_required + extra_weight
-    all_total, all_correct = req_total + extras_attempted, req_correct + extras_correct
-    # extras can only help: take whichever basis gives the child the better score (the required problems alone win a tie)
-    use_all = extras_attempted > 0 and all_total > 0 and (req_total <= 0 or all_correct * req_total > req_correct * all_total)
-    correct, total = (all_correct, all_total) if use_all else (req_correct, req_total)
+    correct, total = req_correct, req_total          # core only: the extras are reported beside the score, never in it
     # the sheet's required points and how many of them could be marked (a copied-wrongly problem cannot): under half marked, the child is not
     # given a level from this photo (16 Nov: three sheets with 1 of 6 sums marked each became three "not achieved" and a "Teach again")
     summary.update(sheet_points=required_count + extra_weight, marked_points=req_total)
     summary.update(correct=correct, total_problems=total, incorrect=max(total - correct, 0), copy_excluded=copy_excluded,
                    accuracy=round(correct / total, 3) if total > 0 else None,
-                   extras_attempted=extras_attempted, extras_correct=extras_correct, score_basis="required+extras" if use_all else "required")
+                   extras_attempted=extras_attempted, extras_correct=extras_correct, score_basis="required")
     return summary
 
 
@@ -337,6 +335,49 @@ def apply_copy_checks(child_result: dict, key_problems: Optional[list]) -> list:
             p["correct_for_written"] = None
             found.append({"problem": n, "written": written or None, "answer": ans, "correct_for_written": None})
     return found
+
+
+def _computed_answer(problem_hi):
+    """The answer arithmetic gives for a plain or missing-number problem (backend/app/services/answer_keys.py), else None. Imported where it is used:
+    this file stands alone, and without the backend on the path the check simply does not run."""
+    try:
+        from app.services.answer_keys import solve
+    except ImportError:
+        return None
+    return solve(problem_hi)
+
+
+def apply_answer_key_checks(child_result: dict, key_problems: Optional[list]) -> list:
+    """
+    For a plain sum or a missing-number problem, CODE decides whether the child's answer is right (handover item 10, part 2): the AI reads the
+    digits, arithmetic judges them. The AI's is_correct is replaced when it differs from the code's. Left to the AI: word problems, Hindi text,
+    writing tasks; an answer the AI could not read (blank, unreadable, needs_verification, low confidence, not made of digits); and a problem the
+    child copied differently (apply_copy_checks has already set that aside; run this AFTER it).
+    When code turns a "wrong" into "right", the AI's diagnosed mistake for that problem is cleared (a right answer has no mistake).
+    Returns one record per override: {problem, problem_hi, extracted_answer, computed_answer, model_is_correct, code_is_correct}.
+    """
+    keys = {kp.get("number"): kp.get("problem_hi") for kp in key_problems or [] if isinstance(kp, dict)}
+    out = []
+    for p in child_result.get("problems") or []:
+        if not isinstance(p, dict) or p.get("copy_error") is True or p.get("checklist_met"):
+            continue
+        n = p.get("number")
+        want = _computed_answer(keys.get(n)) if n in keys else None
+        if want is None or p.get("confidence") in ("needs_verification", "low") or p.get("attempted") is False:
+            continue
+        ans = re.sub(r"[\s,]", "", str(p.get("extracted_answer") or ""))
+        if not re.fullmatch(r"[0-9]{1,5}", ans):
+            continue
+        code_right = int(ans) == want
+        if p.get("is_correct") is code_right:
+            continue
+        out.append({"problem": n, "problem_hi": keys.get(n), "extracted_answer": ans, "computed_answer": want,
+                    "model_is_correct": p.get("is_correct"), "code_is_correct": code_right})
+        p["is_correct"] = code_right
+        p["is_correct_by"] = "code"
+        if code_right:
+            p["diagnosed_misconception"] = None
+    return out
 
 
 def sheet_mismatch(per_child: list) -> Optional[dict]:
@@ -497,6 +538,7 @@ async def process_vision_results(
     on_duplicate: str = "skip",             # a child already analysed today: 'skip' keeps the earlier result, 'replace' overwrites
     replace_rolls: Optional[list] = None,   # ...or only these roll numbers are overwritten
     expected_rolls: Optional[list] = None,  # the group's roll numbers, to flag a sheet from another group
+    teacher_marked: bool = False,           # the TEACHER marked the sheets (review_service.mark_worksheets): no copy or answer check from digits an AI read
 ) -> dict:
     """
     Takes Claude Vision's structured output and:
@@ -530,6 +572,7 @@ async def process_vision_results(
         "copy_errors_excluded": 0,
         "retake": [],
         "sheet_mismatch": None,
+        "answer_overrides": [],     # the problems where code's judgement of a plain sum differed from the AI's (kept in each child's evidence too)
         "pending": {},              # roll -> the AI's reading of a new sheet for a child already marked today (kept for "use the new photo")
     }
 
@@ -576,7 +619,16 @@ async def process_vision_results(
             results_summary["pending"][str(roll)] = json.loads(json.dumps(child_result, default=str))
             continue
 
-        copy_errors = apply_copy_checks(child_result, problems)
+        if teacher_marked:                    # her marks are the record: nothing was read from a photo, so nothing is re-judged; a problem she says was copied wrongly is left out
+            copy_errors = [{"problem": p.get("number"), "written": None, "answer": None, "correct_for_written": None, "by": "teacher"}
+                           for p in child_result.get("problems") or [] if p.get("copy_error") is True]
+            answer_overrides = []
+        else:
+            copy_errors = apply_copy_checks(child_result, problems)
+            answer_overrides = apply_answer_key_checks(child_result, problems)        # code, not the AI, judges a plain sum's answer (item 10, part 2)
+        if answer_overrides:
+            results_summary["answer_overrides"].extend({"roll_number": roll, **o} for o in answer_overrides)
+            print(f"   Answer check: roll {roll}: " + "; ".join(f"problem {o['problem']} {o['extracted_answer']} vs {o['computed_answer']}: AI {o['model_is_correct']} -> code {o['code_is_correct']}" for o in answer_overrides))
         summary = rescore(child_result, required_count)
         detected = recompute_misconceptions(child_result)
         summary["detected_misconceptions"] = detected
@@ -624,7 +676,7 @@ async def process_vision_results(
             VALUES ($1, $2, $3, 'written_photo', $4, $5, $6, $7, $8, 'daily', $9)
         """,
             child_id, competency_id, teacher_id, status,
-            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors,
+            json.dumps({**child_result, "summary": summary, "copy_errors": copy_errors, "answer_overrides": answer_overrides, **({"marked_by": "teacher"} if teacher_marked else {}),
                         "scoring": {"accuracy": accuracy, "status": status, "model_status": model_status}}, ensure_ascii=False),
             [m['misconception_id'] for m in detected] or None,
             'high' if all(p.get('confidence') == 'high' for p in child_result.get('problems', [])) else 'medium',
@@ -673,6 +725,8 @@ async def process_vision_results(
             "status": status,
             "misconceptions": [m['misconception_id'] for m in detected],
             "assessed_problems": summary.get('total_problems'),
+            "extras_attempted": summary.get('extras_attempted') or 0,         # beside the score, never in it (rescore: core only)
+            "extras_correct": summary.get('extras_correct') or 0,
             "copy_errors": copy_errors,
             "needs_check": needs_check,
         })
@@ -742,6 +796,7 @@ async def today_group_result(db, teacher_id: str, session_date, competency_id: s
         # each child's latest card, as a round shows it (17 Nov: after "use the new photos" the page showed only the child replaced)
         per_child.append({"roll_number": r["roll_number"], "accuracy": (ed.get("scoring") or {}).get("accuracy", s.get("accuracy")),
                           "status": r["status"], "misconceptions": mids, "assessed_problems": s.get("total_problems"),
+                          "extras_attempted": s.get("extras_attempted") or 0, "extras_correct": s.get("extras_correct") or 0,
                           "copy_errors": ed.get("copy_errors") or [], "needs_check": _needs_check(ed)})
     if not total:
         return {"children": 0, "rolls": [], "group_accuracy": None, "ai_recommendation": None, "per_child": [], "misconceptions_detected": []}

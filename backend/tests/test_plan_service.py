@@ -95,6 +95,7 @@ async def main():
               "so total_minutes is their sum and each teach block has its layout's length",
               pc.get("session_minutes") == 45 and pc["rotation_schedule"].get("total_minutes") == sum(b["duration_minutes"] for b in blocks45) != 90
               and sorted(b["duration_minutes"] for b in blocks45 if b["type"] == "teach") == [7, 14, 16], (pc.get("session_minutes"), [(b["type"], b["duration_minutes"]) for b in blocks45]))
+        check("the stored plan keeps the answer-key corrections (item 10): a list, empty when every key was right", isinstance(pc.get("answer_key_fixes"), list), pc.get("answer_key_fixes", "missing"))
         check("60 chosen: 60 recorded", (await stored(TODAY + timedelta(days=1))).get("session_minutes") == 60)
         check("nothing chosen: the time the plan was laid out for (the teacher's stored time, 90) is recorded", (await stored(TODAY + timedelta(days=3))).get("session_minutes") == 90)
         real_check = ai_budget.check

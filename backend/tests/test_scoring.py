@@ -4,7 +4,8 @@ computed IN CODE from the per-problem results (rescore), then the status IN CODE
 
   * required problems are always scored (a blank one counts as wrong); an extra counts only if attempted;
   * a problem the child copied wrongly is left out; an answer the app cannot read counts as not correct;
-  * EXTRAS CAN ONLY HELP (decided 21 Oct): a wrong extra never lowers the result, a right one can raise it.
+  * CORE ONLY (decided 26 Nov, replacing 'extras can only help' of 21 Oct): the score and the level come from the required problems alone; an extra, right or wrong,
+    never changes either (it is kept as extras_attempted / extras_correct for the teacher to see beside the score).
 
     python backend/tests/test_scoring.py
 """
@@ -60,24 +61,33 @@ for name, crit, req, expect in (("Beginner N2.3.1, of 5", BEGINNER, 5, {"achieve
     check(f"{name}: achieved {expect['achieved']}, partly {expect['partially_achieved']}, not achieved {expect['not_achieved']}", got == expect, got)
 check("the Beginner rule is strict: 4 of 5 is 80%, below 85%, so only partly achieved", status(BEGINNER, 5, 4)[0] == "partially_achieved")
 
-print("extras can only help")
+print("core only: extras are shown, never counted")
 for name, crit, req in (("Progressor", PROGRESSOR, 6), ("Beginner", BEGINNER, 5)):
-    st, s = status(crit, req, req, wrong_extras=2)
-    check(f"{name}: everything required right and 2 extras attempted WRONG is still achieved (it used to be 'partly')", st == "achieved" and s["accuracy"] == 1.0 and s["score_basis"] == "required", (st, s))
-    st, s = status(crit, req, req, right_extras=2)
+    st, s_ = status(crit, req, req, wrong_extras=2)
+    check(f"{name}: everything required right and 2 extras attempted WRONG is still achieved, 100%", st == "achieved" and s_["accuracy"] == 1.0 and s_["score_basis"] == "required", (st, s_))
+    st, s_ = status(crit, req, req, right_extras=2)
     check(f"{name}: everything required right and 2 extras right is achieved", st == "achieved")
-    st, s = status(crit, req, req, blank_extras=2)
-    check(f"{name}: 2 extras left blank is not an error", st == "achieved" and s["total_problems"] == req and s["extras_attempted"] == 0)
-st, s = status(BEGINNER, 5, 4, right_extras=3)
-check("a right extra CAN raise the result: Beginner 4 of 5 (80%, partly) plus 3 extras right = 7 of 8 (87.5%) is achieved", st == "achieved" and s["score_basis"] == "required+extras" and (s["correct"], s["total_problems"]) == (7, 8), (st, s))
-st, s = status(BEGINNER, 5, 4, wrong_extras=3)
-check("...but the same child with 3 extras WRONG stays at 4 of 5, partly: never lower than without the extras", st == "partially_achieved" and (s["correct"], s["total_problems"]) == (4, 5), (st, s))
-st, s = status(PROGRESSOR, 6, 4, right_extras=1, wrong_extras=1)
-check("one right and one wrong extra: the better basis is used (4 of 6 beats 5 of 8)", (s["correct"], s["total_problems"]) == (4, 6) and s["score_basis"] == "required", s)
-st, s = status(PROGRESSOR, 6, 3, right_extras=2)
-check("a tie goes to the required problems alone, and the numbers always agree with each other", all(abs(x["accuracy"] - x["correct"] / x["total_problems"]) < 0.001 for x in (status(PROGRESSOR, 6, r, wrong_extras=w, right_extras=e)[1] for r in range(7) for w in range(3) for e in range(3) if w + e <= 2)))
-worst = min(status(PROGRESSOR, 6, r, wrong_extras=w, right_extras=e)[1]["accuracy"] - status(PROGRESSOR, 6, r)[1]["accuracy"] for r in range(7) for w in range(3) for e in range(3) if w + e <= 2)
-check("over every combination of 0 to 6 required right and up to 2 extras, an extra never lowers the accuracy", worst >= 0, worst)
+    st, s_ = status(crit, req, req, blank_extras=2)
+    check(f"{name}: 2 extras left blank is not an error", st == "achieved" and s_["total_problems"] == req and s_["extras_attempted"] == 0)
+st, s_ = status(BEGINNER, 5, 4, right_extras=3)
+check("BEFORE 26 Nov 3 right extras lifted Beginner 4 of 5 (80%, partly) to 7 of 8 (87.5%, achieved); NOW it stays 4 of 5, partly, and the extras are reported beside it",
+      st == "partially_achieved" and (s_["correct"], s_["total_problems"]) == (4, 5) and (s_["extras_attempted"], s_["extras_correct"]) == (3, 3) and s_["score_basis"] == "required", (st, s_))
+st, s_ = status(BEGINNER, 5, 4, wrong_extras=3)
+check("...and the same child with 3 extras WRONG is the same: 4 of 5, partly (extras are never counted, for or against)", st == "partially_achieved" and (s_["correct"], s_["total_problems"]) == (4, 5) and (s_["extras_attempted"], s_["extras_correct"]) == (3, 0), (st, s_))
+st, s_ = status(PROGRESSOR, 6, 4, right_extras=1, wrong_extras=1)
+check("one right and one wrong extra: 4 of 6, and the extras reported (2 tried, 1 right)", (s_["correct"], s_["total_problems"]) == (4, 6) and (s_["extras_attempted"], s_["extras_correct"]) == (2, 1), s_)
+st, s_ = status(PROGRESSOR, 6, 2, right_extras=3)
+check("BEFORE: 2 of 6 core with 3 extras right was lifted to 5 of 9 (56%, partly); NOW 2 of 6 = 33%, not achieved", st == "not_achieved" and (s_["correct"], s_["total_problems"]) == (2, 6), (st, s_))
+same = all(status(PROGRESSOR, 6, r, wrong_extras=w, right_extras=e)[1]["accuracy"] == status(PROGRESSOR, 6, r)[1]["accuracy"] and status(PROGRESSOR, 6, r, wrong_extras=w, right_extras=e)[0] == status(PROGRESSOR, 6, r)[0]
+           for r in range(7) for w in range(3) for e in range(3) if w + e <= 2)
+check("over every combination of 0 to 6 required right and up to 2 extras, the extras change neither the accuracy nor the level", same)
+# the child from the 26 Nov marking test: core 1 right, 1 wrong, 1 not done; extra 6 right, 4 and 5 not done (skill N1.1.1: achieved 80%, not achieved 50%)
+N111 = {"achieved": {"min_accuracy": 0.8}, "not_achieved": {"max_accuracy": 0.5}}
+probs = [{"number": 1, "is_correct": False, "attempted": True, "marked_by": "teacher"}, {"number": 2, "is_correct": True, "attempted": True, "marked_by": "teacher"},
+         {"number": 3, "is_correct": None, "attempted": False, "marked_by": "teacher"}, {"number": 4, "is_correct": None, "attempted": False, "marked_by": "teacher"},
+         {"number": 5, "is_correct": None, "attempted": False, "marked_by": "teacher"}, {"number": 6, "is_correct": True, "attempted": True, "marked_by": "teacher"}]
+s_ = rescore({"problems": probs, "summary": {}}, 3)
+check("the roll 103 sheet: BEFORE 2 of 4 = 50% (the extra lifted it); NOW 1 of 3 = 33% core, with the extra reported (1 of 1)", (s_["correct"], s_["total_problems"], s_["accuracy"]) == (1, 3, 0.333) and (s_["extras_attempted"], s_["extras_correct"]) == (1, 1), s_)
 
 print("what counts")
 st, s = status(PROGRESSOR, 6, 4, copy_error_at=(6,))
@@ -102,4 +112,4 @@ check("a skill with no accuracy to judge has no calculated status", derive_statu
 if failures:
     print(f"\nFAILED ({len(failures)})")
     sys.exit(1)
-print("\nOK: the scoring rules are pinned down, and an extra can only help a child")
+print("\nOK: the scoring rules are pinned down, the score and the level come from the core problems; extras are shown, never counted")

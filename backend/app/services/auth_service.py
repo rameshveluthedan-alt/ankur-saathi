@@ -174,8 +174,9 @@ async def _profile(db, row) -> dict:
     return out
 
 
-def _issue(row) -> str:
-    return make_token({"tid": str(row["id"]), "role": row["role"], "pv": row["pin_version"], "mcp": row["must_change_pin"]})
+def _issue(row, auth_at: int = None) -> str:
+    """auth_at: when the password was last entered (seconds). A renewed session keeps the ORIGINAL one, so renewing cannot go on for ever (session_max_days)."""
+    return make_token({"tid": str(row["id"]), "role": row["role"], "pv": row["pin_version"], "mcp": row["must_change_pin"], "auth_at": int(auth_at or time.time())})
 
 
 _SESSION_SQL = """SELECT t.id, t.role, t.school_id, t.enrolled_grades, t.pin_hash, t.pin_version, t.must_change_pin, t.failed_pin_attempts, t.locked_until,
@@ -220,6 +221,23 @@ async def me(db, teacher_id) -> dict:
     if not row:
         raise AuthError("Please sign in again.", 401, "invalid_token")
     return await _profile(db, row)
+
+
+async def refresh(db, teacher_id, claims: dict) -> dict:
+    """Renew a session that is still valid (handover: the session fix, 25 Nov), so a teacher who uses the app is not signed out in a week and meets the
+    sign-in screen where there is no signal. The account is read again (a password change or reset has ALREADY ended the old token: security.require_auth
+    compares pin_version on every request), and the new token keeps the ORIGINAL sign-in time: after session_max_days from the last time the password was
+    entered no further renewal is given ({"renewed": False, "reason": "session_max"}) and the session ends at its own expiry. An expired token cannot be
+    renewed: it is refused before it gets here (read_token)."""
+    row = await session_row(db, teacher_id)
+    if not row:
+        raise AuthError("Please sign in again.", 401, "invalid_token")
+    s = get_settings()
+    started = int(claims.get("auth_at") or (int(claims.get("exp", 0)) - 3600 * s.session_hours))          # a token made before auth_at existed: when it was issued
+    if time.time() - started > 86400 * s.session_max_days:
+        return {"renewed": False, "reason": "session_max", "expires_in_hours": max(0, round((int(claims.get("exp", 0)) - time.time()) / 3600, 1))}
+    await db.execute("UPDATE teachers SET last_active_at = now() WHERE id = $1", teacher_id)
+    return {**await _profile(db, row), "token": _issue(row, started), "expires_in_hours": s.session_hours, "renewed": True}
 
 
 async def change_pin(db, teacher_id, current_pin: str, new_pin: str) -> dict:

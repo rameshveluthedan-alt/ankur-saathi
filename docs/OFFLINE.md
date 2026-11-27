@@ -16,7 +16,7 @@ Measured in a real browser (a mobile-sized window, the service worker active) ag
 | **A banner** | "इंटरनेट नहीं है ... / Offline. Plans and worksheets you already opened are available, and plans for the skills prepared on this phone can be made; sending photos and the review need the internet." It appears by itself and disappears by itself. |
 | **Generate** | Opens the plan PREPARED on the phone for the chosen skill and time (next section). For a skill or time that was not prepared it stays switched off for that choice, with the reason written under it. |
 | **Sending photos** | Switched off, with the reason; the photos already chosen stay on the screen. |
-| **Recording a decision, observations, reading scores** | Need the internet. If tapped, one clear sentence in Hindi and English (never the browser's "Failed to fetch"). **Nothing is queued for later yet** (roadmap, `docs/STATUS.md`). |
+| **Recording a decision, observations, reading scores** | Work with no connection since 25 Nov (see "The Review with no connection" below): they are saved on the phone and sent when the connection is back. |
 | **A worksheet that cannot be opened** | The same sentence; the blank tab that used to be left behind is closed. |
 
 ## Plans with no connection (23 Nov 2026; build plan `docs/drafts/OFFLINE_ASSEMBLER_PLAN.md`)
@@ -32,6 +32,33 @@ Measured in a real browser (a mobile-sized window, the service worker active) ag
 | **The ⚡ quick plan (online)** | A second button under "आज की योजना बनाएँ": the plan built from the library by the server in seconds, with no AI call (labelled as library plans are). |
 
 **Limits:** offline, only the prepared skills can be planned; a teacher who has not been online since signing in on that phone (or whose browser cleared its storage) cannot plan offline until the next connection (the status line shows it); offline plans use the groups and suggestions of the last online visit; photo marking and the review need the internet.
+
+## The Review with no connection (25 Nov 2026, handover item 11)
+| | |
+|---|---|
+| **What is saved offline** | The teacher's **decisions** (advance / re-teach / not sure, first and final), her **observation marks** (A / PA / NA), her **reading-aloud scores**, and, since 25 Nov, **worksheets she marked herself** (the optional way beside the photo: problem by problem, with the mistake she picked; one record per child, marking a child again replaces it). **Photos are not**: they go to the AI and need the internet (the button stays off, with its reason); marking the same sheets yourself is the way to record them with no signal. |
+| **Where** | The phone's own store (IndexedDB, the same `outbox` as plans made offline; `pwa/src/offline/offlineReview.js`, `reviewQueue.js`). Roll numbers, group names and marks only, never a name. |
+| **What the screen says** | After a save with no connection: "📴 … फ़ोन पर सहेजे गए; इंटरनेट आते ही भेजे जाएँगे / saved on this phone; sent when the internet is back" instead of "recorded"; a notice on the Review screen counts the entries waiting; a child marked on the phone counts as done on the list. A reading score shows only the two numbers entered: the level is the server's to work out, and appears after sending. |
+| **Opening the Review with no connection** | The groups' ways of checking and who is done today are kept on the phone (today's copy only; earlier days' copies are removed). The plan itself comes from the 24-hour copy the app keeps when a plan is opened. A phone that never opened today's plan online cannot open its Review offline. |
+| **Sending** | At opening, at sign-in and whenever the connection comes back, oldest first. The server REPLACES the day's entry (a decision is overwritten; a mark replaces that child's mark for the day; a reading score replaces that child's score for the skill and day), so a reply lost on a weak connection never counts a child twice. While online, anything older is sent first, so a later save never reaches the server before an earlier one. |
+| **If the server refuses one** | A 4xx (other than a sign-in problem): the entry stays on the phone, is marked, never sent again, and the teacher is told to enter it again. A server error or a lost connection: it waits and is tried again. |
+| **Privacy and sign-out** | Waiting entries belong to the teacher who made them: another teacher signing in removes them; signing out asks first when any is unsent ("… लॉग आउट करने पर वह हमेशा के लिए हट जाएगी"). |
+
+**Changed on the server:** a reading score sent twice (or entered again the same day) now replaces the earlier one for that child, skill and day. Before, it added a second row (only the newest was ever read).
+
+## When the sign-in ends (25 Nov 2026, the session fix)
+A sign-in lasts a week on the live app. Before, the first request after the week returned a 401, the app signed the teacher out, and her prepared plans and waiting entries were removed; with no signal she could not sign in again. Now:
+- **While online the session is renewed** (`services/session.js`, at most twice a day, at opening, on reconnection and when she returns to the app), so a teacher who uses the app does not meet the end of the week. The server stops renewing 30 days after the password was last entered.
+- **If the week does end** (`expired` only), the plans prepared on the phone and the entries waiting to be sent are **kept**. A banner says the sign-in has ended and that what is on the phone still works offline; "साइन इन / Sign in" opens the sign-in screen, with a way back. The same teacher signing in again keeps everything, and the waiting entries and plans are sent at once; a different teacher removes the earlier teacher's copies.
+- A password change or reset, or an unknown account, still ends the session at once and removes the copies.
+- Opening the app offline never needed a sign-in check: the stored session is used (the phone never checks the date; the server does, when a request reaches it).
+
+## Updating the app on a phone (26 Nov, handover item 26)
+The service worker fetches a new copy of the app by itself, but the page already open keeps running the old one until it is closed and opened again (so a phone can still run an old copy after a release). Now:
+- **The app asks for a new copy** when it opens and whenever the teacher comes back to it (at most every 10 minutes).
+- **A new version is ready:** a notice with a Refresh button. If something on screen is unsaved (photos chosen, marks tapped and not saved, a reading score typed, a plan being made) it says so first: a refresh loses those; what is saved on the phone or the server is safe.
+- **A minimum build:** the server's `MIN_CLIENT_BUILD` (the stamp in `X-Min-Client-Build`; 0 = no limit). A phone older than that sees a full-screen "update now" (on the sign-in screen too); it removes only the app's own saved copy, never the plans, worksheets, waiting entries or the sign-in. With unsaved work on screen it stays a notice until she has saved.
+- To require an update after a release: set `MIN_CLIENT_BUILD` to the new build's stamp (shown by the build: UTC `YYYYMMDDHHMM`) and redeploy. Leave it at 0 normally.
 
 ## How the app knows it is offline
 A phone can show signal bars and still get nothing through, and the service worker answers many requests from its saved copies, so most requests succeed even when the server cannot be reached. So the app uses three signals (`pwa/src/services/network.js`):
@@ -56,6 +83,7 @@ The plan and worksheet copies hold roll numbers, never a child's name (the names
 4. Switch the network back on: the notice goes away by itself within seconds.
 
 ## Known limits
-- Decisions, observations, reading scores and photos are **not** queued for later; they need the internet.
+- **Photos** are not queued for later; they need the internet. (Decisions, observations and reading scores are, since 25 Nov.)
+- The Review's offline copy of "who is done today" is today's last reading plus what this phone has saved: a child marked on ANOTHER phone while this one was offline is not shown as done here.
 - Not tested on a budget Android phone with 2 to 3 GB of RAM yet.
 - The "photos need the internet" message on the Review screen is covered by the code and the shared network logic, but was **not** exercised in the real-browser run.

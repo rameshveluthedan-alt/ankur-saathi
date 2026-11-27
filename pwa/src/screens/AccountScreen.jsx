@@ -10,6 +10,7 @@ import { useLang } from '../components/LangSwitch';
 import { getFamiliarMode, setFamiliarMode } from '../services/preferences';
 import Bi from '../components/Bi';
 import { waitingCount } from '../offline/prepareNow';
+import { reviewWaitingCount } from '../offline/reviewQueue';
 
 const GRADE_HI = { balvatika: 'बालवाटिका', grade_1: 'कक्षा 1', grade_2: 'कक्षा 2', grade_3: 'कक्षा 3' };
 
@@ -26,7 +27,11 @@ export default function AccountScreen() {
   const lang = useLang();          // हिंदी / English: the same setting as the हिं / EN pill at the top ("both" is no longer offered, 14 Nov: it doubled the text)
   const confirmLogout = async () => {
     const waiting = await waitingCount(teacher.teacher_id);      // a plan made with no connection, not yet sent, would be lost: said first (step 4)
-    const text = waiting
+    const waitingReview = await reviewWaitingCount(teacher.teacher_id);      // so would the Review's decisions, marks and scores saved with no connection (item 11)
+    const text = waitingReview
+      ? bi(`लॉग आउट करें? बिना इंटरनेट के दर्ज की गई ${waitingReview} प्रविष्टि (निर्णय, अवलोकन या पठन अंक)${waiting ? ` और ${waiting} योजना` : ''} अभी सर्वर पर नहीं भेजी गई है; लॉग आउट करने पर वह हमेशा के लिए हट जाएगी। पहले इंटरनेट से जुड़कर उसे भेजें।`,
+           `Log out? ${waitingReview} review entr${waitingReview === 1 ? 'y' : 'ies'} (decisions, marks or reading scores)${waiting ? ` and ${waiting} plan(s)` : ''} saved with no internet ${waitingReview === 1 ? 'has' : 'have'} not been sent yet; logging out removes ${waitingReview === 1 ? 'it' : 'them'} for good. Connect to the internet first to send ${waitingReview === 1 ? 'it' : 'them'}.`)
+      : waiting
       ? bi(`लॉग आउट करें? बिना इंटरनेट के बनी ${waiting} योजना अभी सर्वर पर नहीं भेजी गई है; लॉग आउट करने पर वह हमेशा के लिए हट जाएगी। पहले इंटरनेट से जुड़कर उसे भेज दें।`,
            `Log out? ${waiting} plan(s) made with no internet have not been sent yet; logging out removes them for good. Connect to the internet first to send them.`)
       : bi('लॉग आउट करें? इस फ़ोन पर रखी योजनाएँ और वर्कशीट हट जाएँगी।', 'Log out? The plans and worksheets kept on this phone will be removed.');

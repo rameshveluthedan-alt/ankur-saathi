@@ -57,7 +57,7 @@ export default function LoginScreen() {
     setLoading(true); setError('');
     try {
       const data = await login(code, password);
-      setToken(data.token);
+      setToken(data.token, data.teacher_id);
       const { token, join_code, ...profile } = data;
       setTeacher(profile);
     } catch (e) { setError(e.message || bi('लॉगिन नहीं हो सका', 'Could not sign in')); }

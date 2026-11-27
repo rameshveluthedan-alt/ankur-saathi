@@ -16,7 +16,7 @@ from app.models.schemas import (
     RegisterCommitRequest,
     GeneratePlanRequest, GeneratePlanResponse,
     AdvanceReteachRequest, ObservedAssessmentRequest, ORFEntryRequest,
-    PhotoAnalysisResponse, ReplaceResultsRequest,
+    PhotoAnalysisResponse, ReplaceResultsRequest, MarkSheetsRequest,
     ProgressDashboardResponse,
     StartBaselineRequest, SubmitBaselineRequest,
     OfflinePrepareRequest, OfflineUploadRequest,
@@ -417,6 +417,33 @@ async def replace_results(request: Request, req: ReplaceResultsRequest):
             result["analysis_id"] = await review_service.save_analysis(db, req.teacher_id, where["session_date"], where["domain_id"], where["worksheet_level"],
                                                                        where["competency_id"], PhotoAnalysisResponse(**result).model_dump(mode="json"))
         return result
+
+
+@router.post("/review/mark-sheets", response_model=PhotoAnalysisResponse, tags=["Review"])
+async def mark_sheets(request: Request, req: MarkSheetsRequest):
+    """
+    The OPTIONAL way beside the photo (handover item 25): the teacher marked the worksheets herself, problem by problem, and picked the mistake of each wrong
+    answer from the skill's own list (or 'copied', or none). No photo, no AI, no cost. Scored and stored by the same code as a photo's results.
+    """
+    ensure_owner(request, req.teacher_id)
+    async with get_db() as db:
+        try:
+            return await review_service.mark_worksheets(
+                db, req.teacher_id, req.session_date, req.domain_id, req.competency_id, req.worksheet_level,
+                [c.model_dump() for c in req.children], req.teacher_pre_judgment, on_duplicate=req.on_duplicate,
+            )
+        except LookupError as e:
+            raise HTTPException(404, str(e))
+        except ValueError as e:
+            raise HTTPException(400, str(e))
+
+
+@router.get("/review/mistakes/{competency_id}", tags=["Review"])
+async def get_skill_mistakes(competency_id: str):
+    """The mistakes of a skill, from the knowledge base (names reviewed), in its own order: the list the teacher picks from when she marks a wrong answer."""
+    async with get_db() as db:
+        rows = await db.fetch("SELECT id, name_hi, name_en FROM misconceptions WHERE competency_id = $1 ORDER BY sort_order", competency_id)
+        return {"competency_id": competency_id, "mistakes": [{"id": r["id"], "name_hi": r["name_hi"] or "", "name_en": r["name_en"] or ""} for r in rows]}
 
 
 @router.get("/review/channels/{teacher_id}/{session_date}/{domain_id}", tags=["Review"])

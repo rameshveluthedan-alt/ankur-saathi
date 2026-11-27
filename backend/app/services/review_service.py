@@ -181,6 +181,12 @@ async def record_orf_assessment(db, teacher_id: str, session_date: date, entry: 
         "error_types": entry.get('error_types', []),
     }
     
+    # A score sent twice (a reply lost on a weak connection, or a queued one sent after the same child was heard again) replaces that day's entry
+    # for this child and skill, as an observed mark does: the newest reading of the day is the only one the app ever reads (item 11)
+    await db.execute("""
+        DELETE FROM assessment_evidence
+        WHERE child_id = $1 AND competency_id = $2 AND session_date = $3 AND channel = 'oral_reading'
+    """, child['id'], skill, session_date)
     await db.execute("""
         INSERT INTO assessment_evidence
             (child_id, competency_id, teacher_id, channel, status,
@@ -440,6 +446,56 @@ def pre_judgment_or_none(value):
     return value if value in PRE_JUDGMENTS else None
 
 
+async def _worksheet_context(db, teacher_id: str, session_date: date, domain_id: str, competency_id: str, worksheet_level: str) -> dict:
+    """What a worksheet check needs for the teacher's own marking (handover item 25): the same lookups as analyse_worksheet_photos (kept apart so the photo path is
+    untouched): today's plan's sheet for this group (its problems and required_count), the skill THIS group is credited with (the plan's snapshot, not the day's
+    main skill), that skill's mistakes, and the group's roll numbers.
+    Raises LookupError when there is no sheet, and for a sheet that is checked by watching or reading aloud (practice), which is never a photo or a marked sheet."""
+    plan = await db.fetchrow("""
+        SELECT plan_content, groups_snapshot FROM daily_plans
+        WHERE teacher_id = $1 AND plan_date = $2 AND domain_id = $3
+    """, teacher_id, session_date, domain_id)
+    if plan and plan['groups_snapshot']:
+        snap = plan['groups_snapshot']
+        snap = json.loads(snap) if isinstance(snap, str) else snap
+        competency_id = (snap.get(worksheet_level) or {}).get('target') or competency_id
+    problems, required_count, worksheet_data = [], None, {}
+    if plan and plan['plan_content']:
+        plan_data = plan['plan_content'] if isinstance(plan['plan_content'], dict) else json.loads(plan['plan_content'])
+        worksheet_data = plan_data.get('worksheets', {}).get(worksheet_level, {})
+        problems = worksheet_data.get('problems', [])
+        try:
+            required_count = int(worksheet_data['required_count']) if worksheet_data.get('required_count') else None
+        except (TypeError, ValueError):
+            required_count = None
+    misconceptions = [dict(r) for r in await db.fetch("""
+        SELECT id, name_en, name_hi, error_pattern, diagnostic_indicator,
+               example_correct, example_incorrect, severity, frequency
+        FROM misconceptions WHERE competency_id = $1 ORDER BY sort_order
+    """, competency_id)]
+    groups = await get_current_groups(db, teacher_id, domain_id)
+    group_rolls = next((g['roll_numbers'] for g in groups if g['label'] == worksheet_level), [])
+    if not problems:
+        raise LookupError(
+            "No worksheet found for this date, subject and level. Generate today's plan first, "
+            "so the photos can be checked against its answer key."
+        )
+    if worksheet_data.get("practice"):
+        # a reading-aloud or observed group's sheet is practice (services/writing_sheets.py): its check is the one-minute reading or watching the children,
+        # never a photo. Refused BEFORE any AI call.
+        if worksheet_data.get("sheet_kind") == "observed":
+            raise LookupError(
+                "This group's worksheet is practice: the skill is checked by watching the children do it, not from a photo. "
+                "Mark A / PA / NA instead (Observe and record)."
+            )
+        raise LookupError(
+            "This group's worksheet is reading-aloud practice: it is not checked from a photo. "
+            "Record the one-minute reading instead (Reading aloud)."
+        )
+    return {"competency_id": competency_id, "worksheet": worksheet_data, "problems": problems, "required_count": required_count,
+            "misconceptions": misconceptions, "group_rolls": group_rolls}
+
+
 async def analyse_worksheet_photos(
     db,
     teacher_id: str,
@@ -570,6 +626,68 @@ async def analyse_worksheet_photos(
     # what each mistake means (the knowledge base's names, reviewed): the screen shows it beside the code
     summary["misconception_names"] = {m["id"]: {"hi": m.get("name_hi") or "", "en": m.get("name_en") or ""} for m in misconceptions if m.get("id")}
     summary["today_group"] = await today_group_result(db, teacher_id, session_date, competency_id, group_rolls)     # the whole group today, not only this round
+    return summary
+
+
+COPIED = "copied"       # the generic mistake "the child copied the question wrongly": the problem is left out of the score and the mistake patterns (as a photo's copy error)
+
+
+async def mark_worksheets(db, teacher_id: str, session_date: date, domain_id: str, competency_id: str, worksheet_level: str, children: list,
+                          teacher_pre_judgment: Optional[str] = None, on_duplicate: str = "replace") -> dict:
+    """
+    The teacher marks the children's worksheets herself (handover item 25; the photo way is the default, this is the optional one, with no AI and no cost).
+    children: [{roll_number, problems: [{number, result: 'right' | 'wrong' | 'blank', mistake: <a mistake id of the group's skill> | 'copied' | None}]}].
+    Every CORE problem (number <= required_count) must be marked; an extra left out is skipped. A wrong answer carries the mistake she picked from the skill's
+    own list, 'copied' (the child copied the question wrongly: left out of the score and of the mistake patterns, as a photo's copy error is), or nothing
+    (a careless slip, or not sure). The children's results are then built by the SAME code as a photo's (process_vision_results: score, level, mistake patterns,
+    the day's evidence, the child's status), so the class summary, the re-teach suggestion and tomorrow's plan work as usual. A sheet marked again replaces the
+    day's result (on_duplicate 'replace': she opened the sheet again on purpose). Raises LookupError (no sheet, or a sheet that is not marked: a practice sheet,
+    a writing task) and ValueError (a core problem not marked, a mistake that is not this skill's).
+    """
+    ctx = await _worksheet_context(db, teacher_id, session_date, domain_id, competency_id, worksheet_level)
+    ws, problems, required_count = ctx["worksheet"], ctx["problems"], ctx["required_count"]
+    competency_id = ctx["competency_id"]
+    if ws.get("sheet_kind") or any(isinstance(p, dict) and (p.get("checklist") or str(p.get("answer", "")).strip().upper() == "CHECKLIST") for p in problems):
+        raise LookupError("This worksheet has a writing task: it is checked from a photo, or by the checklist, not by marking each problem. Use the photo way.")
+    by_number = {p.get("number"): p for p in problems if isinstance(p, dict)}
+    own_mistakes = {m["id"] for m in ctx["misconceptions"] if m.get("id")}
+    core = [n for n in by_number if isinstance(n, int) and (required_count is None or n <= required_count)]
+    entries, seen_rolls = [], set()
+    for ch in children:
+        roll = int(ch["roll_number"])
+        if roll in seen_rolls:
+            continue
+        seen_rolls.add(roll)
+        marked = {}
+        for mp in ch.get("problems") or []:
+            n = int(mp["number"])
+            if n not in by_number:
+                raise ValueError(f"Problem {n} is not on this worksheet.")
+            marked[n] = mp
+        missing = [n for n in sorted(core) if n not in marked]
+        if missing:
+            raise ValueError(f"Roll {roll}: mark every core problem (missing {', '.join(str(n) for n in missing)}).")
+        probs = []
+        for n in sorted(marked):
+            mp = marked[n]
+            result, mistake = mp["result"], mp.get("mistake")
+            p = {"number": n, "marked_by": "teacher", "confidence": "high", "extracted_answer": None, "attempted": result != "blank",
+                 "is_correct": True if result == "right" else (False if result == "wrong" else None), "copy_error": False, "diagnosed_misconception": None}
+            if result == "wrong" and mistake:
+                if mistake == COPIED:
+                    p["copy_error"] = True                    # left out of the score and the patterns, like a photo's copy error
+                elif mistake in own_mistakes:
+                    p["diagnosed_misconception"] = mistake
+                else:
+                    raise ValueError(f"'{mistake}' is not a mistake of this group's skill ({competency_id}).")
+            probs.append(p)
+        entries.append({"roll_number": roll, "problems": probs, "summary": {}})
+    summary = await process_vision_results(
+        db, teacher_id, session_date, competency_id, entries, teacher_pre_judgment, required_count=required_count,
+        problems=problems, on_duplicate=on_duplicate if on_duplicate in ("skip", "replace") else "replace", expected_rolls=ctx["group_rolls"], teacher_marked=True,
+    )
+    summary["misconception_names"] = {m["id"]: {"hi": m.get("name_hi") or "", "en": m.get("name_en") or ""} for m in ctx["misconceptions"] if m.get("id")}
+    summary["today_group"] = await today_group_result(db, teacher_id, session_date, competency_id, ctx["group_rolls"])
     return summary
 
 

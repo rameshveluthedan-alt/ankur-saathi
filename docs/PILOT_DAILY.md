@@ -1,0 +1,31 @@
+# The pilot's day at a glance (`scripts/pilot_daily.py`)
+
+A **read-only** report of one day of the pilot (India time): who signed in, the plans made, the AI use, the review work, where the children stand, and a short list to follow up. It only `SELECT`s: no AI, nothing is written, so it is safe to run at any time. Built 26 Nov (handover item 28); the page for the same numbers is a later step.
+
+```powershell
+python scripts/pilot_daily.py --env-file backend/.env                       # today, every real school
+python scripts/pilot_daily.py --env-file backend/.env --date 2026-11-25     # another day
+python scripts/pilot_daily.py --env-file backend/.env --school PILOT-01     # one school
+python scripts/pilot_daily.py --env-file backend/.env --include-demo        # also the demo and test accounts (left out by default)
+```
+
+**On the live database**, run it from your own machine through the Cloud SQL Auth Proxy, with the live `DB_*` settings in the env file (the same way `auth_admin.py create-school` is run, `docs/RELEASE_PROMPT_V2.md`). Do not run it as a Cloud Run job.
+
+## What it shows
+| Section | What |
+| --- | --- |
+| 1. Accounts | each account: school, role, children, sign-ins today (first and last time), wrong passwords, when last active, and a note (locked, temporary password, **never signed in**) |
+| 2. Plans made today | every plan: time, teacher, subject, skill, length, **source** (`ai`, `library` = the quick plan, `library_offline` = made on a phone with no signal, `sample` = the AI limit was reached), how long it took, the day it is for |
+| 3. AI use today | calls and the meter's estimated cost, by kind and by account (the budget itself: `scripts/ai_usage.py status`) |
+| 4. Review work | per teacher: children checked, by photo, marked by the teacher on the screen, observed or read aloud, the levels given (A / PA / NA), the first judgments and final decisions, and the photo batches sent to the AI |
+| 5. Class summary | per skill, how many children are achieved / partly / not yet (counts only) |
+| 6. To follow up | never signed in; quiet for 3 days or more; locked; 3 or more wrong passwords; a plan that came from the sample; review work with no plan stored for that day |
+
+## Privacy
+Accounts are shown by employee code. **Children appear only as counts**: no name (the server holds none) and no roll number. To look at one child or one plan, use the app as that teacher on a test account. `backend/tests/test_pilot_daily.py` checks that the script only reads and never selects a roll number or the names table.
+
+## Notes
+- The day runs from 00:00 to 24:00 India time. A plan is counted on the day it was **made** (its own "For" date may differ).
+- `Last active` is the account's last recorded use. A teacher who signed in but used nothing may show as active.
+- AI costs are the meter's estimate, not an invoice.
+- A failed AI call that was never metered does not appear in section 3; a plan that fell back to the library or the sample shows in section 2 and 6.

@@ -4,6 +4,7 @@
  */
 
 import { NetworkError, markNetworkFailed } from './network';
+import { noteResponse } from './version';
 import { clearPrivateCaches, clearOfflineStore } from './offlineCache';
 
 const BASE = '/api';
@@ -11,11 +12,21 @@ const BASE = '/api';
 const MOCK_SIGNAL = typeof import.meta.env !== 'undefined' && import.meta.env.VITE_MOCK_SIGNAL === '1';
 const TOKEN_KEY = 'ankur_token';
 
+const OWNER_KEY = 'ankur_owner';             // whose class the copies on this phone are (the teacher id of the last sign-in)
 export const getToken = () => { try { return localStorage.getItem(TOKEN_KEY); } catch { return null; } };
-export const setToken = (t) => {
+const getOwner = () => { try { return localStorage.getItem(OWNER_KEY); } catch { return null; } };
+/** A renewed session (POST /auth/refresh): the same teacher, a new token. Nothing on the phone is removed. */
+export const renewToken = (t) => { try { if (t) localStorage.setItem(TOKEN_KEY, t); } catch { /* storage unavailable */ } };
+// owner: the teacher id, given when SIGNING IN. Signing in again as the SAME teacher (after a session ended with no signal, or a password change) keeps her
+// prepared plans and the entries waiting to be sent; a different teacher, or signing out, removes the copies as before.
+export const setToken = (t, owner = null) => {
   const before = getToken();
-  try { if (t) localStorage.setItem(TOKEN_KEY, t); else localStorage.removeItem(TOKEN_KEY); } catch { /* storage unavailable */ }
-  if (before !== (t || null)) { clearPrivateCaches(); clearOfflineStore(); }       // signing in or out: the offline copies of the last person's plan and worksheets go, and the plans prepared for no connection (see offlineCache.js)
+  const sameTeacher = !!(t && owner && getOwner() === String(owner));
+  try {
+    if (t) localStorage.setItem(TOKEN_KEY, t); else localStorage.removeItem(TOKEN_KEY);
+    if (t && owner) localStorage.setItem(OWNER_KEY, String(owner)); else if (!t) localStorage.removeItem(OWNER_KEY);
+  } catch { /* storage unavailable */ }
+  if (before !== (t || null) && !sameTeacher) { clearPrivateCaches(); clearOfflineStore(); }       // signing in or out: the offline copies of the last person's plan and worksheets go, and the plans prepared for no connection (see offlineCache.js)
 };
 
 // Every call carries the session token. A 401 means the session has ended (sign in again); a 403 "pin_change_required"
@@ -26,8 +37,14 @@ export async function authFetch(url, options = {}) {
   if (token) headers.Authorization = `Bearer ${token}`;
   let res;
   try { res = await fetch(url, { ...options, headers }); } catch { markNetworkFailed(); throw new NetworkError(); }      // no connection: say so plainly instead of the browser's "Failed to fetch"
+  noteResponse(res);      // the server names the oldest app build it accepts (version.js)
   // (an answer does NOT clear a failure: the service worker may have answered from its saved copy; only a probe does, see network.js)
-  if (res.status === 401 && token) window.dispatchEvent(new Event('ankur-auth-ended'));
+  if (res.status === 401 && token) {
+    // 'expired' only means the week is up: the plans and entries on the phone are kept and she signs in again when she has a signal (App.jsx). Anything else
+    // (a password changed or reset, an unknown account) ends the session as before.
+    const body = await res.clone().json().catch(() => ({}));
+    window.dispatchEvent(new Event(body && body.detail && body.detail.code === 'expired' ? 'ankur-session-expired' : 'ankur-auth-ended'));
+  }
   if (res.status === 403) {
     const body = await res.clone().json().catch(() => ({}));
     if (body && body.detail && body.detail.code === 'pin_change_required') window.dispatchEvent(new Event('ankur-pin-change'));
@@ -74,6 +91,8 @@ export const changePin = (currentPin, newPin) =>
   request('/auth/change-pin', { method: 'POST', body: JSON.stringify({ current_pin: currentPin, new_pin: newPin }) });
 
 export const getMe = () => request('/auth/me');
+// Renew a session that is still valid ({ renewed: true, token } or { renewed: false, reason: 'session_max' }); services/session.js decides when
+export const refreshSession = () => request('/auth/refresh', { method: 'POST' });
 
 // The school leader: accounts only, never a child's data
 export const adminSchool = () => request('/admin/school');
@@ -246,6 +265,12 @@ export const analysePhotos = async (teacherId, formData) => {
   }
   return res.json();
 };
+
+// The teacher marks the worksheets herself, the optional way beside the photo (handover item 25). body: { teacher_id, session_date, domain_id, competency_id, worksheet_level,
+// children: [{ roll_number, problems: [{ number, result: 'right' | 'wrong' | 'blank', mistake }] }] }; mistake: a mistake id of the skill, 'copied', or none. No photo, no AI.
+export const markSheets = (body) => request('/review/mark-sheets', { method: 'POST', body: JSON.stringify(body) });
+// The mistakes of a skill, in the knowledge base's order: the list she picks from when she marks a wrong answer
+export const getSkillMistakes = (competencyId) => request(`/review/mistakes/${encodeURIComponent(competencyId)}`);
 
 // "Use the new photos" for children already marked today (16 Nov): the AI's readings kept by that analysis replace their earlier results.
 // No photos are sent and the AI is not called again.

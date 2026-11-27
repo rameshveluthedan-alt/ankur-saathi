@@ -63,7 +63,9 @@ class Settings(BaseSettings):
     # Sign-in (docs/AUTH.md)
     auth_mode: str = "enforce"          # "enforce" for everything real. "off" exists only so automated tests of other features can skip sign-in
     session_secret: str = ""            # REQUIRED when debug is false. A long random string; changing it signs everyone out
-    session_hours: int = 12             # how long a sign-in lasts
+    session_hours: int = 12             # how long a sign-in lasts (a session in use is renewed while online: POST /api/auth/refresh)
+    min_client_build: int = 0           # the oldest app build allowed to keep working (a stamp such as 202611261030); 0 = no limit. Older phones are asked to refresh (X-Min-Client-Build)
+    session_max_days: int = 30          # the longest a session can be renewed without the password being entered again
     self_registration: bool = False     # accounts are made by the school leader (or loaded by the department); true only on a practice database
     pin_hash_iterations: int = 600_000  # PBKDF2 cost; the count is stored with each hash, so it can be raised later
 

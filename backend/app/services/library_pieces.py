@@ -15,6 +15,7 @@ import re
 from dataclasses import asdict
 
 from app.services import writing_sheets
+from app.services.answer_keys import compute_answer_keys          # computed by code (handover item 10): the same rules as a live plan
 from app.services.cfu import clean_plan_cfu
 from app.services.hindi_numbers import repair_place_value
 
@@ -110,29 +111,6 @@ def prompt_version(system_text: str, user_template: str = TEACH_FORMAT) -> str:
 
 
 # ── the checks ───────────────────────────────────────────────────────────────
-
-_PLAIN = re.compile(r"^\s*(\d{1,4})\s*([+\-−×x*])\s*(\d{1,4})\s*(?:=\s*_*\s*)?$")
-
-
-def compute_answer_keys(ws: dict) -> list:
-    """For every plain 'a + b', 'a - b' or 'a × b' problem, the answer is computed by CODE and written over the model's (roadmap: code-computed
-    answer keys). Word problems and anything else are left alone. Returns one line per answer changed."""
-    log = []
-    for p in (ws or {}).get("problems") or []:
-        if not isinstance(p, dict):
-            continue
-        m = _PLAIN.match(str(p.get("problem_hi") or ""))
-        if not m:
-            continue
-        a, op, b = int(m.group(1)), m.group(2), int(m.group(3))
-        val = a + b if op == "+" else (a - b if op in "-−" else a * b)
-        if val < 0:
-            continue
-        if str(p.get("answer", "")).strip() != str(val):
-            log.append(f"problem {p.get('number')}: answer {p.get('answer')!r} -> {val} (computed)")
-            p["answer"] = str(val)
-    return log
-
 
 def check_teach_piece(piece: dict, skill: dict, mistakes: list, length: str, plan_service, reteach: dict = None) -> dict:
     """Run the app's own checks on a teach piece (changed in place where the checks repair). Returns {ok, fatal: [...], warnings: [...],
