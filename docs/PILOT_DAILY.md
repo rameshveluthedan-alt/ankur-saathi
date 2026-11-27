@@ -15,7 +15,8 @@ python scripts/pilot_daily.py --env-file backend/.env --include-demo        # al
 .\scripts\pilot_report.ps1                          # today, every real school
 .\scripts\pilot_report.ps1 -Date 2026-11-26         # another day
 .\scripts\pilot_report.ps1 -School PILOT-01         # one school
-.\scripts\pilot_report.ps1 -OutFile C:\deveport.txt   # also keep a copy (employee codes: keep it private)
+.\scripts\pilot_report.ps1 -OutFile C:\dev
+eport.txt   # also keep a copy (employee codes: keep it private)
 .\scripts\pilot_report.ps1 -DryRun                  # show what it would do, contact nothing
 ```
 It looks up the database, reads its password from Secret Manager (never shown, never written to a file), starts the Cloud SQL Auth Proxy on port 5433, runs the report, then stops the proxy and forgets the password. **Needs once:** the gcloud CLI signed in to the project (`gcloud auth login`), and `cloud-sql-proxy.exe` (version 2) on the PATH, in `C:	ools`, or given with `-ProxyPath`. The proxy uses the gcloud sign-in (`--gcloud-auth`), so no separate login is needed. The first section should list the real pilot accounts (for example PLA001): that shows it reached the live database. A page for school leaders to see their own school's report is a later step (it needs the consent wording checked first).
@@ -28,12 +29,14 @@ It looks up the database, reads its password from Secret Manager (never shown, n
 | 3. AI use today | calls and the meter's estimated cost, by kind and by account (the budget itself: `scripts/ai_usage.py status`) |
 | 4. Review work | per teacher: children checked, by photo, marked by the teacher on the screen, observed or read aloud, the levels given (A / PA / NA), the first judgments and final decisions, and the photo batches sent to the AI |
 | 5. Class summary | per skill, how many children are achieved / partly / not yet (counts only) |
-| 6. To follow up | never signed in; quiet for 3 days or more; locked; 3 or more wrong passwords; a plan that came from the sample; review work with no plan stored for that day |
+| 6. To follow up | never signed in; quiet for 3 days or more; locked; 3 or more wrong passwords; **a temporary password still set after a sign-in** (they may not have finished choosing their own PIN); a plan that came from the sample; review work with no plan stored for that day |
 
 ## Privacy
 Accounts are shown by employee code. **Children appear only as counts**: no name (the server holds none) and no roll number. To look at one child or one plan, use the app as that teacher on a test account. `backend/tests/test_pilot_daily.py` checks that the script only reads and never selects a roll number or the names table.
 
 ## Notes
+- For a past day the headings name the date ("Plans made on 26 Nov"), not "today".
+- **One plan is kept per teacher, subject and day.** Making a plan again REPLACES the earlier one (its content, source and time taken), but the Time shown stays that of the first. So a teacher can have 2 AI calls in section 3 and a quick plan in section 2: they made two AI plans and then a quick plan, and only the last is kept. The report says so in a "Note" line under the plans (first seen on the 26 Nov pilot day, PLT001). A plan first made on an earlier day and made again today is not listed under today.
 - The day runs from 00:00 to 24:00 India time. A plan is counted on the day it was **made** (its own "For" date may differ).
 - `Last active` is the account's last recorded use. A teacher who signed in but used nothing may show as active.
 - AI costs are the meter's estimate, not an invoice.

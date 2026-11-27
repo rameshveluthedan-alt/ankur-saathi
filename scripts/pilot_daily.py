@@ -11,11 +11,11 @@ For the live database run it through the Cloud SQL Auth Proxy, with the live DB_
 
 What it shows, for the day (India time, 00:00 to 24:00):
   1. Accounts      who signed in (and how often), wrong passwords, locked accounts, teachers who have NEVER signed in, teachers quiet for 3 days or more
-  2. Plans         every plan made today: who, the subject and skill, how long, where it came from (AI / library / offline / sample), how long it took
-  3. AI            calls and cost today, by kind and by account (the meter, docs/AI_BUDGET.md)
+  2. Plans         every plan made that day: who, the subject and skill, how long, where it came from (AI / library / offline / sample), how long it took
+  3. AI            calls and cost that day, by kind and by account (the meter, docs/AI_BUDGET.md)
   4. Review        per teacher: decisions recorded, children checked and how (photo, marked by the teacher, observation, reading aloud), and the levels given
-  5. Class summary per skill taught today: how many children are achieved / partly / not (counts only)
-  6. To follow up  the short list: never signed in, quiet, locked, wrong passwords, plans that came from the sample (AI limit), a photo batch with no plan
+  5. Class summary per skill that day: how many children are achieved / partly / not (counts only)
+  6. To follow up  the short list: never signed in, quiet, locked, wrong passwords, a temporary password still set after a sign-in, plans that came from the sample (AI limit), a photo batch with no plan
 
 PRIVACY: accounts are shown by employee code; children only as COUNTS. No child's name or roll number is printed (the server holds no names).
 """
@@ -81,10 +81,33 @@ def head(n, title):
     print(f"\n{n}. {title}\n" + "-" * (len(title) + 3))
 
 
+def when_label(day, today):
+    """'today' for the current India day, otherwise 'on 26 Nov' (a report about yesterday must not say 'today')."""
+    return "today" if day == today else f"on {day.strftime('%d %b')}"
+
+
+def replaced_plan_notes(plans, ai_calls, who):
+    """One plan is kept per teacher, day and subject: making it again REPLACES the earlier one (its content, source and time taken; the Time shown stays that of the first).
+    So a teacher with more AI plan calls than AI plans kept remade a plan, which is normal but explains the numbers. plans: rows with teacher_id and source; ai_calls: {teacher_id: n}."""
+    kept = collections.Counter(p["teacher_id"] for p in plans if p["source"] == "ai")
+    notes = []
+    for t, n in sorted(ai_calls.items(), key=lambda x: who.get(x[0], "")):
+        if t in who and n > kept.get(t, 0):
+            notes.append(f"{who[t]}: {n} AI plan call(s), {kept.get(t, 0)} AI plan kept: a plan made again replaced the earlier one.")
+    return notes
+
+
+def temporary_password_items(teachers, ever, who):
+    """Accounts that signed in at some time and still have the temporary password: they may not have finished choosing their own PIN."""
+    return [f"{who[t['id']]} ({t['school_code']}) signed in (first on {ever[t['id']].astimezone(IST).strftime('%d %b')}) but still has the temporary password: "
+            f"they may not have finished choosing their own PIN." for t in teachers if t["must_change_pin"] and t["id"] in ever]
+
+
 async def run(db, day, school, include_demo):
     start = datetime(day.year, day.month, day.day, tzinfo=IST)
     end = start + timedelta(days=1)
     now = datetime.now(IST)
+    when = when_label(day, now.date())
 
     where_t, args_t = ["TRUE"], []
     if not include_demo:
@@ -125,10 +148,17 @@ async def run(db, day, school, include_demo):
             state.append("never signed in")
         rows.append([who[t["id"]], t["school_code"], "leader" if t["role"] == "school_admin" else "teacher", t["children"],
                      f"{ok['n']} (first {hhmm(ok['first'])}, last {hhmm(ok['last'])})" if ok else "—", bad["n"] if bad else 0, ago(t["last_active_at"], now), ", ".join(state)])
-    table(rows, ["Code", "School", "Role", "Children", "Sign-ins today", "Wrong pw", "Last active", "Note"])
+    table(rows, ["Code", "School", "Role", "Children", f"Sign-ins {when}", "Wrong pw", "Last active", "Note"])
+
+    ai_calls = {}
+    try:
+        from app.services import ai_budget as ab0
+        ai_calls = {r["teacher_id"]: r["n"] for r in await db.fetch("SELECT teacher_id, count(*) AS n FROM ai_usage WHERE kind = 'plan' AND created_at >= $1 AND created_at < $2 GROUP BY teacher_id", start, end)}
+    except Exception:       # the meter table may be missing on a practice database
+        pass
 
     # ---- 2. plans -------------------------------------------------------------------------------------------------------------
-    head(2, "Plans made today")
+    head(2, f"Plans made {when}")
     plans = await db.fetch("""SELECT p.teacher_id, p.created_at, p.domain_id, p.selected_competency_id, p.generation_time_ms, p.claude_model,
                                      p.plan_content->>'served_from' AS source, p.plan_content->>'session_minutes' AS minutes, p.plan_date
                               FROM daily_plans p WHERE p.teacher_id = ANY($1) AND p.created_at >= $2 AND p.created_at < $3 ORDER BY p.created_at""", ids, start, end)
@@ -137,10 +167,13 @@ async def run(db, day, school, include_demo):
     table(rows, ["Time", "Teacher", "Subject", "Skill", "Length", "Source", "Took", "For"])
     src = collections.Counter(p["source"] or "?" for p in plans)
     print(f"   {len(plans)} plan(s)" + (": " + ", ".join(f"{k} {v}" for k, v in src.most_common()) if plans else "") + f"   by {len({p['teacher_id'] for p in plans})} teacher(s)")
+    for note in replaced_plan_notes(plans, ai_calls, who):
+        print("   Note: " + note)
+    print("   (One plan is kept per teacher, subject and day: making it again replaces the earlier one, so the Time is when it was first made and the rest is the latest.)")
     print("   (source: ai = written by the AI; library = the quick plan from the block library; library_offline = made on a phone with no signal and sent later; sample = the AI limit was reached)")
 
     # ---- 3. AI ----------------------------------------------------------------------------------------------------------------
-    head(3, "AI use today")
+    head(3, f"AI use {when}")
     try:
         from app.services import ai_budget as ab
         use = await db.fetch(f"SELECT teacher_id, kind, model, {await ab._sums(db)}, count(*) AS n FROM ai_usage WHERE created_at >= $1 AND created_at < $2 GROUP BY teacher_id, kind, model", start, end)
@@ -153,12 +186,12 @@ async def run(db, day, school, include_demo):
             per_t[key][0] += r["n"]; per_t[key][1] += cost
         table([[k, n, f"${c:,.2f}"] for k, (n, c) in sorted(per_kind.items())], ["Kind", "Calls", "Cost"])
         table([[who.get(t, "(other accounts)"), n, f"${c:,.2f}"] for t, (n, c) in sorted(per_t.items(), key=lambda x: -x[1][1])], ["Teacher", "Calls", "Cost"])
-        print(f"   all accounts today: ${total:,.2f} (the meter's estimate; scripts/ai_usage.py status shows the budget)")
+        print(f"   all accounts {when}: ${total:,.2f} (the meter's estimate; scripts/ai_usage.py status shows the budget)")
     except Exception as e:  # the meter table may be missing on a practice database
         print(f"   (the AI meter could not be read: {e.__class__.__name__})")
 
     # ---- 4. review ------------------------------------------------------------------------------------------------------------
-    head(4, "Review work today (children are counted, never named)")
+    head(4, f"Review work {when} (children are counted, never named)")
     evid = await db.fetch("""SELECT teacher_id, channel, status, teacher_pre_judgment, final_decision, child_id, evidence_data->>'marked_by' AS marked_by
                              FROM assessment_evidence WHERE teacher_id = ANY($1) AND created_at >= $2 AND created_at < $3""", ids, start, end)
     per = collections.defaultdict(lambda: {"kids": set(), "photo": 0, "marked": 0, "other": 0, "A": 0, "PA": 0, "NA": 0, "pre": collections.Counter(), "final": collections.Counter()})
@@ -186,7 +219,7 @@ async def run(db, day, school, include_demo):
     print("   (By photo = a child's sheet read by the AI; Marked by her = ticked on the screen; Observed / read = observation marks and reading-aloud scores)")
 
     # ---- 5. class summary -----------------------------------------------------------------------------------------------------
-    head(5, "Class summary: where the children are today (per skill, counts only)")
+    head(5, f"Class summary: where the children are {when} (per skill, counts only)")
     lv = await db.fetch("""SELECT e.competency_id, c.name_en, e.status, count(DISTINCT e.child_id) AS n FROM assessment_evidence e JOIN competencies c ON c.id = e.competency_id
                            WHERE e.teacher_id = ANY($1) AND e.created_at >= $2 AND e.created_at < $3 GROUP BY e.competency_id, c.name_en, e.status""", ids, start, end)
     sk = collections.defaultdict(lambda: {"name": "", "A": 0, "PA": 0, "NA": 0, "other": 0})
@@ -209,7 +242,8 @@ async def run(db, day, school, include_demo):
             items.append(f"{c} is LOCKED until {hhmm(t['locked_until'])}: the school leader can unlock.")
         e = by.get(t["id"], {})
         if e.get("login_failed") and e["login_failed"]["n"] >= 3:
-            items.append(f"{c}: {e['login_failed']['n']} wrong passwords today.")
+            items.append(f"{c}: {e['login_failed']['n']} wrong passwords {when}.")
+    items.extend(temporary_password_items(teachers, ever, who))
     for p in plans:
         if p["source"] == "sample":
             items.append(f"{who[p['teacher_id']]}: a plan at {hhmm(p['created_at'])} came from the SAMPLE (the AI limit was reached).")
