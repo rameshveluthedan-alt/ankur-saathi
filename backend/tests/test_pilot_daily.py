@@ -48,6 +48,18 @@ r2 = subprocess.run([sys.executable, str(SCRIPT), *env, "--school", "NO-SUCH-SCH
 check("an unknown school says there is nothing to report on", r2.returncode == 0 and "No accounts to report on" in r2.stdout, r2.stdout[-200:] + r2.stderr[-200:])
 check("the output holds no 'roll' column", "Roll" not in out.split("\n")[0] and not re.search(r"\broll[ _]?(no|number)\b", out, flags=re.I), "")
 
+wrap = (ROOT / "scripts" / "pilot_report.ps1").read_text(encoding="utf-8")
+code_lines = "\n".join(l for l in wrap.splitlines() if not l.strip().startswith("#"))
+check("the wrapper runs only the read-only report", "pilot_daily.py" in code_lines and not re.search(r"auth_admin|nightly_reset|ai_usage|INSERT|UPDATE |DELETE ", code_lines), "")
+check("the wrapper never writes the password to a file or the screen", not re.search(r"(Set-Content|Out-File|Add-Content)[^\n]*(password|DbPassword)", code_lines, flags=re.I)
+      and not re.search(r"Write-Host[^\n]*\$password", code_lines, flags=re.I), "")
+check("the wrapper stops the proxy and clears the live settings in a finally block", re.search(r"finally\s*\{[^}]*Stop-Process", wrap, flags=re.S) is not None and "Remove-Item \"Env:$v\"" in wrap, "")
+check("the wrapper is ASCII only (Windows PowerShell 5.1 reads a file with no BOM as ANSI)", all(ord(c) < 128 for c in wrap), "")
+if os.name == "nt":
+    d = subprocess.run(["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "scripts" / "pilot_report.ps1"), "-DryRun", "-Date", "2026-11-26"],
+                       capture_output=True, text=True, timeout=60)
+    check("the wrapper's -DryRun runs and contacts nothing", d.returncode == 0 and "DRY RUN" in d.stdout and "--date 2026-11-26" in d.stdout, d.stdout[-200:] + d.stderr[-200:])
+
 print()
 print("ALL PASSED" if not failures else f"{len(failures)} FAILED: {failures}")
 sys.exit(1 if failures else 0)

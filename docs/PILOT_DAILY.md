@@ -9,7 +9,16 @@ python scripts/pilot_daily.py --env-file backend/.env --school PILOT-01     # on
 python scripts/pilot_daily.py --env-file backend/.env --include-demo        # also the demo and test accounts (left out by default)
 ```
 
-**On the live database**, run it from your own machine through the Cloud SQL Auth Proxy, with the live `DB_*` settings in the env file (the same way `auth_admin.py create-school` is run, `docs/RELEASE_PROMPT_V2.md`). Do not run it as a Cloud Run job.
+**On the live database**, use the one-command wrapper from your own machine (never as a Cloud Run job):
+
+```powershell
+.\scripts\pilot_report.ps1                          # today, every real school
+.\scripts\pilot_report.ps1 -Date 2026-11-26         # another day
+.\scripts\pilot_report.ps1 -School PILOT-01         # one school
+.\scripts\pilot_report.ps1 -OutFile C:\deveport.txt   # also keep a copy (employee codes: keep it private)
+.\scripts\pilot_report.ps1 -DryRun                  # show what it would do, contact nothing
+```
+It looks up the database, reads its password from Secret Manager (never shown, never written to a file), starts the Cloud SQL Auth Proxy on port 5433, runs the report, then stops the proxy and forgets the password. **Needs once:** the gcloud CLI signed in to the project (`gcloud auth login`), and `cloud-sql-proxy.exe` (version 2) on the PATH, in `C:	ools`, or given with `-ProxyPath`. The proxy uses the gcloud sign-in (`--gcloud-auth`), so no separate login is needed. The first section should list the real pilot accounts (for example PLA001): that shows it reached the live database. A page for school leaders to see their own school's report is a later step (it needs the consent wording checked first).
 
 ## What it shows
 | Section | What |
