@@ -62,6 +62,13 @@ check('the A / PA / NA badges never shrink or wrap (27 Nov: "P" over "A" pushed 
     }
   }
 });
+check('27 Nov: the colour task with real objects shows in the teacher panel (not after class, and not when the plan has none)', () => {
+  const withColour = { ...OBS, colour_task_hi: 'रंग के लिए (अभ्यास): 8-10 रंगीन चीज़ें दें', colour_task_en: 'For colour (practice): give 8-10 coloured things' };
+  const h = html(React.createElement(ObservePanel, { observe: withColour }));
+  assert.ok(h.includes('data-testid="observe-panel-colour"') && h.includes('8-10 रंगीन चीज़ें दें'));
+  assert.ok(!html(React.createElement(ObservePanel, { observe: withColour, compact: true })).includes('observe-panel-colour'));
+  assert.ok(!html(React.createElement(ObservePanel, { observe: OBS })).includes('observe-panel-colour'));
+});
 check('compact (after class): only what to look for, not the task or materials again', () => {
   const h = html(React.createElement(ObservePanel, { observe: OBS, compact: true }));
   assert.ok(h.includes('क्या देखें') && !h.includes('रंगीन ब्लॉक') && !h.includes('चीज़ों को रंग के हिसाब से छाँटें'));

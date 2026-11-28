@@ -41,6 +41,10 @@ export default function ObservePanel({ observe, testid = 'observe-panel', compac
           </div>
         </div>
       )}
+      {observe.colour_task_hi && !compact && (
+        /* 27 Nov: colour is checked with real objects here, never on the child's sheet or the board (the sorting items use shape, size and fill) */
+        <div data-testid={`${testid}-colour`} style={{ marginTop: 4 }}>🎨 <Bi hi={observe.colour_task_hi} en={observe.colour_task_en || ''} inline /></div>
+      )}
       {rows.length > 0 && (
         <div data-testid={`${testid}-look-for`} style={{ marginTop: 4 }}>
           <b><Bi hi="क्या देखें" en="What to look for" inline />:</b>

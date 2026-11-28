@@ -420,7 +420,7 @@ def unit_observed():
     check("symbol_grid by size: the small ones (cell 3)", g2["answer"] == "1 (खाने 3)", g2["answer"])
     odd = W.structure_item({"item_type": "symbol_grid", "grid": [{"s": "○"}, {"s": "○"}, {"s": "△"}, {"s": "○"}], "target": {"odd_one_out": True}, "problem_hi": "जो अलग है उसे काटें।"})
     col = W.structure_item({"item_type": "symbol_grid", "grid": [{"s": "○", "colour": "red"}, {"s": "○", "colour": "blue"}, {"s": "△", "colour": "red"}, {"s": "□"}], "target": {"colour": "red"}, "problem_hi": "x"})
-    check("odd one out: the one cell that differs (cell 3); by colour: the red ones (cells 1, 3), the board text naming colours", odd["answer"] == "खाना 3" and col["answer"] == "2 (खाने 1, 3)" and col["board_hi"].startswith("लाल ○"), (odd["answer"], col["answer"], col["board_hi"]))
+    check("odd one out: the one cell that differs (cell 3); a colour rule is dropped (27 Nov: no colour on paper or on the board)", odd["answer"] == "खाना 3" and col is None, (odd["answer"], col))
     check("compare_boxes: 'more' with 6 and 4 is क, drawn as 'क: ★★★★★★ | ख: ★★★★'", cb["answer"] == "क" and cb["board_hi"] == "क: ★★★★★★   |   ख: ★★★★", cb["board_hi"])
     check("...'more' with 3 and 7 is ख, and 'less' with 3 and 7 is क", W.structure_item({"item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 7}, "ask": "more"})["answer"] == "ख"
           and W.structure_item({"item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 7}, "ask": "less"})["answer"] == "क")
@@ -429,6 +429,40 @@ def unit_observed():
     two_big = [{"s": "★", "size": "small", "colour": "green"}] * 6 + [{"s": "★", "size": "big", "colour": "green"}] * 2
     check("an 'odd one out' with NO single different cell (two big stars among six small: a real plan, 20 Nov) is dropped, not kept with a blank answer",
           W.structure_item({"item_type": "symbol_grid", "grid": two_big, "target": {"odd_one_out": True}, "problem_hi": "जो अलग है उसे काटें।"}) is None)
+    # 27 Nov (Balvatika): shape, size and FILL on paper; never colour
+    def cell(sh, size="big", fill=None, colour=None):
+        return {"s": sh, "size": size, **({"fill": fill} if fill else {}), **({"colour": colour} if colour else {})}
+    fill_grid = [cell("○", fill="solid"), cell("○", fill="hollow"), cell("△", fill="solid"), cell("□", fill="hollow"), cell("○", fill="solid"), cell("△", fill="hollow")]
+    f1 = W.structure_item({"item_type": "symbol_grid", "grid": fill_grid, "target": {"fill": "solid"}, "problem_hi": "सभी भरी आकृतियों पर गोला लगाएँ।"})
+    check("a FILL rule: the filled shapes (cells 1, 3, 5), the board line says भरा / खाली, drawn with ● ▲ ■ and ○ △ □", f1["answer"] == "3 (खाने 1, 3, 5)" and f1["matches"] == [1, 3, 5]
+          and f1["board_hi"].split("  ")[:2] == ["भरा ●", "खाली ○"] and [c["s"] for c in f1["grid"]] == ["●", "○", "▲", "□", "●", "△"], (f1["answer"], f1["board_hi"]))
+    sh = W.structure_item({"item_type": "symbol_grid", "grid": fill_grid, "target": {"s": "△"}, "problem_hi": "सभी तिकोन आकृतियों पर गोला लगाएँ।"})
+    check("a SHAPE rule counts a filled and a hollow triangle alike (cells 3 and 6)", sh["matches"] == [3, 6], sh["matches"])
+    check("a fill rule on a grid with a ◇ or ★ (which have only one form) is dropped", W.structure_item({"item_type": "symbol_grid", "grid": fill_grid[:5] + [cell("★")], "target": {"fill": "solid"}, "problem_hi": "x"}) is None)
+    check("a colour the model still sends is ignored: the cells hold no colour, the board line has no colour word",
+          all("colour" not in c for c in W.structure_item({"item_type": "symbol_grid", "grid": [cell("△", "big", colour="red"), cell("△", "small", colour="blue"), cell("○", "big", colour="red"), cell("△", "big", colour="blue")],
+                                                           "target": {"s": "△"}, "problem_hi": "x"})["grid"]))
+    plain = W.structure_item({"item_type": "symbol_grid", "grid": [cell("○", colour="red"), cell("△", colour="red"), cell("○", colour="red"), cell("□", colour="red")], "target": {"s": "○"}, "problem_hi": "x"})
+    check("...board line: no colour word even when every cell was given a colour", not any(w in plain["board_hi"] for w in ("लाल", "नीला", "हरा", "पीला", "काला")), plain["board_hi"])
+    only_colour = W.structure_item({"item_type": "symbol_grid", "grid": [cell("□", colour="green"), cell("□", colour="green"), cell("□", colour="red"), cell("□", colour="green")], "target": {"odd_one_out": True}, "problem_hi": "x"})
+    check("an odd one out that differs ONLY in colour has no answer without colour: dropped", only_colour is None)
+    # a plan stored before 27 Nov (the recorded N0.1.1 sample): the colour questions go, the numbers and the core count follow, the board lines lose their colour words
+    old = {"worksheets": {"proficient": {"sheet_kind": "observed", "required_count": 4, "problems": [
+        {"item_type": "symbol_grid", "number": 1, "grid": [{"s": "△", "size": "big", "colour": "red"}, {"s": "○", "size": "big", "colour": "blue"}, {"s": "△", "size": "small", "colour": "red"}, {"s": "□", "size": "big", "colour": "blue"}],
+         "target": {"colour": "red"}, "matches": [1, 3], "answer": "2 (खाने 1, 3)", "board_hi": "लाल बड़ा △  नीला बड़ा ○ ..."},
+        {"item_type": "symbol_grid", "number": 2, "grid": [{"s": "△", "size": "big", "colour": "red"}, {"s": "○", "size": "big", "colour": "blue"}, {"s": "△", "size": "small", "colour": "red"}, {"s": "□", "size": "big", "colour": "blue"}],
+         "target": {"s": "△"}, "matches": [1, 3], "answer": "2 (खाने 1, 3)", "board_hi": "लाल बड़ा △  नीला बड़ा ○ ..."},
+        {"item_type": "symbol_grid", "number": 3, "grid": [{"s": "△", "size": "big", "colour": "red"}, {"s": "△", "size": "big", "colour": "red"}, {"s": "△", "size": "small", "colour": "red"}, {"s": "△", "size": "big", "colour": "red"}],
+         "target": {"size": "small"}, "matches": [3], "answer": "1 (खाने 3)", "board_hi": "लाल बड़ा △ ..."},
+        {"item_type": "symbol_grid", "number": 4, "grid": [{"s": "□", "size": "big", "colour": "green"}, {"s": "□", "size": "big", "colour": "red"}, {"s": "□", "size": "big", "colour": "green"}],
+         "target": {"odd_one_out": True}, "matches": [2], "answer": "खाना 2", "board_hi": "हरा □ ..."}]}}}
+    W.paper_safe(old)
+    pr = old["worksheets"]["proficient"]["problems"]
+    check("a stored plan: the colour rule and the odd-one-out-by-colour are dropped; the other two stay, renumbered 1 and 2, and the core count follows (4 -> 2)",
+          [x["number"] for x in pr] == [1, 2] and [x["target"] for x in pr] == [{"s": "△"}, {"size": "small"}] and old["worksheets"]["proficient"]["required_count"] == 2, (pr, old["worksheets"]["proficient"]["required_count"]))
+    check("...and no colour is left in the cells or the board lines", all("colour" not in c for x in pr for c in x["grid"]) and not any(w in x["board_hi"] for x in pr for w in ("लाल", "नीला", "हरा")), [x["board_hi"] for x in pr])
+    check("the colour is checked with real objects: N0.1.1's observed task carries the teacher's line (ढक्कन, क्रेयॉन, पत्तियाँ); another skill does not",
+          "ढक्कन" in W.COLOUR_TASK["hi"] and "N0.1.1" in W.COLOUR_TASK_SKILLS and "N0.1.2" not in W.COLOUR_TASK_SKILLS)
     check("compare_bars: 'longer' with 4 and 7 is ख; 'shorter' flips it; equal lengths or counts are dropped", bars["answer"] == "ख"
           and W.structure_item({"item_type": "compare_bars", "a": 4, "b": 7, "ask": "shorter"})["answer"] == "क"
           and W.structure_item({"item_type": "compare_bars", "a": 5, "b": 5, "ask": "longer"}) is None

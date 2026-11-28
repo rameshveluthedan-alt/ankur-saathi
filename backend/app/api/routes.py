@@ -251,6 +251,8 @@ async def get_cached_plan(teacher_id: str, plan_date: date, domain_id: str):
             return json.loads(v) if isinstance(v, str) else v
 
         plan = as_obj(row['plan_content']) or {}
+        from app.services.writing_sheets import paper_safe
+        paper_safe(plan)                       # a plan stored before 27 Nov shows no colour on paper or on the board
         snapshot = as_obj(row['groups_snapshot']) or {}
 
         target_ids = [g.get('target') for g in snapshot.values() if g.get('target')]

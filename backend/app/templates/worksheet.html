@@ -700,7 +700,7 @@
   {% if problem.problem_en %}<span style="font-size:10pt;color:#888;margin-left:4px">({{ problem.problem_en }})</span>{% endif %}
   {% if problem.item_type == 'symbol_grid' %}
   <!-- an observed skill's back-up item (services/writing_sheets.py, 14 Nov 2026): numbered cells to circle or cross out -->
-  <div class="symbol-grid">{% for c in problem.grid %}<div class="symbol-cell"><span class="symbol-n">{{ loop.index }}</span><span class="symbol {{ c.size }}"{% if c.colour %} style="color:{{ {'red':'#C62828','blue':'#1565C0','green':'#2E7D32','yellow':'#C9A000','black':'#222'}[c.colour] }}"{% endif %}>{{ c.s }}</span></div>{% endfor %}</div>
+  <div class="symbol-grid">{% for c in problem.grid %}<div class="symbol-cell"><span class="symbol-n">{{ loop.index }}</span><span class="symbol {{ c.size }}">{{ c.s }}</span></div>{% endfor %}</div>
   {% elif problem.item_type == 'compare_boxes' %}
   <div class="compare-row">
     <div class="compare-box"><div class="compare-label">क <span class="tick-box"></span></div><div class="compare-items">{% for _ in range(problem.a.count) %}{{ problem.a.s }} {% endfor %}</div></div>

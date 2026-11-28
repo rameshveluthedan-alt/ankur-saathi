@@ -53,7 +53,15 @@ OBSERVED = {
 }
 SYMBOLS = "○△□◇★●■▲"
 SIZES = {"big": "बड़ा", "small": "छोटा"}
-COLOURS = {"red": "लाल", "blue": "नीला", "green": "हरा", "yellow": "पीला", "black": "काला"}
+# 27 Nov 2026 (Balvatika, N0.1.1): on PAPER and on the BOARD a sorting item uses shape, size and FILL only (filled or hollow), never colour. Most 5-6 year olds cannot read a
+# colour word, many classrooms print in black and white or cannot print, and a colour-blind child cannot tell red from yellow: colour is checked with REAL objects (the teacher's
+# task, COLOUR_TASK below), which is also how the skill is assessed. A hollow shape and its filled twin: the fill is a third attribute that prints in black and white.
+FILLED_OF = {"○": "●", "△": "▲", "□": "■"}                       # hollow glyph -> filled glyph (only these three shapes can be either)
+HOLLOW_OF = {v: k for k, v in FILLED_OF.items()}
+FILL_WORDS = {"solid": "भरा", "hollow": "खाली"}
+COLOUR_TASK = {"hi": "रंग के लिए (अभ्यास): बच्चों को 8-10 रंगीन चीज़ें दें, जैसे ढक्कन, क्रेयॉन या पत्तियाँ, और कहें: \"एक रंग की चीज़ें अलग करो।\" कागज़ और बोर्ड के सवालों में रंग नहीं है।",
+               "en": "For colour (practice): give the children 8-10 coloured things, such as bottle caps, crayons or leaves, and ask them to \"put the things of one colour together\". The paper and board questions have no colour."}
+COLOUR_TASK_SKILLS = {"N0.1.1"}        # the skills that name colour as an attribute (N0.1.1: "sorts objects by one attribute (colour, shape, size)")
 GRID_MIN, GRID_MAX = 4, 20
 LOOK_FOR = ("achieved_hi", "partial_hi", "not_yet_hi")
 WATCH_SENTENCE = "ऐप में दिखाए गए बच्चों को काम करते हुए देखें।"          # instructions, not the teacher's first person (15 Nov)
@@ -194,10 +202,12 @@ def _observed_section(group_skill_ids, observed_levels, domain_id) -> str:
     if domain_id != "r1_literacy":
         lines += [
             "  Use these structured items where they fit (the system computes their answers and the board drawing; leave \"answer\" empty):",
-            "  {\"item_type\": \"symbol_grid\", \"grid\": [{\"s\": one of " + " ".join(SYMBOLS) + ", \"size\": \"big\" or \"small\", \"colour\": "
-            "\"red\"/\"blue\"/\"green\"/\"yellow\"/\"black\" or null}, ... 8-16 cells], \"target\": {\"s\": \"△\"} or {\"size\": \"big\"} or {\"colour\": \"red\"} or "
-            "{\"odd_one_out\": true}, \"problem_hi\": 'सभी △ पर गोला लगाएँ।' or 'जो अलग है उसे काटें।'} for sorting; make the distractors share the other attributes "
-            "(big and small △ when the rule is shape), and for odd_one_out exactly one cell differs.",
+            "  {\"item_type\": \"symbol_grid\", \"grid\": [{\"s\": one of ○ △ □ ◇ ★, \"size\": \"big\" or \"small\", \"fill\": \"solid\" or \"hollow\" (only for ○ △ □; leave it out "
+            "for ◇ and ★)}, ... 8-16 cells], \"target\": {\"s\": \"△\"} or {\"size\": \"big\"} or {\"fill\": \"solid\"} or {\"odd_one_out\": true}, \"problem_hi\": "
+            "'सभी △ पर गोला लगाएँ।' or 'जो अलग है उसे काटें।'} for sorting; make the distractors share the other attributes (big and small △ when the rule is shape), and for "
+            "odd_one_out exactly one cell differs. NEVER use colour: no colour field, no colour rule, no colour word (Balvatika children cannot read colour words, and the sheet may be "
+            "copied in black and white or on the board; colour is checked with real objects). A question names ONLY its rule ('सभी छोटी आकृतियों पर गोला लगाएँ।', never a second "
+            "attribute as in 'छोटे △'). When fills are mixed and the rule is not the fill, name the shape in words ('सभी गोल आकृतियों पर', not the ○ glyph).",
             "  {\"item_type\": \"compare_boxes\", \"a\": {\"s\": \"★\", \"count\": 6}, \"b\": {\"s\": \"★\", \"count\": 4}, \"ask\": \"more\" or \"less\", \"problem_hi\": "
             "'जिस डिब्बे में ज़्यादा हैं, उस पर ✓ लगाएँ।'} for comparing quantities (counts 1-15, never equal);",
             "  {\"item_type\": \"compare_bars\", \"a\": 7, \"b\": 4, \"ask\": \"longer\" or \"shorter\", \"problem_hi\": 'जो पट्टी लंबी है, उस पर ✓ लगाएँ।'} for comparing "
@@ -346,25 +356,52 @@ def _observe_of(ws: dict):
 
 
 def _cell(c):
-    """One symbol_grid cell, cleaned: {"s", "size", "colour"}; None when it is not a cell the board can draw."""
+    """One symbol_grid cell, cleaned: {"s" (the glyph drawn), "shape" (the hollow base: ○ △ □ ◇ ★), "size", "fill" ("solid" or "hollow")}; None when it is not a cell the board can
+    draw. A "colour" the model may still send is ignored. A filled twin (● ▲ ■) given as the glyph means a solid shape; an explicit "fill" decides for ○ △ □ (◇ is always hollow, ★ solid)."""
     if not isinstance(c, dict):
         return None
     s = str(c.get("s") or "").strip()
     if len(s) != 1 or s not in SYMBOLS:
         return None
     size = c.get("size") if c.get("size") in SIZES else "big"
-    colour = c.get("colour") if c.get("colour") in COLOURS else None
-    return {"s": s, "size": size, "colour": colour}
+    base = HOLLOW_OF.get(s, s)
+    if base in FILLED_OF:
+        fill = c.get("fill") if c.get("fill") in FILL_WORDS else ("solid" if s in HOLLOW_OF else "hollow")
+        glyph = FILLED_OF[base] if fill == "solid" else base
+    else:
+        fill, glyph = ("solid" if base == "★" else "hollow"), base
+    return {"s": glyph, "shape": base, "size": size, "fill": fill}
 
 
-def _cell_text(c: dict, show_size: bool, show_colour: bool) -> str:
-    return " ".join(x for x in ((COLOURS[c["colour"]] if show_colour and c["colour"] else ""), (SIZES[c["size"]] if show_size else ""), c["s"]) if x)
+def _shape(c: dict) -> str:
+    return c.get("shape") or HOLLOW_OF.get(c.get("s"), c.get("s"))
+
+
+def _fill(c: dict) -> str:
+    return c.get("fill") or ("solid" if c.get("s") in HOLLOW_OF or c.get("s") == "★" else "hollow")
+
+
+def _fillable(cells: list) -> bool:
+    """Fill can be an attribute only when every shape in the grid has both a hollow and a filled form."""
+    return all(_shape(c) in FILLED_OF for c in cells)
+
+
+def _cell_text(c: dict, show_size: bool, show_fill: bool = False) -> str:
+    """The board line for one cell: its size word when sizes differ, its fill word when fills differ, then the shape. Never a colour word."""
+    return " ".join(x for x in ((SIZES[c["size"]] if show_size else ""), (FILL_WORDS[_fill(c)] if show_fill else ""), c["s"]) if x)
+
+
+def board_text(cells: list) -> str:
+    show_size = len({c.get("size") for c in cells}) > 1
+    show_fill = _fillable(cells) and len({_fill(c) for c in cells}) > 1
+    return "  ".join(_cell_text({**c, "size": c.get("size") or "big"}, show_size, show_fill) for c in cells)
 
 
 def _odd_one_out(cells: list):
-    """The 1-based number of the one cell that differs from all the others in shape, size or colour; None when there is not exactly one such cell."""
-    for attr in ("s", "size", "colour"):
-        values = [c[attr] for c in cells]
+    """The 1-based number of the one cell that differs from all the others in shape, size or fill (never colour); None when there is not exactly one such cell."""
+    attrs = [_shape, lambda c: c.get("size")] + ([_fill] if _fillable(cells) else [])
+    for get in attrs:
+        values = [get(c) for c in cells]
         for v in set(values):
             if values.count(v) == 1 and len(set(values)) == 2 and len(values) >= 3:
                 return values.index(v) + 1
@@ -384,24 +421,25 @@ def structure_item(p: dict):
         if not (GRID_MIN <= len(cells) <= GRID_MAX) or any(c is None for c in cells):
             return None
         target = p.get("target") if isinstance(p.get("target"), dict) else {}
-        show_size = len({c["size"] for c in cells}) > 1
-        show_colour = any(c["colour"] for c in cells)
+        if target.get("colour"):                        # a colour rule cannot be answered on a black-and-white copy or by a child who cannot read the colour word: dropped
+            return None
         if target.get("odd_one_out"):
             k = _odd_one_out(cells)
-            if not k:                                   # no single cell differs (e.g. two big stars among small ones): no right answer, so the item is dropped
+            if not k:                                   # no single cell differs (e.g. two big stars among small ones, or only in colour): no right answer, so the item is dropped
                 return None
             q["answer"] = f"खाना {k}"
             q["matches"] = [k]
         else:
-            key = next((a for a in ("s", "size", "colour") if target.get(a)), None)
-            if key is None or (key == "s" and target["s"] not in SYMBOLS) or (key == "size" and target["size"] not in SIZES) or (key == "colour" and target["colour"] not in COLOURS):
+            key = next((a for a in ("s", "size", "fill") if target.get(a)), None)
+            if key is None or (key == "s" and target["s"] not in SYMBOLS) or (key == "size" and target["size"] not in SIZES) or (key == "fill" and (target["fill"] not in FILL_WORDS or not _fillable(cells))):
                 return None
-            idx = [i for i, c in enumerate(cells, 1) if c[key] == target[key]]
+            want = HOLLOW_OF.get(target["s"], target["s"]) if key == "s" else target[key]
+            idx = [i for i, c in enumerate(cells, 1) if {"s": _shape(c), "size": c["size"], "fill": _fill(c)}[key] == want]
             q["matches"] = idx
             q["answer"] = f"{len(idx)} (खाने {', '.join(str(i) for i in idx)})" if idx else ""
         q["grid"] = cells
         q["target"] = target
-        q["board_hi"] = "  ".join(_cell_text(c, show_size, show_colour) for c in cells)
+        q["board_hi"] = board_text(cells)
         return q
     if t == "compare_boxes":
         a, b = p.get("a") if isinstance(p.get("a"), dict) else {}, p.get("b") if isinstance(p.get("b"), dict) else {}
@@ -437,6 +475,8 @@ def _apply_observed(lvl: str, ws: dict, competency_id, domain_id) -> list:
     obs = _observe_of(ws)
     if obs is None:
         return [f"{lvl}: an old-shape observed sheet (no observation task): marked as practice, left as it is"]
+    if competency_id in COLOUR_TASK_SKILLS:             # colour is checked with real objects, in the teacher's panel (never on the child's sheet)
+        obs["colour_task_hi"], obs["colour_task_en"] = COLOUR_TASK["hi"], COLOUR_TASK["en"]
     ws["observe"] = obs
     log = []
     probs = [p for p in ws.get("problems") or [] if isinstance(p, dict)]
@@ -467,6 +507,49 @@ def _apply_observed(lvl: str, ws: dict, competency_id, domain_id) -> list:
     n_struct = sum(1 for p in kept if p.get("item_type"))
     log.append(f"{lvl}: observed task, practice sheet with {len(kept)} item(s) ({n_struct} drawn by the code)" + (f"; {dropped} malformed structured item(s) dropped" if dropped else ""))
     return log
+
+
+def _paper_safe_ws(ws: dict) -> None:
+    """One sheet, in place: every sorting item is made again from its grid with the rules above, so a colour rule (or an odd one out that differs only in colour) is DROPPED, the
+    colour is gone from the board line, and the answers match what the child sees. Numbers and the core count follow."""
+    probs = ws.get("problems")
+    if not isinstance(probs, list):
+        return
+    rc = ws.get("required_count")
+    kept, dropped_core = [], 0
+    for i, p in enumerate(probs):
+        if isinstance(p, dict) and p.get("item_type") == "symbol_grid":
+            q = structure_item(p)
+            if q is None:
+                if isinstance(rc, int) and not isinstance(rc, bool) and i < rc:
+                    dropped_core += 1
+                continue
+            kept.append(q)
+        else:
+            kept.append(p)
+    if len(kept) != len(probs):
+        for n, p in enumerate(kept, 1):
+            if isinstance(p, dict) and "number" in p:
+                p["number"] = n
+        if isinstance(rc, int) and not isinstance(rc, bool):
+            ws["required_count"] = rc - dropped_core if rc - dropped_core >= 1 else (len(kept) or None)
+    ws["problems"] = kept
+
+
+def paper_safe(plan: dict) -> dict:
+    """A stored plan (the recorded sample, a plan made before 27 Nov) shown the way new plans are made: no colour on paper or on the board, see FILLED_OF. In place; returned."""
+    for ws in ((plan or {}).get("worksheets") or {}).values():
+        if isinstance(ws, dict) and any(isinstance(p, dict) and p.get("item_type") == "symbol_grid" for p in ws.get("problems") or []):
+            _paper_safe_ws(ws)
+    return plan
+
+
+def paper_safe_worksheet(ws: dict) -> dict:
+    """A COPY of one sheet, cleaned as above (the printed sheet)."""
+    import copy
+    w = copy.deepcopy(ws or {})
+    _paper_safe_ws(w)
+    return w
 
 
 def _vary_compare_answers(items: list):
