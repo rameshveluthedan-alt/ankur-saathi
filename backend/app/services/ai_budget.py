@@ -1,13 +1,12 @@
 """
 The AI budget (docs/AI_BUDGET.md).
 
-The hackathon credits are a fixed pool that expires on 20 Nov 2026 and must still be there when evaluators arrive. So every call to
-the AI is METERED (tokens, per teacher and school) and CAPPED:
+Since 28 Nov 2026 the AI is paid from a small prepaid balance (the Anthropic Console shows it), not from a fixed pool. Every call to the AI is
+METERED (tokens, per teacher and school) and CAPPED:
 
-  * the reserve rule: until AI_RESERVE_FROM, development cannot spend into the amount kept for evaluators; after it the reserve is
-    released, down to a small final margin;
-  * daily caps (in India time): all users together (the kill switch), per school, per teacher, and a higher one for shared demo accounts;
-  * AI_ENABLED=false stops every call; after AI_CREDIT_EXPIRES nothing is called.
+  * daily caps (in India time): all users together (the kill switch), per school, per account, and one for shared demo accounts (each demo account has its own);
+  * AI_ENABLED=false stops every call.
+  There is no total, reserve or expiry in the code: when the prepaid balance is gone the provider refuses the call and the app offers the quick plan.
 
 When a cap is reached the app does not just fail. For a PLAN, a recorded plan for the same skill (db/seeds/sample_plans) goes through
 the same checks and repairs as a fresh one and is clearly labelled as a sample. A PHOTO analysis cannot be faked, so it says why it
@@ -31,9 +30,6 @@ KINDS = ("plan", "plan_repair", "vision", "library")
 
 MESSAGES = {
     "disabled": "AI अभी बंद है। (The AI is switched off for now.)",
-    "expired": "AI क्रेडिट की अवधि समाप्त हो गई है। (The AI credits have expired.)",
-    "exhausted": "AI क्रेडिट समाप्त हो गए हैं। (The AI credits are used up.)",
-    "reserve": "बचे हुए AI क्रेडिट मूल्यांकन अवधि के लिए सुरक्षित हैं। (The remaining AI credits are kept for the evaluation period.)",
     "global_daily": "आज के लिए डेमो की AI सीमा पूरी हो गई, कल फिर चलेगा। (The demo has reached its AI limit for today. It resets tomorrow.)",
     "school_daily": "आज के लिए आपके स्कूल की AI सीमा पूरी हो गई। (Your school has reached today's AI limit.)",
     "teacher_daily": "आज के लिए आपकी AI सीमा पूरी हो गई, कल फिर कोशिश करें। (You have reached today's AI limit. Please try again tomorrow.)",
@@ -59,7 +55,7 @@ NOW_OVERRIDE = None          # tests set this to a datetime to move "now"
 
 
 def operator_mode(on: bool = True):
-    """For the team's own scripts (the batch run): the daily caps do not apply, but the reserve rule and the total still do."""
+    """For the team's own scripts (the batch run): the daily caps do not apply."""
     _operator.set(on)
 
 
@@ -152,14 +148,6 @@ def day_start() -> datetime:
     return datetime.combine(now().astimezone(_tz()).date(), time.min, tzinfo=_tz())
 
 
-def available_usd(spent_total: float, today: date) -> float:
-    """What can still be spent NOW: the allocation, less what is spent, less what must be held back (the reserve, then the margin)."""
-    s = get_settings()
-    remaining = s.ai_allocation_usd - s.ai_spend_offset_usd - spent_total
-    hold = s.ai_reserve_usd if today < date.fromisoformat(s.ai_reserve_from) else s.ai_final_margin_usd
-    return remaining - hold
-
-
 # ── the meter ───────────────────────────────────────────────────────────────
 
 async def _spent(db, where: str = "TRUE", *args) -> float:
@@ -179,15 +167,7 @@ async def check(db, teacher_id, kind: str = "plan"):
     s = get_settings()
     if not s.ai_enabled:
         raise AICapReached("disabled")
-    today = now().astimezone(_tz()).date()
-    if today > date.fromisoformat(s.ai_credit_expires):
-        raise AICapReached("expired")
     try:
-        spent_total = await _spent(db)
-        if s.ai_allocation_usd - s.ai_spend_offset_usd - spent_total <= 1e-6:      # a tolerance: float arithmetic leaves ~1e-16 where 0 is meant
-            raise AICapReached("exhausted")
-        if available_usd(spent_total, today) <= 0:
-            raise AICapReached("reserve" if today < date.fromisoformat(s.ai_reserve_from) else "exhausted")
         if _operator.get():
             return
         since = day_start()
@@ -309,9 +289,7 @@ def sample_skills() -> list:
 
 async def status(db) -> dict:
     s = get_settings()
-    today = now().astimezone(_tz()).date()
     metered = await _spent(db)
-    spent = s.ai_spend_offset_usd + metered
     since = day_start()
     sums = await _sums(db)
 
@@ -331,7 +309,5 @@ async def status(db) -> dict:
     per_teacher = grouped(await db.fetch(f"""SELECT teacher_id, model, count(*) AS n, {sums} FROM ai_usage WHERE created_at >= $1
                                              GROUP BY teacher_id, model""", since), "teacher_id")
     top = sorted(((str(t)[:8], n, c) for t, (n, c) in per_teacher.items()), key=lambda t: -t[2])[:5]
-    return {"allocation": s.ai_allocation_usd, "offset": s.ai_spend_offset_usd, "metered": metered, "spent": spent, "remaining": s.ai_allocation_usd - spent,
-            "pct": 100 * spent / s.ai_allocation_usd if s.ai_allocation_usd else 0, "available_now": available_usd(metered, today),
-            "reserve_active": today < date.fromisoformat(s.ai_reserve_from), "today": await _spent(db, "created_at >= $1", since),
+    return {"metered": metered, "today": await _spent(db, "created_at >= $1", since),
             "by_kind": by_kind, "by_model": by_model, "days": days, "top_today": top, "calls": sum(n for n, _ in by_kind.values())}

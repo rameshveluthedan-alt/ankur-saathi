@@ -16,7 +16,11 @@ The demo holds **fictional data only**, so its passwords are published. Everyone
 3. **A real school's first sign-in:** the school leader sees one screen, once, asking her to confirm a short statement (that the children's parents have been told and have given permission, that photos are not kept and names never go to the AI). It is kept with the date and the exact wording. The demo school carries its own statement ("every child here is fictional"), so you will not see this screen with the demo accounts.
 
 ## If the AI limit is reached
-The demo's AI use is capped so the credits last through evaluation (`docs/AI_BUDGET.md`): per teacher, per school, for the shared demo account (higher, because many reviewers use it) and for the whole app, each per India day, and the credit ends on 20 November. When a limit is reached, or the AI is switched off:
+The AI is paid for from a small prepaid balance, so its use is capped (`docs/AI_BUDGET.md`), each cap per India day (the day changes at midnight India time):
+- **Each demo account has its own allowance** of about 6 to 9 AI plans a day (MPT101 to MPT106 and MPA101, USD 1 each). Reviewers who share one account share its allowance, so use one account each, as above.
+- **The whole app has about 20 AI plans a day** between all accounts, the pilot teachers included.
+
+**Reaching a limit is not a fault.** You still get a complete plan (a recorded sample plan or the quick plan, as below), and the AI allowance starts again the next day. When a limit is reached, or the AI is switched off:
 - **N0.1.1, N2.2.1, N2.3.2, L2.3.1, L2.5.1 and L2.7.2** still give a plan: a recorded sample plan for the same skill, put through the same checks, under a yellow banner "📄 नमूना योजना" (Sample plan). It is always the 90-minute version, whatever time was picked.
 - **Any other skill** says in Hindi and English which limit was reached, and lists the skills that have a sample plan. A daily limit resets the next day; the message says so for the teacher and whole-app limits.
 - **Photo analysis** cannot be faked: it says the limit was reached.

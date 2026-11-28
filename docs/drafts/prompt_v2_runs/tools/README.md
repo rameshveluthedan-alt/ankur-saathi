@@ -4,7 +4,7 @@ Copied from the scratch folder `C:\dev\ankur-scratch\v2_run\` on 21 Nov 2026 so 
 worktree. They use absolute lab paths (`C:\dev\Ankur-Saathi-lab`).
 
 - `run_v2_matrix.py`: makes plans with the REAL model through the app's pipeline on a scratch class (removed afterwards). Costs money: only with
-  the lead's OK. Example (Sonnet, the 45-minute column): `AI_ENABLED=true AI_CREDIT_EXPIRES=2026-11-30 venv/Scripts/python.exe <path>/run_v2_matrix.py --env-file .env --minutes 45 --max-usd 1`.
+  the lead's OK. Example (Sonnet, the 45-minute column): `AI_ENABLED=true venv/Scripts/python.exe <path>/run_v2_matrix.py --env-file .env --minutes 45 --max-usd 1`.
   Options: `--skills`, `--minutes`, `--max-usd`; environment: `V2_OUT` (output folder name, default `out` next to the script), `CLAUDE_MODEL`,
   `CLAUDE_THINKING_OVERRIDE` (JSON), `V2_EXAMPLE=1` (adds a reviewed example via `example_hook.py`), `AI_PRICE_*` for another model's prices.
   If the run is stopped half way, its scratch classes (school codes `TST-…`) stay in the lab database: remove them with `_scratch.remove_class`.

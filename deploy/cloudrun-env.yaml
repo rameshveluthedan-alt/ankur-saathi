@@ -29,18 +29,14 @@ CFU_ENABLED: "true"
 CFU_TOPUP: "1"
 SEMANTIC_RETRIEVAL: "off"            # "on" = where the curated anchors have nothing for a skill, choose the anchor nearest in meaning (docs/SEMANTIC_RETRIEVAL.md). A redeploy REPLACES the variables with this file: keep the setting here.
 
-# the hackathon credit (docs/AI_BUDGET.md). Prices: USD per million tokens, from the pricing page for your model.
+# the AI budget (docs/AI_BUDGET.md): the daily caps below, and the prices. The balance itself is the Anthropic Console's. Prices: USD per million tokens, from the pricing page for your model.
 AI_ENABLED: "true"
-AI_ALLOCATION_USD: "500"
-AI_SPEND_OFFSET_USD: "3"
-AI_CREDIT_EXPIRES: "2026-11-30"
-AI_RESERVE_USD: "250"
-AI_RESERVE_FROM: "2026-11-01"
-AI_FINAL_MARGIN_USD: "10"
-AI_CAP_GLOBAL_DAILY_USD: "20"
-AI_CAP_SCHOOL_DAILY_USD: "10"
-AI_CAP_TEACHER_DAILY_USD: "3"
-AI_CAP_SHARED_DEMO_DAILY_USD: "8"
+# 28 Nov 2026: the AI is now paid from the owner's own prepaid balance (a few dollars at a time), so the daily caps are small. They are per ACCOUNT, per India day: a pilot teacher
+# $1 (about 7 AI plans), EACH shared demo account $1 (MPT101-MPT106, MPA101), the whole app $3. 99 = no school cap (a cap of 0 would block everything).
+AI_CAP_GLOBAL_DAILY_USD: "3"
+AI_CAP_SCHOOL_DAILY_USD: "99"
+AI_CAP_TEACHER_DAILY_USD: "1"
+AI_CAP_SHARED_DEMO_DAILY_USD: "1"
 # each call is priced by its model (backend/app/services/model_prices.py); these four are the fallback for a model not in that table.
 # To correct a model's prices without a code change: AI_MODEL_PRICES: '{"claude-sonnet-5-5": [2, 10, 0.1, 2.5]}'
 AI_PRICE_INPUT_PER_MTOK: "2"

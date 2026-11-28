@@ -24,7 +24,7 @@ def check(label, ok):
 def settings_from(env_text, env=None):
     """Settings as if backend/.env held env_text (the app reads .env from the folder it starts in)."""
     # a real environment variable beats a line in .env (correctly), so the test must not inherit one from the shell it runs in
-    own = ("DB_", "DATABASE_URL", "PIN_HASH_ITERATIONS", "CLAUDE_MAX_TOKENS", "AI_ALLOCATION_USD")
+    own = ("DB_", "DATABASE_URL", "PIN_HASH_ITERATIONS", "CLAUDE_MAX_TOKENS", "AI_CAP_GLOBAL_DAILY_USD")
     saved_cwd, saved = os.getcwd(), {k: os.environ.pop(k, None) for k in list(os.environ) if k.startswith(own)}
     try:
         with tempfile.TemporaryDirectory() as d:
@@ -55,8 +55,8 @@ check("a password-less local setup works", settings_from("DB_HOST=localhost\nDB_
 check("no .env at all falls back to the local default", settings_from("").database_url == "postgresql://postgres@localhost/ankur_saathi")
 check("an environment variable is read as well as the file", settings_from("", {"DB_HOST": "dbhost", "DB_PASSWORD": "pw"}).database_url == "postgresql://postgres:pw@dbhost:5432/ankur_saathi")
 print("lines the app does not know")
-s = settings_from("SOMETHING_ELSE=1\nCLAUDE_MAX_TOKENS=9000\nAI_ALLOCATION_USD=750\nPIN_HASH_ITERATIONS=1000\nNOT_A_SETTING=yes\n")
-check("unknown lines are ignored, known ones still read", s.claude_max_tokens == 9000 and s.ai_allocation_usd == 750 and s.pin_hash_iterations == 1000)
+s = settings_from("SOMETHING_ELSE=1\nCLAUDE_MAX_TOKENS=9000\nAI_CAP_GLOBAL_DAILY_USD=7.5\nPIN_HASH_ITERATIONS=1000\nNOT_A_SETTING=yes\n")
+check("unknown lines are ignored, known ones still read", s.claude_max_tokens == 9000 and s.ai_cap_global_daily_usd == 7.5 and s.pin_hash_iterations == 1000)
 
 if failures:
     print(f"\nFAILED ({len(failures)})")

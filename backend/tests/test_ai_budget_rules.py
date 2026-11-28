@@ -1,5 +1,5 @@
 """
-The arithmetic of the AI budget, with no database: tokens to money, the reserve rule, the India-time day, and that every reason a
+The arithmetic of the AI budget, with no database: tokens to money, the India-time day, and that every reason a
 call can be stopped has a message.
 
     python backend/tests/test_ai_budget_rules.py
@@ -34,14 +34,6 @@ s.ai_price_output_per_mtok = 15.0
 check("a corrected price changes the same tokens' cost (so history can be re-priced)", abs(b.cost_usd(6000, 9000) - (0.012 + 0.135)) < 1e-9)
 s.ai_price_output_per_mtok = 10.0
 
-print("the reserve rule")
-s.ai_allocation_usd, s.ai_spend_offset_usd, s.ai_reserve_usd, s.ai_reserve_from, s.ai_final_margin_usd = 500.0, 3.0, 250.0, "2026-11-01", 10.0
-check("before 1 Nov, spending is held to 500 - 3 - 250 = $247 (nothing spent yet)", abs(b.available_usd(0, date(2026, 10, 25)) - 247.0) < 1e-9)
-check("...and $100 spent leaves $147", abs(b.available_usd(100, date(2026, 10, 25)) - 147.0) < 1e-9)
-check("development spending $247 leaves nothing it may use", abs(b.available_usd(247, date(2026, 10, 25))) < 1e-9)
-check("on 1 Nov the reserve is released: only the $10 margin is held back", abs(b.available_usd(247, date(2026, 11, 1)) - 240.0) < 1e-9)
-check("when everything but the margin is spent, nothing is available", b.available_usd(487, date(2026, 11, 5)) <= 0)
-
 print("a day is an India day")
 s.ai_timezone = "Asia/Kolkata"
 b.NOW_OVERRIDE = datetime(2026, 10, 25, 23, 30, tzinfo=timezone.utc)           # 05:00 on the 26th in India
@@ -69,9 +61,10 @@ finally:
     s.ai_timezone = "Asia/Kolkata"
 
 print("messages")
-reasons = ["disabled", "expired", "exhausted", "reserve", "global_daily", "school_daily", "teacher_daily"]
+reasons = ["disabled", "global_daily", "school_daily", "teacher_daily"]
 check("every reason has a Hindi and English message", all(r in b.MESSAGES and "(" in b.MESSAGES[r] for r in reasons))
 e = b.AICapReached("teacher_daily")
+check("the retired fixed-pool reasons are gone (no total, reserve or expiry in the code)", not any(r in b.MESSAGES for r in ("expired", "exhausted", "reserve")) and not hasattr(b, "available_usd"))
 check("the exception carries its reason and message", e.reason == "teacher_daily" and e.message == b.MESSAGES["teacher_daily"])
 check("the recorded sample plans are found", {"N2.2.1", "N2.3.2"} <= set(b.sample_skills()) and b.sample_plan_for("N2.3.2") is not None and b.sample_plan_for("NOPE") is None)
 
