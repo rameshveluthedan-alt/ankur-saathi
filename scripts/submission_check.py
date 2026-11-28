@@ -197,7 +197,7 @@ def run_checks(root: Path, final: bool = False, deadline: str = DEADLINE, histor
                 if not m:
                     continue
                 value = m.group(m.lastindex) if m.lastindex else m.group(0)
-                if pc.PLACEHOLDER.search(line) or pc.PLACEHOLDER.search(value or "") or pc.DUMMY_VALUE.match(value or "") or pc.SECRET_REFERENCE.match(value or ""):
+                if pc.PLACEHOLDER.search(line) or pc.PLACEHOLDER.search(value or "") or pc.DUMMY_VALUE.match(value or "") or pc.SECRET_REFERENCE.match(value or "") or pc.VARIABLE_REFERENCE.match(value or ""):
                     continue
                 hits.append(f"{p}:{n} looks like {what}")
                 break
