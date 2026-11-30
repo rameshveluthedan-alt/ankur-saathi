@@ -25,6 +25,7 @@ from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
 from app.services import diagnostic_fit
 from app.services import prep_tidy
+from app.services import script_check
 from app.services.answer_keys import fix_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
@@ -1672,9 +1673,17 @@ async def generate_dainik_yojana(
             print(f"   Diagnostic fit: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Diagnostic fit check skipped: {type(e).__name__}: {e}")
+    script_warnings = []
+    try:                                         # a letter of another script inside a Hindi word (30 Nov: "बोर्D", "स्트रॉ"): repaired when the word can be known, else a warning
+        script_fixes, script_warnings = script_check.check_plan_script(plan_json)
+        for line in script_fixes:
+            print(f"   Stray letter: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Stray-letter check skipped: {type(e).__name__}: {e}")
     validation_warnings = validate_plan_shape(plan_json, domain_id,                  # an AI plan is checked for the 3 + N sheet; a recorded plan keeps its older shape
                                               extras=session_shape(ctx.available_minutes)["extras"] if served_from in ("ai", "library") else None, sheet_kinds=ctx.sheet_kinds)
     validation_warnings += writing_sheets.check_writing_sheets(plan_json, ctx.group_skill_ids, domain_id)
+    validation_warnings += script_warnings
     if served_from in ("ai", "library"):          # a group's sheet that can no longer catch one of its skill's checkable mistakes (flagged, not repaired)
         validation_warnings += diagnostic_fit.missing_diagnostics(plan_json, {g: [m.get("id") for m in (v.get("mistakes") or []) if isinstance(m, dict)] for g, v in (group_kb or {}).items()})
     validation_warnings += hindi_style.check_teacher_text(plan_json)          # a gendered "मैं" left in the teacher's lines, a Hindi mark named wrongly (15 Nov)
