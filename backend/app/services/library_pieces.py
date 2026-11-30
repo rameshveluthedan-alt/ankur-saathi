@@ -15,6 +15,7 @@ import re
 from dataclasses import asdict
 
 from app.services import writing_sheets
+from app.services import diagnostic_fit
 from app.services.answer_keys import compute_answer_keys          # computed by code (handover item 10): the same rules as a live plan
 from app.services.cfu import clean_plan_cfu
 from app.services.hindi_numbers import repair_place_value
@@ -147,6 +148,7 @@ def check_teach_piece(piece: dict, skill: dict, mistakes: list, length: str, pla
         repairs += [f"answer key: {l}" for l in compute_answer_keys(mini["worksheets"][GROUP])]
     repairs += [f"example: {l}" for l in plan_service.drop_answer_examples(mini)]
     repairs += [f"diagnostic: {l}" for l in plan_service.clean_worksheet_diagnostics(mini, kb)]
+    repairs += [f"diagnostic fit: {l}" for l in diagnostic_fit.check_diagnostic_fit(mini)]
     lines, stats = clean_plan_cfu(mini, kb, {GROUP: 2})
     st = stats.get(GROUP) or {}
     if st.get("kept", 0) < 2:

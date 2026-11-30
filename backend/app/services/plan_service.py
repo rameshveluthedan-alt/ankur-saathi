@@ -23,6 +23,7 @@ from app.services.model_json import parse_model_json, ModelJSONError
 from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
+from app.services import diagnostic_fit
 from app.services.answer_keys import fix_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
@@ -1665,9 +1666,16 @@ async def generate_dainik_yojana(
     except Exception as e:
         print(f"   Hindi style after the CFU step skipped: {type(e).__name__}: {e}")
 
+    try:                                         # a labelled question must be able to show its mistake (30 Nov: 48 and 81 labelled as the teen-number mistake); after every repair, so the final numbers are judged
+        for line in diagnostic_fit.check_diagnostic_fit(plan_json):
+            print(f"   Diagnostic fit: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Diagnostic fit check skipped: {type(e).__name__}: {e}")
     validation_warnings = validate_plan_shape(plan_json, domain_id,                  # an AI plan is checked for the 3 + N sheet; a recorded plan keeps its older shape
                                               extras=session_shape(ctx.available_minutes)["extras"] if served_from in ("ai", "library") else None, sheet_kinds=ctx.sheet_kinds)
     validation_warnings += writing_sheets.check_writing_sheets(plan_json, ctx.group_skill_ids, domain_id)
+    if served_from in ("ai", "library"):          # a group's sheet that can no longer catch one of its skill's checkable mistakes (flagged, not repaired)
+        validation_warnings += diagnostic_fit.missing_diagnostics(plan_json, {g: [m.get("id") for m in (v.get("mistakes") or []) if isinstance(m, dict)] for g, v in (group_kb or {}).items()})
     validation_warnings += hindi_style.check_teacher_text(plan_json)          # a gendered "मैं" left in the teacher's lines, a Hindi mark named wrongly (15 Nov)
     validation_warnings += hindi_style.check_self_corrections(plan_json)      # 'के बजाय ... नहीं, बल्कि' left in the text (22 Nov): flagged, not repaired
     validation_warnings += hindi_style.check_size_shape(plan_json, (ctx.group_skill_ids or {}).values())          # आकार (size) vs आकृति (shape) in a sorting skill (22 Nov)
