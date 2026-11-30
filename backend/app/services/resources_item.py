@@ -66,7 +66,7 @@ def build_resources_item(ctx, teacher_kit_sticks: int = TEACHER_KIT_STICKS, libr
         hi.append(a[0]); en.append(a[1])
 
     sticks = ctx.stick_policy
-    itv = ctx.intervention
+    itv = None if library else ctx.intervention      # a quick plan's lessons are library pieces, written without the re-teach template (scripts/generate_library.py): never named for them
     beg, pro, prof = ctx.beginner.target_competency, ctx.progressor.target_competency, ctx.proficient.target_competency
     hi.append("**हर समूह के लिए:**"); en.append("**For each group:**")
 

@@ -199,6 +199,9 @@ def library():
     it2 = build_resources_item(ctx(), 99, library=dict(lib, anchor_tasks=["progressor"]), anchor_title_hi="रामू काका के खेत की फ़सल")
     check("a group with no part of its own in the story is said so", "The Beginners and Proficients have no part of their own in this story" in lines(it2, "en")[0]
           and "शुरुआती, दक्ष समूह का इस कहानी में अपना हिस्सा नहीं है" in lines(it2, "hi")[0], lines(it2, "en")[0])
+    check("the re-teach template is not named for a quick plan (its lessons were written without it), nor its code",
+          "Carry-over Re-teaching" not in it["body_en"] and "हासिल पुनःशिक्षण" not in it["body_hi"] and "INT-OP-005" not in it["body_en"]
+          and any(l.startswith("• **Progressors**") and "I Do and We Do, followed by You Do" in l for l in en), [l for l in en if "Progressors" in l])
     check("without the library record, an AI plan's item is as before", lines(build_resources_item(ctx(), 99), "en")[0].startswith("**Anchor activity (whole class):** 'Village Market Story' was written"))
 
 
