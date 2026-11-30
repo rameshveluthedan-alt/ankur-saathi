@@ -1707,7 +1707,8 @@ async def generate_dainik_yojana(
 
     # The "Why this plan?" item about the content used is built from the retrieved facts, not written by the model
     try:
-        print(f"   Resources item: {put_resources_item(plan_json, build_resources_item(ctx, STICK_TEACHER_KIT_TOTAL))}")
+        lib = plan_json.get("library") if served_from == "library" and isinstance(plan_json.get("library"), dict) else None      # a quick plan names its own story, not the AI template
+        print(f"   Resources item: {put_resources_item(plan_json, build_resources_item(ctx, STICK_TEACHER_KIT_TOTAL, library=lib, anchor_title_hi=(plan_json.get('anchor') or {}).get('title_hi')))}")
     except Exception as e:      # never let this break plan generation
         print(f"   Resources item skipped: {type(e).__name__}: {e}")
 

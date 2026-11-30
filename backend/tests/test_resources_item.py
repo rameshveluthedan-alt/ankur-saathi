@@ -186,8 +186,25 @@ async def flow():
         await db.close()
 
 
+def library():
+    print("a quick plan names its own story, not the AI template (30 Nov: PLT001's quick plan named 'Place Value Treasure Hunt' while its anchor was the farm harvest)")
+    lib = {"setting": "numeracy__farm_harvest", "setting_title_en": "Ramu Kaka's Farm Harvest", "anchor_tasks": ["beginner", "progressor", "proficient"]}
+    it = build_resources_item(ctx(), 99, library=lib, anchor_title_hi="रामू काका के खेत की फ़सल")
+    hi, en = lines(it, "hi"), lines(it, "en")
+    check("the story is named, from the library, each group's part for its own skill",
+          hi[0] == "**एंकर गतिविधि (पूरी कक्षा के लिए):** «रामू काका के खेत की फ़सल», तैयार कहानियों के पुस्तकालय से (AI से नहीं)। तीनों समूहों का हिस्सा उनके अपने कौशल के लिए लिखा गया है।"
+          and en[0] == "**Anchor activity (whole class):** 'Ramu Kaka's Farm Harvest', a ready-made story from the library (no AI). Each group's part was written for its own skill.", en[0])
+    check("the AI template is named nowhere, and the codes give the story's key", "Village Market" not in it["body_en"] and "गाँव का बाज़ार" not in it["body_hi"]
+          and "ANC-N-001" not in it["body_en"] and en[-1].startswith("(Codes: numeracy__farm_harvest"), en[-1])
+    it2 = build_resources_item(ctx(), 99, library=dict(lib, anchor_tasks=["progressor"]), anchor_title_hi="रामू काका के खेत की फ़सल")
+    check("a group with no part of its own in the story is said so", "The Beginners and Proficients have no part of their own in this story" in lines(it2, "en")[0]
+          and "शुरुआती, दक्ष समूह का इस कहानी में अपना हिस्सा नहीं है" in lines(it2, "hi")[0], lines(it2, "en")[0])
+    check("without the library record, an AI plan's item is as before", lines(build_resources_item(ctx(), 99), "en")[0].startswith("**Anchor activity (whole class):** 'Village Market Story' was written"))
+
+
 if __name__ == "__main__":
     unit()
+    library()
     asyncio.run(flow())
     print(f"\n{'ALL OK' if not failures else str(len(failures)) + ' FAILED'}")
     sys.exit(1 if failures else 0)

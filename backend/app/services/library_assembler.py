@@ -200,7 +200,8 @@ def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = ROOT):
             {"id": "groups", "title_hi": "ये तीन समूह क्यों", "title_en": "Why these three groups",
              "body_hi": "हर बच्चा अपने पिछले नतीजों के हिसाब से समूह में है; हर समूह अपने कौशल पर काम करता है।",
              "body_en": "Each child is in a group by their last results; each group works on its own skill."}]},
-        "library": {"setting": setting_key, "pieces": used + [f"{skills[g]}__independent" for g in GROUPS], "reteach": reteach_of,
+        "library": {"setting": setting_key, "setting_title_en": setting.get("title_en") or "", "anchor_tasks": [g for g in GROUPS if tasks.get(g)],      # the groups with a task of their own in the story
+                    "pieces": used + [f"{skills[g]}__independent" for g in GROUPS], "reteach": reteach_of,
                     "review_status": "ai_drafted"},
     }
     return plan
