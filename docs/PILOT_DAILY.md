@@ -41,3 +41,8 @@ Accounts are shown by employee code. **Children appear only as counts**: no name
 - `Last active` is the account's last recorded use. A teacher who signed in but used nothing may show as active.
 - AI costs are the meter's estimate, not an invoice.
 - A failed AI call that was never metered does not appear in section 3; a plan that fell back to the library or the sample shows in section 2 and 6.
+
+## Two more read-only tools, through the same wrapper
+`pilot_report.ps1 -Script <file> -ScriptArgs ...` runs another read-only script from `scripts\` through the same proxy and password handling.
+- `-Script class_levels.py [-ScriptArgs "--school","PILOT-01-PFA"]`: per account, how many children are registered and how many have a level in each subject (beginner / progressor / proficient, where it came from, when it was set). Counts only. A plan with no levels has empty groups and guesses the Beginner and Proficient skills.
+- `-Script export_plans.py -ScriptArgs "--skills","N1.2.3,N0.2.4","--since","2026-11-25","--out-dir","C:\dev\plan_review"`: the stored plans for those skills (a plan's target or any group's target) as `plans.json` and a printable `plans.html`, to review plan quality against a teacher's own materials. Plan text only; children as counts; teachers by code. Keep the folder private and outside the repository.

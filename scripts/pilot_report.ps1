@@ -29,6 +29,8 @@ param(
   [string]$DbName = "ankur_saathi",
   [int]$Port = 5433,                 # not 5432, so it never clashes with a Postgres on this machine
   [string]$ProxyPath = "",
+  [string]$Script = "pilot_daily.py",   # another READ-ONLY script from scripts\ to run through the same proxy (e.g. export_plans.py)
+  [string[]]$ScriptArgs = @(),
   [switch]$DryRun
 )
 
@@ -60,12 +62,13 @@ $reportArgs = @()
 if ($Date)        { $reportArgs += @("--date", $Date) }
 if ($School)      { $reportArgs += @("--school", $School) }
 if ($IncludeDemo) { $reportArgs += "--include-demo" }
+if ($Script -ne "pilot_daily.py") { $reportArgs = @($ScriptArgs) + $(if ($IncludeDemo) { @("--include-demo") } else { @() }) }
 
 if ($DryRun) {
   Write-Host "DRY RUN: nothing is contacted."
   Write-Host ("  proxy:   " + $(if (Find-Proxy) { Find-Proxy } else { "NOT FOUND (put cloud-sql-proxy.exe on the PATH, in C:\tools, or use -ProxyPath)" }))
   Write-Host "  would:   look up instance '$Instance', read secret '$SecretName', start the proxy on 127.0.0.1:$Port, run:"
-  Write-Host ("           python scripts\pilot_daily.py " + ($reportArgs -join " "))
+  Write-Host ("           python scripts\$Script " + ($reportArgs -join " "))
   Write-Host "           then stop the proxy and forget the password."
   return
 }
@@ -101,8 +104,8 @@ try {
 
   Push-Location $root
   try {
-    if ($OutFile) { python scripts\pilot_daily.py @reportArgs | Tee-Object -FilePath $OutFile }
-    else          { python scripts\pilot_daily.py @reportArgs }
+    if ($OutFile) { python "scripts\$Script" @reportArgs | Tee-Object -FilePath $OutFile }
+    else          { python "scripts\$Script" @reportArgs }
     if ($LASTEXITCODE -ne 0) { throw "The report stopped with an error (exit code $LASTEXITCODE)." }
   } finally { Pop-Location }
 }
