@@ -4,7 +4,7 @@ The anchor activities in one Excel workbook, for the education lead to review (3
 
     python scripts/export_anchors_xlsx.py --env-file backend/.env -o C:\\dev\\plan_review\\anchors_review.xlsx [--proposal Ankur_Saathi_Unified_Anchors.xlsx]
 
-The proposed bank (BANK below, 30 Nov) is 28 quick-plan settings (12 Maths, 16 Hindi) and 5 hands-on AI templates. It was proposed by an AI review and
+The anchor bank (db/seeds/library/BANK.json, 30 Nov; the quick plan uses the same list) is 28 quick-plan settings (12 Maths, 16 Hindi) and 5 hands-on AI templates. It was proposed by an AI review and
 checked against the library: every skill has 2 or more quick-plan settings, and every lesson day (the three groups' skills) has a setting with a task for all three.
 --proposal: the AI review's workbook ("All 64 Triage" sheet): its verdict and fix note per anchor are shown as PROPOSED, never as the reviewer's.
 
@@ -44,17 +44,10 @@ from openpyxl.worksheet.datavalidation import DataValidation
 import anchor_common as ac
 
 LIB = ROOT / "db" / "seeds" / "library"
-BANK_SETTINGS = [
-    "numeracy__bus_journey", "numeracy__train_station", "numeracy__farm_harvest", "numeracy__festival_sweets", "numeracy__school_garden", "numeracy__bird_watching",
-    "numeracy__village_market", "numeracy__bangle_stall", "numeracy__kite_making", "numeracy__village_fair", "numeracy__building_a_hut", "numeracy__tailor_s_shop",
-    "r1_literacy__school_garden", "r1_literacy__the_class_picnic", "r1_literacy__the_village_well", "r1_literacy__rainy_season", "r1_literacy__village_market",
-    "r1_literacy__a_visit_to_the_doctor", "r1_literacy__the_clever_crow", "r1_literacy__the_moon_at_night", "r1_literacy__a_letter_from_grandmother",
-    "r1_literacy__the_fair", "r1_literacy__the_lost_kitten",
-    # restored 30 Nov: without them 7 Hindi skills had one setting only, and L0.1.1's lesson day had none for all three groups
-    "r1_literacy__the_post_office", "r1_literacy__the_cricket_match", "r1_literacy__the_honey_bees", "r1_literacy__making_rotis", "r1_literacy__the_friendly_elephant",
-]
-RESTORED = set(BANK_SETTINGS[-5:])
-BANK_HANDS_ON = ["ANC-N-006", "ANC-N-008", "ANC-L-002", "ANC-L-003", "ANC-L-005"]
+_BANK = json.loads((LIB / "BANK.json").read_text(encoding="utf-8"))          # the one list, also read by the quick plan (library_assembler)
+BANK_SETTINGS = list(_BANK["quick_plan_settings"])
+RESTORED = set(_BANK.get("restored") or [])
+BANK_HANDS_ON = list(_BANK.get("hands_on_ai_templates") or [])
 GRADE = {"balvatika": "Balvatika", "grade_1": "Class 1", "grade_2": "Class 2", "grade_3": "Class 3"}
 SUBJECT = {"numeracy": "Maths", "r1_literacy": "Hindi"}
 TIER = {"exact": "written for this skill", "related": "written for a skill just before or after it", "topic_area": "same topic area only",
@@ -237,13 +230,13 @@ async def build(db, out_path, proposal):
             continue
         pv, pn = proposal.get(aid, ("", ""))
         sk = list(a["primary_competency_ids"] or []) + list(a["secondary_competency_ids"] or [])
-        arch.append([aid, "AI template", SUBJECT.get(a["domain_id"]), a["title_en"], a["title_hi"], len(sk), skills_txt(sk), pv or "Retire", pn or "Replaced by a quick-plan setting of the bank"])
+        arch.append([aid, "AI template", SUBJECT.get(a["domain_id"]), a["title_en"], a["title_hi"], len(sk), skills_txt(sk), pv or "Retire later", (pn + " " if pn else "") + "(AI plans still use it until they are moved to the bank)"])
     sheet(wb_holder[0], "Archived", ["Key", "Kind", "Subject", "Title", "शीर्षक", "Skills", "Which", "Proposed", "Why"], [28, 14, 8, 24, 22, 7, 34, 14, 50], arch,
           proposed_cols=("Proposed", "Why"))
 
     ai_rows = [[a["id"], SUBJECT.get(a["domain_id"]), a["title_en"], a["title_hi"], topics_txt(list(a["primary_competency_ids"] or []) + list(a["secondary_competency_ids"] or [])),
                 skills_txt(a["primary_competency_ids"]), skills_txt(a["secondary_competency_ids"]), ", ".join(GRADE.get(g, g) for g in a["grade_range"] or []), a["duration_minutes"],
-                a["description_en"], a["template_body"], "in the bank" if a["id"] in BANK_HANDS_ON else "retired in the proposal"] for a in anchors.values()]
+                a["description_en"], a["template_body"], "in the bank" if a["id"] in BANK_HANDS_ON else "AI plans still use it; the proposal retires it once AI plans use the bank"] for a in anchors.values()]
     sheet(wb_holder[0], "AI anchors (14)", ["ID", "Subject", "Title", "शीर्षक", "Topic area", "Written for", "Also fits", "Grades", "Minutes", "What it is", "The template (in full)", "Proposal"],
           [11, 8, 24, 22, 26, 34, 34, 16, 8, 34, 80, 14], ai_rows)
     return {"bank": len(bank_rows), "colour": colour_hits, "two_options": two, "no_day_setting": missing_day, "gaps": [r[0] for r in cov_rows if r[8] != "Strong (2+)"],

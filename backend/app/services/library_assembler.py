@@ -30,6 +30,7 @@ def _load(root: Path = ROOT) -> dict:
     idx = {"teach": {}, "reteach": {}, "independent": {}, "setting": {}, "tasks": {}, "tasks_extra": {}}
     man_f = root / "MANIFEST.json"
     ok = {k for k, p in json.loads(man_f.read_text(encoding="utf-8"))["pieces"].items() if p.get("status") == "ok"} if man_f.is_file() else set()
+    bank = bank_settings(root)                     # the anchor bank (BANK.json, 30 Nov): quick plans use only its settings; None = every setting
     for kind in idx:
         d = root / kind
         for f in sorted(d.glob("*.json")) if d.is_dir() else []:
@@ -44,18 +45,29 @@ def _load(root: Path = ROOT) -> dict:
             elif kind == "independent":
                 idx["independent"].setdefault(rec["skill_id"], []).append(c)
             elif kind == "setting":
-                idx["setting"][rec["key"]] = c
+                if bank is None or rec["key"] in bank:
+                    idx["setting"][rec["key"]] = c
             elif kind in ("tasks", "tasks_extra"):                          # the top-up's tasks join the skill's own
                 idx["tasks"].setdefault(rec["skill_id"], []).extend(c.get("tasks") or [])
     _INDEX[key] = idx
     return idx
 
 
+def bank_settings(root: Path = ROOT):
+    """The settings of the anchor bank (BANK.json), or None when there is no bank file (every setting is used)."""
+    f = root / "BANK.json"
+    if not f.is_file():
+        return None
+    return set(json.loads(f.read_text(encoding="utf-8")).get("quick_plan_settings") or [])
+
+
 def version(root: Path = ROOT) -> str:
-    """A short fingerprint of the library (its MANIFEST): the phone prepares its offline plans again when it changes."""
+    """A short fingerprint of the library (its MANIFEST and the anchor bank): the phone prepares its offline plans again when either changes."""
     import hashlib
-    man = root / "MANIFEST.json"
-    return hashlib.sha256(man.read_bytes()).hexdigest()[:12] if man.is_file() else "none"
+    man, bank = root / "MANIFEST.json", root / "BANK.json"
+    if not man.is_file():
+        return "none"
+    return hashlib.sha256(man.read_bytes() + (bank.read_bytes() if bank.is_file() else b"")).hexdigest()[:12]
 
 
 def available(root: Path = ROOT) -> bool:

@@ -1,0 +1,48 @@
+{
+ "decided": "30 Nov 2026: the proposed bank, looked at by the education lead (Vaishnavi), to be used in the pilot and reviewed from the teachers' feedback",
+ "note": "Quick plans use ONLY these settings; the other settings stay in the library (not deleted) and come back by adding their key here. AI plans still use all 14 AI templates (prompts/orchestrate.fetch_anchor_activity) until they are moved to this bank. Checked by backend/tests/test_anchor_bank.py: every skill has 2 or more settings here, and every lesson day a setting with a task for all three groups.",
+ "quick_plan_settings": [
+  "numeracy__bus_journey",
+  "numeracy__train_station",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__school_garden",
+  "numeracy__bird_watching",
+  "numeracy__village_market",
+  "numeracy__bangle_stall",
+  "numeracy__kite_making",
+  "numeracy__village_fair",
+  "numeracy__building_a_hut",
+  "numeracy__tailor_s_shop",
+  "r1_literacy__school_garden",
+  "r1_literacy__the_class_picnic",
+  "r1_literacy__the_village_well",
+  "r1_literacy__rainy_season",
+  "r1_literacy__village_market",
+  "r1_literacy__a_visit_to_the_doctor",
+  "r1_literacy__the_clever_crow",
+  "r1_literacy__the_moon_at_night",
+  "r1_literacy__a_letter_from_grandmother",
+  "r1_literacy__the_fair",
+  "r1_literacy__the_lost_kitten",
+  "r1_literacy__the_post_office",
+  "r1_literacy__the_cricket_match",
+  "r1_literacy__the_honey_bees",
+  "r1_literacy__making_rotis",
+  "r1_literacy__the_friendly_elephant"
+ ],
+ "restored": [
+  "r1_literacy__the_post_office",
+  "r1_literacy__the_cricket_match",
+  "r1_literacy__the_honey_bees",
+  "r1_literacy__making_rotis",
+  "r1_literacy__the_friendly_elephant"
+ ],
+ "hands_on_ai_templates": [
+  "ANC-N-006",
+  "ANC-N-008",
+  "ANC-L-002",
+  "ANC-L-003",
+  "ANC-L-005"
+ ]
+}
