@@ -4,7 +4,7 @@ on a scratch class in the LAB database (removed afterwards). Every request and r
 Stops when the metered spend for the scratch school reaches --max-usd.
 
     cd C:\\dev\\Ankur-Saathi-lab\\backend
-    AI_ENABLED=true AI_CREDIT_EXPIRES=2026-11-30 venv/Scripts/python.exe C:/dev/ankur-scratch/v2_run/run_v2_matrix.py --env-file .env --minutes 60,90
+    AI_ENABLED=true venv/Scripts/python.exe C:/dev/ankur-scratch/v2_run/run_v2_matrix.py --env-file .env --minutes 60,90
 """
 import sys as _sys
 for _s in (_sys.stdout, _sys.stderr):

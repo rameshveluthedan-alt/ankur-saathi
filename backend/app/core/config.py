@@ -39,18 +39,12 @@ class Settings(BaseSettings):
     # (No embedding service is configured here: the L2 embeddings are computed OFFLINE with an open-weights model,
     #  scripts/embed_content.py, and loaded from db/seeds/content/embeddings.json. The running app calls no embedding API.)
     
-    # AI budget (docs/AI_BUDGET.md). The hackathon credits are a fixed pool that must last through evaluation, so every call is metered and capped
+    # AI budget (docs/AI_BUDGET.md). Since 28 Nov 2026 the AI is paid from a small prepaid balance, so the only limits kept are the DAILY CAPS (per India day, per account), AI_ENABLED, and the prices below. The real balance is the Anthropic Console's: the fixed-pool settings of the hackathon (allocation, reserve, final margin, expiry) were removed.
     ai_enabled: bool = True                     # false = no calls at all (recorded sample plans are still served)
-    ai_allocation_usd: float = 500.0            # the credit the organisers gave (15 Oct 2026). Raise it if the extra credit is granted
-    ai_spend_offset_usd: float = 3.0            # spent before the meter existed (an estimate: plans generated while developing)
-    ai_credit_expires: str = "2026-11-30"       # keys stop working after this date
-    ai_reserve_usd: float = 250.0               # kept back for evaluators: development cannot spend into it
-    ai_reserve_from: str = "2026-11-01"         # from this date the reserve is released (the evaluation window)
-    ai_final_margin_usd: float = 10.0           # never spend the last few dollars
-    ai_cap_global_daily_usd: float = 20.0       # the kill switch: all users together, per day (10 evaluation days x $20 stays inside the $240 evaluation budget)
-    ai_cap_school_daily_usd: float = 10.0
-    ai_cap_teacher_daily_usd: float = 3.0
-    ai_cap_shared_demo_daily_usd: float = 8.0   # a shared demo account (fixed PIN) is used by many reviewers
+    ai_cap_global_daily_usd: float = 3.0        # the kill switch: all users together, per day (a day's most; was 10 evaluation days x $20 stays inside the $240 evaluation budget)
+    ai_cap_school_daily_usd: float = 99.0
+    ai_cap_teacher_daily_usd: float = 1.0
+    ai_cap_shared_demo_daily_usd: float = 1.0   # a shared demo account (fixed PIN) is used by many reviewers
     ai_model_prices: str = ""                    # JSON {"model": [in, out, cache_read, cache_write]}: corrects the per-model table (backend/app/services/model_prices.py)
     # The AI_PRICE_* below are the FALLBACK: for a model not in that table, and for old meter rows with no model recorded
     ai_price_input_per_mtok: float = 2.0        # USD per million input tokens. CHECK Anthropic's pricing page for the model you use

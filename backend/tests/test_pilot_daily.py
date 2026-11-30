@@ -48,6 +48,31 @@ r2 = subprocess.run([sys.executable, str(SCRIPT), *env, "--school", "NO-SUCH-SCH
 check("an unknown school says there is nothing to report on", r2.returncode == 0 and "No accounts to report on" in r2.stdout, r2.stdout[-200:] + r2.stderr[-200:])
 check("the output holds no 'roll' column", "Roll" not in out.split("\n")[0] and not re.search(r"\broll[ _]?(no|number)\b", out, flags=re.I), "")
 
+# a report about a past day must not say "today" (26 Nov report, read on the 27th)
+rp = subprocess.run([sys.executable, str(SCRIPT), *env, "--include-demo", "--date", "2020-01-15"], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120,
+                    cwd=str(ROOT / "backend"), env={**os.environ, "ANTHROPIC_API_KEY": "dummy", "PYTHONUTF8": "1"})
+check("a past date's headings name the date, not 'today'", "Plans made on 15 Jan" in rp.stdout and "AI use on 15 Jan" in rp.stdout and "made today" not in rp.stdout, rp.stdout[:300])
+check("a report for today still says 'today'", "Plans made today" in out and "AI use today" in out)
+
+# the two helpers added 27 Nov, on plain data (the live case: PLT001 made two AI plans and then a quick plan; only the last one is kept)
+import importlib.util
+spec = importlib.util.spec_from_file_location("pilot_daily", SCRIPT)
+pd = importlib.util.module_from_spec(spec)
+_argv, sys.argv = sys.argv, ["pilot_daily"]
+spec.loader.exec_module(pd)
+sys.argv = _argv
+from datetime import date as _date, datetime as _dt
+check("when_label: today vs another day", pd.when_label(_date(2026, 11, 27), _date(2026, 11, 27)) == "today" and pd.when_label(_date(2026, 11, 26), _date(2026, 11, 27)) == "on 26 Nov")
+who = {"a": "PLT001", "b": "PLT002"}
+notes = pd.replaced_plan_notes([{"teacher_id": "a", "source": "library"}, {"teacher_id": "b", "source": "ai"}], {"a": 2, "b": 1}, who)
+check("a teacher with 2 AI calls and no AI plan kept is explained; one with 1 call and 1 plan is not", len(notes) == 1 and notes[0].startswith("PLT001: 2 AI plan call(s), 0 AI plan kept"), str(notes))
+check("no note when every AI call left an AI plan", pd.replaced_plan_notes([{"teacher_id": "a", "source": "ai"}], {"a": 1}, who) == [])
+check("an account outside the report is never named in the notes", pd.replaced_plan_notes([], {"zzz": 3}, who) == [])
+first = _dt(2026, 11, 26, 2, 30, tzinfo=pd.timezone.utc)
+ts = [{"id": "a", "school_code": "S1", "must_change_pin": True}, {"id": "b", "school_code": "S1", "must_change_pin": True}, {"id": "c", "school_code": "S1", "must_change_pin": False}]
+tp = pd.temporary_password_items(ts, {"a": first, "c": first}, {"a": "PLA001", "b": "PLT009", "c": "PLT003"})
+check("a temporary password is flagged only for an account that has signed in and still has it", len(tp) == 1 and tp[0].startswith("PLA001 (S1) signed in (first on 26 Nov)"), str(tp))
+
 wrap = (ROOT / "scripts" / "pilot_report.ps1").read_text(encoding="utf-8")
 code_lines = "\n".join(l for l in wrap.splitlines() if not l.strip().startswith("#"))
 check("the wrapper runs only the read-only report", "pilot_daily.py" in code_lines and not re.search(r"auth_admin|nightly_reset|ai_usage|INSERT|UPDATE |DELETE ", code_lines), "")

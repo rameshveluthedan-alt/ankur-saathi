@@ -35,16 +35,38 @@ def _anchor_line(anchor, numeracy: bool):
             f"**Anchor activity (whole class):** no activity matched this skill; a new one was made, keeping only the setting of '{t_en}'.")
 
 
-def build_resources_item(ctx, teacher_kit_sticks: int = TEACHER_KIT_STICKS):
-    """The item (title_hi, title_en, body_hi, body_en) from the facts in the OrchestrationContext."""
+_GROUP_NAMES = {"beginner": ("शुरुआती", "Beginners"), "progressor": ("प्रगतिशील", "Progressors"), "proficient": ("दक्ष", "Proficients")}
+
+
+def _library_anchor_line(library: dict, title_hi: str):
+    """A quick plan's anchor is a story of the block library (library_assembler), not the AI template: say which, and which groups have their own part in it."""
+    t_hi = title_hi or library.get("setting") or ""
+    t_en = library.get("setting_title_en") or t_hi
+    own = [g for g in ("beginner", "progressor", "proficient") if g in (library.get("anchor_tasks") or [])]
+    without = [g for g in ("beginner", "progressor", "proficient") if g not in own]
+    hi = f"**एंकर गतिविधि (पूरी कक्षा के लिए):** «{t_hi}», तैयार कहानियों के पुस्तकालय से (AI से नहीं)।"
+    en = f"**Anchor activity (whole class):** '{t_en}', a ready-made story from the library (no AI)."
+    if not without:
+        hi += " तीनों समूहों का हिस्सा उनके अपने कौशल के लिए लिखा गया है।"
+        en += " Each group's part was written for its own skill."
+    else:
+        hi += " " + ", ".join(_GROUP_NAMES[g][0] for g in without) + " समूह का इस कहानी में अपना हिस्सा नहीं है: वे बोर्ड की चीज़ों से अपना अभ्यास करते हैं।"
+        en += " The " + " and ".join(_GROUP_NAMES[g][1] for g in without) + " have no part of their own in this story: they practise with the things on the board."
+    return hi, en
+
+
+def build_resources_item(ctx, teacher_kit_sticks: int = TEACHER_KIT_STICKS, library: dict = None, anchor_title_hi: str = None):
+    """The item (title_hi, title_en, body_hi, body_en) from the facts in the OrchestrationContext.
+    library: a quick plan's own record (plan["library"]): its anchor is the library's story, which is named instead of the AI template (30 Nov: a quick plan
+    named 'Place Value Treasure Hunt' while its anchor was the farm harvest)."""
     numeracy = ctx.domain_id == "numeracy"
     hi, en = [], []
-    a = _anchor_line(ctx.anchor, numeracy)
+    a = _library_anchor_line(library, anchor_title_hi) if library else _anchor_line(ctx.anchor, numeracy)
     if a:
         hi.append(a[0]); en.append(a[1])
 
     sticks = ctx.stick_policy
-    itv = ctx.intervention
+    itv = None if library else ctx.intervention      # a quick plan's lessons are library pieces, written without the re-teach template (scripts/generate_library.py): never named for them
     beg, pro, prof = ctx.beginner.target_competency, ctx.progressor.target_competency, ctx.proficient.target_competency
     hi.append("**हर समूह के लिए:**"); en.append("**For each group:**")
 
@@ -87,7 +109,8 @@ def build_resources_item(ctx, teacher_kit_sticks: int = TEACHER_KIT_STICKS):
     # the weekly plan in the database is a representative one (docs/KNOWN_ISSUES.md): said here by code, no longer asked of the model (prompt v2, step 6)
     hi.append(f"**साप्ताहिक योजना:** {WEEKLY_PLAN_NOTE_HI}"); en.append(f"**Weekly plan:** {WEEKLY_PLAN_NOTE_EN}")
 
-    codes = [x for x in (ctx.anchor.id if ctx.anchor else None, itv.id if itv else None) if x]
+    anchor_code = (library.get("setting") if library else (ctx.anchor.id if ctx.anchor else None))
+    codes = [x for x in (anchor_code, itv.id if itv else None) if x]
     codes += [t.id for t in ([t for t in (ctx.available_tlms or []) if t.id == STICKS_ID] if sticks else []) + others]
     if codes:
         line = " · ".join(codes)

@@ -23,6 +23,9 @@ from app.services.model_json import parse_model_json, ModelJSONError
 from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
+from app.services import diagnostic_fit
+from app.services import prep_tidy
+from app.services import script_check
 from app.services.answer_keys import fix_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
@@ -1665,9 +1668,24 @@ async def generate_dainik_yojana(
     except Exception as e:
         print(f"   Hindi style after the CFU step skipped: {type(e).__name__}: {e}")
 
+    try:                                         # a labelled question must be able to show its mistake (30 Nov: 48 and 81 labelled as the teen-number mistake); after every repair, so the final numbers are judged
+        for line in diagnostic_fit.check_diagnostic_fit(plan_json):
+            print(f"   Diagnostic fit: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Diagnostic fit check skipped: {type(e).__name__}: {e}")
+    script_warnings = []
+    try:                                         # a letter of another script inside a Hindi word (30 Nov: "बोर्D", "स्트रॉ"): repaired when the word can be known, else a warning
+        script_fixes, script_warnings = script_check.check_plan_script(plan_json)
+        for line in script_fixes:
+            print(f"   Stray letter: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Stray-letter check skipped: {type(e).__name__}: {e}")
     validation_warnings = validate_plan_shape(plan_json, domain_id,                  # an AI plan is checked for the 3 + N sheet; a recorded plan keeps its older shape
                                               extras=session_shape(ctx.available_minutes)["extras"] if served_from in ("ai", "library") else None, sheet_kinds=ctx.sheet_kinds)
     validation_warnings += writing_sheets.check_writing_sheets(plan_json, ctx.group_skill_ids, domain_id)
+    validation_warnings += script_warnings
+    if served_from in ("ai", "library"):          # a group's sheet that can no longer catch one of its skill's checkable mistakes (flagged, not repaired)
+        validation_warnings += diagnostic_fit.missing_diagnostics(plan_json, {g: [m.get("id") for m in (v.get("mistakes") or []) if isinstance(m, dict)] for g, v in (group_kb or {}).items()})
     validation_warnings += hindi_style.check_teacher_text(plan_json)          # a gendered "मैं" left in the teacher's lines, a Hindi mark named wrongly (15 Nov)
     validation_warnings += hindi_style.check_self_corrections(plan_json)      # 'के बजाय ... नहीं, बल्कि' left in the text (22 Nov): flagged, not repaired
     validation_warnings += hindi_style.check_size_shape(plan_json, (ctx.group_skill_ids or {}).values())          # आकार (size) vs आकृति (shape) in a sorting skill (22 Nov)
@@ -1689,7 +1707,8 @@ async def generate_dainik_yojana(
 
     # The "Why this plan?" item about the content used is built from the retrieved facts, not written by the model
     try:
-        print(f"   Resources item: {put_resources_item(plan_json, build_resources_item(ctx, STICK_TEACHER_KIT_TOTAL))}")
+        lib = plan_json.get("library") if served_from == "library" and isinstance(plan_json.get("library"), dict) else None      # a quick plan names its own story, not the AI template
+        print(f"   Resources item: {put_resources_item(plan_json, build_resources_item(ctx, STICK_TEACHER_KIT_TOTAL, library=lib, anchor_title_hi=(plan_json.get('anchor') or {}).get('title_hi')))}")
     except Exception as e:      # never let this break plan generation
         print(f"   Resources item skipped: {type(e).__name__}: {e}")
 
@@ -1719,6 +1738,13 @@ async def generate_dainik_yojana(
         'proficient': {'count': ctx.proficient.count, 'rolls': ctx.proficient.roll_numbers, 'target': proficient_comp.id},
     }
     
+    if served_from in ("ai", "library"):          # the materials list said once, and no "copy the worksheet" without a printer (30 Nov); a recorded sample keeps its reviewed list
+        try:
+            for line in prep_tidy.tidy_plan_prep(plan_json, bool(ctx.has_printer)):
+                print(f"   Materials: {line}")
+        except Exception as e:      # never let a tidy break plan generation
+            print(f"   Materials tidy skipped: {type(e).__name__}: {e}")
+    writing_sheets.paper_safe(plan_json)            # the recorded sample plans and library plans too: no colour on paper or on the board (27 Nov)
     plan_json["served_from"] = served_from          # 'ai', or 'sample' when the AI limit was reached: the screen says so
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)
     plan_json["session_minutes"] = ctx.available_minutes if served_from in ("ai", "library") else int(plan_json.get("session_minutes") or SAMPLE_PLAN_MINUTES)

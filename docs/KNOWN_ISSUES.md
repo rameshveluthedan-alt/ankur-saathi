@@ -2,6 +2,8 @@
 
 ## N0.1.1 Beginner worksheet tests only colour, not shape or size
 
+**Update, 27 Nov 2026:** the sorting sheet no longer uses colour at all. Shape, size and fill (filled or hollow) only; colour is checked with real objects in the teacher's task (`docs/WORKSHEETS.md`, "Sorting items on paper"). The older notes below describe the 28-31 Oct sheets.
+
 **Found:** 28 October 2026, during Phase 2 testing.
 
 **The skill:** N0.1.1 — "Sorts objects by one attribute (colour, shape, size)".

@@ -22,7 +22,7 @@ gate and deploys, in `C:\dev\Ankur-Saathi` on `main`. (`docs/LAB_TO_MAIN.md` is 
   itself the first time it records a call (`ADD COLUMN IF NOT EXISTS`, `backend/app/services/ai_budget.py`); `db/schema/10_ai_usage.sql` has them too.
 - **Settings:** `deploy/cloudrun-env.yaml` gained two lines (`AI_PRICE_CACHE_READ_PER_MTOK`, `AI_PRICE_CACHE_WRITE_PER_MTOK`), so the generated file
   must be made again (step 3). Unchanged and right: `CLAUDE_MODEL` (Sonnet 5.5), `CLAUDE_MAX_TOKENS` 24000 (the largest v2 plan used about 14,600
-  output tokens), `AI_CREDIT_EXPIRES` 2026-11-30. `LIBRARY_FALLBACK` and `PLAN_SOURCE` are not set on live: their defaults are right.
+  output tokens), `AI_CREDIT_EXPIRES` 2026-11-30 (removed on 28 Nov 2026: see `docs/AI_BUDGET.md`). `LIBRARY_FALLBACK` and `PLAN_SOURCE` are not set on live: their defaults are right.
 - **The library files ship in the image:** the Dockerfile copies `db/`, and `.dockerignore` drops only CSV files (except the skill bridges).
 
 ## Steps (PowerShell, in `C:\dev\Ankur-Saathi`)
@@ -99,7 +99,7 @@ A rollback does not touch the database; the two new columns are harmless to the 
 
 ## Worth knowing
 
-- **After 30 Nov** (`AI_CREDIT_EXPIRES`) AI calls are refused: plans come from the block library, built by code, with the label
+- **After 30 Nov** (`AI_CREDIT_EXPIRES`, removed on 28 Nov 2026 when the AI moved to the owner's prepaid balance) AI calls were to be refused: plans come from the block library, built by code, with the label
   "🧩 तैयार हिस्सों से बनी योजना" (AI-drafted pieces, not yet reviewed); photo marking stops. With no library piece for a choice, the six recorded
   plans are the fallback, as before.
 - **The education lead's review:** the new Hindi on her list (`docs/HANDOVER.md`, item 3) goes live with this release; her OK before the pilot

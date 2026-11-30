@@ -22,8 +22,8 @@ AI teaching companion for foundational literacy and numeracy (FLN), multi-grade 
 - **USD 500 received 15 Oct 2026**, valid until **20 Nov 2026** (keys disabled after; unused credit lost). If shortlisted after the pilot phase (10 Nov): extra USD 500 for
   improving the product and preparing the demo by 17 Nov.
 - Only through Anthropic's own API or Claude Code, not AWS Bedrock or Google Vertex; for hackathon prototypes only; not transferable. They do not cover claude.ai chat.
-- Keep enough for evaluators and the demo. The organisers are told at 80% of the allocation.
-- About USD 1.50 had been spent by 20 Oct (6 real plans, 1 photo test): `AI_SPEND_OFFSET_USD=3` covers it.
+- (Until 27 Nov 2026) keep enough for evaluators and the demo. Since 28 Nov the AI is paid from the owner's own prepaid balance: see `docs/AI_BUDGET.md`.
+- About USD 1.50 had been spent by 20 Oct (6 real plans, 1 photo test) before the meter existed (history).
 - Real school data and real children's photos need the team's OWN Anthropic account, not these credits.
 
 ## Models and costs
@@ -43,7 +43,7 @@ AI teaching companion for foundational literacy and numeracy (FLN), multi-grade 
 - **Names** are teacher-only, in their own table, never sent to the AI, never in the officer report; enforced by tests. (`docs/PRIVACY.md`)
 - **Sign-in:** phone + PIN, signed 12-hour tokens on every route, a school admin resets PINs (temporary PIN shown once), first teacher of a new school is its admin and gets a
   join code. Real use needs HTTPS and a per-address rate limit. (`docs/AUTH.md`)
-- **AI budget:** every call metered; reserve $250 until 1 Nov; global daily cap $20; fallback to recorded sample plans (N2.2.1, N2.3.2 so far). (`docs/AI_BUDGET.md`)
+- **AI budget:** every call metered; daily caps ($3 for the app, $1 per account); fallback to recorded sample plans (N2.2.1, N2.3.2 so far). (`docs/AI_BUDGET.md`)
 - **Hindi style (20 Oct, from Vaishnavi's review of the N2.3.2 PDF):** respectful forms when the teacher speaks to the class (आएँ, रोक दें, दें), no फालतू/चुपचाप, the Tens|Ones frame is
   "दहाई-इकाई का बॉक्स" (decided 20 Oct; not "घर": children are taught with the printed grids) not "खाना", feminine "कितनी दहाई/इकाई". A prompt rule plus a code safety net (`prompts/hindi_style.py`, `docs/HINDI_STYLE.md`); the review PDF renders fine
   (its odd extracted text is only an extraction artefact of shaped Devanagari) and the same wording WAS in the app's plans. OPEN for her: polite forms in printed worksheets (`POLITE_IN_WORKSHEETS`).

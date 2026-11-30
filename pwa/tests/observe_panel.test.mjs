@@ -52,6 +52,23 @@ check('what A / PA / NA look like for this task, in that order', () => {
   const a = h.indexOf('बिना मदद एक ही नियम से'), pa = h.indexOf('मदद से छाँटता है'), na = h.indexOf('नियम बीच में बदल');
   assert.ok(a > -1 && pa > a && na > pa);
 });
+check('the A / PA / NA badges never shrink or wrap (27 Nov: "P" over "A" pushed the text out of line on a phone), all one width', () => {
+  for (const compact of [false, true]) {
+    const h = html(React.createElement(ObservePanel, { observe: OBS, compact }));
+    for (const code of ['A', 'PA', 'NA']) {
+      const m = h.match(new RegExp(`data-testid="observe-panel-${code}-badge"[^>]*style="([^"]*)"`));
+      assert.ok(m, `${code} badge`);
+      assert.ok(/flex:0 0 auto/.test(m[1]) && /white-space:nowrap/.test(m[1]) && /width:40px/.test(m[1]), `${code}: ${m[1]}`);
+    }
+  }
+});
+check('27 Nov: the colour task with real objects shows in the teacher panel (not after class, and not when the plan has none)', () => {
+  const withColour = { ...OBS, colour_task_hi: 'रंग के लिए (अभ्यास): 8-10 रंगीन चीज़ें दें', colour_task_en: 'For colour (practice): give 8-10 coloured things' };
+  const h = html(React.createElement(ObservePanel, { observe: withColour }));
+  assert.ok(h.includes('data-testid="observe-panel-colour"') && h.includes('8-10 रंगीन चीज़ें दें'));
+  assert.ok(!html(React.createElement(ObservePanel, { observe: withColour, compact: true })).includes('observe-panel-colour'));
+  assert.ok(!html(React.createElement(ObservePanel, { observe: OBS })).includes('observe-panel-colour'));
+});
 check('compact (after class): only what to look for, not the task or materials again', () => {
   const h = html(React.createElement(ObservePanel, { observe: OBS, compact: true }));
   assert.ok(h.includes('क्या देखें') && !h.includes('रंगीन ब्लॉक') && !h.includes('चीज़ों को रंग के हिसाब से छाँटें'));

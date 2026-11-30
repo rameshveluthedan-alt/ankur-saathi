@@ -1,6 +1,6 @@
 """
 The AI budget end to end, on a scratch school. Every call is metered, and every way a call can be stopped is checked: the teacher,
-school and global daily caps, the reserve rule, an exhausted budget, a switched-off AI, expired credits, a shared demo account, and
+school and global daily caps, a switched-off AI, a shared demo account, and
 the operator's batch mode. When a PLAN is stopped, a recorded plan for the same skill is served (and labelled); a PHOTO analysis
 says why it cannot run. A paid reply that cannot be read is still counted.
 
@@ -29,6 +29,8 @@ from app.services import ai_budget as b, plan_service, register_service as rs, r
 
 S = get_settings()
 KEEP = {k: getattr(S, k) for k in type(S).model_fields if k.startswith("ai_")}
+# the baseline caps are generous: each check that is about a cap sets its own, and the test fakes large token counts, so the real (small, prepaid-balance) caps of the settings must not stop it
+KEEP.update(ai_cap_global_daily_usd=1e6, ai_cap_school_daily_usd=1e6, ai_cap_teacher_daily_usd=1e6, ai_cap_shared_demo_daily_usd=1e6)
 failures, calls, mode = [], {"plan": 0, "vision": 0}, {"plan": "ok", "vision": "ok"}
 SAMPLE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "db", "seeds", "sample_plans", "N2.2.1.json"), encoding="utf-8"))
 QUIET = lambda: contextlib.redirect_stdout(io.StringIO())
@@ -143,35 +145,23 @@ async def main():
         reset_settings(ai_cap_teacher_daily_usd=1000, ai_cap_school_daily_usd=1000, ai_cap_global_daily_usd=0.999 * await b._spent(db, "created_at >= $1 AND kind <> 'library'", since()))   # the daily caps leave out the library job
         check("everyone is stopped by the global daily cap (the kill switch)", await reason(B) == "global_daily" and await reason(A) == "global_daily")
 
-        print("5. the reserve rule")
-        metered = await b._spent(db)
+        print("5. (the reserve rule was retired on 28 Nov 2026: the AI is paid from a prepaid balance; the daily caps above are the only brake)")
         S_ = dict(ai_cap_teacher_daily_usd=1000, ai_cap_school_daily_usd=1000, ai_cap_global_daily_usd=1e6)
         tz = timezone(timedelta(hours=5, minutes=30))          # fixed offset: no time zone database is needed
-        reset_settings(**S_, ai_allocation_usd=S.ai_spend_offset_usd + metered + S.ai_reserve_usd - 0.01)
-        b.NOW_OVERRIDE = datetime(2026, 10, 25, 12, tzinfo=tz)
-        check("before 1 Nov, development cannot spend into the reserve", await reason(B) == "reserve")
-        b.NOW_OVERRIDE = datetime(2026, 11, 2, 12, tzinfo=tz)
-        check("from 1 Nov the SAME state is allowed: the reserve is released", await reason(B) is None)
-        reset_settings(**S_, ai_allocation_usd=S.ai_spend_offset_usd + metered)
-        b.NOW_OVERRIDE = datetime(2026, 11, 2, 12, tzinfo=tz)
-        check("a budget with nothing left is 'exhausted' after 1 Nov", await reason(B) == "exhausted")
-        b.NOW_OVERRIDE = datetime(2026, 10, 25, 12, tzinfo=tz)
-        check("...and before the reserve date", await reason(B) == "exhausted")
 
-        print("6. switched off, expired, and the operator's batch mode")
+        print("6. switched off, no expiry, and the operator's batch mode")
         reset_settings(**S_, ai_enabled=False)
         check("AI_ENABLED=false stops every call", await reason(B) == "disabled")
         before = calls["plan"]
         check("...but a recorded plan is still served", (await gen(B, D(5)))["served_from"] == "sample" and calls["plan"] == before)
         reset_settings(**S_)
-        b.NOW_OVERRIDE = datetime(2026, 12, 1, 12, tzinfo=tz)
-        check("after the credits expire (30 Nov) no call is made", await reason(B) == "expired")
+        b.NOW_OVERRIDE = datetime(2030, 1, 1, 12, tzinfo=tz)
+        check("there is no credit expiry any more: a call in 2030 is allowed", await reason(B) is None)
+        b.NOW_OVERRIDE = None
         reset_settings(ai_cap_teacher_daily_usd=0.0, ai_cap_school_daily_usd=0.0, ai_cap_global_daily_usd=0.0)
         check("with every daily cap at zero a normal call is stopped", await reason(B) == "global_daily")
         b.operator_mode(True)
         check("the operator's batch mode skips the DAILY caps", await reason(B) is None)
-        S.ai_allocation_usd = S.ai_spend_offset_usd + await b._spent(db)
-        check("...but never the total budget", await reason(B) == "exhausted")
         reset_settings()
 
         print("7. today's caps ignore yesterday")

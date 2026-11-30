@@ -262,6 +262,11 @@ export default function PlanScreen() {
           <p style={{ fontSize: '0.8125rem', marginBottom: 8 }}>
             <Bi hi="पहले अपनी कक्षा का रजिस्टर अपलोड करें, फिर आपके समूहों के लिए योजनाएँ बन सकेंगी।" en="Upload your class register first, then plans can be made for your groups." />
           </p>
+          {/* a plan can still be made with no children, but it is a guess: the groups are empty and the Beginner and Proficient skills are one step either side of the chosen skill (found 30 Nov: a pilot teacher's first plans were made before her register was uploaded, and felt too easy) */}
+          <p style={{ fontSize: '0.8125rem', marginBottom: 8 }} data-testid="empty-class-guess">
+            <Bi hi="अभी बनी योजना अंदाज़े से बनेगी, आपके बच्चों के स्तर के हिसाब से नहीं, इसलिए सवाल आपकी कक्षा के लिए आसान या कठिन हो सकते हैं।"
+                en="A plan made now is a guess, not matched to your children's levels, so the questions may be too easy or too hard for your class." />
+          </p>
           <button type="button" className="btn btn-primary" onClick={() => navigate('/register')} style={{ flexDirection: 'column', gap: 0 }}><Bi hi="कक्षा रजिस्टर अपलोड करें" en="Upload class register" /></button>
         </div>
       )}

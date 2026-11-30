@@ -41,13 +41,18 @@ export default function ObservePanel({ observe, testid = 'observe-panel', compac
           </div>
         </div>
       )}
+      {observe.colour_task_hi && !compact && (
+        /* 27 Nov: colour is checked with real objects here, never on the child's sheet or the board (the sorting items use shape, size and fill) */
+        <div data-testid={`${testid}-colour`} style={{ marginTop: 4 }}>🎨 <Bi hi={observe.colour_task_hi} en={observe.colour_task_en || ''} inline /></div>
+      )}
       {rows.length > 0 && (
         <div data-testid={`${testid}-look-for`} style={{ marginTop: 4 }}>
           <b><Bi hi="क्या देखें" en="What to look for" inline />:</b>
           {rows.map(([code, hi, en, color]) => (
-            <div key={code} data-testid={`${testid}-${code}`} style={{ display: 'flex', gap: 6, marginTop: 2 }}>
-              <span className="badge badge-result" style={{ color, minWidth: 30, textAlign: 'center' }}>{code}</span>
-              <span><Bi hi={hi} en={en || ''} inline /></span>
+            <div key={code} data-testid={`${testid}-${code}`} style={{ display: 'flex', gap: 8, marginTop: 4, alignItems: 'flex-start' }}>
+              {/* 27 Nov: the letter badge must never shrink or wrap ("P" over "A" pushed the text out of line on a phone): one fixed width for A, PA and NA, on one line */}
+              <span className="badge badge-result" data-testid={`${testid}-${code}-badge`} style={{ color, flex: '0 0 auto', width: 40, boxSizing: 'border-box', textAlign: 'center', whiteSpace: 'nowrap', padding: '4px 0' }}>{code}</span>
+              <span style={{ flex: '1 1 auto', minWidth: 0, paddingTop: 3 }}><Bi hi={hi} en={en || ''} inline /></span>
             </div>
           ))}
         </div>
