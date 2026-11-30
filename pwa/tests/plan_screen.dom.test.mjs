@@ -48,6 +48,8 @@ const release = async (id, value) => { await act(async () => { pending[id].resol
 let n = 0; const check = (label, ok, extra = '') => { n += 1; console.log(`  ${ok ? 'OK  ' : 'FAIL'} ${label}${ok ? '' : '  ' + extra}`); if (!ok) process.exitCode = 1; };
 
 await act(async () => { root.render(React.createElement(Screen)); }); await flush();
+console.log('an empty class');
+check('with no children registered the screen says to upload the register AND that a plan made now is a guess (the groups are empty)', !!q('[data-testid="empty-class"]') && /अंदाज़े से/.test((q('[data-testid="empty-class-guess"]') || {}).textContent || ''), (q('[data-testid="empty-class"]') || {}).textContent);
 console.log('choosing a skill');
 await click(card('N2.3.2'));
 check('right after choosing, while the groups are coming: Generate is disabled and says the groups are loading, and there is no group summary yet', generateBtn() && generateBtn().disabled && /लोड हो रहे/.test(generateBtn().textContent) && !q('[data-testid="edit-group-skills"]'), generateBtn() && generateBtn().textContent);
