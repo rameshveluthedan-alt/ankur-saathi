@@ -24,6 +24,7 @@ from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
 from app.services import diagnostic_fit
+from app.services import prep_tidy
 from app.services.answer_keys import fix_plan_answer_keys
 from app.services.hindi_numbers import find_number_word_errors, find_numeric_overlaps, repair_place_value
 
@@ -1727,6 +1728,12 @@ async def generate_dainik_yojana(
         'proficient': {'count': ctx.proficient.count, 'rolls': ctx.proficient.roll_numbers, 'target': proficient_comp.id},
     }
     
+    if served_from in ("ai", "library"):          # the materials list said once, and no "copy the worksheet" without a printer (30 Nov); a recorded sample keeps its reviewed list
+        try:
+            for line in prep_tidy.tidy_plan_prep(plan_json, bool(ctx.has_printer)):
+                print(f"   Materials: {line}")
+        except Exception as e:      # never let a tidy break plan generation
+            print(f"   Materials tidy skipped: {type(e).__name__}: {e}")
     writing_sheets.paper_safe(plan_json)            # the recorded sample plans and library plans too: no colour on paper or on the board (27 Nov)
     plan_json["served_from"] = served_from          # 'ai', or 'sample' when the AI limit was reached: the screen says so
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)
