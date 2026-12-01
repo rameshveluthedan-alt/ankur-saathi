@@ -53,6 +53,7 @@ export default function YojanaScreen() {
   // loading from the first frame when the plan in memory is not today's for the chosen subject (see below): never a moment of "no plan" first
   const [inAppSheet, setInAppSheet] = useState(null);       // a plan made offline: the worksheet shown in the app (its printable page is on the server only)
   const madeOffline = !!(currentPlan && currentPlan.served_from === 'library_offline');
+  const planMedium = (currentPlan && currentPlan.plan && currentPlan.plan.medium === 'en') ? 'en' : 'hi';       // the plan's language (1 Dec); no key = Hindi
   const [loadingStored, setLoadingStored] = useState(() => !(currentPlan && currentPlan.plan_date === localToday() && currentPlan.domain_id === selectedDomain));
   // how each group's skill is checked at the review (and what to look for, the text to read aloud): the "आज की समीक्षा" fold, readable before class
   const [ways, setWays] = useState(null);
@@ -355,6 +356,12 @@ export default function YojanaScreen() {
               ⏱ {length.minutes} <Bi hi="मिनट" en="min" inline />
             </span>
           )}
+          {/* the plan's medium (1 Dec): an English-medium class's maths plan is in English; no key = Hindi (every plan made before). Read-only: the
+              language of a plan is the class's, set by the school leader, never a switch here */}
+          <span data-testid="medium-chip" data-medium={planMedium}
+            style={{ marginLeft: 6, verticalAlign: 'middle', whiteSpace: 'nowrap', background: 'var(--info-bg)', color: 'var(--info)', border: '1px solid var(--border)', borderRadius: 10, padding: '1px 8px', fontSize: '0.75rem', fontWeight: 600 }}>
+            {planMedium === 'en' ? <span lang="en">English medium</span> : <Bi hi="हिंदी माध्यम" en="Hindi medium" inline />}
+          </span>
         </h1>
         {/* one printed page for the whole plan (the worksheets, one per group, are printed from the table below) */}
         <button type="button" className="btn btn-secondary btn-small" data-testid="open-print" onClick={() => navigate('/plan/print')} style={{ order: 2 }}>🖨️ <Bi hi="प्रिंट" en="Print" inline /></button>

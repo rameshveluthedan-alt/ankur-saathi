@@ -1415,6 +1415,7 @@ async def generate_dainik_yojana(
         stick_policy=stick_policy,
         cfu_kb=cfu_kb,
         group_mistakes=group_kb,
+        medium=await plan_medium(db, teacher_id, domain_id),          # 'en' for an English-medium class's maths (1 Dec); Hindi literacy is always Hindi
     )
     ctx.cfu_detected = {r["misconception_id"]: r["affected_count"] for r in reteach_competencies if r.get("misconception_id")}
     
@@ -1445,7 +1446,7 @@ async def generate_dainik_yojana(
         await ai_budget.check(db, teacher_id, "plan")
     except ai_budget.AICapReached:
         # no AI: first a plan built by code from the recorded-block library (any skill, any choices); else a recorded plan for the same skill
-        if os.environ.get("LIBRARY_FALLBACK", "1") != "0":
+        if os.environ.get("LIBRARY_FALLBACK", "1") != "0" and ctx.medium == "hi":       # the block library is Hindi: an English-medium class gets no Hindi quick plan (1 Dec)
             try:
                 from app.services import library_assembler
                 prev = await db.fetchval("""SELECT plan_content->'library'->>'setting' FROM daily_plans WHERE teacher_id = $1 AND domain_id = $2
@@ -1458,7 +1459,7 @@ async def generate_dainik_yojana(
         elif source == "library":                       # the library was asked for: never a recorded plan instead, and never an AI message
             raise LibraryPlanUnavailable(competency_id)
         else:
-            recorded = ai_budget.sample_plan_for(competency_id)
+            recorded = ai_budget.sample_plan_for(competency_id) if ctx.medium == "hi" else None      # the recorded plans are Hindi: none for an English-medium class
             if recorded is None:
                 raise
             served_from = "sample"
@@ -1470,7 +1471,7 @@ async def generate_dainik_yojana(
         plan_json = copy.deepcopy(recorded)
         print("   AI limit reached: serving a recorded sample plan for this skill")
     else:
-        system_prompt = build_system_blocks(ctx.domain_id, cfu=bool(ctx.cfu_kb))     # the fixed rules, cached between plans (prompt v2, step 2)
+        system_prompt = build_system_blocks(ctx.domain_id, cfu=bool(ctx.cfu_kb), medium=ctx.medium)     # the fixed rules, cached between plans (prompt v2, step 2); English medium has its own (1 Dec)
         user_prompt = build_user_prompt(ctx)
     
         client = anthropic.AsyncAnthropic(api_key=settings.anthropic_api_key)
@@ -1705,6 +1706,8 @@ async def generate_dainik_yojana(
         validation_warnings += diagnostic_fit.missing_diagnostics(plan_json, {g: [m.get("id") for m in (v.get("mistakes") or []) if isinstance(m, dict)] for g, v in (group_kb or {}).items()})
     validation_warnings += hindi_style.check_teacher_text(plan_json)          # a gendered "मैं" left in the teacher's lines, a Hindi mark named wrongly (15 Nov)
     validation_warnings += hindi_style.check_self_corrections(plan_json)      # 'के बजाय ... नहीं, बल्कि' left in the text (22 Nov): flagged, not repaired
+    if ctx.medium == "en":                        # an English-medium plan (1 Dec): any Hindi left in what the teacher or a child reads is named
+        validation_warnings += hindi_left_in_english(plan_json)
     validation_warnings += hindi_style.check_size_shape(plan_json, (ctx.group_skill_ids or {}).values())          # आकार (size) vs आकृति (shape) in a sorting skill (22 Nov)
     if decided_groups is not None and any(b.get("type") == "reteach" for b in (plan_json.get("rotation_schedule") or {}).get("blocks") or []):
         validation_warnings.append("a separate re-teach block was written, but the teacher decided the re-teach is the group's main block")
@@ -1764,6 +1767,8 @@ async def generate_dainik_yojana(
             print(f"   Materials tidy skipped: {type(e).__name__}: {e}")
     writing_sheets.paper_safe(plan_json)            # the recorded sample plans and library plans too: no colour on paper or on the board (27 Nov)
     plan_json["served_from"] = served_from          # 'ai', or 'sample' when the AI limit was reached: the screen says so
+    if ctx.medium != "hi":                         # the plan's language (1 Dec): only an English-medium plan carries it (no key = Hindi, every plan made before)
+        plan_json["medium"] = ctx.medium
     # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
     plan_json["_checks"] = plan_checks(validation_warnings, repaired)
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)
@@ -1818,6 +1823,39 @@ class OfflinePlanExists(Exception):
 
 
 OFFLINE_PLAN_MAX_BYTES = 600_000          # a library plan is about 50 KB; anything far larger is not one
+
+
+async def plan_medium(db, teacher_id, domain_id: str) -> str:
+    """The language a plan is written in (1 Dec): the class's medium for maths ('hi' or 'en'); Hindi literacy is Hindi for every class."""
+    if domain_id != "numeracy":
+        return "hi"
+    from app.services import class_medium
+    return await class_medium.get(db, teacher_id)
+
+
+_DEVANAGARI = re.compile(r"[ऀ-ॿ]")
+_NOT_READ = {"coverage", "group_skills", "group_skills_source", "library", "answer_key_fixes", "cfu_stats", "offline"}      # data the app keeps, not text a teacher reads
+
+
+def hindi_left_in_english(plan: dict, limit: int = 12) -> list:
+    """An English-medium plan (1 Dec): every text a teacher or a child reads that still holds a Devanagari letter, one warning each (at most
+    limit, then a count). Flagged, not repaired: the model or a code line wrote Hindi where English was asked for."""
+    found = []
+
+    def visit(o, path):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if not str(k).startswith("_") and k not in _NOT_READ:
+                    visit(v, f"{path}.{k}")
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                visit(v, f"{path}[{i}]")
+        elif isinstance(o, str) and _DEVANAGARI.search(o):
+            m = _DEVANAGARI.search(o)
+            found.append(f"{path.lstrip('.')}: Hindi in an English-medium plan («{o[max(0, m.start() - 20):m.start() + 30]}»)")
+
+    visit(plan, "")
+    return found[:limit] + ([f"... and {len(found) - limit} more texts with Hindi in this English-medium plan"] if len(found) > limit else [])
 
 
 CHECKS_MAX_WARNINGS = 40

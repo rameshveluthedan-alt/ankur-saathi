@@ -157,6 +157,9 @@ class OrchestrationContext:
     group_mistakes: Optional[dict] = None
     # {group: 'reading' | 'fluency' | 'formation' | 'usage' | 'dictation' | 'composition' | 'observed'} (backend writing_sheets.group_kinds): a group whose kind is not 'reading' (or absent: maths) follows its own sheet section, not the 3 + N sheet
     sheet_kinds: Optional[dict] = None
+    # the language the plan is written in (1 Dec): the class's medium for MATHS ('en' = English medium); Hindi literacy is always 'hi'.
+    # 'hi' leaves every prompt exactly as before.
+    medium: str = "hi"
     # {'beginner_children': n, 'pair_kits': k} when TLM-001 (bundling sticks) is in today's content
     stick_policy: Optional[dict] = None
 
@@ -440,13 +443,21 @@ async def fetch_tlms_for_competencies(db, competency_ids: list[str]) -> list[TLM
 # PROMPT ASSEMBLY — builds the complete Claude prompt from context
 # ============================================================================
 
-def build_system_prompt(domain_id: Optional[str] = None, cfu: bool = False) -> str:
+def build_system_prompt(domain_id: Optional[str] = None, cfu: bool = False, medium: str = "hi") -> str:
     """The system prompt. With a domain_id (what the server sends since prompt v2, step 2) it carries EVERYTHING that is the same from plan
     to plan for that subject: the role, the Hindi style, the show-me rules (when CFU is on), the re-teach rules and the output format. The
     server marks it for prompt caching (build_system_blocks), so repeated plans read it from the cache. The per-plan facts stay in the
     user prompt (build_user_prompt). Without a domain_id: the role only (v1)."""
     if not domain_id:
         return _SYSTEM_ROLE
+    if medium == "en":                         # an English-medium class (1 Dec): the same rules and format, written in English
+        parts = [_SYSTEM_ROLE.replace(_RULE_5_HI, _RULE_5_EN), ENGLISH_STYLE_SECTION]
+        if cfu:
+            parts.append(CFU_RULES)
+        parts.append("\n## RE-TEACH RULES (use them only when YESTERDAY'S FEEDBACK in the context says the teacher decided to RE-TEACH a group)\n" + RETEACH_MAIN_RULES)
+        parts.append(_output_schema(domain_id))
+        parts.append(ENGLISH_LAST_WORD)
+        return "\n".join(parts)
     parts = [_SYSTEM_ROLE, HINDI_STYLE_SECTION]
     if cfu:
         parts.append(CFU_RULES)
@@ -455,10 +466,60 @@ def build_system_prompt(domain_id: Optional[str] = None, cfu: bool = False) -> s
     return "\n".join(parts)
 
 
-def build_system_blocks(domain_id: str, cfu: bool = False) -> list:
+def build_system_blocks(domain_id: str, cfu: bool = False, medium: str = "hi") -> list:
     """The system prompt as the Messages API's list of blocks, the fixed text marked for prompt caching (it must be byte-identical between
-    plans to be read from the cache: nothing per-plan may go in it)."""
-    return [{"type": "text", "text": build_system_prompt(domain_id, cfu), "cache_control": {"type": "ephemeral"}}]
+    plans to be read from the cache: nothing per-plan may go in it; an English-medium plan has its own, cached the same way)."""
+    return [{"type": "text", "text": build_system_prompt(domain_id, cfu, medium), "cache_control": {"type": "ephemeral"}}]
+
+
+# ── English medium (1 Dec 2026): the Chennai pilot's English-medium maths classes. Rule 5 and the style section change; nothing else. ──
+_RULE_5_HI = "5. All teacher-facing text in Hindi, in the style below. English only where the format asks for it (the *_en fields)."
+_RULE_5_EN = ("5. This class is ENGLISH MEDIUM: all teacher-facing and child-facing text in simple Indian English, in the style below. The field names "
+              "ending in _hi are kept (the app reads them): write those fields in ENGLISH too, and the *_en fields in the same English.")
+
+ENGLISH_STYLE_SECTION = (
+    "\n### ENGLISH STYLE (an English-medium class, Grades 1-3)\n"
+    "- Every text field is ENGLISH, including every field whose name ends in _hi: no Hindi and no Devanagari letter anywhere in the plan.\n"
+    "- Simple Indian English that a Grade 1-3 child in a government or low-fee private English-medium school understands: short sentences, "
+    "everyday words, Indian contexts (rupees and ₹, mangoes, rotis, a bus stop, a village market). Numbers as digits (47, not forty-seven), "
+    "except when the skill itself is reading or writing number names.\n"
+    "- Write the teacher's lines (I Do, We Do, You Do, the script, the show-me questions) as short polite instructions to the teacher: "
+    "'Write on the board: ...', 'Ask the children: ...', 'Say each sentence twice.' Never the teacher's first person ('I will write'). "
+    "What the children do: 'The children write in their notebooks.' Words said to the children go in quotes; in the anchor, spoken to the "
+    "children, use 'we' ('Today we will ...').\n"
+    "- Address a group politely: 'Beginners, please go to your place', 'Progressors, please come to me'. The groups are the Beginners, the "
+    "Progressors and the Proficients.\n"
+    "- Write each line once, in its final form: never correct yourself inside a line. Work out an example BEFORE you write it.\n"
+    "- An example in a problem must never be an answer on the sheet.\n"
+    "- When sorting or comparing objects, 'size' is big or small and 'shape' is round, triangle, square: check that each show-me question's "
+    "expected answer follows the rule the question names.\n"
+    "- Use 'independent practice' for the work a group does on its own.\n"
+    "- Where a rule in these instructions quotes Hindi wording or a Hindi example, write its plain English meaning instead "
+    "(for example 'पहले वर्कशीट के सवाल 1 से 3 हल करें' becomes 'First solve problems 1 to 3 of the worksheet', 'अगली कक्षा में' becomes 'in the next class').\n")
+
+ENGLISH_LAST_WORD = ("\n## LANGUAGE, ONCE MORE\nThis is an ENGLISH-MEDIUM class. Every text value in the JSON is in English, the *_hi fields included. "
+                     "The context you are given has Hindi names and Hindi templates: use their meaning, write it in English.\n")
+
+_EN_PROMPT_SWAPS = (
+    ("Adapt the anchor template. Hindi narration, differentiated participation, closing question.",
+     "Adapt the anchor template. English narration, differentiated participation, closing question."),
+    ("Each block: the parts its pace lists, in that order, with Hindi talking points.", "Each block: the parts its pace lists, in that order, with English talking points."),
+    ("Rotation chart, transition scripts (Hindi), independent station activities", "Rotation chart, transition scripts (English), independent station activities"),
+    ("**Has printer:** हाँ", "**Has printer:** yes"),
+    ("**Has printer:** नहीं (board-copy mode)", "**Has printer:** no (board-copy mode)"),
+)
+
+
+def _english_medium_section(ctx: "OrchestrationContext") -> str:
+    """The skills by their English names, and the language rule, at the end of an English-medium user prompt."""
+    lines = ["\n## LANGUAGE: ENGLISH MEDIUM",
+             "This class is taught in English. Write the WHOLE plan in simple Indian English (see the ENGLISH STYLE rules), the *_hi fields included.",
+             "The skills, by their English names:"]
+    for label, g in (("Beginners", ctx.beginner), ("Progressors", ctx.progressor), ("Proficients", ctx.proficient)):
+        comp = g.target_competency
+        lines.append(f"- {label}: {comp.id}, {getattr(comp, 'name_en', '') or comp.name_hi}")
+    lines.append("The mistakes, templates and TLM names above may be in Hindi: use their meaning, in English.")
+    return "\n".join(lines) + "\n"
 
 
 HINDI_STYLE_SECTION = (
@@ -1023,7 +1084,10 @@ Rotation chart, transition scripts (Hindi), independent station activities (on P
 {passages_text}
 Return ONE JSON object in the OUTPUT FORMAT given in the system instructions, following every rule there.
 """
-    
+    if ctx.medium == "en":                      # an English-medium class (1 Dec): three phrases say English, and the skills by their English names; a Hindi prompt is unchanged
+        for old, new in _EN_PROMPT_SWAPS:
+            prompt = prompt.replace(old, new)
+        prompt += _english_medium_section(ctx)
     return prompt
 
 

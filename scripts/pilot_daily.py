@@ -106,6 +106,7 @@ WARNING_KINDS = (
     ("no question can show", "a sheet can no longer catch its mistake", True),
     ("answer missing", "a question with no answer", True),
     ("self-correction", "a self-correction left in the text", True),
+    ("in an English-medium plan", "Hindi left in an English-medium plan", True),          # 1 Dec: an English-medium class cannot read it
     # shown, not followed up: it also fires on a multiple-choice question ("1 या 2 लिखें") and on an observed item where the teacher draws the number (1 Dec)
     ("states its own answer", "a question may give its answer away", False),
 )
