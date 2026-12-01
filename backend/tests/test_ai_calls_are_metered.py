@@ -48,7 +48,9 @@ for base in ("backend/app", "prompts", "scripts"):
 
 # 2. each known call site checks before and meters after
 plan = functions(ROOT / "backend/app/services/plan_service.py")
-gen = plan["generate_dainik_yojana"]
+gen = plan.get("_generate_dainik_yojana") or plan["generate_dainik_yojana"]          # since 1 Dec the body is _generate_dainik_yojana (the public one sets the plan's language and calls it)
+if "_generate_dainik_yojana" in plan and not line_of(plan["generate_dainik_yojana"], "_generate_dainik_yojana"):
+    failures.append("generate_dainik_yojana must hand over to _generate_dainik_yojana (the metered body)")
 creates, checks, records = line_of(gen, "messages.create"), line_of(gen, "ai_budget.check"), line_of(gen, "ai_budget.record")
 if not (creates and checks and records and min(checks) < min(creates) < min(records)):
     failures.append("generate_dainik_yojana must call ai_budget.check BEFORE messages.create and ai_budget.record right AFTER it")

@@ -27,6 +27,7 @@ PURE (no database, no network): tested in backend/tests/test_writing_sheets.py.
 """
 import re
 
+from app.services import plan_language          # the plan's language (1 Dec): drawn items and fixed sentences in English for an English-medium plan
 from app.services.dot_groups import fives
 
 LEVELS = ("beginner", "progressor", "proficient")
@@ -68,6 +69,11 @@ GRID_MIN, GRID_MAX = 4, 20
 LOOK_FOR = ("achieved_hi", "partial_hi", "not_yet_hi")
 WATCH_SENTENCE = "ऐप में दिखाए गए बच्चों को काम करते हुए देखें।"          # instructions, not the teacher's first person (15 Nov)
 LISTEN_SENTENCE = "ऐप में दिखाए गए बच्चों को एक-एक मिनट पढ़ते हुए सुनें।"
+# an English-medium plan (1 Dec): the same, in English
+WATCH_SENTENCE_EN = "Watch the children shown in the app as they work."
+LISTEN_SENTENCE_EN = "Listen to the children shown in the app read, one minute each."
+SIZES_EN = {"big": "big", "small": "small"}
+FILL_WORDS_EN = {"solid": "filled", "hollow": "empty"}
 
 
 def register_observed(ids) -> None:
@@ -196,7 +202,7 @@ def _observed_section(group_skill_ids, observed_levels, domain_id) -> str:
         "without help, PA = with help or partly right, NA = not yet; each one short, concrete and visible (for example 'एक ही नियम से सारी चीज़ें छाँटता है और नियम बताता है')}.",
         "- The You Do sets up this task with the materials, in this order: the kit TLM if there is one; else the everyday objects. NAME them in the You Do "
         "itself, as in 'हर जोड़ी को कंकड़, बटन और ढक्कन मिलाकर दें' (never only 'चीज़ें'), so the teacher knows what to hand out; the worksheet only "
-        "as a back-up when there are no objects. It ends with exactly this sentence: '" + WATCH_SENTENCE + "' Never 'हर बच्चे' or 'सभी बच्चों से' (there is no "
+        "as a back-up when there are no objects. It ends with exactly this sentence: '" + plan_language.t(WATCH_SENTENCE, WATCH_SENTENCE_EN) + "' Never 'हर बच्चे' or 'सभी बच्चों से' (there is no "
         "time to watch every child in one lesson), and never a child's name or roll number.",
         "- The back-up worksheet (\"problems\") mirrors the SAME action and can be drawn on the board or copied into a notebook: no pictures are printed. "
         "No item may state its own answer (never '4 लाल गेंद, 3 पीली गेंद … लाल कितनी?').",
@@ -241,7 +247,7 @@ def _fluency_section(group_skill_ids, fluency_levels) -> str:
         lines.append("- For a pauses or expression skill (L2.5.2, L3.5.2): \"expression_sentences\": 3-4 short sentences that end in । ? or ! (a question, an exclamation), "
                      "to read with the right pause or tone.")
     lines += [
-        "- The You Do sends the group to this worksheet and ends with exactly this sentence: '" + LISTEN_SENTENCE + "' "
+        "- The You Do sends the group to this worksheet and ends with exactly this sentence: '" + plan_language.t(LISTEN_SENTENCE, LISTEN_SENTENCE_EN) + "' "
         "Never 'हर बच्चे से' or 'सभी बच्चों से' (there is no time to hear every child in one day), and never a child's name or roll number.",
         "- A SHORT block (PART C gives its You Do 5 minutes or less, as in a 45-minute session): the You Do asks in the block only for the warm-up words "
         "and ONE reading of the passage, and says that the group does the other readings, the pair reading and the questions at its own place in the "
@@ -390,7 +396,8 @@ def _fillable(cells: list) -> bool:
 
 def _cell_text(c: dict, show_size: bool, show_fill: bool = False) -> str:
     """The board line for one cell: its size word when sizes differ, its fill word when fills differ, then the shape. Never a colour word."""
-    return " ".join(x for x in ((SIZES[c["size"]] if show_size else ""), (FILL_WORDS[_fill(c)] if show_fill else ""), c["s"]) if x)
+    sizes, fills = plan_language.t(SIZES, SIZES_EN), plan_language.t(FILL_WORDS, FILL_WORDS_EN)          # English for an English-medium plan (1 Dec)
+    return " ".join(x for x in ((sizes[c["size"]] if show_size else ""), (fills[_fill(c)] if show_fill else ""), c["s"]) if x)
 
 
 def board_text(cells: list) -> str:
@@ -408,6 +415,11 @@ def _odd_one_out(cells: list):
             if values.count(v) == 1 and len(set(values)) == 2 and len(values) >= 3:
                 return values.index(v) + 1
     return None
+
+
+def compare_labels() -> tuple:
+    """The two boxes or bars of a comparison: क and ख, or A and B on an English-medium plan's sheet (1 Dec; the printed sheet uses the same)."""
+    return plan_language.t(("क", "ख"), ("A", "B"))
 
 
 def structure_item(p: dict):
@@ -429,7 +441,7 @@ def structure_item(p: dict):
             k = _odd_one_out(cells)
             if not k:                                   # no single cell differs (e.g. two big stars among small ones, or only in colour): no right answer, so the item is dropped
                 return None
-            q["answer"] = f"खाना {k}"
+            q["answer"] = plan_language.t(f"खाना {k}", f"box {k}")
             q["matches"] = [k]
         else:
             key = next((a for a in ("s", "size", "fill") if target.get(a)), None)
@@ -438,7 +450,7 @@ def structure_item(p: dict):
             want = HOLLOW_OF.get(target["s"], target["s"]) if key == "s" else target[key]
             idx = [i for i, c in enumerate(cells, 1) if {"s": _shape(c), "size": c["size"], "fill": _fill(c)}[key] == want]
             q["matches"] = idx
-            q["answer"] = f"{len(idx)} (खाने {', '.join(str(i) for i in idx)})" if idx else ""
+            q["answer"] = plan_language.t(f"{len(idx)} (खाने {', '.join(str(i) for i in idx)})", f"{len(idx)} (boxes {', '.join(str(i) for i in idx)})") if idx else ""
         q["grid"] = cells
         q["target"] = target
         q["board_hi"] = board_text(cells)
@@ -452,9 +464,10 @@ def structure_item(p: dict):
         sa, sb = str(a.get("s") or "★"), str(b.get("s") or "★")
         if not (1 <= na <= 20 and 1 <= nb <= 20) or na == nb or sa not in SYMBOLS or sb not in SYMBOLS or p.get("ask") not in ("more", "less"):
             return None
-        more = "क" if na > nb else "ख"
-        q.update({"a": {"s": sa, "count": na}, "b": {"s": sb, "count": nb}, "answer": more if p["ask"] == "more" else ("ख" if more == "क" else "क"),
-                  "board_hi": f"क: {fives(sa, na)}   |   ख: {fives(sb, nb)}"})          # in fives (1 Dec, services/dot_groups.py)
+        A, B = compare_labels()
+        more = A if na > nb else B
+        q.update({"a": {"s": sa, "count": na}, "b": {"s": sb, "count": nb}, "answer": more if p["ask"] == "more" else (B if more == A else A),
+                  "board_hi": f"{A}: {fives(sa, na)}   |   {B}: {fives(sb, nb)}"})          # in fives (1 Dec, services/dot_groups.py)
         return q
     try:
         la, lb = int(p.get("a")), int(p.get("b"))
@@ -462,9 +475,10 @@ def structure_item(p: dict):
         return None
     if not (1 <= la <= 15 and 1 <= lb <= 15) or la == lb or p.get("ask") not in ("longer", "shorter"):
         return None
-    longer = "क" if la > lb else "ख"
-    q.update({"a": la, "b": lb, "answer": longer if p["ask"] == "longer" else ("ख" if longer == "क" else "क"),
-              "board_hi": f"क: {'▬' * la}   |   ख: {'▬' * lb}"})
+    A, B = compare_labels()
+    longer = A if la > lb else B
+    q.update({"a": la, "b": lb, "answer": longer if p["ask"] == "longer" else (B if longer == A else A),
+              "board_hi": f"{A}: {'▬' * la}   |   {B}: {'▬' * lb}"})
     return q
 
 

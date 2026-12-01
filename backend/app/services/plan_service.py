@@ -26,6 +26,7 @@ from app.services import writing_sheets
 from app.services import diagnostic_fit
 from app.services import worksheet_fit
 from app.services import dot_groups
+from app.services import plan_language
 from app.services import prep_tidy
 from app.services import script_check
 from app.services.answer_keys import fix_plan_answer_keys
@@ -537,7 +538,9 @@ def fix_block_minutes(plan: dict, shape: dict, lay: dict) -> list[str]:
 def observation_reminders(sheet_kinds: dict) -> list:
     """One line per group whose skill is checked by watching (sheet kind 'observed'), in group order; [] when none is."""
     hi = {"beginner": "शुरुआती", "progressor": "प्रगतिशील", "proficient": "दक्ष"}
-    return [f"{hi[g]} समूह: स्वतंत्र अभ्यास (तुम करो) के दौरान बच्चों को काम करते हुए देखें, फिर हर बच्चे के लिए A / PA / NA चुनें।"   # the screen's own line (pwa/src/services/reviewWays.js OBSERVE)
+    en = {"beginner": "Beginners", "progressor": "Progressors", "proficient": "Proficients"}
+    return [plan_language.t(f"{hi[g]} समूह: स्वतंत्र अभ्यास (तुम करो) के दौरान बच्चों को काम करते हुए देखें, फिर हर बच्चे के लिए A / PA / NA चुनें।",   # the screen's own line (pwa/src/services/reviewWays.js OBSERVE)
+                            f"{en[g]}: during independent practice (You do), watch the children work, then choose A / PA / NA for each child.")      # English medium (1 Dec)
             for g in ("beginner", "progressor", "proficient") if (sheet_kinds or {}).get(g) == "observed"]
 
 
@@ -1117,7 +1120,8 @@ def stamp_reteach_main(blocks: list, reteach_groups: list, reteach_items: list, 
             n = (item.get("affected_by_group") or {}).get(g, 0)
             if item.get("competency_id") == skill and n > 0:
                 rolls |= set((item.get("rolls_by_group") or {}).get(g, []))
-                mistakes.append({"misconception_id": item.get("misconception_id"), "name_hi": item.get("misconception_name_hi"), "name_en": item.get("misconception_name_en"), "children": n})
+                mistakes.append({"misconception_id": item.get("misconception_id"), "name_hi": plan_language.t(item.get("misconception_name_hi"), item.get("misconception_name_en") or item.get("misconception_name_hi")),
+                                 "name_en": item.get("misconception_name_en"), "children": n})
         blk["reteach"] = True
         blk["affected_rolls"] = sorted(rolls)
         blk["reteach_mistakes"] = mistakes
@@ -1231,7 +1235,14 @@ class LibraryPlanUnavailable(Exception):
     """The block library could not build the plan that was asked for (a piece is missing for one of the skills)."""
 
 
-async def generate_dainik_yojana(
+async def generate_dainik_yojana(db, teacher_id: str, competency_id: str, domain_id: str, plan_date: date, *args, **kwargs) -> dict:
+    """The plan, built in its language (1 Dec): the class's medium for maths ('en' = English medium), Hindi otherwise. Everything the code
+    writes inside asks plan_language which language that is. See _generate_dainik_yojana for the rest."""
+    with plan_language.using(await plan_medium(db, teacher_id, domain_id)):
+        return await _generate_dainik_yojana(db, teacher_id, competency_id, domain_id, plan_date, *args, **kwargs)
+
+
+async def _generate_dainik_yojana(
     db, 
     teacher_id: str, 
     competency_id: str, 
@@ -1415,7 +1426,7 @@ async def generate_dainik_yojana(
         stick_policy=stick_policy,
         cfu_kb=cfu_kb,
         group_mistakes=group_kb,
-        medium=await plan_medium(db, teacher_id, domain_id),          # 'en' for an English-medium class's maths (1 Dec); Hindi literacy is always Hindi
+        medium=plan_language.current(),          # 'en' for an English-medium class's maths (1 Dec, set by generate_dainik_yojana); Hindi literacy is always Hindi
     )
     ctx.cfu_detected = {r["misconception_id"]: r["affected_count"] for r in reteach_competencies if r.get("misconception_id")}
     
@@ -1616,7 +1627,7 @@ async def generate_dainik_yojana(
     # Place-value and number-reading worksheets: number words written from the digits, answers not printed in the question,
     # numbers the lesson already used replaced, and the flash-card list built from the cards the lesson shows
     try:
-        if domain_id == "numeracy":
+        if domain_id == "numeracy" and ctx.medium == "hi":          # it writes Hindi number words: an English-medium plan keeps the model's English (1 Dec)
             for line in repair_place_value(plan_json):
                 print(f"   Place-value repair: {line}")
     except Exception as e:      # never let a repair break plan generation
@@ -1706,8 +1717,6 @@ async def generate_dainik_yojana(
         validation_warnings += diagnostic_fit.missing_diagnostics(plan_json, {g: [m.get("id") for m in (v.get("mistakes") or []) if isinstance(m, dict)] for g, v in (group_kb or {}).items()})
     validation_warnings += hindi_style.check_teacher_text(plan_json)          # a gendered "मैं" left in the teacher's lines, a Hindi mark named wrongly (15 Nov)
     validation_warnings += hindi_style.check_self_corrections(plan_json)      # 'के बजाय ... नहीं, बल्कि' left in the text (22 Nov): flagged, not repaired
-    if ctx.medium == "en":                        # an English-medium plan (1 Dec): any Hindi left in what the teacher or a child reads is named
-        validation_warnings += hindi_left_in_english(plan_json)
     validation_warnings += hindi_style.check_size_shape(plan_json, (ctx.group_skill_ids or {}).values())          # आकार (size) vs आकृति (shape) in a sorting skill (22 Nov)
     if decided_groups is not None and any(b.get("type") == "reteach" for b in (plan_json.get("rotation_schedule") or {}).get("blocks") or []):
         validation_warnings.append("a separate re-teach block was written, but the teacher decided the re-teach is the group's main block")
@@ -1769,6 +1778,18 @@ async def generate_dainik_yojana(
     plan_json["served_from"] = served_from          # 'ai', or 'sample' when the AI limit was reached: the screen says so
     if ctx.medium != "hi":                         # the plan's language (1 Dec): only an English-medium plan carries it (no key = Hindi, every plan made before)
         plan_json["medium"] = ctx.medium
+    if ctx.medium == "en":                        # an English-medium plan (1 Dec): each _hi field with an English twin takes it; any Hindi still left is named
+        try:
+            n = len(plan_language.prefer_english_twins(plan_json))
+            if n:
+                print(f"   English medium: {n} field(s) took their English twin")
+                repaired["English twin"] += n
+        except Exception as e:
+            print(f"   English twins skipped: {type(e).__name__}: {e}")
+        left = hindi_left_in_english(plan_json)
+        for w in left:
+            print(f"     - {w}")
+        validation_warnings += left
     # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
     plan_json["_checks"] = plan_checks(validation_warnings, repaired)
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)

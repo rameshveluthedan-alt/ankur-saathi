@@ -704,13 +704,13 @@
   {% elif problem.item_type == 'compare_boxes' %}
   <div class="compare-row">
     <!-- in fives, with a wide gap after every fifth (1 Dec, services/dot_groups.py) -->
-    <div class="compare-box"><div class="compare-label">क <span class="tick-box"></span></div><div class="compare-items">{% for _ in range(problem.a.count) %}{{ problem.a.s }}{% if loop.index % 5 == 0 and not loop.last %}&emsp;&emsp;{% else %} {% endif %}{% endfor %}</div></div>
-    <div class="compare-box"><div class="compare-label">ख <span class="tick-box"></span></div><div class="compare-items">{% for _ in range(problem.b.count) %}{{ problem.b.s }}{% if loop.index % 5 == 0 and not loop.last %}&emsp;&emsp;{% else %} {% endif %}{% endfor %}</div></div>
+    <div class="compare-box"><div class="compare-label">{{ (compare_labels or ('क', 'ख'))[0] }} <span class="tick-box"></span></div><div class="compare-items">{% for _ in range(problem.a.count) %}{{ problem.a.s }}{% if loop.index % 5 == 0 and not loop.last %}&emsp;&emsp;{% else %} {% endif %}{% endfor %}</div></div>
+    <div class="compare-box"><div class="compare-label">{{ (compare_labels or ('क', 'ख'))[1] }} <span class="tick-box"></span></div><div class="compare-items">{% for _ in range(problem.b.count) %}{{ problem.b.s }}{% if loop.index % 5 == 0 and not loop.last %}&emsp;&emsp;{% else %} {% endif %}{% endfor %}</div></div>
   </div>
   {% elif problem.item_type == 'compare_bars' %}
   <div class="compare-bars">
-    <div class="bar-row"><span class="compare-label">क <span class="tick-box"></span></span><span class="bar" style="width:{{ problem.a * 1.0 }}cm"></span></div>
-    <div class="bar-row"><span class="compare-label">ख <span class="tick-box"></span></span><span class="bar" style="width:{{ problem.b * 1.0 }}cm"></span></div>
+    <div class="bar-row"><span class="compare-label">{{ (compare_labels or ('क', 'ख'))[0] }} <span class="tick-box"></span></span><span class="bar" style="width:{{ problem.a * 1.0 }}cm"></span></div>
+    <div class="bar-row"><span class="compare-label">{{ (compare_labels or ('क', 'ख'))[1] }} <span class="tick-box"></span></span><span class="bar" style="width:{{ problem.b * 1.0 }}cm"></span></div>
   </div>
   {% endif %}
   {% if problem.board_hi %}<div class="board-line"><b>बोर्ड पर बनाने के लिए:</b> {{ problem.board_hi }}</div>{% endif %}

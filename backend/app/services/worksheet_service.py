@@ -107,6 +107,11 @@ def _enrich_literacy_problem(problem: dict, level: str) -> dict:
     return enriched
 
 
+def _compare_labels() -> tuple:
+    from app.services.writing_sheets import compare_labels
+    return compare_labels()
+
+
 def _build_render_blocks(problems: list[dict]) -> list[dict]:
     """
     Groups a flat, numbered problem list into ordered render blocks,
@@ -142,7 +147,14 @@ def _build_render_blocks(problems: list[dict]) -> list[dict]:
     return blocks
 
 
-def render_worksheet(
+def render_worksheet(plan_data: dict, *args, **kwargs) -> str:
+    """The printed sheet, in the plan's own language (1 Dec): an English-medium plan's drawn items and labels are English. See _render_worksheet."""
+    from app.services import plan_language
+    with plan_language.using((plan_data or {}).get("medium")):
+        return _render_worksheet(plan_data, *args, **kwargs)
+
+
+def _render_worksheet(
     plan_data: dict,
     level: str,
     competency_id: str,
@@ -234,6 +246,7 @@ def render_worksheet(
     template = jinja_env.get_template("worksheet.html")
     html = template.render(
         class_numbers=class_numbers,
+        compare_labels=_compare_labels(),          # क / ख, or A / B on an English-medium plan's sheet (1 Dec)
         polite=_polite_on(),
         title=f"{competency_id} — {competency_name_hi}",
         competency_id=competency_id,

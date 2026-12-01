@@ -123,6 +123,58 @@ async def main():
         strip = lambda s: re.sub(r"TST-[0-9A-F]{6}", "SCHOOL", s)
         check("...the same prompts as a Hindi-medium class's (but for the school code)", strip(prompts["en"][0]) == strip(prompts["hi"][0]) and strip(prompts["en"][1]) == strip(prompts["hi"][1]))
 
+        print("2b: the code's own lines in English (a fake model that writes no Hindi: whatever Hindi is left came from the code)")
+        dev = re.compile(r"[ऀ-ॿ]+")
+
+        def no_hindi(o):
+            if isinstance(o, dict):
+                return {k: no_hindi(v) for k, v in o.items()}
+            if isinstance(o, list):
+                return [no_hindi(v) for v in o]
+            return dev.sub("word", o) if isinstance(o, str) else o
+        n011 = json.load(open(os.path.join(ROOT, "db", "seeds", "sample_plans", "N0.1.1.json"), encoding="utf-8"))
+        made = {}
+        for i, (skill, sample, mins) in enumerate((("N2.3.2", SAMPLE, 60), ("N0.1.1", n011, 60), ("N1.2.2", n011, 45))):
+            f = Fake(no_hindi(copy.deepcopy(sample.get("plan", sample))))
+            anthropic.AsyncAnthropic = lambda **kw: SimpleNamespace(messages=f)
+            with contextlib.redirect_stdout(io.StringIO()):
+                made[skill] = await plan_service.generate_dainik_yojana(db, t_en, skill, "numeracy", DAY + timedelta(days=10 + i), session_minutes=mins, store=False)
+            left = plan_service.hindi_left_in_english(made[skill]["plan"], limit=50)
+            check(f"{skill}: no Hindi anywhere a teacher or child reads (materials, 'Why this plan?', reminders, drawn items, notes)", not left, left[:4])
+        p011 = made["N0.1.1"]["plan"]
+        items = [q for ws in p011["worksheets"].values() for q in ws.get("problems") or [] if isinstance(q, dict) and q.get("item_type")]
+        check("drawn items: answers and board lines in English ('box 3', '2 (boxes 1, 4)', 'A' / 'B')", items and all(not dev.search(str(q.get("answer")) + str(q.get("board_hi"))) for q in items)
+              and any(re.match(r"(box \d|\d+ \(boxes |[AB]$)", str(q.get("answer"))) for q in items), [(q.get("answer"), q.get("board_hi")) for q in items][:4])
+        check("the observation reminders are English", all(x.startswith(("Beginners:", "Progressors:", "Proficients:")) for x in p011["review_prompts"].get("observation_reminders_hi") or []) and p011["review_prompts"].get("observation_reminders_hi"))
+        prep = made["N2.3.2"]["plan"]["prep_hi"]
+        check("no printer: the materials say so in English, once", sum("No printer:" in x for x in prep) == 1 and not any(dev.search(x) for x in prep), prep)
+        res = next(it for it in made["N2.3.2"]["plan"]["explainability"]["items"] if it.get("id") == "resources")
+        check("'Why this plan?': the resources item reads in English in its _hi fields too", res["title_hi"] == res["title_en"] and res["body_hi"] == res["body_en"])
+        check("the twin step is counted in the plan's checks", made["N2.3.2"]["plan"]["_checks"]["repaired"].get("English twin", 0) >= 2, made["N2.3.2"]["plan"]["_checks"]["repaired"])
+
+        print("2b: the printed sheet of an English-medium plan")
+        from app.services.worksheet_service import render_worksheet
+        plan_en = made["N1.2.2"]["plan"]
+        cmp_item = {"number": 9, "item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 5}, "ask": "more", "answer": "B", "problem_hi": "Count."}
+        en_sheet = {"medium": "en", "worksheets": {"beginner": {"instructions_hi": "Count.", "instructions_en": "Count.", "problems": [cmp_item]}}}
+        html = render_worksheet(en_sheet, "beginner", "N1.2.2", "x", "Compare", "numeracy", "2026-12-24")
+        check("compare boxes are labelled A and B on an English-medium sheet (its answers say A or B)", 'class="compare-label">A ' in html and 'class="compare-label">B ' in html and 'compare-label">क' not in html)
+        from app.services import plan_language, writing_sheets
+        with plan_language.using("en"):
+            made_cmp = writing_sheets.structure_item({"item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 5}, "ask": "more", "problem_hi": "Count."})
+        check("...and a compare item made for an English-medium plan answers 'B', with A / B on the board line", made_cmp["answer"] == "B" and made_cmp["board_hi"].startswith("A: "), made_cmp)
+        hi_plan = copy.deepcopy(plan_en); hi_plan.pop("medium", None)
+        for ws in hi_plan["worksheets"].values():
+            ws["problems"] = [q for q in ws.get("problems") or [] if not (isinstance(q, dict) and q.get("item_type"))] + [
+                {"number": 9, "item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 5}, "ask": "more", "answer": "ख", "problem_hi": "गिनें।"}]
+        html_hi = render_worksheet(hi_plan, "beginner", "N1.2.2", "x", "Compare", "numeracy", "2026-12-24")
+        check("...a Hindi plan's sheet still says क and ख", 'compare-label">क ' in html_hi and 'compare-label">ख ' in html_hi)
+        fitted = {"instructions_hi": "Write each number in the tens-ones box", "instructions_en": "Write each number in the tens-ones box",
+                  "problems": [{"number": 1, "problem_hi": "46", "answer": "46", "show_pv_grid": True}, {"number": 2, "problem_hi": "81 = ___", "answer": "81"}]}
+        html_fit = render_worksheet({"medium": "en", "worksheets": {"progressor": fitted}}, "progressor", "N1.2.4", "x", "Tens and ones", "numeracy", "2026-12-24")
+        check("the box sentence is printed in English on an English-medium sheet, with an English full stop", "Write each number in the tens-ones box. Only question 1 has the box." in html_fit
+              and "बॉक्स केवल" not in html_fit)
+
         print("a Hindi-medium class's maths plan: nothing new")
         f = Fake(copy.deepcopy(SAMPLE))
         anthropic.AsyncAnthropic = lambda **kw: SimpleNamespace(messages=f)

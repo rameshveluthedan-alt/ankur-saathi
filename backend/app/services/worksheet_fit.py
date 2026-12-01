@@ -16,6 +16,8 @@ Plain Python: no database, no model.
 """
 import re
 
+from app.services import plan_language
+
 _RR = "(?:ड़|ड़)"           # ड़ written as one letter or as ड + nukta: both are in the library
 PV = re.compile(rf"दहाई|इकाई|सैक{_RR}|हासिल|\btens\b|\bones\b|\bhundreds\b|\bcarry", re.I)
 BOX = re.compile(r"बॉक्स|खान[ाेों]|ग्रिड|चार्ट|तालिका|\bbox(es)?\b|\bgrid\b|\bchart\b|\btable\b", re.I)
@@ -29,7 +31,8 @@ _EXPANSION_Q = re.compile(rf"\+|दहाई|इकाई|सैक{_RR}|वि�
 BOX_SOME_HI, BOX_SOME_EN = "बॉक्स केवल प्रश्न {n} में है। बाकी प्रश्नों के उत्तर खाली जगह पर लिखें।", "Only question{s} {n} {have} the box. Write the other answers in the blank."
 BOX_NONE_HI, BOX_NONE_EN = "इस शीट पर बॉक्स नहीं छपा है। ज़रूरत हो तो कॉपी में बॉक्स खुद बनाएँ।", "The sheet has no printed box. Draw the box in your notebook if you need it."
 ASKS_HI, ASKS_EN = "प्रश्न {n} में वही करें जो प्रश्न में लिखा है।", "In question{s} {n}, do what the question asks."
-_ADDED = ("बॉक्स केवल प्रश्न", "इस शीट पर बॉक्स नहीं छपा", "में वही करें जो प्रश्न में लिखा है")
+_ADDED = ("बॉक्स केवल प्रश्न", "इस शीट पर बॉक्स नहीं छपा", "में वही करें जो प्रश्न में लिखा है", "have the box. Write the other", "has the box. Write the other",
+          "The sheet has no printed box", "do what the question asks")
 
 
 def _nums(ns, joiner):
@@ -89,9 +92,11 @@ def fit_sheet(ws: dict) -> list:
         else:
             hi = ASKS_HI.format(n=_nums(ns, "और"))
             en = ASKS_EN.format(n=_nums(ns, "and"), s="s" if len(ns) > 1 else "")
+        hi = plan_language.t(hi, en)                 # an English-medium plan's sheet: English in both (1 Dec)
         for key, add in (("instructions_hi", hi), ("instructions_en", en)):
             old = str(ws.get(key) or "").rstrip()
-            ws[key] = (old + (" " if old and old[-1] in "।.!?" else ("। " if key == "instructions_hi" and old else (". " if old else ""))) + add).strip()
+            joiner = plan_language.t("। ", ". ") if key == "instructions_hi" else ". "          # the Hindi full stop, or on an English-medium sheet the English one (1 Dec)
+            ws[key] = (old + (" " if old and old[-1] in "।.!?" else (joiner if old else "")) + add).strip()
         log.append(f"{kind}: «{hi}»")
     return log
 

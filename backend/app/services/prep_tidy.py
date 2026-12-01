@@ -13,10 +13,15 @@ Nothing else is reworded. Plain Python: no database, no model.
 """
 import re
 
+from app.services import plan_language          # the plan's language (1 Dec): the two fixed lines in English for an English-medium plan
+
 _PRINT = re.compile(r"वर्कशीट\S*\s+की\s+(?:एक\s+)?(?:प्रति|प्रतियाँ|कॉपी|फ़ोटोकॉपी|फोटोकॉपी)|प्रिंट|फ़ोटोकॉपी|फोटोकॉपी|\bprint|\bphotocop", re.IGNORECASE)
-_SAYS_BOARD = re.compile(r"प्रिंटर\s+नहीं|बोर्ड\s+पर\s+(?:लिख|उतार)|बोलकर|board-copy", re.IGNORECASE)
+_SAYS_BOARD = re.compile(r"प्रिंटर\s+नहीं|बोर्ड\s+पर\s+(?:लिख|उतार)|बोलकर|board-copy"
+                         r"|\bno\s+printer|\bon\s+the\s+board|\bonto\s+the\s+board", re.IGNORECASE)          # English: an English-medium plan (1 Dec)
 NO_PRINTER_LINE = "प्रिंटर नहीं है: वर्कशीट के सवाल कक्षा से पहले बोर्ड पर लिख लें; बच्चे अपनी कॉपी या स्लेट में उतारेंगे।"
 BASICS_LINE = "बोर्ड, चॉक और डस्टर; हर बच्चे के लिए स्लेट या कॉपी और पेंसिल।"
+NO_PRINTER_LINE_EN = "No printer: write the worksheet questions on the board before class; the children copy them into their notebooks or onto slates."
+BASICS_LINE_EN = "Board, chalk and duster; a slate or notebook and a pencil for every child."
 
 _BASIC = {"बोर्ड", "चॉक", "चाक", "डस्टर", "स्लेट", "कॉपी", "कापी", "पेंसिल", "पेन्सिल", "चॉक-बोर्ड", "पन्ना", "पन्ने", "कागज़", "रबर"}
 # words that carry no thing of their own: who it is for, and the verbs of preparing
@@ -78,10 +83,10 @@ def tidy_prep(lines, has_printer: bool, has_worksheets: bool = True):
             continue
         out.append(line)
     if not has_printer and has_worksheets and not any(_SAYS_BOARD.search(l) for l in out):
-        out.append(NO_PRINTER_LINE)
+        out.append(plan_language.t(NO_PRINTER_LINE, NO_PRINTER_LINE_EN))
         log.append("added: the questions go on the board (no printer)")
     if basics_seen:
-        out.append(BASICS_LINE)
+        out.append(plan_language.t(BASICS_LINE, BASICS_LINE_EN))
     return out, log
 
 
