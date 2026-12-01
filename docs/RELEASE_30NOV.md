@@ -76,8 +76,8 @@ gcloud run jobs describe ankur-usage --region=$REGION --format="yaml(spec.templa
 gcloud run jobs execute ankur-usage --region=$REGION --wait
 ```
 
-**Expect:** `DB_PASSWORD` and `ANTHROPIC_API_KEY` still listed as secrets, the caps 3 / 99 / 1 / 1, no `AI_CREDIT`; the usage job's log shows "AI spending" with today against the caps.
-If the secrets are gone from a job: `gcloud run jobs update <job> --region=$REGION --set-secrets "DB_PASSWORD=ankur-db-password:latest,ANTHROPIC_API_KEY=ankur-anthropic-key:latest"`.
+**Expect:** `DB_PASSWORD` still listed as a secret (the jobs were created with it only: they never call the model, so they have no `ANTHROPIC_API_KEY`, and that is right), the caps 3 / 99 / 1 / 1, no `AI_CREDIT`; the usage job's log shows "AI spending" with today against the caps.
+If the secret is gone from a job: `gcloud run jobs update <job> --region=$REGION --set-secrets "DB_PASSWORD=ankur-db-password:latest"`.
 Run `ankur-nightly` after the marking test below (it resets the demo data, never the pilot's).
 
 ## 6. Smoke test on live
@@ -103,3 +103,11 @@ Do not roll back to an older revision: the old code reads `AI_CREDIT_EXPIRES`, a
 - **Tell the pilot teachers:** close and reopen the app twice; quick plans now use a set of stories the team has chosen, and we want to hear if a story is hard to follow, too easy, or leaves a group out.
 - **Tell Vaishnavi:** the bank is live for quick plans only (AI plans move later); 16 bank settings still carry a colour word (list in the review workbook); the N0.1.1 sample sheet to re-read; the colour line in the observation panel to approve; PLA001's temporary password.
 - Next morning: `.\scripts\pilot_report.ps1` for the day.
+
+## What happened (30 Nov – 1 Dec)
+
+- Lab checks, merge and gate (only `test_submission_check` failed, as expected), settings file, deploy (`/health` 200), both jobs updated (usage report: caps $3 and $1): all as above.
+- Smoke test on an own test account (not a pilot one): quick plans N1.2.3 at 45 and N1.2.4 at 60, one AI plan, and scoring ("33% core") all as expected. `ankur-nightly` not run by hand (it resets demo accounts only); its scheduled run is the check.
+- **Skipped, still open:** offline quick plans preparing again, offline Review in airplane mode, a real photo batch.
+- **Update notice: not testable this time.** The phone at hand had a copy from before 24 Nov (no quick plans), older than the notice itself (26 Nov), so it can only update by being closed and opened again (twice). The notice shows first at the NEXT release, on phones that have this one.
+- `main` pushed; no 5xx in the first hour.
