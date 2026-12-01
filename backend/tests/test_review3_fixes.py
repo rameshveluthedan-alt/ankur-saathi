@@ -130,7 +130,22 @@ sc = hs.check_self_corrections({"anchor": {"beginner_participation_hi": "जै�
                                 "rotation_schedule": {"blocks": [{"talking_points": {"we_do_hi": "बच्चों से कहें: 'हम एक संख्या बोलते हैं' के बजाय शिक्षक बोले 'सत्रह'।"}}]},
                                 "worksheets": {"progressor": {"problems": [{"problem_hi": "28 सेमी के बजाय चौड़ाई 2 सेमी रखें"}]}}})
 check("the reviewer's two lines and a printed problem are flagged", len(sc) == 3 and all("self-correction" in w for w in sc), sc)
-check("'यानी' too", len(hs.check_self_corrections({"prep_hi": ["चुपके से... यानी शांति से"]})) == 1)
+check("'यानी' too, after an ellipsis", len(hs.check_self_corrections({"prep_hi": ["चुपके से... यानी शांति से"]})) == 1
+      and len(hs.check_self_corrections({"prep_hi": ["चुपके से… यानी शांति से"]})) == 1)
+# tuned 1 Dec: every flag in the library was read; plain 'यानी' was 67 false flags, and perimeter card 6 of N3.5.2 was missed
+for ok_text in ("देखिए, 3 बंडल यानी 3 दहाई यानी 30।", "परिमाप यानी चारों ओर की पूरी दूरी।", "उँगलियों पर दिखाएँ: 1 यानी 15, 2 यानी 16।",
+                "मीटर और सेमी को बदलकर लिखें।", "स्केल पर लंबाई लिखें।"):
+    check(f"ordinary Hindi is not flagged: {ok_text!r}", hs.check_self_corrections({"prep_hi": [ok_text]}) == [])
+check("the model explaining its own choice is flagged: 'को बदलकर ... रखें' and 'न दोहराने के लिए' (card 6)",
+      len(hs.check_self_corrections({"prep_hi": ["• कार्ड 6: त्रिभुज, भुजाएँ 6 सेमी (पीछे: 18 सेमी को बदलकर 18 न दोहराने के लिए भुजाएँ 7, 7, 7 रखें: पीछे 21 सेमी)"]})) == 1
+      and len(hs.check_self_corrections({"prep_hi": ["भुजाएँ 18 सेमी को बदलकर 7 सेमी रखें।"]})) == 1)
+import glob as _glob, json as _json
+_flags = []
+for _f in _glob.glob(os.path.join(ROOT, "db", "seeds", "library", "*", "*.json")):
+    _d = _json.load(open(_f, encoding="utf-8"))
+    for _m in hs._SELF_CORRECTION.finditer(_json.dumps(_d.get("content") or {}, ensure_ascii=False)):
+        _flags.append((os.path.basename(_f), _m.group()))
+check("audit: the library (corrected 1 Dec) has only the 2 ordinary 'के बजाय' left (L1.2.1, N3.4.1)", sorted(f for f, _ in _flags) == ["L1.2.1__1.json", "N3.4.1__normal__short.json"], _flags)
 check("a field that is not the teacher's text (an answer) is not read", hs.check_self_corrections({"worksheets": {"g": {"problems": [{"answer": "नहीं, बल्कि 5"}]}}}) == [])
 check("the prompt asks for a worked example, not a search", "Work out an example BEFORE you write it" in orchestrate_src if (orchestrate_src := open(os.path.join(ROOT, "prompts", "orchestrate.py"), encoding="utf-8").read()) else False)
 

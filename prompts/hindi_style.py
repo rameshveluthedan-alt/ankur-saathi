@@ -415,8 +415,13 @@ def check_size_shape(plan: dict, skill_ids) -> list:
 
 # the model correcting itself in the text (22 Nov, the review of the recorded-plan drafts: "जैसे आम 24 और दूध 36 के बजाय सब्ज़ी 35 और केला 18
 # नहीं, बल्कि आम 24 और चावल 45"; "'हम एक संख्या बोलते हैं' के बजाय शिक्षक बोले 'सत्रह'"; in the library "28 सेमी के बजाय चौड़ाई 2 सेमी रखें").
-# 'के बजाय' (instead of) is also ordinary Hindi ("शब्द बोलने के बजाय चित्र बनाए"), so this FLAGS for a reader, like 'यानी'; it repairs nothing.
-_SELF_CORRECTION = re.compile(rf"(?<![{_D}])(?:यानी|नहीं,\s*बल्कि|के बजाय)(?![{_D}])")
+# 'के बजाय' (instead of) is also ordinary Hindi ("शब्द बोलने के बजाय चित्र बनाए"), so this FLAGS for a reader; it repairs nothing.
+# Tuned 1 Dec (all 73 flags in the library read): 'यानी' (that is) is flagged only after an ellipsis ("चुपके से... यानी शांति से"): alone it is an
+# ordinary explanation ("3 बंडल यानी 30"), 67 false flags. Added: the model explaining its own choice ("18 न दोहराने के लिए", "18 सेमी को बदलकर
+# ... 7, 7, 7 रखें": perimeter card 6 of N3.5.2, whose answer no longer matched the card); "मीटर और सेमी को बदलकर लिखें" (convert) is not one.
+_SELF_CORRECTION = re.compile(rf"(?:\.{{2,}}|…)\s*यानी(?![{_D}])"
+                              rf"|(?<![{_D}])(?:नहीं,\s*बल्कि|के बजाय|न दोहराने के लिए)(?![{_D}])"
+                              rf"|(?<![{_D}])को बदलकर(?![{_D}])[^।\n]{{0,60}}?(?<![{_D}])रखें(?![{_D}])")
 
 
 def check_self_corrections(plan: dict) -> list:
