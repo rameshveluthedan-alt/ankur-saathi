@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "r1_literacy__a_new_classmate",
-    "task_hi": "बोर्ड पर दरवाज़े पर खड़ी नई बच्ची के चित्र के नीचे लिखें: 'नई दोस्त कक्षा में ___।' बच्चों को दो विकल्प दिखाएँ: 1) आया 2) आई। पूछें: 'नई दोस्त लड़की है, तो कौन-सा शब्द सही बैठेगा? स्लेट पर 1 या 2 लिखें।' फिर लिखें: 'उसका बस्ता ___ है।' विकल्प: 1) भारी 2) भारे नहीं, बल्कि 1) नया 2) नई। बच्चे फिर स्लेट पर 1 या 2 लिखें।",
+    "task_hi": "बोर्ड पर दरवाज़े पर खड़ी नई बच्ची के चित्र के नीचे लिखें: 'नई दोस्त कक्षा में ___।' बच्चों को दो विकल्प दिखाएँ: 1) आया 2) आई। पूछें: 'नई दोस्त लड़की है, तो कौन-सा शब्द सही बैठेगा? स्लेट पर 1 या 2 लिखें।' फिर लिखें: 'उसका बस्ता ___ है।' विकल्प: 1) नया 2) नई। बच्चे फिर स्लेट पर 1 या 2 लिखें।",
     "answer_hi": "आई (2); नया (1)"
    },
    {
@@ -29,9 +29,7 @@
  "checks": {
   "ok": true,
   "fatal": [],
-  "warnings": [
-   "a possible self-correction ('नहीं, बल्कि') in the text"
-  ],
+  "warnings": [],
   "repairs": []
  },
  "model": "claude-opus-5-5",
@@ -40,7 +38,7 @@
  "cost_usd": 0.0176,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

@@ -9821,6 +9821,7 @@
   "L0.2.3__normal__long": {
    "cost_usd": 0.0249,
    "domain_id": "r1_literacy",
+   "edited": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
    "fatal": [],
    "kind": "teach",
    "length": "long",
@@ -11501,6 +11502,7 @@
   "L1.7.2__2": {
    "cost_usd": 0.0153,
    "domain_id": "r1_literacy",
+   "edited": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
    "fatal": [],
    "kind": "independent",
    "length": null,
@@ -18915,6 +18917,7 @@
   "N3.5.2__2": {
    "cost_usd": 0.0183,
    "domain_id": "numeracy",
+   "edited": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
    "fatal": [],
    "kind": "independent",
    "length": null,
@@ -21281,6 +21284,7 @@
   "r1_literacy__L3.7.2": {
    "cost_usd": 0.0176,
    "domain_id": "r1_literacy",
+   "edited": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
    "fatal": [],
    "kind": "tasks",
    "length": null,
