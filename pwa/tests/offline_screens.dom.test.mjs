@@ -13,7 +13,7 @@ const here = path.dirname(fileURLToPath(import.meta.url)); const src = path.join
 process.on('exit', () => fs.rmSync(out, { recursive: true, force: true }));
 fs.mkdirSync(out, { recursive: true });
 const API = ['getCompetencies', 'getGroups', 'generatePlan', 'getGroupProposal', 'getLadder', 'getCachedPlan', 'worksheetPath', 'prepareOfflineCopy', 'getReviewChannels',
-  'openAuthedPage', 'prepareOfflinePlans', 'uploadOfflinePlan', 'adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent', 'changePin', 'setToken'];
+  'openAuthedPage', 'prepareOfflinePlans', 'uploadOfflinePlan', 'adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent', 'adminSetClassMedium', 'changePin', 'setToken'];
 const stubs = { '../App': 'export const useAuth = () => globalThis.__auth;',
   'react-router-dom': 'export const useNavigate = () => (...a) => globalThis.__navs.push(a); export const useLocation = () => ({ pathname: "/", state: null });',
   '../services/api': API.map((n) => `export const ${n} = (...a) => globalThis.__api.${n}(...a);`).join('\n') };

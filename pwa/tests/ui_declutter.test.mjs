@@ -149,10 +149,13 @@ check('a dictation group\'s slot has a "बोलकर लिखवाएँ" f
 });
 
 console.log('\nthe language pill');
-check('on every screen, the sign-in too, and not printed', () => {
+check('on the sign-in screens only (1 Dec: not above a lesson, where it looked like "translate this plan"), and not printed', () => {
   const app = read('App.jsx');
-  assert.ok((app.match(/<LangSwitch \/>/g) || []).length >= 4);
+  assert.equal((app.match(/<LangSwitch \/>/g) || []).length, 4, 'sign-in, signing in again, the first password, the consent');
+  const shell = app.slice(app.indexOf('function AppShell'), app.indexOf('function App(') > 0 ? app.indexOf('function App(') : undefined);
+  const main = shell.slice(shell.lastIndexOf('return ('));
+  assert.ok(!main.includes('<LangSwitch />'), "the app's own screens have no pill");
   assert.match(read('index.css'), /@media print \{ \.lang-switch \{ display: none; \} \}/);
 });
 
-console.log(`\nOK: ${n} checks: the session is tabs, the reports and worksheets open inside the app, the group colours mean only the groups, and the language pill is everywhere`);
+console.log(`\nOK: ${n} checks: the session is tabs, the reports and worksheets open inside the app, the group colours mean only the groups, and the language pill is on the sign-in screens`);

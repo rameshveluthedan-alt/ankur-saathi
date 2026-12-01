@@ -1,5 +1,6 @@
-// Which language the screens show: a setting of this device, switched from the हिं / EN pill at the top of every screen (components/LangSwitch.jsx)
-// or on the Profile screen. Three modes:
+// Which language the screens show (the APP language: buttons and menus): a setting of this device, chosen on the Profile screen ("App language"),
+// or with the हिं / EN pill of the sign-in screens (components/LangSwitch.jsx). Since 1 Dec the pill is no longer on the app's own screens: above a
+// lesson it looked like "translate this plan". The plan's language is the CLASS's medium (the school leader's setting), not this. Three modes:
 //   'hi'   Hindi only (the default): every .en span is hidden.
 //   'en'   English only: the Hindi that HAS an English translation (a .hi span, written by components/Bi.jsx) is hidden and the English takes its place
 //          at the same size. Text with no translation (the plan's own Hindi content, skill names without English) stays Hindi.
@@ -37,6 +38,12 @@ export const setLang = (lang) => {
   if (!LANGS.includes(lang)) return;
   try { localStorage.setItem(LANG_KEY, lang); localStorage.removeItem(OLD_KEY); } catch { /* private mode: applies until reload */ }
   applyLanguage(lang);
+};
+
+// An English-medium class (class_medium 'en', 1 Dec): when its teacher signs in, the app starts in English if it was in Hindi.
+// She can still change it (Profile, "App language"); a Hindi-medium teacher's choice is never changed.
+export const startLanguageFor = (medium) => {
+  if (medium === 'en' && getLang() === 'hi') setLang('en');
 };
 
 // For text that cannot carry a .hi/.en span (a pop-up, a confirm box, a message kept as a string, a placeholder):

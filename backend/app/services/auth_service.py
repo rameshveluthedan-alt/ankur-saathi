@@ -171,6 +171,8 @@ async def _profile(db, row) -> dict:
            "employee_code": row["phone_hash"] if _CODE_RE.fullmatch(str(row["phone_hash"] or "")) else None}
     # the school leader confirms the consent statement once, at the first sign-in (a demonstration school carries its own statement)
     out["consent_needed"] = bool(row["role"] == "school_admin" and not await latest_consent(db, row["school_id"]))
+    from app.services import class_medium               # the class's medium of instruction (1 Dec): the plans follow it; set by the school leader, shown to the teacher
+    out["class_medium"] = await class_medium.get(db, row["id"])
     return out
 
 
@@ -351,12 +353,15 @@ async def admin_teachers(db, admin_id) -> list:
     admin = await session_row(db, admin_id)
     _admin_only(admin)
     now = datetime.now(timezone.utc)
-    rows = await db.fetch("""SELECT t.id, t.phone_hash, t.role, t.pin_hash IS NOT NULL AS has_pin, t.must_change_pin, t.locked_until, t.last_active_at, t.is_demo, t.pin_fixed,
+    from app.services import class_medium
+    medium_col = "t.class_medium" if await class_medium.ensure_column(db) else "'hi'"          # the class's medium (1 Dec), set from this list
+    rows = await db.fetch(f"""SELECT t.id, t.phone_hash, t.role, t.pin_hash IS NOT NULL AS has_pin, t.must_change_pin, t.locked_until, t.last_active_at, t.is_demo, t.pin_fixed, {medium_col} AS class_medium,
                                     (SELECT count(*) FROM children c WHERE c.teacher_id = t.id AND c.is_active) AS children
                              FROM teachers t WHERE t.school_id = $1 ORDER BY t.created_at""", admin["school_id"])
     return [{"teacher_id": str(r["id"]), "code": display_code(r["phone_hash"]), "role": r["role"], "children": r["children"], "has_pin": r["has_pin"],
              "must_change_pin": r["must_change_pin"], "locked": bool(r["locked_until"] and r["locked_until"] > now), "pin_fixed": r["pin_fixed"], "is_demo": r["is_demo"],
-             "last_active_at": r["last_active_at"].isoformat() if r["last_active_at"] else None, "is_you": str(r["id"]) == str(admin_id)} for r in rows]
+             "last_active_at": r["last_active_at"].isoformat() if r["last_active_at"] else None, "is_you": str(r["id"]) == str(admin_id),
+             "class_medium": r["class_medium"]} for r in rows]
 
 
 async def _target(db, admin_id, teacher_id):
@@ -379,6 +384,22 @@ async def admin_reset_pin(db, admin_id, teacher_id) -> dict:
                      target["id"], hash_pin(temp))
     await log_event(db, target["id"], "pin_reset_by_admin", f"by {admin['id']}")
     return {"temporary_pin": temp, "note": "Shown once. Give it to the teacher: it only lets them choose a new password."}
+
+
+async def admin_set_class_medium(db, admin_id, teacher_id, medium: str) -> dict:
+    """The school leader sets the medium of one of her school's classes (her own too). A shared demo account is refused: other testers use it."""
+    from app.services import class_medium
+    admin, target = await _target(db, admin_id, teacher_id)
+    if target["pin_fixed"]:
+        raise AuthError("This is a shared demo account: its class medium cannot be changed here.", 403, "pin_fixed")
+    try:
+        v = await class_medium.set_medium(db, target["id"], medium)
+    except ValueError as e:
+        raise AuthError(str(e), 400, "invalid")
+    except RuntimeError as e:
+        raise AuthError(str(e), 503, "unavailable")
+    await log_event(db, target["id"], "class_medium_set", f"{v} by {admin['id']}")
+    return {"teacher_id": str(target["id"]), "class_medium": v}
 
 
 async def admin_unlock(db, admin_id, teacher_id) -> dict:

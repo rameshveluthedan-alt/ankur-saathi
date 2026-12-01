@@ -13,7 +13,7 @@ let JSDOM;
 try { ({ JSDOM } = await import('jsdom')); } catch (e) { console.log('SKIPPED: jsdom is not installed. To run this test: cd pwa; npm install --save-dev jsdom@24'); process.exit(0); }
 const here = path.dirname(fileURLToPath(import.meta.url)); const src = path.join(here, '..', 'src'); const out = path.join(here, `.tmp-uireview-${process.pid}`);
 process.on('exit', () => fs.rmSync(out, { recursive: true, force: true }));      // the temporary build folder is always removed, even if a check fails
-const API = ['login', 'setToken', 'adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent'];
+const API = ['login', 'setToken', 'adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent', 'adminSetClassMedium'];
 const stubs = { '../App': 'export const useAuth = () => globalThis.__auth;', 'react-router-dom': 'export const useNavigate = () => () => {};', './ChangePinScreen': 'export const PinChangeForm = () => null;',
   '../services/api': API.map((n) => `export const ${n} = (...a) => globalThis.__api.${n}(...a);`).join('\n') };
 await build({ entryPoints: { login: path.join(src, 'screens/LoginScreen.jsx'), account: path.join(src, 'screens/AccountScreen.jsx'), errors: path.join(src, 'services/errors.js'), network: path.join(src, 'services/network.js') },

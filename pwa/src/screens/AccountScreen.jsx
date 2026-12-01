@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { backOrHome } from '../services/backHistory';
 import { useAuth } from '../App';
-import { adminSchool, adminTeachers, adminResetPin, adminUnlock, adminRecordConsent } from '../services/api';
+import { adminSchool, adminTeachers, adminResetPin, adminUnlock, adminRecordConsent, adminSetClassMedium } from '../services/api';
 import { CONSENT } from '../services/consent';
 import { PinChangeForm } from './ChangePinScreen';
 import { setLang, bi } from '../services/language';
@@ -15,7 +15,7 @@ import { reviewWaitingCount } from '../offline/reviewQueue';
 const GRADE_HI = { balvatika: 'बालवाटिका', grade_1: 'कक्षा 1', grade_2: 'कक्षा 2', grade_3: 'कक्षा 3' };
 
 export default function AccountScreen() {
-  const { teacher, logout } = useAuth();
+  const { teacher, setTeacher, logout } = useAuth();
   const navigate = useNavigate();
   const isAdmin = teacher.role === 'school_admin';
   const [showPin, setShowPin] = useState(false);
@@ -36,6 +36,19 @@ export default function AccountScreen() {
            `Log out? ${waiting} plan(s) made with no internet have not been sent yet; logging out removes them for good. Connect to the internet first to send them.`)
       : bi('लॉग आउट करें? इस फ़ोन पर रखी योजनाएँ और वर्कशीट हट जाएँगी।', 'Log out? The plans and worksheets kept on this phone will be removed.');
     if (window.confirm(text)) logout();
+  };
+  // the class's medium (1 Dec): set by the school leader for each of her school's teachers (her own too); the teacher sees it, the plans follow it
+  const MEDIUM = { hi: ['हिंदी माध्यम', 'Hindi medium'], en: ['अंग्रेज़ी माध्यम', 'English medium'] };
+  const changeMedium = async (t, medium) => {
+    const [mhi, men] = MEDIUM[medium];
+    if (!window.confirm(bi(`${t.code} की कक्षा का माध्यम बदलकर "${mhi}" करें? उनकी नई योजनाएँ और वर्कशीट इसी भाषा में बनेंगी।`,
+                           `Change ${t.code}'s class to ${men}? Their new plans and worksheets will be made in this language.`))) return;
+    setError('');
+    try {
+      await adminSetClassMedium(t.teacher_id, medium);
+      if (t.is_you) setTeacher({ ...teacher, class_medium: medium });
+      load();
+    } catch (e) { setError(e.message); }
   };
   const [shorter, setShorter] = useState(getFamiliarMode);        // "छोटी स्क्रीन": the plan screen folds the one-line scripts and the anchor card
   const toggleShorter = (on) => { setFamiliarMode(on); setShorter(on); };
@@ -73,6 +86,10 @@ export default function AccountScreen() {
         <div style={{ fontSize: '0.875rem', marginTop: 4 }}><Bi hi="स्कूल" en="School" inline />: <b>{teacher.school_code}</b></div>
         <div style={{ fontSize: '0.875rem', marginTop: 4 }}><Bi hi="भूमिका" en="Role" inline />: <b>{isAdmin ? <Bi hi="स्कूल लीडर" en="School leader" inline /> : <Bi hi="शिक्षक" en="Teacher" inline />}</b></div>
         <div style={{ fontSize: '0.875rem', marginTop: 4 }}><Bi hi="कक्षाएँ" en="Grades" inline />: {(teacher.enrolled_grades || []).map(g => GRADE_HI[g] || g).join(', ')}</div>
+        <div style={{ fontSize: '0.875rem', marginTop: 4 }} data-testid="class-medium">
+          <Bi hi="कक्षा का माध्यम" en="Class medium" inline />: <b><Bi hi={MEDIUM[teacher.class_medium === 'en' ? 'en' : 'hi'][0]} en={MEDIUM[teacher.class_medium === 'en' ? 'en' : 'hi'][1]} inline /></b>
+          <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}> · {isAdmin ? <Bi hi="नीचे बदलें" en="change it below" inline /> : <Bi hi="स्कूल लीडर तय करते हैं" en="set by your school leader" inline />}</span>
+        </div>
         {teacher.is_demo && <div style={{ fontSize: '0.75rem', color: 'var(--info)', marginTop: 6 }}><Bi hi="डेमो अकाउंट: काल्पनिक डेटा" en="Demo account: fictional data" inline /></div>}
         {/* at the top, not after the leader's list; signing out removes this phone's offline copies, so it asks first */}
         <button type="button" className="btn btn-secondary" data-testid="logout" onClick={confirmLogout} style={{ marginTop: 10, flexDirection: 'column', gap: 0 }}>
@@ -81,17 +98,19 @@ export default function AccountScreen() {
       </div>
 
       <div className="card" data-testid="language-card">
-        <h3 style={{ marginBottom: 6 }}>🔤 <Bi hi="भाषा" en="Language" inline /></h3>
-        <div role="radiogroup" aria-label="भाषा / Language" data-testid="lang-options">
-          {[['hi', 'hindi-only', 'हिंदी', 'Hindi'], ['en', 'lang-opt-en', 'अंग्रेज़ी', 'English']].map(([id, testid, hi, en]) => (
+        {/* the APP language (1 Dec): buttons and menus, this phone's choice. Each option in its own script, so a teacher always finds hers.
+            The plan's language is the class's medium (above), not this. */}
+        <h3 style={{ marginBottom: 6 }}>🔤 <Bi hi="ऐप की भाषा" en="App language" inline /></h3>
+        <div role="radiogroup" aria-label="ऐप की भाषा / App language" data-testid="lang-options">
+          {[['hi', 'hindi-only', 'हिन्दी'], ['en', 'lang-opt-en', 'English']].map(([id, testid, name]) => (
             <label key={id} style={{ display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, fontSize: '0.9375rem', cursor: 'pointer' }}>
               <input type="radio" name="app_language" value={id} checked={lang === id} onChange={() => setLang(id)} data-testid={testid} />
-              <span><Bi hi={hi} en={en} inline /></span>
+              <span lang={id}>{name}</span>
             </label>
           ))}
         </div>
-        <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: 2 }}>
-          <Bi hi="ऊपर के हिं / EN बटन से भी बदलें। योजना की अपनी सामग्री हिंदी में रहती है; कौशल कोड और रोल नंबर हर भाषा में दिखते हैं। यह सेटिंग इसी फ़ोन पर रहती है।" en="Also switched with the हिं / EN button at the top. The plan's own content stays in Hindi; skill codes and roll numbers show in every language. This setting stays on this phone." />
+        <p style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: 2 }} data-testid="app-language-hint">
+          <Bi hi="बटन और मेन्यू की भाषा। योजना की भाषा आपकी कक्षा के माध्यम से तय होती है (ऊपर)। यह सेटिंग इसी फ़ोन पर रहती है।" en="Changes buttons and menus. Lesson plans follow your class's medium (above). This setting stays on this phone." />
         </p>
         <label style={{ display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, fontSize: '0.9375rem', cursor: 'pointer', marginTop: 6 }}>
           <input type="checkbox" checked={shorter} onChange={(e) => toggleShorter(e.target.checked)} data-testid="shorter-screen" />
@@ -153,6 +172,16 @@ export default function AccountScreen() {
                   {t.role === 'school_admin' ? <Bi hi="स्कूल लीडर" en="School leader" inline /> : <Bi hi="शिक्षक" en="Teacher" inline />} · {t.children} <Bi hi="बच्चे" en="children" inline />
                   {t.locked && <> · 🔒 <Bi hi="बंद" en="locked" inline /></>}{t.must_change_pin && <> · <Bi hi="नया पासवर्ड बाकी" en="waiting for a new password" inline /></>}{!t.has_pin && <> · <Bi hi="पासवर्ड नहीं" en="no password" inline /></>}
                 </span>
+                {!t.pin_fixed && (
+                  <label style={{ display: 'block', fontSize: '0.75rem', marginTop: 4 }}>
+                    <Bi hi="माध्यम" en="Medium" inline />:{' '}
+                    <select value={t.class_medium === 'en' ? 'en' : 'hi'} onChange={(e) => changeMedium(t, e.target.value)} data-testid={`medium-${t.teacher_id}`}
+                      style={{ fontSize: '0.8125rem', minHeight: 36, fontFamily: 'inherit' }}>
+                      <option value="hi">{bi(MEDIUM.hi[0], MEDIUM.hi[1])}</option>
+                      <option value="en">{bi(MEDIUM.en[0], MEDIUM.en[1])}</option>
+                    </select>
+                  </label>
+                )}
               </div>
               {t.locked && <button type="button" className="btn btn-secondary btn-small" data-testid={`unlock-${t.teacher_id}`} onClick={() => unlock(t)}><Bi hi="खोलें" en="Unlock" inline /></button>}
               {!t.is_you && (t.pin_fixed

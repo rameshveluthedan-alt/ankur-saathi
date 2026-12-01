@@ -7,7 +7,7 @@ from fastapi import APIRouter, HTTPException, Request
 from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.security import ensure_owner
-from app.models.schemas import ChangePinRequest, ConsentRequest, LoginRequest, LoginResponse, RegisterTeacherRequest
+from app.models.schemas import ChangePinRequest, ClassMediumRequest, ConsentRequest, LoginRequest, LoginResponse, RegisterTeacherRequest
 from app.services import auth_service, register_service
 
 auth_router = APIRouter()
@@ -127,6 +127,16 @@ async def admin_reset_pin(target_id: str, request: Request):
     async with get_db() as db:
         try:
             return await auth_service.admin_reset_pin(db, request.state.session.teacher_id, target_id)
+        except auth_service.AuthError as e:
+            _raise(e)
+
+
+@auth_router.post("/admin/teachers/{target_id}/class-medium", tags=["Admin"])
+async def admin_set_class_medium(target_id: str, req: ClassMediumRequest, request: Request):
+    """The school leader sets a class's medium of instruction: 'hi' (Hindi) or 'en' (English). The teacher's next plans follow it."""
+    async with get_db() as db:
+        try:
+            return await auth_service.admin_set_class_medium(db, request.state.session.teacher_id, target_id, req.medium)
         except auth_service.AuthError as e:
             _raise(e)
 

@@ -11,7 +11,7 @@ try { ({ JSDOM } = await import('jsdom')); } catch (e) { console.log('SKIPPED: j
 const here = path.dirname(fileURLToPath(import.meta.url)); const src = path.join(here, '..', 'src'); const out = path.join(here, `.tmp-consent-${process.pid}`);
 process.on('exit', () => fs.rmSync(out, { recursive: true, force: true }));
 
-const API = ['adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent'];
+const API = ['adminSchool', 'adminTeachers', 'adminResetPin', 'adminUnlock', 'adminRecordConsent', 'adminSetClassMedium'];
 const stubs = {
   '../App': 'export const useAuth = () => globalThis.__auth;',
   'react-router-dom': 'export const useNavigate = () => () => {};',

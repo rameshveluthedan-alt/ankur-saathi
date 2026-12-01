@@ -104,7 +104,7 @@ check('the stylesheet hides the .en spans in Hindi, and the .hi spans in English
   assert.match(read('index.css'), /body\.hide-en \.en\s*\{\s*display:\s*none;\s*\}/);
   assert.match(read('index.css'), /body\.lang-en \.hi\s*\{\s*display:\s*none;\s*\}/);
 });
-check('the setting is applied before the first paint; the pill is on every screen and the Profile screen has the three options', () => {
+check('the setting is applied before the first paint; the pill is on the sign-in screens and the Profile screen has the app language', () => {
   assert.ok(/applyLanguage\(\)/.test(read('main.jsx')));
   assert.ok(read('App.jsx').includes('<LangSwitch />'));
   const acc = read('screens/AccountScreen.jsx');

@@ -56,6 +56,11 @@ class LoginResponse(BaseModel):
     consent_needed: bool = False          # the school leader must confirm the consent statement before anything else (once)
     join_code: Optional[str] = None       # only when a registration (a practice database) created a new school
     expires_in_hours: Optional[float] = None
+    class_medium: str = "hi"              # the class's medium of instruction, 'hi' or 'en' (1 Dec): the plans follow it; set by the school leader
+
+
+class ClassMediumRequest(BaseModel):
+    medium: str                           # 'hi' or 'en'
 
 
 # ============================================================================

@@ -76,9 +76,10 @@ function AppShell() {
   );
   if (teacher.must_change_pin) return <><UpdateBanner /><LangSwitch /><ChangePinScreen forced /></>;       // a first sign-in or a reset by the school leader: choose a new password first
   if (teacher.consent_needed) return <><UpdateBanner /><LangSwitch /><ConsentGate /></>;                   // the school leader confirms the consent statement, once, before anything else
+  // no हिं / EN pill on the app's own screens (1 Dec): above a lesson it looked like "translate this plan". The app language is on Profile;
+  // the plan's language is the class's medium. The sign-in screens above keep the pill, so anyone can read them.
   return (
     <>
-      <LangSwitch />
       <div style={{ position: 'sticky', top: 0, zIndex: 30 }}>
         <UpdateBanner />
         <OfflineBanner />

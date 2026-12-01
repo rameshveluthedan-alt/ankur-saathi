@@ -97,6 +97,8 @@ export const refreshSession = () => request('/auth/refresh', { method: 'POST' })
 // The school leader: accounts only, never a child's data
 export const adminSchool = () => request('/admin/school');
 export const adminTeachers = () => request('/admin/teachers');
+// The school leader sets a class's medium of instruction ('hi' or 'en', 1 Dec): that teacher's next plans follow it
+export const adminSetClassMedium = (teacherId, medium) => request(`/admin/teachers/${teacherId}/class-medium`, { method: 'POST', body: JSON.stringify({ medium }) });
 export const adminResetPin = (id) => request(`/admin/teachers/${id}/reset-pin`, { method: 'POST' });
 export const adminUnlock = (id) => request(`/admin/teachers/${id}/unlock`, { method: 'POST' });
 export const adminRecordConsent = (version) => request('/admin/school/consent', { method: 'POST', body: JSON.stringify({ version }) });

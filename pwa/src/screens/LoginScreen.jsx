@@ -3,7 +3,7 @@ import { useAuth } from '../App';
 import { login, setToken } from '../services/api';
 import Bi from '../components/Bi';
 import HowItWorks from '../components/HowItWorks';
-import { bi } from '../services/language';
+import { bi, startLanguageFor } from '../services/language';
 
 // Published demo accounts (fictional data only). Shown for reviewers; set VITE_DEMO_HINT=false for a real school.
 // If you change the demo passwords with scripts/auth_admin.py, change them here too: pwa/tests/demo_accounts.test.mjs checks that this list and the access guide agree.
@@ -59,6 +59,7 @@ export default function LoginScreen() {
       const data = await login(code, password);
       setToken(data.token, data.teacher_id);
       const { token, join_code, ...profile } = data;
+      startLanguageFor(profile.class_medium);             // at a sign-in only: an English-medium class's teacher starts in English (1 Dec)
       setTeacher(profile);
     } catch (e) { setError(e.message || bi('लॉगिन नहीं हो सका', 'Could not sign in')); }
     setLoading(false);

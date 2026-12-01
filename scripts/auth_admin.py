@@ -10,6 +10,8 @@ Operator tools for sign-in (docs/AUTH.md and docs/DEMO_ACCESS.md). An account is
   python scripts/auth_admin.py create-school --school PILOT-01 --leader PLA001 --teachers PLT001,PLT002 [--grades 1,2,3]   a REAL school (temporary passwords shown once)
       [--block NAME] [--district NAME] [--printer yes|no]   the school's block and district (for the progress export and mentor report) and whether it can print (default no)
   python scripts/auth_admin.py create-account --school PILOT-01 --code PLT003                                            one more teacher in a real school
+      create-school / create-account [--medium hi|en]   the classes' medium of instruction (default hi, Hindi medium; en = English medium: plans in English)
+  python scripts/auth_admin.py set-medium --code PLT003 --medium en                                         change one class's medium (the school leader can, on Profile)
 
 The demo accounts hold FICTIONAL data only. Their passwords are published to reviewers, so they are not secrets:
   * the shared demo accounts have a FIXED password (cannot be changed or reset), so one reviewer cannot lock out another;
@@ -33,7 +35,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backend"))
 sys.path.insert(0, os.path.dirname(__file__))
 
 import anchor_common as ac
-from app.services import auth_service as auth, register_service as rs
+from app.services import auth_service as auth, register_service as rs, class_medium
 from demo_accounts import DEMO_SCHOOL, DEMO_TEACHER, LEADER, PRACTICE, TEST_CODE_RE
 from migrate_to_employee_codes import migrate, describe
 
@@ -120,6 +122,15 @@ async def cmd_unlock(db, args):
     print("Unlocked." if n.endswith("1") else "No account with that employee code.")
 
 
+async def cmd_set_medium(db, args):
+    """One class's medium of instruction (hi or en). Its next plans follow it; plans already made keep theirs."""
+    tid = await db.fetchval("SELECT id FROM teachers WHERE phone_hash = $1", account_id(args.code))
+    if not tid:
+        sys.exit("No account with that employee code.")
+    v = await class_medium.set_medium(db, tid, args.medium)
+    print(f"{auth.normalise_code(args.code) or args.code}'s class is now {'English' if v == 'en' else 'Hindi'} medium.")
+
+
 async def cmd_list(db, args):
     rows = await db.fetch("""SELECT t.phone_hash AS code, s.school_code, t.role, t.pin_hash IS NOT NULL AS has_pin, t.is_demo, t.pin_fixed, t.must_change_pin,
                                     (t.locked_until > now()) AS locked FROM teachers t JOIN schools s ON s.id = t.school_id ORDER BY s.school_code, t.created_at""")
@@ -142,13 +153,15 @@ def _real_code_problem(code: str, school: str = None):
     return None
 
 
-async def _new_account(db, code: str, school: str, grades: list) -> dict:
+async def _new_account(db, code: str, school: str, grades: list, medium: str = "hi") -> dict:
     """Register one REAL account (the first in a new school becomes its leader) and give it a temporary password it must change."""
     me = await rs.register_teacher(db, code, school, grades, enforce_join=False)
     temp = auth.temporary_pin()
     await set_pin(db, code, temp, fixed=False, demo=False, must_change=True, school=school.strip().upper())
     role = await db.fetchval("SELECT role FROM teachers WHERE id = $1", me["teacher_id"])
-    return {"code": auth.normalise_code(code), "role": role, "temporary_password": temp}
+    if medium != "hi":                                  # Hindi is the column's default; an English-medium class is set here (1 Dec)
+        await class_medium.set_medium(db, me["teacher_id"], medium)
+    return {"code": auth.normalise_code(code), "role": role, "temporary_password": temp, "medium": medium}
 
 
 async def cmd_create_school(db, args):
@@ -169,9 +182,9 @@ async def cmd_create_school(db, args):
     if problems:
         sys.exit("Nothing was created:\n  - " + "\n  - ".join(problems))
     grades = [g.strip() for g in (args.grades or "1,2,3").split(",") if g.strip()]
-    made = [await _new_account(db, args.leader, school, grades)]
+    made = [await _new_account(db, args.leader, school, grades, getattr(args, "medium", "hi"))]
     for c in teachers:
-        made.append(await _new_account(db, c, school, grades))
+        made.append(await _new_account(db, c, school, grades, getattr(args, "medium", "hi")))
     await db.execute("UPDATE schools SET block_name = $2, district_name = $3, has_printer = $4 WHERE school_code = $1",
                      school, details["block"], details["district"], details["printer"])
     _print_made(school, made)
@@ -211,21 +224,22 @@ async def cmd_create_account(db, args):
         problem = f"{auth.normalise_code(args.code)} is already in use"
     if problem:
         sys.exit(f"Nothing was created: {problem}")
-    made = await _new_account(db, args.code, school, [g.strip() for g in (args.grades or "1,2,3").split(",") if g.strip()])
+    made = await _new_account(db, args.code, school, [g.strip() for g in (args.grades or "1,2,3").split(",") if g.strip()], getattr(args, "medium", "hi"))
     _print_made(school, [made])
 
 
 def _print_made(school: str, made: list):
     print(f"\nSchool {school}. Give each person their code and temporary password IN PERSON (it is shown only now):")
     for m in made:
-        print(f"  {m['code']:<8} {('school leader' if m['role'] == 'school_admin' else m['role']):<14} temporary password: {m['temporary_password']}")
+        print(f"  {m['code']:<8} {('school leader' if m['role'] == 'school_admin' else m['role']):<14} temporary password: {m['temporary_password']}"
+              + ("   (English medium)" if m.get("medium") == "en" else ""))
     print("At the first sign-in each one chooses their own password (6-12 letters or digits). The school leader confirms the consent statement once,\n"
           "and can later unlock or reset a teacher's password. Each teacher then uploads the class register (Profile).")
 
 
 async def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["demo-setup", "restore-practice", "set-pin", "unlock", "list", "create-school", "create-account"])
+    ap.add_argument("command", choices=["demo-setup", "restore-practice", "set-pin", "unlock", "list", "create-school", "create-account", "set-medium"])
     ap.add_argument("--school", help="create-school / create-account: the school code (3 to 25 letters, digits or dashes)")
     ap.add_argument("--leader", help="create-school: the school leader's employee code")
     ap.add_argument("--teachers", help="create-school: the teachers' employee codes, comma-separated")
@@ -235,6 +249,7 @@ async def main():
     ap.add_argument("--grades", help="create-school / create-account: the grades taught, e.g. 1,2,3 (default)")
     ap.add_argument("--code", "--phone", dest="code", help="the employee code, for example MPT101 (--phone is the old name of this option)")
     ap.add_argument("--pin", help="the password")
+    ap.add_argument("--medium", choices=["hi", "en"], default="hi", help="create-school / create-account / set-medium: the class's medium of instruction (hi = Hindi, the default; en = English)")
     ap.add_argument("--fixed", action="store_true", help="a shared demo account: the password cannot be changed or reset")
     ap.add_argument("--demo", action="store_true", help="mark as a demo account (a banner is shown; fictional data only)")
     ap.add_argument("--must-change", action="store_true", help="the teacher must choose a new password at the next sign-in")
@@ -243,7 +258,7 @@ async def main():
     ap.add_argument("--practice-pin", default=os.environ.get("DEMO_PRACTICE_PIN", "3917"), help="the published password of the practice account (default 3917)")
     ac.add_db_args(ap)
     args = ap.parse_args()
-    if args.command in ("set-pin", "unlock") and not args.code:
+    if args.command in ("set-pin", "unlock", "set-medium") and not args.code:
         ap.error("--code is required")
     if args.command == "set-pin" and not args.pin:
         ap.error("--pin is required")
@@ -254,7 +269,7 @@ async def main():
     db = await ac.connect(args)
     try:
         await {"demo-setup": cmd_demo_setup, "restore-practice": cmd_restore_practice, "set-pin": cmd_set_pin, "unlock": cmd_unlock, "list": cmd_list,
-               "create-school": cmd_create_school, "create-account": cmd_create_account}[args.command](db, args)
+               "create-school": cmd_create_school, "create-account": cmd_create_account, "set-medium": cmd_set_medium}[args.command](db, args)
     finally:
         await db.close()
 

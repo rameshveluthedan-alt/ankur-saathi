@@ -45,6 +45,7 @@ The operator makes them, never in the demo school and never with a demo-style co
 leader (the school's admin) and its teachers, each with a temporary password printed ONCE: give it in person. At the first sign-in each person
 chooses their own password; the leader confirms the consent statement once. `create-account --school PILOT-01 --code PLT003` adds a teacher.
 Codes already in use, a code given twice, an existing school and the demo school are refused before anything is made (`backend/tests/test_real_accounts.py`).
+**Class medium (1 Dec 2026):** each class (a teacher is one class) is Hindi medium (`hi`, the default and every account made before) or English medium (`en`): `--medium en` on create-school / create-account, or `set-medium --code PLT003 --medium en`. The **school leader** sets it on Profile, in her list of teachers (her own class too; a shared demo account is refused); the teacher sees it and cannot change it, because her plans follow it. A mixed school is teachers with different mediums. The **app language** (buttons and menus) is separate: the phone's own choice on Profile ('App language'), and the हिं / EN pill only on the sign-in screens; at a sign-in it starts in the class's medium. The column (`db/schema/14_class_medium.sql`) is added by the app on first use (`backend/tests/test_class_medium.py`).
 
 ## Demo and test accounts
 `is_demo` accounts show a banner (fictional data only). `pin_fixed` accounts are **shared**, so their password cannot be changed or
