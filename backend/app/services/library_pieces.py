@@ -17,6 +17,7 @@ from dataclasses import asdict
 from app.services import writing_sheets
 from app.services import diagnostic_fit
 from app.services import worksheet_fit
+from app.services import dot_groups
 from app.services import script_check
 from app.services.answer_keys import compute_answer_keys          # computed by code (handover item 10): the same rules as a live plan
 from app.services.cfu import clean_plan_cfu
@@ -152,6 +153,7 @@ def check_teach_piece(piece: dict, skill: dict, mistakes: list, length: str, pla
     repairs += [f"diagnostic: {l}" for l in plan_service.clean_worksheet_diagnostics(mini, kb)]
     repairs += [f"diagnostic fit: {l}" for l in diagnostic_fit.check_diagnostic_fit(mini)]
     repairs += [f"instruction fit: {l}" for l in worksheet_fit.check_worksheet_fit(mini)]
+    repairs += [f"dots in fives: {l}" for l in dot_groups.group_dots(mini)]
     _fixed, _left = script_check.check_plan_script(mini)
     repairs += [f"stray letter: {l}" for l in _fixed]
     fatal += [f"stray letter: {l}" for l in _left]          # a stored library piece must not keep a word nobody can read

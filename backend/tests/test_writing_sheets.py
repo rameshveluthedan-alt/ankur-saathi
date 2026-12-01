@@ -421,7 +421,7 @@ def unit_observed():
     odd = W.structure_item({"item_type": "symbol_grid", "grid": [{"s": "○"}, {"s": "○"}, {"s": "△"}, {"s": "○"}], "target": {"odd_one_out": True}, "problem_hi": "जो अलग है उसे काटें।"})
     col = W.structure_item({"item_type": "symbol_grid", "grid": [{"s": "○", "colour": "red"}, {"s": "○", "colour": "blue"}, {"s": "△", "colour": "red"}, {"s": "□"}], "target": {"colour": "red"}, "problem_hi": "x"})
     check("odd one out: the one cell that differs (cell 3); a colour rule is dropped (27 Nov: no colour on paper or on the board)", odd["answer"] == "खाना 3" and col is None, (odd["answer"], col))
-    check("compare_boxes: 'more' with 6 and 4 is क, drawn as 'क: ★★★★★★ | ख: ★★★★'", cb["answer"] == "क" and cb["board_hi"] == "क: ★★★★★★   |   ख: ★★★★", cb["board_hi"])
+    check("compare_boxes: 'more' with 6 and 4 is क, drawn in fives as 'क: ★★★★★  ★ | ख: ★★★★' (1 Dec)", cb["answer"] == "क" and cb["board_hi"] == "क: ★★★★★  ★   |   ख: ★★★★", cb["board_hi"])
     check("...'more' with 3 and 7 is ख, and 'less' with 3 and 7 is क", W.structure_item({"item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 7}, "ask": "more"})["answer"] == "ख"
           and W.structure_item({"item_type": "compare_boxes", "a": {"s": "●", "count": 3}, "b": {"s": "●", "count": 7}, "ask": "less"})["answer"] == "क")
     odd2 = W.structure_item({"item_type": "symbol_grid", "grid": [{"s": "○", "size": "big"}, {"s": "△", "size": "big"}, {"s": "□", "size": "big"}, {"s": "○", "size": "small"}], "target": {"odd_one_out": True}, "problem_hi": "x"})

@@ -25,6 +25,7 @@ from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
 from app.services import diagnostic_fit
 from app.services import worksheet_fit
+from app.services import dot_groups
 from app.services import prep_tidy
 from app.services import script_check
 from app.services.answer_keys import fix_plan_answer_keys
@@ -1679,6 +1680,11 @@ async def generate_dainik_yojana(
             print(f"   Instruction fit: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Instruction fit check skipped: {type(e).__name__}: {e}")
+    try:                                         # a row of 6+ dots is drawn in fives (1 Dec: "• • • • • • • •" is hard to count from the board)
+        for line in dot_groups.group_dots(plan_json):
+            print(f"   Dots in fives: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Dots in fives skipped: {type(e).__name__}: {e}")
     script_warnings = []
     try:                                         # a letter of another script inside a Hindi word (30 Nov: "बोर्D", "स्트रॉ"): repaired when the word can be known, else a warning
         script_fixes, script_warnings = script_check.check_plan_script(plan_json)

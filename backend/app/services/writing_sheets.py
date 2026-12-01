@@ -27,6 +27,8 @@ PURE (no database, no network): tested in backend/tests/test_writing_sheets.py.
 """
 import re
 
+from app.services.dot_groups import fives
+
 LEVELS = ("beginner", "progressor", "proficient")
 _WRITING = re.compile(r"^L\d+\.7\.\d+$")
 DICTATION = {"L2.7.1"}
@@ -452,7 +454,7 @@ def structure_item(p: dict):
             return None
         more = "क" if na > nb else "ख"
         q.update({"a": {"s": sa, "count": na}, "b": {"s": sb, "count": nb}, "answer": more if p["ask"] == "more" else ("ख" if more == "क" else "क"),
-                  "board_hi": f"क: {sa * na}   |   ख: {sb * nb}"})
+                  "board_hi": f"क: {fives(sa, na)}   |   ख: {fives(sb, nb)}"})          # in fives (1 Dec, services/dot_groups.py)
         return q
     try:
         la, lb = int(p.get("a")), int(p.get("b"))
