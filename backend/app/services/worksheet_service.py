@@ -174,7 +174,13 @@ def render_worksheet(
     if any(isinstance(p, dict) and p.get("item_type") == "symbol_grid" for p in worksheet.get("problems") or []):
         from app.services.writing_sheets import paper_safe_worksheet
         worksheet = paper_safe_worksheet(worksheet)        # no colour on paper (27 Nov): a plan stored earlier is printed the same way as a new one
-    
+    try:                                                   # the instruction fits the questions (1 Dec): a plan stored earlier is printed the same way as a new one
+        from app.services.worksheet_fit import fit_sheet
+        worksheet = dict(worksheet)                        # only the instruction keys change: the stored plan is not touched
+        fit_sheet(worksheet)
+    except Exception:
+        pass
+
     problems_raw = worksheet.get("problems", [])
     instructions_hi = _polite(worksheet.get("instructions_hi", "सभी प्रश्न हल करें। अपना काम दिखाएँ।"))
     instructions_en = worksheet.get("instructions_en", "Solve all problems. Show your work.")

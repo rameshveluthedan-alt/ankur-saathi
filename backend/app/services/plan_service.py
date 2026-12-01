@@ -24,6 +24,7 @@ from app.services import group_skills as _group_skills
 from app.services.resources_item import build_resources_item, put_resources_item
 from app.services import writing_sheets
 from app.services import diagnostic_fit
+from app.services import worksheet_fit
 from app.services import prep_tidy
 from app.services import script_check
 from app.services.answer_keys import fix_plan_answer_keys
@@ -1673,6 +1674,11 @@ async def generate_dainik_yojana(
             print(f"   Diagnostic fit: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Diagnostic fit check skipped: {type(e).__name__}: {e}")
+    try:                                         # the sheet's instruction fits its questions (1 Dec: "write each number in the box", and only questions 1 and 2 had one)
+        for line in worksheet_fit.check_worksheet_fit(plan_json):
+            print(f"   Instruction fit: {line}")
+    except Exception as e:      # never let a check break plan generation
+        print(f"   Instruction fit check skipped: {type(e).__name__}: {e}")
     script_warnings = []
     try:                                         # a letter of another script inside a Hindi word (30 Nov: "बोर्D", "स्트रॉ"): repaired when the word can be known, else a warning
         script_fixes, script_warnings = script_check.check_plan_script(plan_json)
