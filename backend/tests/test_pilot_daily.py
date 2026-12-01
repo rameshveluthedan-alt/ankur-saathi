@@ -73,6 +73,29 @@ ts = [{"id": "a", "school_code": "S1", "must_change_pin": True}, {"id": "b", "sc
 tp = pd.temporary_password_items(ts, {"a": first, "c": first}, {"a": "PLA001", "b": "PLT009", "c": "PLT003"})
 check("a temporary password is flagged only for an account that has signed in and still has it", len(tp) == 1 and tp[0].startswith("PLA001 (S1) signed in (first on 26 Nov)"), str(tp))
 
+# the plan checks (1 Dec): plan_content._checks, kept by services/plan_service.plan_checks
+t1, t2 = _dt(2026, 12, 1, 4, 0, tzinfo=pd.timezone.utc), _dt(2026, 12, 1, 5, 0, tzinfo=pd.timezone.utc)
+stray = "prep_hi[0]: a letter of another script inside «स्트रॉ»: read it before teaching"
+other = "worksheets.proficient problem 1 repeats a number the lesson or anchor already used: 352"
+import json as _json
+rows = [{"teacher_id": "a", "created_at": t1, "selected_competency_id": "N1.2.3", "source": "ai",
+         "checks": {"warnings": [stray, other], "repaired": {"dots in fives": 2, "materials": 3}}},
+        {"teacher_id": "b", "created_at": t2, "selected_competency_id": "N1.2.4", "source": "library",
+         "checks": _json.dumps({"warnings": [other], "repaired": {"instruction completed": 1}})},          # asyncpg hands jsonb over as text
+        {"teacher_id": "b", "created_at": t2, "selected_competency_id": "L1.3.2", "source": "library", "checks": None}]       # made before 1 Dec
+lines, follow = pd.plan_check_lines(rows, who)
+txt = "\n".join(lines)
+check("plan checks: the plans checked, the ones from before, and the repairs added up", "2 plan(s) checked; 1 made before the checks were kept" in lines[0]
+      and "materials 3" in lines[0] and "dots in fives 2" in lines[0] and "instruction completed 1" in lines[0], lines[0])
+check("plan checks: a warning in two plans is said once, naming both", txt.count("repeats a number") == 1 and "PLT001 N1.2.3" in txt and "PLT002 N1.2.4" in txt, txt)
+check("plan checks: a stray letter is marked '!' and goes to To follow up; the other warning does not", "! prep_hi[0]: a letter of another script" in txt and len(follow) == 1
+      and follow[0].startswith("PLT001 N1.2.3") and "stray letter left in the Hindi" in follow[0], follow)
+check("plan checks: no warnings says so", pd.plan_check_lines([dict(rows[0], checks={"warnings": [], "repaired": {}})], who)[0][-1] == "   No warnings left.")
+check("plan checks: a day of plans from before 1 Dec only says how many", pd.plan_check_lines([rows[2]], who)[0] == ["   0 plan(s) checked; 1 made before the checks were kept"])
+check("plan checks: the kinds a teacher would trip over", [pd.warning_kind(w)[1] for w in (stray, other, "worksheets.beginner problem 1: answer missing",
+      "worksheets.progressor: no question can show N1.2.3-M2 (it needs ...)", "x: a possible self-correction («...»)", "problem 3: the question states its own answer (18)")]
+      == [True, False, True, True, True, False])
+
 wrap = (ROOT / "scripts" / "pilot_report.ps1").read_text(encoding="utf-8")
 code_lines = "\n".join(l for l in wrap.splitlines() if not l.strip().startswith("#"))
 check("the wrapper runs only the read-only report", "pilot_daily.py" in code_lines and not re.search(r"auth_admin|nightly_reset|ai_usage|INSERT|UPDATE |DELETE ", code_lines), "")

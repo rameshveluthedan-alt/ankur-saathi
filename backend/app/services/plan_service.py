@@ -861,8 +861,8 @@ def validate_plan_shape(plan: dict, domain_id: str = None, extras: int = None, s
             m = re.search(r"(\d{1,3})\s*\+\s*(\d{1,3})", str(p.get("problem_hi") or ""))
             if m and tuple(sorted((int(m.group(1)), int(m.group(2))))) in taught[level]:
                 issues.append(f"worksheets.{level} problem {p.get('number')} repeats an example solved in the talking points")
-        for p in problems:
-            for k in ("number", "problem_hi", "answer"):
+        for p in problems:              # an observed, writing or reading-aloud sheet is watched or read, not marked: its items need no answer (1 Dec: 5 false warnings per Balvatika plan)
+            for k in ("number", "problem_hi") + (() if ws.get("sheet_kind") else ("answer",)):
                 if p.get(k) in (None, ""):
                     issues.append(f"worksheets.{level} problem {p.get('number', '?')}: {k} missing")
 
@@ -1670,18 +1670,22 @@ async def generate_dainik_yojana(
     except Exception as e:
         print(f"   Hindi style after the CFU step skipped: {type(e).__name__}: {e}")
 
+    repaired = Counter()                         # what the code checks below repaired, kept with the plan for the pilot report (plan_json['_checks'], 1 Dec)
     try:                                         # a labelled question must be able to show its mistake (30 Nov: 48 and 81 labelled as the teen-number mistake); after every repair, so the final numbers are judged
         for line in diagnostic_fit.check_diagnostic_fit(plan_json):
+            repaired["diagnostic label cleared"] += 1
             print(f"   Diagnostic fit: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Diagnostic fit check skipped: {type(e).__name__}: {e}")
     try:                                         # the sheet's instruction fits its questions (1 Dec: "write each number in the box", and only questions 1 and 2 had one)
         for line in worksheet_fit.check_worksheet_fit(plan_json):
+            repaired["instruction completed"] += 1
             print(f"   Instruction fit: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Instruction fit check skipped: {type(e).__name__}: {e}")
     try:                                         # a row of 6+ dots is drawn in fives (1 Dec: "• • • • • • • •" is hard to count from the board)
         for line in dot_groups.group_dots(plan_json):
+            repaired["dots in fives"] += 1
             print(f"   Dots in fives: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Dots in fives skipped: {type(e).__name__}: {e}")
@@ -1689,6 +1693,7 @@ async def generate_dainik_yojana(
     try:                                         # a letter of another script inside a Hindi word (30 Nov: "बोर्D", "स्트रॉ"): repaired when the word can be known, else a warning
         script_fixes, script_warnings = script_check.check_plan_script(plan_json)
         for line in script_fixes:
+            repaired["stray letter"] += 1
             print(f"   Stray letter: {line}")
     except Exception as e:      # never let a check break plan generation
         print(f"   Stray-letter check skipped: {type(e).__name__}: {e}")
@@ -1753,11 +1758,14 @@ async def generate_dainik_yojana(
     if served_from in ("ai", "library"):          # the materials list said once, and no "copy the worksheet" without a printer (30 Nov); a recorded sample keeps its reviewed list
         try:
             for line in prep_tidy.tidy_plan_prep(plan_json, bool(ctx.has_printer)):
+                repaired["materials"] += 1
                 print(f"   Materials: {line}")
         except Exception as e:      # never let a tidy break plan generation
             print(f"   Materials tidy skipped: {type(e).__name__}: {e}")
     writing_sheets.paper_safe(plan_json)            # the recorded sample plans and library plans too: no colour on paper or on the board (27 Nov)
     plan_json["served_from"] = served_from          # 'ai', or 'sample' when the AI limit was reached: the screen says so
+    # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
+    plan_json["_checks"] = plan_checks(validation_warnings, repaired)
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)
     plan_json["session_minutes"] = ctx.available_minutes if served_from in ("ai", "library") else int(plan_json.get("session_minutes") or SAMPLE_PLAN_MINUTES)
     if store:                                       # a plan prepared for the phone (offline) is returned, never stored as the day's plan
@@ -1810,6 +1818,17 @@ class OfflinePlanExists(Exception):
 
 
 OFFLINE_PLAN_MAX_BYTES = 600_000          # a library plan is about 50 KB; anything far larger is not one
+
+
+CHECKS_MAX_WARNINGS = 40
+
+
+def plan_checks(warnings, repaired) -> dict:
+    """What the checks found, kept with the plan (plan_json['_checks'], 1 Dec) so the pilot report can show it: the warnings that were left
+    (each cut to 300 characters, at most 40) and how many repairs of each kind were made. Never shown to the teacher; keys beginning with '_' are
+    skipped by the text checks."""
+    ws = [str(w)[:300] for w in (warnings or [])]
+    return {"warnings": ws[:CHECKS_MAX_WARNINGS], "more_warnings": max(0, len(ws) - CHECKS_MAX_WARNINGS), "repaired": dict(repaired or {})}
 
 
 def restamp_photo_sample(plan_json: dict, snapshot: dict, plan_date: date, domain_id: str) -> None:

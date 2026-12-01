@@ -15,7 +15,9 @@ What it shows, for the day (India time, 00:00 to 24:00):
   3. AI            calls and cost that day, by kind and by account (the meter, docs/AI_BUDGET.md)
   4. Review        per teacher: decisions recorded, children checked and how (photo, marked by the teacher, observation, reading aloud), and the levels given
   5. Class summary per skill that day: how many children are achieved / partly / not (counts only)
-  6. To follow up  the short list: never signed in, quiet, locked, wrong passwords, a temporary password still set after a sign-in, plans that came from the sample (AI limit), a photo batch with no plan
+  2b. Plan checks  what the code checks found in those plans (kept with each plan since 1 Dec): what they repaired, and each warning left, once
+  6. To follow up  the short list: never signed in, quiet, locked, wrong passwords, a temporary password still set after a sign-in, plans that came from the sample (AI limit), a photo batch with no plan,
+                   a plan with a warning a teacher would trip over (a stray letter, a sheet that cannot catch its mistake, a missing or given-away answer, a self-correction)
 
 PRIVACY: accounts are shown by employee code; children only as COUNTS. No child's name or roll number is printed (the server holds no names).
 """
@@ -97,6 +99,67 @@ def replaced_plan_notes(plans, ai_calls, who):
     return notes
 
 
+# What the plan checks found (plan_content._checks, kept since 1 Dec by services/plan_service.plan_checks). The kinds a teacher would trip over
+# go to "To follow up"; the rest are shown once each, with the plans they were in.
+WARNING_KINDS = (
+    ("a letter of another script", "stray letter left in the Hindi", True),
+    ("no question can show", "a sheet can no longer catch its mistake", True),
+    ("answer missing", "a question with no answer", True),
+    ("self-correction", "a self-correction left in the text", True),
+    # shown, not followed up: it also fires on a multiple-choice question ("1 या 2 लिखें") and on an observed item where the teacher draws the number (1 Dec)
+    ("states its own answer", "a question may give its answer away", False),
+)
+
+
+def warning_kind(w: str):
+    """(label, serious) for one warning line."""
+    for needle, label, serious in WARNING_KINDS:
+        if needle in w:
+            return label, serious
+    return "other", False
+
+
+def plan_check_lines(plans, who, limit=20):
+    """The 'Plan checks' part of section 2, from rows with teacher_id, created_at, selected_competency_id, source and checks (the stored
+    _checks, a dict or JSON text, or None for a plan made before 1 Dec). Returns (lines to print, follow-up items)."""
+    import json as _json
+    lines, follow, same = [], [], collections.OrderedDict()
+    repaired, unknown = collections.Counter(), 0
+    for p in plans:
+        c = p["checks"]
+        if isinstance(c, str):
+            try:
+                c = _json.loads(c)
+            except ValueError:
+                c = None
+        if not isinstance(c, dict):
+            unknown += 1
+            continue
+        tag = f"{who[p['teacher_id']]} {p['selected_competency_id']} {hhmm(p['created_at'])}"
+        repaired.update(c.get("repaired") or {})
+        serious = collections.Counter()
+        for w in c.get("warnings") or []:
+            same.setdefault(w, []).append(tag)
+            label, bad = warning_kind(w)
+            if bad:
+                serious[label] += 1
+        if serious:
+            follow.append(f"{tag} ({p['source'] or '?'}): " + "; ".join(f"{k}" + (f" x{n}" if n > 1 else "") for k, n in serious.items())
+                          + ": read the plan before it is taught (the warnings are listed in section 2).")
+    checked = len(plans) - unknown
+    lines.append(f"   {checked} plan(s) checked" + (f"; {unknown} made before the checks were kept" if unknown else "")
+                 + (": the code repaired " + ", ".join(f"{k} {n}" for k, n in repaired.most_common()) if repaired else ""))
+    if same:
+        lines.append(f"   Warnings left (each said once, with the plans it was in; ! = a teacher would trip over it):")
+        for w, tags in list(same.items())[:limit]:
+            lines.append(f"   {'!' if warning_kind(w)[1] else '-'} {w[:180]}   [{', '.join(tags[:4])}{f' +{len(tags) - 4}' if len(tags) > 4 else ''}]")
+        if len(same) > limit:
+            lines.append(f"   ... and {len(same) - limit} more different warning(s)")
+    elif checked:
+        lines.append("   No warnings left.")
+    return lines, follow
+
+
 def temporary_password_items(teachers, ever, who):
     """Accounts that signed in at some time and still have the temporary password: they may not have finished choosing their own PIN."""
     return [f"{who[t['id']]} ({t['school_code']}) signed in (first on {ever[t['id']].astimezone(IST).strftime('%d %b')}) but still has the temporary password: "
@@ -160,7 +223,8 @@ async def run(db, day, school, include_demo):
     # ---- 2. plans -------------------------------------------------------------------------------------------------------------
     head(2, f"Plans made {when}")
     plans = await db.fetch("""SELECT p.teacher_id, p.created_at, p.domain_id, p.selected_competency_id, p.generation_time_ms, p.claude_model,
-                                     p.plan_content->>'served_from' AS source, p.plan_content->>'session_minutes' AS minutes, p.plan_date
+                                     p.plan_content->>'served_from' AS source, p.plan_content->>'session_minutes' AS minutes, p.plan_date,
+                                     p.plan_content->'_checks' AS checks
                               FROM daily_plans p WHERE p.teacher_id = ANY($1) AND p.created_at >= $2 AND p.created_at < $3 ORDER BY p.created_at""", ids, start, end)
     rows = [[hhmm(p["created_at"]), who[p["teacher_id"]], p["domain_id"], p["selected_competency_id"], f"{p['minutes'] or '?'} min", p["source"] or "?",
              (f"{p['generation_time_ms'] / 1000:.0f}s" if p["generation_time_ms"] >= 1000 else f"{p['generation_time_ms']} ms") if p["generation_time_ms"] else "—", str(p["plan_date"])] for p in plans]
@@ -171,6 +235,10 @@ async def run(db, day, school, include_demo):
         print("   Note: " + note)
     print("   (One plan is kept per teacher, subject and day: making it again replaces the earlier one, so the Time is when it was first made and the rest is the latest.)")
     print("   (source: ai = written by the AI; library = the quick plan from the block library; library_offline = made on a phone with no signal and sent later; sample = the AI limit was reached)")
+    check_lines, check_follow = plan_check_lines(plans, who)
+    if plans:
+        print("\n   Plan checks (what the code found in these plans; a warning quotes a few words of plan text, never a child):")
+        print("\n".join(check_lines))
 
     # ---- 3. AI ----------------------------------------------------------------------------------------------------------------
     head(3, f"AI use {when}")
@@ -247,6 +315,7 @@ async def run(db, day, school, include_demo):
     for p in plans:
         if p["source"] == "sample":
             items.append(f"{who[p['teacher_id']]}: a plan at {hhmm(p['created_at'])} came from the SAMPLE (the AI limit was reached).")
+    items.extend(check_follow)
     made = {(p["teacher_id"]) for p in plans}
     for t, p in per.items():
         if p["photo"] + p["marked"] and not await db.fetchval("SELECT 1 FROM daily_plans WHERE teacher_id = $1 AND plan_date = $2 LIMIT 1", t, day):
