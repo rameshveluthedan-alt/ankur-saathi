@@ -49,6 +49,25 @@ VISION_SYSTEM_PROMPT = """You are the Ankur Saathi worksheet analyser. You exami
 9. **Output JSON only.** No preamble, no markdown fences."""
 
 
+# An English-medium class's maths sheets (1 Dec 2026): the same rules, with English handwriting in place of rule 4. The Hindi prompt above is unchanged.
+_HINDI_OPENING = "photographs of children's completed Hindi-medium worksheets"
+_HINDI_RULE_4 = VISION_SYSTEM_PROMPT[VISION_SYSTEM_PROMPT.index("4. **Hindi handwriting specifics:**"):VISION_SYSTEM_PROMPT.index("5. **Never hallucinate")]
+_ENGLISH_RULE_4 = """4. **Handwriting on an English-medium sheet:**
+   - Children write digits and short English words (number names such as 'forty-seven', 'more', 'less', 'equal')
+   - Common confusions: 1/7, 4/9, 2/3, 6/9, 5/8, a reversed digit (a backwards 3, 7 or 9); flag "needs_verification" if ambiguous. A reversed digit whose meaning is clear is read as that digit
+   - A number name spelt with a slip that does not change which number it is (for example 'fourty-seven') counts as that number
+   - Response grid structure: problems are numbered, answers go in designated boxes
+
+"""
+VISION_SYSTEM_PROMPT_EN = VISION_SYSTEM_PROMPT.replace(_HINDI_OPENING, "photographs of children's completed English-medium maths worksheets").replace(_HINDI_RULE_4, _ENGLISH_RULE_4)
+assert VISION_SYSTEM_PROMPT_EN != VISION_SYSTEM_PROMPT and "Hindi" not in VISION_SYSTEM_PROMPT_EN
+
+
+def vision_system_prompt(medium: str = "hi") -> str:
+    """The system prompt for the sheets of a Hindi-medium (every sheet before 1 Dec) or an English-medium plan."""
+    return VISION_SYSTEM_PROMPT_EN if medium == "en" else VISION_SYSTEM_PROMPT
+
+
 # ============================================================================
 # USER PROMPT — built per batch of photographs
 # ============================================================================
@@ -64,9 +83,12 @@ def build_vision_prompt(
     required_count: Optional[int] = None,   # children must do problems 1..N; the rest are extras
     domain_id: str = "numeracy",            # 'r1_literacy' adds the rules for judging Hindi text answers
     writing: Optional[dict] = None,         # a writing sheet (backend/app/services/writing_sheets.py vision_spec): marked against a checklist or the dictated sentences
+    medium: str = "hi",                     # 'en': an English-medium plan's maths sheet (1 Dec): the context in English, and its answers judged as English
+    competency_name_en: Optional[str] = None,
 ) -> str:
     """Build the user prompt that accompanies the worksheet photograph(s)."""
-    
+    english = medium == "en" and domain_id == "numeracy"
+
     # Hindi text answers need rules that digits never did
     literacy_block = ""
     if domain_id == "r1_literacy":
@@ -141,12 +163,21 @@ Children were told to solve problems 1-{required_count}. Problems {required_coun
 - `total_problems` = {required_count} (the required problems only). `correct` counts the required problems that are right. `accuracy` = correct / total_problems.
 """
 
+    if english:
+        level_line = f"**Level:** {worksheet_level}\n**Competency:** {competency_id} — {competency_name_en or competency_id}"
+        literacy_block += (
+            "## AN ENGLISH-MEDIUM SHEET\n\n"
+            "- The sheet, its questions and the answer key are in English. A child may answer a number in digits or in words: 'forty-seven' and 47 are the same answer.\n"
+            "- A word answer ('more', 'less', 'equal', 'A', 'B', a shape's name) is right when it means the same as the key: ignore capitals and small spelling slips.\n\n"
+        )
+    else:
+        level_line = (f"**Level:** {worksheet_level} ({'शुरुआती' if worksheet_level == 'beginner' else 'प्रगतिशील' if worksheet_level == 'progressor' else 'दक्ष'})\n"
+                      f"**Competency:** {competency_id} — {competency_name_hi}")
     prompt = f"""Analyse the attached photograph(s) of completed worksheets.
 
 ## WORKSHEET CONTEXT
 
-**Level:** {worksheet_level} ({'शुरुआती' if worksheet_level == 'beginner' else 'प्रगतिशील' if worksheet_level == 'progressor' else 'दक्ष'})
-**Competency:** {competency_id} — {competency_name_hi}
+{level_line}
 **Expected roll numbers in this group:** {group_roll_numbers}
 **Photos:** {photo_count} image(s) — may contain multiple worksheets per photo
 
@@ -753,7 +784,8 @@ async def process_vision_results(
         results_summary['discrepancy'] = {
             "teacher_said": teacher_pre_judgment,
             "ai_says": ai_rec,
-            "reason": _explain_discrepancy(teacher_pre_judgment, ai_rec, group_accuracy, misconception_counts)
+            "reason": _explain_discrepancy(teacher_pre_judgment, ai_rec, group_accuracy, misconception_counts),
+            "reason_en": _explain_discrepancy_en(teacher_pre_judgment, ai_rec, group_accuracy, misconception_counts),     # the app in English (1 Dec)
         }
 
     return results_summary
@@ -823,6 +855,18 @@ def _explain_discrepancy(teacher: str, ai: str, accuracy: float, misconceptions:
             f"कोई बार-बार की गलती नहीं दिखी। आपने कक्षा में जो देखा वह 20 बच्चों पर आधारित है — "
             f"आपका अनुभव मायने रखता है।"
         )
+    return ""
+
+
+def _explain_discrepancy_en(teacher: str, ai: str, accuracy: float, misconceptions: dict) -> str:
+    """The same explanation in English, for a teacher whose app is in English (1 Dec)."""
+    if teacher == "advance" and ai == "reteach":
+        top_misc = max(misconceptions, key=misconceptions.get) if misconceptions else "unknown"
+        return (f"You chose to move on, but {int(accuracy*100)}% accuracy and a mistake seen again and again ({top_misc}) suggest that "
+                f"re-teaching would be better. Would you like to think again?")
+    elif teacher == "reteach" and ai == "advance":
+        return (f"You chose to re-teach, but {int(accuracy*100)}% accuracy is good and no mistake was repeated. What you saw in class "
+                f"is based on the whole group: your experience matters.")
     return ""
 
 

@@ -18,7 +18,7 @@ from app.services.plan_service import get_current_groups, _pick_passage
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', '..', 'prompts'))
 from vision_analysis import (
-    VISION_SYSTEM_PROMPT, build_vision_prompt,
+    VISION_SYSTEM_PROMPT, vision_system_prompt, build_vision_prompt,
     process_vision_results, today_group_result,
 )
 
@@ -268,10 +268,11 @@ def prepare_photo(data: bytes, max_side: int = 1800, quality: int = 85, max_byte
     return buf.getvalue()
 
 
-async def call_vision(photo_bytes_list: list, vision_prompt: str, on_usage=None):
+async def call_vision(photo_bytes_list: list, vision_prompt: str, on_usage=None, medium: str = "hi"):
     """
     The one place the worksheet photos go to Claude Vision. Production and scripts/eval_vision.py both use it,
     so what is measured is exactly what runs. Returns (the parsed JSON array, a usage dict).
+    medium 'en': the sheets of an English-medium plan (1 Dec), read with the English handwriting rules.
     """
     settings = get_settings()
     content = []
@@ -283,7 +284,7 @@ async def call_vision(photo_bytes_list: list, vision_prompt: str, on_usage=None)
     response = await client.messages.create(
         model=settings.claude_vision_model,
         max_tokens=12000,
-        system=VISION_SYSTEM_PROMPT,
+        system=vision_system_prompt(medium),
         messages=[{"role": "user", "content": content}],
         extra_body=thinking_body(settings.claude_vision_model),
     )
@@ -533,10 +534,12 @@ async def analyse_worksheet_photos(
     problems = []
     required_count = None
     worksheet_data = {}
+    medium = "hi"                       # the plan's language (1 Dec): an English-medium plan's sheets are read as English
     if plan and plan['plan_content']:
         plan_data = plan['plan_content'] if isinstance(plan['plan_content'], dict) else json.loads(plan['plan_content'])
         worksheet_data = plan_data.get('worksheets', {}).get(worksheet_level, {})
         problems = worksheet_data.get('problems', [])
+        medium = "en" if plan_data.get("medium") == "en" else "hi"
         try:
             required_count = int(worksheet_data['required_count']) if worksheet_data.get('required_count') else None
         except (TypeError, ValueError):
@@ -573,12 +576,13 @@ async def analyse_worksheet_photos(
         )
 
     # Build Vision prompt
+    comp_names = await db.fetchrow("SELECT name_hi, name_en FROM competencies WHERE id = $1", competency_id)
     vision_prompt = build_vision_prompt(
         worksheet_level=worksheet_level,
         competency_id=competency_id,
-        competency_name_hi=(await db.fetchval(
-            "SELECT name_hi FROM competencies WHERE id = $1", competency_id
-        )) or competency_id,
+        competency_name_hi=(comp_names["name_hi"] if comp_names else None) or competency_id,
+        competency_name_en=comp_names["name_en"] if comp_names else None,
+        medium=medium,
         problems=problems,
         misconceptions=misconceptions,
         group_roll_numbers=group_rolls,
@@ -592,7 +596,7 @@ async def analyse_worksheet_photos(
     async def meter(usage):
         await ai_budget.record(db, teacher_id, "vision", get_settings().claude_vision_model, usage)
 
-    vision_results, _usage = await call_vision(photo_bytes_list, vision_prompt, on_usage=meter)
+    vision_results, _usage = await call_vision(photo_bytes_list, vision_prompt, on_usage=meter, medium=medium)
 
     # The AI is told never to use names, but a name written on a notebook page can still slip into its free text.
     # Remove any class member's name from what it said before it is stored. (Names are NEVER sent to the AI: the request above is built

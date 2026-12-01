@@ -21,6 +21,12 @@ except ImportError:                                                           # 
 TEMPLATE_DIR = Path(__file__).parent.parent / "templates"
 jinja_env = Environment(loader=FileSystemLoader(str(TEMPLATE_DIR)))
 
+def _english() -> bool:
+    """An English-medium plan's sheet (1 Dec): its own labels are printed in English only (the template's 'english')."""
+    from app.services import plan_language
+    return plan_language.is_english()
+
+
 def _polite_on() -> bool:
     return bool(hindi_style and hindi_style.POLITE_IN_WORKSHEETS)
 
@@ -28,7 +34,7 @@ def _polite_on() -> bool:
 def _polite(text):
     """A line printed for the children, in the respectful form (जोड़ें, लिखें, पढ़ें) when the app is set to it. Text inside quotation marks is material the
     child reads and is left alone. Idempotent, so a plan stored in the new style, or an older plan in the old one, both print the same."""
-    if not text or not isinstance(text, str) or not _polite_on():
+    if not text or not isinstance(text, str) or not _polite_on() or _english():          # an English-medium sheet has no Hindi verb forms to soften (1 Dec)
         return text
     return hindi_style.soften_text(text, polite=True, frame=True, protect_quotes=True)[0]
 
@@ -197,7 +203,7 @@ def _render_worksheet(
         pass
 
     problems_raw = worksheet.get("problems", [])
-    instructions_hi = _polite(worksheet.get("instructions_hi", "सभी प्रश्न हल करें। अपना काम दिखाएँ।"))
+    instructions_hi = _polite(worksheet.get("instructions_hi", "Solve all problems. Show your work." if _english() else "सभी प्रश्न हल करें। अपना काम दिखाएँ।"))
     instructions_en = worksheet.get("instructions_en", "Solve all problems. Show your work.")
     
     # Enrich problems with visual scaffolding
@@ -247,8 +253,9 @@ def _render_worksheet(
     html = template.render(
         class_numbers=class_numbers,
         compare_labels=_compare_labels(),          # क / ख, or A / B on an English-medium plan's sheet (1 Dec)
+        english=_english(),                        # the sheet's own labels in English only (1 Dec)
         polite=_polite_on(),
-        title=f"{competency_id} — {competency_name_hi}",
+        title=f"{competency_id} — {competency_name_en if _english() else competency_name_hi}",
         competency_id=competency_id,
         competency_name_hi=competency_name_hi,
         competency_name_en=competency_name_en,

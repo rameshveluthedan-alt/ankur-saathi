@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{ title }} — अंकुर साथी</title>
+{% if english %}<title>{{ title }} — Ankur Saathi</title>{% else %}<title>{{ title }} — अंकुर साथी</title>{% endif %}
 <style>
   @page { 
     size: A4 portrait; 
@@ -355,7 +355,7 @@
   }
 
   .problem-example::before {
-    content: "उदा. (Ex): ";
+    content: "{% if english %}Ex: {% else %}उदा. (Ex): {% endif %}";
     font-weight: 600;
     font-size: 9pt;
   }
@@ -437,7 +437,7 @@
     background: #FFFBEA;
     border-top: 1px dashed #D4A017;
   }
-  .pv-cell-carry:empty::before { content: "हासिल"; font-size: 6pt; font-weight: 400; color: #C9A227; }
+  .pv-cell-carry:empty::before { content: "{% if english %}carry{% else %}हासिल{% endif %}"; font-size: 6pt; font-weight: 400; color: #C9A227; }
   /* The carry strip sits above the TENS column only. The other columns' headers grow by exactly the strip's height (16px: 8px more padding above and below the label), so the strip reads as a tab
      under the tens header, not as an extra row with an empty box beside it. This also keeps the hundreds column in line (it had no spacer at all). */
   .pv-header.pv-header-tall { padding-top: 10px; padding-bottom: 10px; }
@@ -575,63 +575,65 @@
 
 <!-- Print bar (screen only) -->
 <div class="print-bar no-print">
-  <span>🌱 अंकुर साथी — {{ level_hi }} ({{ level_en }}) Worksheet</span>
-  <button onclick="window.print()">🖨️ प्रिंट करें (Print)</button>
+{% if english %}  <span>🌱 Ankur Saathi — {{ level_en }} Worksheet</span>
+  <button onclick="window.print()">🖨️ Print</button>{% else %}  <span>🌱 अंकुर साथी — {{ level_hi }} ({{ level_en }}) Worksheet</span>
+  <button onclick="window.print()">🖨️ प्रिंट करें (Print)</button>{% endif %}
 </div>
 
 <!-- Worksheet header -->
 <div class="worksheet-header">
   <div>
-    <div class="worksheet-title">{{ competency_name_hi }}</div>
-    <div class="worksheet-subtitle">{{ competency_id }} — {{ competency_name_en }}</div>
+{% if english %}    <div class="worksheet-title">{{ competency_name_en }}</div>
+    <div class="worksheet-subtitle">{{ competency_id }}</div>{% else %}    <div class="worksheet-title">{{ competency_name_hi }}</div>
+    <div class="worksheet-subtitle">{{ competency_id }} — {{ competency_name_en }}</div>{% endif %}
   </div>
-  <span class="level-badge level-{{ level }}">{{ level_hi }} ({{ level_en }})</span>
+  <span class="level-badge level-{{ level }}">{% if english %}{{ level_en }}{% else %}{{ level_hi }} ({{ level_en }}){% endif %}</span>
 </div>
 
 <!-- Roll number + Date -->
 <div class="roll-number-box">
-  <span class="roll-label">{% if class_numbers %}कक्षा नं. (Class No.):{% else %}रोल नं. (Roll No.):{% endif %}</span>
+  <span class="roll-label">{% if english %}{% if class_numbers %}Class No.:{% else %}Roll No.:{% endif %}{% else %}{% if class_numbers %}कक्षा नं. (Class No.):{% else %}रोल नं. (Roll No.):{% endif %}{% endif %}</span>
   <div class="roll-input-box"></div>
-  {% if class_numbers %}<span style="font-size:8pt;color:#666;">जैसे 305 = कक्षा 3, रोल 5</span>{% endif %}
+  {% if class_numbers %}<span style="font-size:8pt;color:#666;">{% if english %}e.g. 305 = Class 3, Roll 5{% else %}जैसे 305 = कक्षा 3, रोल 5{% endif %}</span>{% endif %}
   <div class="date-section">
-    दिनांक (Date): <span class="date-line"></span>
+    {% if english %}Date:{% else %}दिनांक (Date):{% endif %} <span class="date-line"></span>
   </div>
 </div>
 
 <!-- Instructions -->
 <div class="instructions">
-  <strong>निर्देश (Instructions):</strong> {{ instructions_hi }}
-  {% if instructions_en %}<br><span style="font-size:10pt;color:#888">{{ instructions_en }}</span>{% endif %}
+  <strong>{% if english %}Instructions:{% else %}निर्देश (Instructions):{% endif %}</strong> {{ instructions_hi }}
+  {% if instructions_en and not (english and instructions_en == instructions_hi) %}<br><span style="font-size:10pt;color:#888">{{ instructions_en }}</span>{% endif %}
 </div>
 {% if required_count %}
-<div class="required-note">{% if polite %}<strong>पहले {{ required_count }} सवाल ज़रूर करें।</strong> बाकी सवाल "अतिरिक्त" हैं — जल्दी खत्म हो तो करें।{% else %}<strong>पहले {{ required_count }} सवाल ज़रूर करो।</strong> बाकी सवाल "अतिरिक्त" हैं — जल्दी खत्म हो तो करो।{% endif %}
-  <span style="font-size:9pt;color:#666">(Do problems 1–{{ required_count }} first; the rest are extra.)</span></div>
+{% if english %}<div class="required-note"><strong>Do problems 1–{{ required_count }} first.</strong> The rest are "extra": do them if you finish early.</div>{% else %}<div class="required-note">{% if polite %}<strong>पहले {{ required_count }} सवाल ज़रूर करें।</strong> बाकी सवाल "अतिरिक्त" हैं — जल्दी खत्म हो तो करें।{% else %}<strong>पहले {{ required_count }} सवाल ज़रूर करो।</strong> बाकी सवाल "अतिरिक्त" हैं — जल्दी खत्म हो तो करो।{% endif %}
+  <span style="font-size:9pt;color:#666">(Do problems 1–{{ required_count }} first; the rest are extra.)</span></div>{% endif %}
 {% endif %}
 
 <!-- Worked example (shown once, not a numbered question) -->
 {% if example_block %}
 <div class="example-block">
-  <span class="example-label">उदा. (Example):</span>
+  <span class="example-label">{% if english %}Example:{% else %}उदा. (Example):{% endif %}</span>
   <span class="problem-text">{{ example_block.problem_hi }}</span>
   {% if example_block.show_pv_grid %}
   <div class="pv-grid">
     {% if example_block.pv_columns == 3 %}
     <div class="pv-column">
-      <div class="pv-header{% if example_block.show_carry_box %} pv-header-tall{% endif %}">सै.(H)</div>
+      <div class="pv-header{% if example_block.show_carry_box %} pv-header-tall{% endif %}">{% if english %}H{% else %}सै.(H){% endif %}</div>
       <div class="pv-cell">{{ example_block.row1_h or '' }}</div>
       <div class="pv-cell">{{ example_block.row2_h or '' }}</div>
       <div class="pv-cell" style="border-top:2px solid #2D6A4F;color:#2D6A4F">{{ example_block.answer_h or '' }}</div>
     </div>
     {% endif %}
     <div class="pv-column">
-      <div class="pv-header">द.(T)</div>
+      <div class="pv-header">{% if english %}T{% else %}द.(T){% endif %}</div>
       {% if example_block.show_carry_box %}<div class="pv-cell-carry">{{ example_block.carry_t }}</div>{% endif %}
       <div class="pv-cell">{{ example_block.row1_t }}</div>
       <div class="pv-cell">{{ example_block.row2_t }}</div>
       <div class="pv-cell" style="border-top:2px solid #2D6A4F;color:#2D6A4F">{{ example_block.answer_t }}</div>
     </div>
     <div class="pv-column">
-      <div class="pv-header{% if example_block.show_carry_box %} pv-header-tall{% endif %}">इ.(O)</div>
+      <div class="pv-header{% if example_block.show_carry_box %} pv-header-tall{% endif %}">{% if english %}O{% else %}इ.(O){% endif %}</div>
       <div class="pv-cell">{{ example_block.row1_o }}</div>
       <div class="pv-cell">{{ example_block.row2_o }}</div>
       <div class="pv-cell" style="border-top:2px solid #2D6A4F;color:#2D6A4F">{{ example_block.answer_o }}</div>
@@ -641,7 +643,7 @@
   <span class="example-text-only">{{ example_block.example_text }}</span>
   {% endif %}
   {% if example_block.answer and example_block.show_pv_grid %}
-  <span style="font-size:11pt;color:#2D6A4F;font-weight:700">उत्तर (Ans) = {{ example_block.answer }}</span>
+  <span style="font-size:11pt;color:#2D6A4F;font-weight:700">{% if english %}Answer{% else %}उत्तर (Ans){% endif %} = {{ example_block.answer }}</span>
   {% endif %}
 </div>
 {% endif %}
@@ -654,7 +656,7 @@
 {% if sheet_kind == 'observed' %}
 <!-- An observed skill's sheet (services/writing_sheets.py, 14 Nov 2026): back-up practice; the check is watching the children do the task. What the teacher
      looks for (observe.look_for) is for the teacher's screen only: it is never printed here. -->
-<div class="required-note" data-kind="observed-practice"><strong>यह अभ्यास है; जाँच बच्चों को काम करते देखकर होगी।</strong> (Practice: the check is the teacher watching the children do the task.)</div>
+<div class="required-note" data-kind="observed-practice">{% if english %}<strong>This is practice: the teacher checks by watching you do the task.</strong>{% else %}<strong>यह अभ्यास है; जाँच बच्चों को काम करते देखकर होगी।</strong> (Practice: the check is the teacher watching the children do the task.){% endif %}</div>
 {% endif %}
 
 {% if sheet_kind == 'fluency' %}
@@ -696,7 +698,7 @@
 {% set problem = block.problem %}
 <div class="problem">
   <span class="problem-number">{{ problem.number }}</span>
-  <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">अतिरिक्त</span>{% endif %}
+  <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">{% if english %}extra{% else %}अतिरिक्त{% endif %}</span>{% endif %}
   {% if problem.problem_en %}<span style="font-size:10pt;color:#888;margin-left:4px">({{ problem.problem_en }})</span>{% endif %}
   {% if problem.item_type == 'symbol_grid' %}
   <!-- an observed skill's back-up item (services/writing_sheets.py, 14 Nov 2026): numbered cells to circle or cross out -->
@@ -713,15 +715,15 @@
     <div class="bar-row"><span class="compare-label">{{ (compare_labels or ('क', 'ख'))[1] }} <span class="tick-box"></span></span><span class="bar" style="width:{{ problem.b * 1.0 }}cm"></span></div>
   </div>
   {% endif %}
-  {% if problem.board_hi %}<div class="board-line"><b>बोर्ड पर बनाने के लिए:</b> {{ problem.board_hi }}</div>{% endif %}
+  {% if problem.board_hi %}<div class="board-line"><b>{% if english %}To draw on the board:{% else %}बोर्ड पर बनाने के लिए:{% endif %}</b> {{ problem.board_hi }}</div>{% endif %}
 
   {% if problem.show_pv_grid %}
   <div class="pv-grid">
     {% if problem.pv_columns == 3 %}
-    <div class="pv-column"><div class="pv-header">सै. (H)</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+    <div class="pv-column"><div class="pv-header">{% if english %}H{% else %}सै. (H){% endif %}</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
     {% endif %}
-    <div class="pv-column"><div class="pv-header">द. (T)</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
-    <div class="pv-column"><div class="pv-header">इ. (O)</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+    <div class="pv-column"><div class="pv-header">{% if english %}T{% else %}द. (T){% endif %}</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+    <div class="pv-column"><div class="pv-header">{% if english %}O{% else %}इ. (O){% endif %}</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
   </div>
   {% endif %}
 
@@ -750,7 +752,7 @@
 
   {% if problem.answer_type == 'box' and not problem.show_pv_grid and not problem.item_type %}
   <div class="answer-area">
-    <span class="answer-label">उत्तर (Ans):</span>
+    <span class="answer-label">{% if english %}Answer:{% else %}उत्तर (Ans):{% endif %}</span>
     <div class="answer-box"></div>
   </div>
   {% elif problem.answer_type == 'wide' %}
@@ -767,13 +769,13 @@
   {% for problem in block.cells %}
   <div class="grid-card">
     <span class="problem-number">{{ problem.number }}</span>
-    <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">अतिरिक्त</span>{% endif %}
+    <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">{% if english %}extra{% else %}अतिरिक्त{% endif %}</span>{% endif %}
     <div class="pv-grid">
       {% if problem.pv_columns == 3 %}
-      <div class="pv-column"><div class="pv-header{% if problem.show_carry_box %} pv-header-tall{% endif %}">सै.(H)</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+      <div class="pv-column"><div class="pv-header{% if problem.show_carry_box %} pv-header-tall{% endif %}">{% if english %}H{% else %}सै.(H){% endif %}</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
       {% endif %}
-      <div class="pv-column"><div class="pv-header">द.(T)</div>{% if problem.show_carry_box %}<div class="pv-cell-carry"></div>{% endif %}<div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
-      <div class="pv-column"><div class="pv-header{% if problem.show_carry_box %} pv-header-tall{% endif %}">इ.(O)</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+      <div class="pv-column"><div class="pv-header">{% if english %}T{% else %}द.(T){% endif %}</div>{% if problem.show_carry_box %}<div class="pv-cell-carry"></div>{% endif %}<div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
+      <div class="pv-column"><div class="pv-header{% if problem.show_carry_box %} pv-header-tall{% endif %}">{% if english %}O{% else %}इ.(O){% endif %}</div><div class="pv-cell-empty"></div>{% if problem.pv_row2 %}<div class="pv-cell-empty"></div><div class="pv-cell-empty" style="border-top:2px solid #2D6A4F"></div>{% endif %}</div>
     </div>
   </div>
   {% endfor %}
@@ -785,9 +787,9 @@
   {% for problem in block.cells %}
   <div class="plain-card">
     <span class="problem-number">{{ problem.number }}</span>
-    <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">अतिरिक्त</span>{% endif %}
+    <span class="problem-text">{{ problem.problem_hi }}</span>{% if problem.extra %}<span class="extra-tag">{% if english %}extra{% else %}अतिरिक्त{% endif %}</span>{% endif %}
     <div class="answer-area">
-      <span class="answer-label">उत्तर (Ans):</span>
+      <span class="answer-label">{% if english %}Answer:{% else %}उत्तर (Ans):{% endif %}</span>
       <div class="answer-box"></div>
     </div>
   </div>
@@ -808,7 +810,7 @@
 
 <!-- Footer -->
 <div class="worksheet-footer">
-  <span>🌱 अंकुर साथी (Ankur Saathi) — {{ date }}</span>
+  <span>🌱 {% if english %}Ankur Saathi{% else %}अंकुर साथी (Ankur Saathi){% endif %} — {{ date }}</span>
   <span>{{ competency_id }} · {{ level_en }}</span>
 </div>
 

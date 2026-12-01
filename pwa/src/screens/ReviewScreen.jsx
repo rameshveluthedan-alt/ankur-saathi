@@ -971,7 +971,7 @@ export default function ReviewScreen() {
               {analysisResult.discrepancy && (
                 <div className="card" style={{ borderLeft: '4px solid var(--danger)', background: 'var(--danger-bg)' }}>
                   <h3 style={{ color: 'var(--danger)', marginBottom: 4 }}>⚠️ <Bi hi="विसंगति" en="Your decision differs from the evidence" inline /></h3>
-                  <p style={{ fontSize: '0.875rem' }}>{analysisResult.discrepancy.reason}</p>
+                  <p style={{ fontSize: '0.875rem' }}>{bi(analysisResult.discrepancy.reason, analysisResult.discrepancy.reason_en)}</p>
                 </div>
               )}
 
