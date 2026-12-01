@@ -1037,7 +1037,10 @@ async def topup_cfu(client, model: str, plan_json: dict, cfu_kb: dict, deficient
         await ai_budget.guard("plan_repair")                      # over the AI limit: no top-up (the plan is still valid)
         response = await client.messages.create(
             model=model, max_tokens=4000,
-            system="You write check-for-understanding questions for a Hindi classroom lesson plan. Output JSON only.",
+            system=plan_language.t("You write check-for-understanding questions for a Hindi classroom lesson plan. Output JSON only.",
+                                   "You write check-for-understanding questions for an ENGLISH-MEDIUM Grade 1-3 classroom lesson plan. Every question and answer is in "
+                                   "simple Indian English, the *_hi fields included: no Hindi and no Devanagari. Where a rule quotes Hindi wording or a Hindi example, "
+                                   "use its plain English meaning ('right / wrong', 'Look at the board: 34 + 28 = 52. Is it right?'). Output JSON only."),
             messages=[{"role": "user", "content": render_topup(cfu_kb, detected or {}, needs)}],
             extra_body=thinking_body(model),
         )
@@ -1627,7 +1630,7 @@ async def _generate_dainik_yojana(
     # Place-value and number-reading worksheets: number words written from the digits, answers not printed in the question,
     # numbers the lesson already used replaced, and the flash-card list built from the cards the lesson shows
     try:
-        if domain_id == "numeracy" and ctx.medium == "hi":          # it writes Hindi number words: an English-medium plan keeps the model's English (1 Dec)
+        if domain_id == "numeracy":          # an English-medium plan: only the repeats and the card list, in English (hindi_numbers.repair_place_value, 1 Dec)
             for line in repair_place_value(plan_json):
                 print(f"   Place-value repair: {line}")
     except Exception as e:      # never let a repair break plan generation

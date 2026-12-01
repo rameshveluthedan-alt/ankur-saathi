@@ -13,11 +13,13 @@ Plain Python: no database, no model. Used by the live plan (plan_service) and th
 """
 import re
 
+from app.services import english_numbers, plan_language
 from app.services import hindi_numbers as hn
 from app.services.answer_keys import _PLAIN, _kind
 
 _DIV = re.compile(r"^\s*(\d{1,4})\s*[÷/]\s*(\d{1,3})\s*(?:=\s*(?:_+|\?|□)?\s*)?(?:\([^)]*\))?\s*$")
 _TENS_ONES = [re.compile(r"(\d)\s*दहा\S*[\s,]*(\d)\s*इका"), re.compile(r"दहा\S*\s*(\d)[\s,]*इका\S*\s*(\d)")]
+_TENS_ONES_EN = [re.compile(r"(\d)\s*tens?\b[\s,and]*(\d)\s*ones?\b", re.I), re.compile(r"\btens?\s*:?\s*(\d)[\s,and]*ones?\s*:?\s*(\d)", re.I)]     # '4 tens, 6 ones', 'tens 4, ones 9'
 
 
 def numbers_of(p: dict) -> set:
@@ -28,10 +30,12 @@ def numbers_of(p: dict) -> set:
     found = {v for v, _, _ in hn.numerals(text)} | {ph["value"] for ph in hn.phrases(text)}
     if ans.isdigit():
         found.add(int(ans))
-    for rx in _TENS_ONES:
+    for rx in _TENS_ONES + (_TENS_ONES_EN if plan_language.is_english() else []):
         m = rx.search(ans)
         if m:
             found.add(int(m.group(1)) * 10 + int(m.group(2)))
+    if plan_language.is_english():              # an English-medium plan (1 Dec): 'Write forty-seven in digits'
+        found |= english_numbers.values(text)
     parts = re.fullmatch(r"\s*(\d+)(?:\s*\+\s*(\d+))+\s*", ans)
     if parts:
         found.add(sum(int(x) for x in re.findall(r"\d+", ans)))

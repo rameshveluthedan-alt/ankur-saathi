@@ -17,6 +17,8 @@ See docs/CFU.md. Pure functions, no database, no AI.
 import re
 from typing import Optional
 
+from app.services import english_numbers, plan_language
+
 KINDS = ("compute", "choose", "spot_error", "answer")
 MIN_ITEMS, MAX_ITEMS = 2, 2          # two show-me questions per group is what a lesson has time for (the teachers' review: 8 in a block eats 5 to 7 minutes of 27); the model writes 3, the first 2 that pass the checks are used
 MAX_QUESTION_CHARS, MAX_EXPECTED_CHARS = 170, 100      # the longest GOOD question seen is about 135 characters; a 210-character verbal description of a table was not one. A key is a verdict and a number, not an explanation: explanations are where mistakes hide
@@ -29,17 +31,55 @@ STATED_RE = re.compile(rf"(?<![\d.])(\d+)\s*({_OPCH})\s*(\d+)\s*=\s*(\d+)(?![\d.
 NUM_RE = re.compile(r"(?<![\d.])\d+(?![\d.])")
 
 
+# ---- English-medium plans (1 Dec 2026): the same checks read the English words too. They apply ONLY while an English-medium plan is built
+# (plan_language), so a Hindi plan is judged by exactly the Hindi words as before. Whole words (\b): 'correct' is not in 'incorrect', 'add' not in 'ladder'.
+def _en() -> bool:
+    return plan_language.is_english()
+
+
+def _words_re(alternatives: str):
+    return re.compile(rf"\b(?:{alternatives})\b", re.I)
+
+
+_RIGHT_NOUN_EN = r"(?:right|correct)\s+(?:answer|sum|total|difference|product|result)"
+_ASKS_CORRECT_EN = _words_re(_RIGHT_NOUN_EN)
+_NOT_RIGHT_EN = _words_re(r"not\s+(?:right|correct)|isn'?t\s+(?:right|correct)")
+_RIGHT_EN, _WRONG_EN = _words_re(r"right|correct"), _words_re(r"wrong|incorrect")
+_ARITH_INTENT_EN = _words_re(r"add|adds|added|adding|plus|sum|total|altogether|in\s+all|subtract\w*|take\s+away|takes\s+away|taken\s+away|minus|difference"
+                             r"|left|remain\w*|multipl\w*|times|product|divide\w*|share\w*")
+_BIG_EN = _words_re(r"bigger|biggest|greater|greatest|larger|largest|more")
+_SMALL_EN = _words_re(r"smaller|smallest|less|lesser|least|fewer|fewest")
+_MORE_EN, _FEWER_EN, _EQUAL_EN = _words_re(r"more|greater"), _words_re(r"fewer|less"), _words_re(r"equal|same")
+_WHICH_EN = _words_re(r"which")
+_VAGUE_EN = _words_re(r"like|such\s+as|for\s+example|e\.g|random|mismatched")
+_WRONG_LINE_EN = re.compile(r"^\s*(?:no\b|wrong\b|incorrect\b|not\s+(?:right|correct)\b)", re.I)
+_STORY_EN = re.compile(r"\b(?:a|one|some|another)\s+(?:child|student|boy|girl|pupil|kid)\b[^.?!]*?\b(?:wrote|writes|said|says|did|does|got|gets|answered|answers|thinks|thought|made|solved|added|subtracted)\b"
+                       r"|\b(?:someone|somebody)\s+(?:wrote|writes|said|says|did|got|answered|solved)\b|\b(?:the\s+)?(?:children|students|pupils)\s+(?:wrote|said|answered)\b", re.I)
+
 def _verdict(e: str) -> tuple:
-    """(says_right, says_wrong) for a key such as 'गलत', 'सही है', 'सही नहीं है' (NOT right), or 'गलत; सही उत्तर 543'. The phrase 'सही उत्तर' (the correct answer) is not a verdict."""
+    """(says_right, says_wrong) for a key such as 'गलत', 'सही है', 'सही नहीं है' (NOT right), or 'गलत; सही उत्तर 543'. The phrase 'सही उत्तर' (the correct answer) is not a verdict.
+    In an English-medium plan also 'Wrong', 'Correct', 'Not right', 'Wrong; the correct answer is 543'."""
     t = re.sub(r"सही (उत्तर|जवाब|योग|अंतर|गुणनफल)", " ", e or "")
     negated = "सही नहीं" in t or "ठीक नहीं" in t
-    return ("सही" in t and not negated), ("गलत" in t or negated)
+    right, wrong = ("सही" in t and not negated), ("गलत" in t or negated)
+    if _en():
+        t = _ASKS_CORRECT_EN.sub(" ", t)
+        negated_en = bool(_NOT_RIGHT_EN.search(t))
+        right = right or (bool(_RIGHT_EN.search(_NOT_RIGHT_EN.sub(" ", t))) and not negated_en)
+        wrong = wrong or bool(_WRONG_EN.search(t)) or negated_en
+    return right, wrong
+
+
+def _stops(text: str) -> str:
+    """An English sentence ends with a full stop, often right after a number ('34 + 28 = 52.'), and every number pattern here skips a number followed by '.' (it
+    could be a decimal: 2.5). In an English-medium plan a full stop after a number and NOT before a digit is moved off it (a Hindi sentence ends with \u0964)."""
+    return re.sub(r"(?<=\d)\.(?!\d)", " .", text or "") if _en() else (text or "")
 
 
 def _prep(text: str) -> str:
     """A hyphen between digits with no spaces ('25-25 pencils in each of 4 packets', '10-20') is a pair or a range, NOT subtraction: it is made unmatchable. (The broad run read '25-25' as 25 minus 25 = 0.)
     A real subtraction is written with the minus sign or with spaces around the hyphen."""
-    return re.sub(r"(?<=\d)-(?=\d)", "\u2010", text or "")
+    return re.sub(r"(?<=\d)-(?=\d)", "\u2010", _stops(text))
 
 
 EXPR_RE = re.compile(rf"(?<![\d.])\d+(?:\s*{_OPCH}\s*\d+)+(?![\d.])")
@@ -116,7 +156,10 @@ def has_number(text: str, n: int) -> bool:
     """The number as digits, or as its Hindi word (चार for 4): multiplication-table answers and some counting answers are written in words."""
     if n is None:
         return False
+    text = _stops(text)
     if re.search(rf"(?<![\d.]){n}(?![\d.])", text or ""):
+        return True
+    if _en() and english_numbers.has_name(text, n):          # an English-medium plan: 'four', 'forty-seven'
         return True
     try:
         from app.services.hindi_numbers import name
@@ -160,7 +203,7 @@ _ARITH_INTENT = ("जोड़", "घटा", "गुणा", "भाग", "य�
 def _has_arith_intent(q: str) -> bool:
     """Does the question ask for arithmetic (add, subtract, multiply, share, how many are left)? Judged from the words of the question, NOT from the skill's type: patterns and shapes are typed
     'computation' in the knowledge base but contain no arithmetic, and the first broad run dropped good pattern questions for 'needing a worked line'."""
-    return any(w in q for w in _ARITH_INTENT)
+    return any(w in q for w in _ARITH_INTENT) or (_en() and bool(_ARITH_INTENT_EN.search(q)))
 
 
 def _plausible(q: str, e: str) -> Optional[str]:
@@ -192,8 +235,19 @@ def _two_numbers(q: str):
     return nums if len(nums) == 2 else None
 
 
+def _says_big(t): return any(w in t for w in _BIG) or (_en() and bool(_BIG_EN.search(t)))
+def _says_small(t): return any(w in t for w in _SMALL) or (_en() and bool(_SMALL_EN.search(t)))
+def _says_equal(t): return _EQUAL in t or (_en() and bool(_EQUAL_EN.search(t)))
+
+
+def _three_way(q):
+    """'more, fewer or equal?' (zyada / kam / barabar)."""
+    hi = any(w in q for w in _MORE) and _FEWER in q and _EQUAL in q
+    return hi or (_en() and bool(_MORE_EN.search(q) and _FEWER_EN.search(q) and _EQUAL_EN.search(q)))
+
+
 def _is_comparison(q: str) -> bool:
-    return _two_numbers(q) is not None and (any(w in q for w in _BIG + _SMALL) or (any(w in q for w in _MORE) and _FEWER in q and _EQUAL in q))
+    return _two_numbers(q) is not None and (_says_big(q) or _says_small(q) or _three_way(q))
 
 
 def _check_comparison(q: str, e: str) -> Optional[str]:
@@ -202,15 +256,15 @@ def _check_comparison(q: str, e: str) -> Optional[str]:
     if not nums:
         return None
     a, b = nums
-    if any(w in q for w in _MORE) and _FEWER in q and _EQUAL in q:           # the three-way question: only 'equal' can be checked from the numbers alone
-        if a == b and _EQUAL not in e:
+    if _three_way(q):                                                         # the three-way question: only 'equal' can be checked from the numbers alone
+        if a == b and not _says_equal(e):
             return "the two amounts are equal but the expected answer is not 'barabar'"
-        if a != b and _EQUAL in e:
+        if a != b and _says_equal(e):
             return "the two amounts differ but the expected answer says 'barabar'"
         return None
-    if "\u0915\u094c\u0928" not in q:                                          # 'kaun' (which): only a question that really asks WHICH is bigger or smaller is verified
+    if "\u0915\u094c\u0928" not in q and not (_en() and _WHICH_EN.search(q)):   # 'kaun' (which): only a question that really asks WHICH is bigger or smaller is verified
         return None
-    asks_big, asks_small = any(w in q for w in _BIG), any(w in q for w in _SMALL)
+    asks_big, asks_small = _says_big(q), _says_small(q)
     if a == b or asks_big == asks_small:
         return None
     want, other = (max(a, b), min(a, b)) if asks_big else (min(a, b), max(a, b))
@@ -289,6 +343,8 @@ def _style_problems(q: str) -> list:
     out, outside = [], _QUOTED_SPAN.sub(" ", q)
     if _STORY.search(outside):
         out.append("it is told as a story about a child: write what is on the board instead (बोर्ड पर देखो: ...)")
+    elif _en() and _STORY_EN.search(outside):                    # an English-medium plan: 'A child wrote 34 + 28 = 52'
+        out.append("it is told as a story about a child: write what is on the board instead (Look at the board: ...)")
     if any(w in q for w in _ABSTRACT) and (any(w in q for w in _PARAGRAPH_WORDS) or "वाक्य" in q):
         out.append("a question about the structure or purpose of a paragraph is too abstract for Class 2 and 3: ask about punctuation, sequence or a missing full stop")
     return out
@@ -301,7 +357,7 @@ def check_item(item, *, valid_ids: set, avoid: set, rules: dict, strict: bool = 
     compare: False for LITERACY, where the numbers in a question are labels ('sentence 1 and sentence 2'), not quantities."""
     if not isinstance(item, dict):
         return ["not an object"]
-    q, e, kind = (item.get("question_hi") or "").strip(), (item.get("expected_hi") or "").strip(), item.get("kind")
+    q, e, kind = _stops((item.get("question_hi") or "").strip()), _stops((item.get("expected_hi") or "").strip()), item.get("kind")
     problems = []
     if not q: problems.append("no question")
     if not e: problems.append("no expected answer")
@@ -383,7 +439,7 @@ def check_item(item, *, valid_ids: set, avoid: set, rules: dict, strict: bool = 
                 if c_ >= 10 and c_ in lesson_results:
                     problems.append(f"the wrong answer {c_} on the board is a right answer in this group's lesson: children may remember it as right")
             says_right, says_wrong = _verdict(e)
-            asks_correct = any(w in q for w in ("सही उत्तर", "सही जवाब", "सही योग", "सही अंतर", "सही गुणनफल"))
+            asks_correct = any(w in q for w in ("सही उत्तर", "सही जवाब", "सही योग", "सही अंतर", "सही गुणनफल")) or (_en() and bool(_ASKS_CORRECT_EN.search(q)))
             if says_right and not says_wrong:
                 problems.append("the line in the question is wrong, but the answer says it is right")
             elif (asks_correct or not says_wrong) and not any(has_number(e, apply(a, op, b)) for a, op, b, _ in wrong if apply(a, op, b) is not None):
@@ -456,7 +512,7 @@ def _without_vague_listen(item, numeric: bool) -> tuple:
     keep = []
     for x in item["listen_for"]:
         w = str((x or {}).get("wrong_answer_hi") or "").strip() if isinstance(x, dict) else ""
-        if w and not w[0].isdigit() and any(v in w for v in _VAGUE):
+        if w and not w[0].isdigit() and (any(v in w for v in _VAGUE) or (_en() and _VAGUE_EN.search(w))):
             continue
         keep.append(x)
     return ({**item, "listen_for": keep}, len(item["listen_for"]) - len(keep)) if len(keep) != len(item["listen_for"]) else (item, 0)
@@ -595,7 +651,10 @@ def right_answer(item):
 
 def _is_wrong_line(item) -> bool:
     """A 'right or wrong?' question whose worked line IS wrong (the answer starts with गलत). A child can answer it without working anything out: in a lesson about mistakes, 'wrong' is the safe guess."""
-    return isinstance(item, dict) and item.get("kind") == "spot_error" and _prep(str(item.get("expected_hi") or "")).strip().startswith("गलत")
+    if not (isinstance(item, dict) and item.get("kind") == "spot_error"):
+        return False
+    e = _prep(str(item.get("expected_hi") or "")).strip()
+    return e.startswith("गलत") or (_en() and bool(_WRONG_LINE_EN.match(e)))
 
 
 def clean_plan_cfu(plan: dict, cfu_kb: dict, keep: dict = None) -> tuple:

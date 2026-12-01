@@ -18,6 +18,8 @@ import random
 import re
 import unicodedata
 
+from app.services import plan_language
+
 
 def _n(s) -> str:
     """Hindi letters such as ड़ and ज़ have two spellings in Unicode; compare them in one form."""
@@ -321,19 +323,26 @@ def repair_place_value_repeats(plan) -> list:
 
 _CARD_RUN = re.compile(r"कार्ड\s*(\d[\d,]*(?:\s*(?:,|और)\s*\d[\d,]*)*)")
 _THEN_RUN = re.compile(r"^\s*फिर\s*(\d[\d,]*(?:\s*(?:,|और)\s*\d[\d,]*)*)")
+# an English-medium lesson (1 Dec): 'card 47', 'the cards 23, 47 and 61', 'a card showing 58', then 'Then 72'
+_CARD_RUN_EN = re.compile(r"\bcards?\s*(?:(?:showing|with|of)\s+)?(\d[\d,]*(?:\s*(?:,|and|,\s*and)\s*\d[\d,]*)*)", re.I)
+_THEN_RUN_EN = re.compile(r"^\s*then\s*(\d[\d,]*(?:\s*(?:,|and|,\s*and)\s*\d[\d,]*)*)", re.I)
+_GROUP_EN = {"beginner": "Beginners", "progressor": "Progressors", "proficient": "Proficients"}
 
 
 def _cards_in(text) -> list:
     """The numbers on the cards a lesson shows: those right after the word 'कार्ड', and after a following 'फिर'.
-    A sentence that goes on to explain the card ('इसमें 2 दहाइयाँ और 7 इकाइयाँ हैं') must not add 2 and 7."""
-    sentences = re.split(r"[।\n]", str(text or ""))
+    A sentence that goes on to explain the card ('इसमें 2 दहाइयाँ और 7 इकाइयाँ हैं') must not add 2 and 7.
+    An English-medium plan's lesson is read the same way, with 'card' and 'then'."""
+    english = plan_language.is_english()
+    card_run, then_run = (_CARD_RUN_EN, _THEN_RUN_EN) if english else (_CARD_RUN, _THEN_RUN)
+    sentences = re.split(r"(?<!\d)\.(?!\d)|[\n!?]" if english else r"[।\n]", str(text or ""))
     cards = []
     for i, s in enumerate(sentences):
-        m = _CARD_RUN.search(s)
+        m = card_run.search(s)
         if m:
             cards += [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", m.group(1))]
             if i + 1 < len(sentences):
-                t = _THEN_RUN.match(sentences[i + 1])
+                t = then_run.match(sentences[i + 1])
                 if t:
                     cards += [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", t.group(1))]
     return cards
@@ -353,12 +362,19 @@ def repair_flash_cards(plan) -> list:
     if not by_group:
         return []
     prep = plan.setdefault("prep_hi", [])
-    idx = next((i for i, x in enumerate(prep) if "कार्ड" in str(x) and ("फ्लैश" in str(x) or "TLM" in str(x))), None)
-    tlm = re.search(r"TLM-\d+", str(prep[idx])) if idx is not None else None
-    lists = "; ".join(f"{_GROUP_HI.get(g, g)} समूह के लिए {', '.join(str(c) for c in cards)}" for g, cards in by_group.items() if g in _GROUP_HI)
     total = sum(len(c) for c in by_group.values())
-    line = (f"फ्लैश कार्ड{' (' + tlm.group() + ')' if tlm else ''} बनाएँ: मोटे कागज़ को ताश के पत्ते के आकार में काटें। एक तरफ़ अंक लिखें, "
-            f"दूसरी तरफ़ उतने बिंदु या दहाई-इकाई के चित्र बनाएँ। पाठ में ये कार्ड दिखाए जाएँगे: {lists}। कुल {total} कार्ड।")
+    if plan_language.is_english():              # an English-medium plan (1 Dec): its prep list is in English
+        idx = next((i for i, x in enumerate(prep) if re.search(r"\bcards?\b", str(x), re.I) and re.search(r"flash|TLM", str(x), re.I)), None)
+        tlm = re.search(r"TLM-\d+", str(prep[idx])) if idx is not None else None
+        lists = "; ".join(f"for the {_GROUP_EN[g]}, {', '.join(str(c) for c in cards)}" for g, cards in by_group.items() if g in _GROUP_EN)
+        line = (f"Make flash cards{' (' + tlm.group() + ')' if tlm else ''}: cut thick paper to the size of playing cards. Write the number on one side, "
+                f"and on the other draw that many dots or tens-and-ones pictures. The lesson shows these cards: {lists}. {total} cards in all.")
+    else:
+        idx = next((i for i, x in enumerate(prep) if "कार्ड" in str(x) and ("फ्लैश" in str(x) or "TLM" in str(x))), None)
+        tlm = re.search(r"TLM-\d+", str(prep[idx])) if idx is not None else None
+        lists = "; ".join(f"{_GROUP_HI.get(g, g)} समूह के लिए {', '.join(str(c) for c in cards)}" for g, cards in by_group.items() if g in _GROUP_HI)
+        line = (f"फ्लैश कार्ड{' (' + tlm.group() + ')' if tlm else ''} बनाएँ: मोटे कागज़ को ताश के पत्ते के आकार में काटें। एक तरफ़ अंक लिखें, "
+                f"दूसरी तरफ़ उतने बिंदु या दहाई-इकाई के चित्र बनाएँ। पाठ में ये कार्ड दिखाए जाएँगे: {lists}। कुल {total} कार्ड।")
     if idx is not None and prep[idx] == line:
         return []
     if idx is None:
@@ -369,7 +385,11 @@ def repair_flash_cards(plan) -> list:
 
 
 def repair_place_value(plan) -> list:
-    """Words first (so templates are recognised), then repeats, then the answer leak, then the card list."""
+    """Words first (so templates are recognised), then repeats, then the answer leak, then the card list.
+    An English-medium plan (1 Dec) has no Hindi number words to write or strip: only the repeats (a sum of places such as 300 + 50 + 2 is the
+    same in both languages) and the card list, in English."""
+    if plan_language.is_english():
+        return repair_place_value_repeats(plan) + repair_flash_cards(plan)
     return repair_number_words(plan) + repair_place_value_repeats(plan) + strip_given_digits(plan) + repair_flash_cards(plan)
 
 
