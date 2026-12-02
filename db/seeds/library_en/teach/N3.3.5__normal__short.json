@@ -1,0 +1,152 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.5__normal__short",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "bfaf5c2aa195",
+ "created": "2026-11-21T06:06:04Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write 18 ÷ 3 on the board and share 18 sticks one by one into 3 heaps. Tell the children: 'Look, each heap has 6, so 18 ÷ 3 = 6. This is equal sharing.' Then share 14 sticks into 4 heaps. Each heap gets 3 and 2 are left over. Write on the board: 14 ÷ 4 = 3 remainder 2.",
+   "we_do_hi": "",
+   "you_do_hi": "Say: 'Now first solve sums 1 to 3 on the worksheet. Those who finish early, do the rest of the sums.' In this short time the children start sums 1 and 2 and finish the rest at their seats. The teacher first checks the children whose answer is big, as if they subtracted."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "20 ÷ 5",
+    "expected_hi": "4",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "15"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 30 ÷ 6 = 24 is written. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 5",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep 18 sticks ready to show sharing.",
+   "Keep space on the board beforehand: 18 ÷ 3 = ___ and 14 ÷ 4 = ___"
+  ],
+  "worksheet": {
+   "instructions_hi": "Share equally in each problem. If something is left over, write it as the remainder.",
+   "instructions_en": "Share equally in each problem. If something is left over, write it as the remainder.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "12 ÷ 4 = ___",
+    "answer": "3",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "35 ÷ 5 = ___",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "32 ÷ 8 = ___",
+     "answer": "4",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "23 ÷ 4 = ___",
+     "answer": "5 remainder 3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "27 ÷ 9 = ___",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "50 ÷ 10 = ___",
+     "answer": "5",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Share 29 toffees equally among 6 children. How many toffees will each child get and how many will be left over?",
+     "answer": "4 remainder 5",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b552b89f6411",
+  "cost_usd": 0.0101
+ }
+}

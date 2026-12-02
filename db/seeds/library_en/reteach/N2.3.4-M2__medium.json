@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.4-M2__medium",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "N2.3.4-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "cb91d203d57e",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to subtract with borrowing. Write on the board: 53 - 28 = 35, and tell the children that in the ones column 13 - 8 = 5 is right, but the tens gave away 1 ten and still the 5 was not made 4, so the answer came out 10 more. Now do the same sum again in the tens-ones box: cross out 5 and write 4 above it, 13 - 8 = 5, 4 - 2 = 2, answer 25; after this, rub out the wrong line, so only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 71 - 45 = 36, and ask the children: 'What mistake was made in the tens?' Together, cross out 7 and make it 6, and reach the right answer, 26. Then do a new sum, 82 - 39, together: '9 cannot be taken from 2 in the ones column, so borrow, and make 8 into 7', answer 43.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet; when you borrow, always cross out the tens digit on top.' In these 5 minutes, sums 1 and 2 get started; the children finish the rest of the sums and the extra sums at their seats in the next block. The teacher first goes to the children who made this mistake yesterday, calmly, during the usual round of the class."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "62 - 27: is the answer 35 or 45?",
+    "expected_hi": "35",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "45"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 94 - 58 = 46. Is this right or wrong?",
+    "expected_hi": "Wrong, 36",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a tens-ones box on the board beforehand.",
+   "Write the I Do and We Do sums on a slip of paper: 53 - 28, 71 - 45, 82 - 39.",
+   "Every child should have a slate or a blank notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract. When you borrow, cross out the top tens digit and write one less.",
+   "instructions_en": "Subtract. When you borrow, cross out the top tens digit and write one less.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "61 - 24 = ___",
+    "answer": "37",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "6",
+    "row1_o": "1",
+    "row2_t": "2",
+    "row2_o": "4",
+    "answer_t": "3",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "47 - 19",
+     "answer": "28",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "73 - 46",
+     "answer": "27",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "91 - 57 = ___",
+     "answer": "34",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "84 - 26 = ___",
+     "answer": "58",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "56 - 38 = ___",
+     "answer": "18",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket had 72 mangoes. 35 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "37",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ef17d3b0a454",
+  "cost_usd": 0.0101
+ }
+}

@@ -108,6 +108,11 @@ with plan_language.using("en"):
     check("cards: by group, the explanation's 2 and 3 are not cards", "for the Beginners, 23, 47, 58, 61; for the Progressors, 305." in line0, line0)
     check("cards: repair_place_value runs for English (repeats + cards)", isinstance(hindi_numbers.repair_place_value(plan), list))
 
+    # an observed task's materials named in the You Do (2 Dec: 'Pebbles' was not found in 'give each pair 20 pebbles': 8 false warnings in the English library)
+    from app.services import writing_sheets as wsx
+    words = wsx._material_words_en(["Pebbles", "Seeds", "Bottle caps", "Sticks (for each child)"])
+    check("materials: English key words in small letters, everyday words left out", words == {"pebbles", "seeds", "bottle", "caps", "sticks", "child"}, words)
+
 # ── a Hindi plan: the English words change nothing ──
 check("hindi: a full stop after a number is left as it was", cfu._prep("34 + 28 = 52.") == "34 + 28 = 52.")
 check("hindi: 'Wrong' is not a verdict", cfu._verdict("Wrong") == (False, False))

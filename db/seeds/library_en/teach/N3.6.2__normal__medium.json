@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.6.2__normal__medium",
+ "skill_id": "N3.6.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a98fcf44dd24",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: mango, mango, banana, mango, guava, banana, mango. Put your finger on each name, draw one standing line in that fruit's row and say: 'Look, one line for each fruit.' After this, fill in the Number column (mango 4, banana 2, guava 1) and write Total 7 below. Show the children that each name was counted only once.",
+   "we_do_hi": "Write on the board: pen, pencil, pen, eraser, pen, pencil, pen, pen, eraser. The children read each name and say in which row the line will go. When pen has four lines, draw the fifth line across the four and say: 'This is a bunch of five.' After this, fill in the numbers together (pen 5, pencil 2, eraser 2) and check that the total is 9.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' These 5 minutes are only the start of the work. The children finish the rest at their seats in the next part. Walk around and check that the fifth line is drawn across and the total is added correctly."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "How will we show 6 with tally marks? 1) one bunch of five and one standing line 2) six standing lines together. Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child knows that a bunch is made by drawing the fifth line across.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: two bunches of five (four standing lines with one line across them) and one standing line after them. How many are these altogether? Write the number on your slate.",
+    "expected_hi": "11",
+    "listen_for": [],
+    "shows_hi": "The child counts the bunches in fives and reads the tally.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Before the class, draw two table outlines on the board: one for fruits (mango, banana, guava) and one for pen, pencil, eraser. Each has a Tally column, a Number column and a Total row at the bottom.",
+   "Each child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each question carefully. Use tally marks to count the names in a list, drawing every fifth mark across the other four. Write the answer in the blank.",
+   "instructions_en": "Read each question carefully. Use tally marks to count the names in a list, drawing every fifth mark across the other four. Write the answer in the blank.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "List: ball, bat, ball, ball, kite, ball, bat, ball, ball. Make tally marks and count: how many times does ball come? = ___",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Tally: one bunch of five and three standing lines. How many altogether? = ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Table: red 4, blue 6, green 5. How many altogether? = ___",
+     "answer": "15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "List: crow, parrot, crow, peacock, parrot, crow, peacock. Make tally marks and count: how many times does crow come? = ___",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Tally: two bunches of five and two standing lines. How many altogether? = ___",
+     "answer": "12",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "In a class, 7 children like mangoes, 6 children like bananas and 4 children like apples. Make a table for this and write how many children there are altogether.",
+     "answer": "17",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "76dceee2ef30",
+  "cost_usd": 0.0478
+ }
+}

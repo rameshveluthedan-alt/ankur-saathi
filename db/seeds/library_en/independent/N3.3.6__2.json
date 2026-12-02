@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.6__2",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Word problem cards: solve in pairs",
+  "source": "kit",
+  "materials_hi": [
+   "Word problem cards: 12 cards (write them by hand on thick paper), one set for each pair",
+   "Answer cards: a separate slip with each set, with the card number and the answer written on it",
+   "A notebook and a pencil for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give cards 1 to 3 to each pair. Tell the children: 'One child reads the card aloud. Both of you solve it on your own in your notebooks. Then match your answers. The other child reads the next card.'\n• Card 1: A shop had 125 pencils. The shopkeeper brought 48 more pencils. Then 60 pencils were sold. How many pencils are left now?\n• Card 2: A box has 6 mangoes. There are 8 such boxes. 15 of these mangoes were given away. How many mangoes are left?\n• Card 3: Rita had ₹240. She bought a book for ₹75 and a notebook for ₹38. How many rupees are left with her?",
+  "extras_hi": [
+   "Give cards 4 to 6. The children read them aloud by turns and solve them in the same way:\n• Card 4: There were 52 people on a bus. At the first stop, 17 got off and 23 got on. How many people are on the bus now?\n• Card 5: A class has 4 rows. 9 children sit in each row. 7 more children came. How many children are there altogether?\n• Card 6: A garden had 310 trees. 125 new trees were planted. 42 trees fell in a storm. How many trees are there now?",
+   "Give cards 7 to 9:\n• Card 7: A packet has 5 biscuits. Mohan bought 7 packets and Seema bought 6 packets. How many biscuits do they have altogether?\n• Card 8: A farmer had 450 kilos of wheat. He sold 180 kilos and then grew 95 kilos more. How much wheat is there now?\n• Card 9: A bag has 3 kilos of rice. There were 9 such bags. 12 kilos of rice were cooked. How many kilos of rice are left?",
+   "Give cards 10 to 12:\n• Card 10: The school had 365 books. 140 books were given to the children and 88 new books came. How many books are there now?\n• Card 11: One shirt costs ₹8. 9 shirts were bought and ₹100 was given. How many rupees will come back?\n• Card 12: On the first day 236 tickets were sold and on the second day 158 tickets. There were 500 tickets in all. How many tickets are left?"
+  ],
+  "check_hi": "After each card, the pair matches their two answers. If the answers are different, they show their working to each other and check again. Then they match with the answer slip: Card 1: 113, Card 2: 33, Card 3: 127, Card 4: 58, Card 5: 43, Card 6: 393, Card 7: 65, Card 8: 365, Card 9: 15, Card 10: 313, Card 11: 28, Card 12: 106. They put a ✓ in the notebook for a right answer and solve the problem again if the answer is wrong."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "66e8373af702",
+  "cost_usd": 0.0122
+ }
+}

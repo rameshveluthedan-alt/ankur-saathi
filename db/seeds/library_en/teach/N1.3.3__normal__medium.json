@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.3.3__normal__medium",
+ "skill_id": "N1.3.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6ef83775d230",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 'There are 4 mangoes in the basket. 3 more mangoes were put in. How many mangoes now?' Read it aloud, then draw a circle around the words '3 more' and say: 'Look, the mangoes are becoming more, so we will add.' Draw 4 and 3 circles on the board and count them, then write: 4 + 3 = 7 mangoes.",
+   "we_do_hi": "Write on the board: '8 birds are sitting on a wire. 2 birds flew away. How many birds now?' Ask the children: 'Did the birds become more or less?' Draw a circle around 'flew away', draw 8 circles, cross out 2, count together and write: 8 − 2 = 6 birds.",
+   "you_do_hi": "Tell the children: 'Take your worksheet and solve sum 1.' The children finish the rest of the sums later at their seats: first sums 1 to 3, and those who finish early do the rest of the sums. Walk around and check that the children first choose the right job: add or subtract."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Listen: 'There are 5 laddoos on the plate. 2 laddoos were eaten. How many laddoos are left now?' Will we add or subtract? Show with your fingers: 1) add 2) subtract",
+    "expected_hi": "2) subtract",
+    "listen_for": [],
+    "shows_hi": "From the words of the story, the child sees that things became less, so we subtract.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Listen: 'There is 1 bird on the branch. 3 more birds came. How many birds are there now?' Write the number on your slate.",
+    "expected_hi": "4",
+    "listen_for": [],
+    "shows_hi": "The child hears 'more birds came', adds, and gets the right answer.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write the I Do sum on the board beforehand: 'There are 4 mangoes in the basket. 3 more mangoes were put in. How many mangoes now?'",
+   "Keep a slate or a notebook page ready for each child.",
+   "Keep one copy of the worksheet ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First decide whether to add or subtract, then write the answer.",
+   "instructions_en": "Read each problem carefully. First decide whether to add or subtract, then write the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "There are 3 apples in the bag. 2 more apples were put in. How many apples are there now? 3 + 2 = 5",
+    "answer": "5",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "3",
+    "row2_t": "",
+    "row2_o": "2",
+    "answer_t": "",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There are 5 books on the table. 3 more books were put there. How many books are there now?",
+     "answer": "8",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There were 7 mangoes on the tree. 4 mangoes fell down. How many mangoes are left now?",
+     "answer": "3",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "There were 6 children in the class. 3 more children came. How many children are there now?",
+     "answer": "9",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 9 balloons at the fair. 8 balloons flew away. How many balloons are left now?",
+     "answer": "1",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 2 ducks in the pond. 4 more ducks came. How many ducks are there now?",
+     "answer": "6",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 5 toffees in the box. 3 toffees were eaten. How many toffees are left now?",
+     "answer": "2",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ecf3c5920c93",
+  "cost_usd": 0.0133
+ }
+}

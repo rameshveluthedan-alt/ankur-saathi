@@ -1,0 +1,276 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.1__normal__short",
+ "skill_id": "N0.1.1",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:36:07Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Mix red and green caps on the table. Show the children and say: 'Look, now we sort by colour: red caps here, green caps there.' Then ask: 'What rule did we use to sort?' and listen for the children to say 'colour'.",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair a mix of bottle caps, buttons and leaves and say: 'Sort these into two heaps by one rule, then tell the rule.' If there are no things, draw the worksheet symbols on the board and the children draw circles in their notebooks; the children finish the rest at their seats later. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: ○ △ ○ △ ○. How many circles are there? Show on your fingers.",
+    "expected_hi": "3",
+    "listen_for": [],
+    "shows_hi": "The child can separate the right things by the shape rule and count them.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw a big □ and a small □ on the board, and write 1 and 2 under them. Which one is small? Show 1 or 2 fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child can see size and sort by it.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A heap of mixed red and green bottle caps (to show the class)",
+   "A bag of mixed caps, buttons and leaves for each pair",
+   "Space on the board to draw the worksheet symbols as a backup"
+  ],
+  "worksheet": {
+   "instructions_hi": "Copy the symbols from the board and circle or cross them by the rule.",
+   "instructions_en": "Copy the symbols from the board and circle or cross them by the rule.",
+   "required_count": 3,
+   "practice": true,
+   "sheet_kind": "observed",
+   "observe": {
+    "task_hi": "Give mixed bottle caps, buttons and leaves; the child sorts them into two piles by one rule (colour, size or shape) and says the rule.",
+    "task_en": "Give mixed bottle caps, buttons and leaves; the child sorts them into two piles by one rule (colour, size or shape) and says the rule.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Bottle caps",
+     "Buttons",
+     "Leaves",
+     "Pebbles"
+    ],
+    "look_for": {
+     "achieved_hi": "Sorts all objects by one rule without help and states the rule",
+     "partial_hi": "Sorts with prompting or with 1-2 objects misplaced",
+     "not_yet_hi": "Groups objects randomly with no rule",
+     "achieved_en": "Sorts all objects by one rule without help and states the rule",
+     "partial_en": "Sorts with prompting or with 1-2 objects misplaced",
+     "not_yet_en": "Groups objects randomly with no rule"
+    }
+   },
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Circle all the △.",
+     "answer": "4 (boxes 1, 3, 6, 8)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "board_hi": "big △  big ○  small △  small □  small ○  big △  big □  small △"
+    },
+    {
+     "number": 2,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "size": "big"
+     },
+     "problem_hi": "Circle all the big shapes.",
+     "answer": "5 (boxes 1, 4, 5, 8, 9)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      4,
+      5,
+      8,
+      9
+     ],
+     "board_hi": "big ○  small □  small ○  big □  big △  small ○  small △  big □  big ○"
+    },
+    {
+     "number": 3,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "odd_one_out": true
+     },
+     "problem_hi": "Cross out the odd one out.",
+     "answer": "Box 4",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      4
+     ],
+     "board_hi": "□  □  □  ○  □  □  □  □"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "db6d91f9d408",
+  "cost_usd": 0.0133
+ }
+}

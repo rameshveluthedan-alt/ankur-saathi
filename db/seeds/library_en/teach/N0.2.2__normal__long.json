@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.2__normal__long",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one second: 'Last time we counted up to 5.' Put 8 pebbles in a line on the table. Touch each pebble, move it to the side and count slowly: 'One, two, three... eight.' Then ask 'How many pebbles are there?' and answer it yourself: 'Eight. The last number is how many there are in all.'",
+   "we_do_hi": "Put out 6 buttons. Count with the children, touching each button once and moving it to the side, then ask 'How many buttons?'. Next, put out 9 bottle caps and on purpose skip one cap while counting. Ask the children 'Did we miss one?' and count again correctly with everyone. Remind them: 'Each thing once. Do not skip, do not count twice.'",
+   "you_do_hi": "Give each pair 10 things, a mix of pebbles, buttons or bottle caps. One child says a number (from 1 to 10), the other counts that many things, puts them aside and says 'how many there are'. Then they swap turns. If there are no things, the children do the worksheet sums in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 7 circles in a line on the board: ○ ○ ○ ○ ○ ○ ○. Count slowly, not touching each circle, only pointing with a finger. 'How many circles are there?' Show on your fingers.",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M1",
+      "misconception_name_hi": "Double-counting (touches object twice)",
+      "misconception_name_en": "Double-counting (touches object twice)",
+      "detect_en": "Reported total is consistently higher than actual count; observed tagging shows repeated touches on same object",
+      "wrong_answer_hi": "9"
+     },
+     {
+      "misconception_id": "N0.2.2-M3",
+      "misconception_name_hi": "No cardinality understanding",
+      "misconception_name_en": "No cardinality understanding",
+      "detect_en": "After counting 7 objects, when asked \"how many are there?\" child does not say 7 or restarts counting",
+      "wrong_answer_hi": "Starting the count again"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw 10 stars on the board: 5 in the first line and 5 in the second line. 'How many stars are there in all?' Show on your fingers.",
+    "expected_hi": "10",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M2",
+      "misconception_name_hi": "Skipping objects while counting",
+      "misconception_name_en": "Skipping objects while counting",
+      "detect_en": "Reported total is consistently lower; observed counting shows objects not tagged",
+      "wrong_answer_hi": "5"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep 8 pebbles, 6 buttons and 9 bottle caps ready to show.",
+   "Make a bag of 10 small things (pebbles, buttons or caps) for each pair.",
+   "Keep space on the board to draw 7 circles, 10 stars and 4 triangles."
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Touch each object once while counting, then say how many there are in all.",
+   "instructions_en": "Touch each object once while counting, then say how many there are in all.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Place 10 objects before the child. Say: 'Count out 7 objects and set them aside.' Then ask: 'How many are there?'",
+    "task_en": "Place 10 objects before the child. Say: 'Count out 7 objects and set them aside.' Then ask: 'How many are there?'",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Buttons",
+     "Bottle caps",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Touches each object once, sets aside exactly 7, says '7' when asked",
+     "partial_hi": "Counts but skips or double-counts one object, or corrects with help",
+     "not_yet_hi": "Loses count after 5 or recounts when asked how many",
+     "achieved_en": "Touches each object once, sets aside exactly 7, says '7' when asked",
+     "partial_en": "Counts but skips or double-counts one object, or corrects with help",
+     "not_yet_en": "Loses count after 5 or recounts when asked how many"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw 5 circles in your notebook.",
+     "answer": "5",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw 8 sticks in your notebook, then count each stick once and put a ✓ on it.",
+     "answer": "8",
+     "diagnostic_for_misconception": "N0.2.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw 10 dots in your notebook, then write the counting number under each dot.",
+     "answer": "10",
+     "diagnostic_for_misconception": "N0.2.2-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw 6 stars in your notebook.",
+     "answer": "6",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw 9 triangles in your notebook.",
+     "answer": "9",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a1420d38021d",
+  "cost_usd": 0.011
+ }
+}

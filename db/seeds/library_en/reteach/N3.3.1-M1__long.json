@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.1-M1__long",
+ "skill_id": "N3.3.1",
+ "domain_id": "numeracy",
+ "mode": "N3.3.1-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6fe94b94f18b",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt 3-digit addition with carry.' On the board, solve 158 + 276 the wrong way: ones 8 + 6 = 14, write 4 and carry 1 to the tens column; tens 5 + 7 + 1 = 13, write only 3 and leave out the carry; the answer comes to 334. Say to the children: 'Look, the tens also made 13. Where did its 1 hundred go?' Now solve the same sum again the right way: write the carry 1 from the tens above the hundreds column, 1 + 2 + 1 = 4, the answer is 434. Then rub out the wrong working, so only the right working stays on the board.",
+   "we_do_hi": "Write on the board: 249 + 183 = 332. Ask the children: 'How much did the tens make? Where did the carry go?' Correct it all together: 9 + 3 = 12, 4 + 8 + 1 = 13, 2 + 1 + 1 = 4, answer 432. Then solve a new sum together: 365 + 278. In each column, ask the children: 'Is there a carry? Where will we write it?' The answer is 643.",
+   "you_do_hi": "Say to the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the other sums.' During the usual round of the class, first go quietly to the children who made this mistake yesterday, and check the carry written above the hundreds column in sums 2 and 3. If more than a quarter of the children give wrong answers in the show-me, show the carry from the tens column to the hundreds column again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 287 + 146",
+    "expected_hi": "433",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "333"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 376 + 258 = 534. Is this right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 634",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Before class, write 158 + 276 on the board in a hundreds-tens-ones box.",
+   "For We Do, write 249 + 183 = 332 and 365 + 278 in one corner of the board before class.",
+   "Keep the TLM-001 stick bundles nearby, to show the step again if needed.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add each problem. Start from the ones. Write every carry above the next column, including the carry from tens to hundreds.",
+   "instructions_en": "Add each problem. Start from the ones. Write every carry above the next column, including the carry from tens to hundreds.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "168 + 254 = ___",
+    "answer": "422",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "1",
+    "row1_t": "6",
+    "row1_o": "8",
+    "row2_h": "2",
+    "row2_t": "5",
+    "row2_o": "4",
+    "answer_h": "4",
+    "answer_t": "2",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "236 + 147",
+     "answer": "383",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "375 + 148",
+     "answer": "523",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "594 + 286 = ___",
+     "answer": "880",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "263 + 158 = ___",
+     "answer": "421",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "349 + 475 = ___",
+     "answer": "824",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "The school library had 286 books. 157 new books came. How many books are in the library altogether now?",
+     "answer": "443",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a58b86c4d0ff",
+  "cost_usd": 0.0105
+ }
+}

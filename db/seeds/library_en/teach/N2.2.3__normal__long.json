@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.3__normal__long",
+ "skill_id": "N2.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "bccd3f27131a",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we found the bigger and smaller number with 2-digit numbers.' Write on the board: 512 ___ 498. Say: 'Look, first we look at the hundreds: 5 hundreds is more than 4 hundreds, so 512 > 498.' Then write 347 ___ 374 and show that when the hundreds are the same, we look at the tens, so 347 < 374. The open mouth of the sign always faces the bigger number.",
+   "we_do_hi": "Write on the board: 625 ___ 652, 731 ___ 728, 480 ___ 480. Each time, ask the children: 'Which place do we look at first? If the hundreds are the same, what do we look at next?' The children write the sign in their notebooks. Then everyone checks together: 625 < 652, 731 > 728, 480 = 480.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. Those who finish early, do the other sums.' Walk around and see that the children look at the hundreds first, then the tens, then the ones."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "934 and 943: which number is bigger?",
+    "expected_hi": "943",
+    "listen_for": [],
+    "shows_hi": "When the hundreds are the same, the child compares by looking at the tens.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 267 ___ 263. Which sign goes in the blank?",
+    "expected_hi": ">",
+    "listen_for": [],
+    "shows_hi": "When the hundreds and tens are the same, the child compares the ones and writes the right sign.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write all three signs in a corner of the board and keep them there: >  <  ="
+  ],
+  "worksheet": {
+   "instructions_hi": "Compare the two numbers. Look at hundreds first, then tens, then ones. Write >, < or = in the blank.",
+   "instructions_en": "Compare the two numbers. Look at hundreds first, then tens, then ones. Write >, < or = in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "345 ___ 328",
+    "answer": ">",
+    "show_pv_grid": false,
+    "pv_columns": 3
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "452 ___ 387",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "536 ___ 563",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "874 ___ 879",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "290 ___ 209",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "643 ___ 643",
+     "answer": "=",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "158 ___ 185",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f9d58e2378df",
+  "cost_usd": 0.0084
+ }
+}

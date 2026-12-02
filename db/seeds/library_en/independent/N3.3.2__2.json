@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.2__2",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:59:04Z",
+ "content": {
+  "title_hi": "Subtraction card pair game: subtraction with borrowing",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards: 12 cards of thick paper, each with one subtraction sum (from the list below), one set for each pair",
+   "Answer cards: the answer to each sum on a separate slip, in an envelope, one for each pair",
+   "One slate and chalk, or a notebook, for each child",
+   "9 bundles of 10 sticks and 20 loose sticks, one set for the whole group (for checking)"
+  ],
+  "board_hi": "",
+  "core_hi": "Seat the children in pairs and give each pair a set of cards. Tell the children: 'Keep the cards face down. One child picks up a card. Both of you solve the sum on your slates, then match your answers. Subtract the ones first. If the top number is smaller, borrow from the tens.' The 4 cards for the main part:\n• 352 - 127\n• 641 - 315\n• 530 - 214\n• 763 - 248\nIf the two answers are different, both children solve it again and say where they borrowed.",
+  "extras_hi": [
+   "The next 3 cards, which borrow from the hundreds for the tens:\n• 518 - 263\n• 724 - 381\n• 906 - 452\nTell the children: 'In each sum, see which place needs a borrow, then solve it.'",
+   "The next 3 cards, which borrow two times:\n• 432 - 157\n• 621 - 348\n• 815 - 279\nTell the children: 'First borrow for the ones, then check the tens also.'",
+   "The next 2 cards, which have a zero, and a word problem:\n• 700 - 236\n• 503 - 168\n• A shop had 425 notebooks. 187 notebooks were sold. How many notebooks are left?\nTell the children: 'Tell your partner how you borrowed from the place with the zero.'"
+  ],
+  "check_hi": "After each sum, the pair looks at the answer slip for that sum from the envelope. If the answers match, they keep the card aside. If they do not match, they add the bottom number to the answer and see if they get the top number (like 225 + 127 = 352). Then they do the borrowing place again with sticks. Answers: 352 - 127 = 225, 641 - 315 = 326, 530 - 214 = 316, 763 - 248 = 515, 518 - 263 = 255, 724 - 381 = 343, 906 - 452 = 454, 432 - 157 = 275, 621 - 348 = 273, 815 - 279 = 536, 700 - 236 = 464, 503 - 168 = 335, word problem 425 - 187 = 238."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a13dea3fad18",
+  "cost_usd": 0.0101
+ }
+}

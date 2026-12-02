@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.5-M1__medium",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "N3.3.5-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2c26b128c2cd",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Tell the children: 'Yesterday we learnt to share equally.' Write on the board: 18 ÷ 3 = 15. Explain that here 3 was taken away from 18, but dividing means sharing 18 into 3 equal groups. Then share 18 sticks into 3 heaps, one by one, and count each heap. Write 18 ÷ 3 = 6 on the board and rub out the wrong line.",
+   "we_do_hi": "Write on the board: 20 ÷ 4 = 16. Ask the children: 'Was this shared or taken away?' Then the children share 20 sticks into 4 heaps and reach the right answer, 5. After this, do a new sum together: 21 ÷ 7, that is, share 21 sticks into 7 heaps. The answer is 3.",
+   "you_do_hi": "Tell the children: 'Do sum 1 on the worksheet now. Finish sums 2 and 3 at your seats. If you finish early, do the rest of the sums.' While going around the class, first go to the children who subtracted last time. Do not say their names. Do not do it secretly; make it part of the usual round of the class. If more than a quarter of the children show the subtraction answer in the show-me, first do the sharing again with sticks."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Write the answer on your slate: 35 ÷ 5",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "30"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "32 ÷ 4: 8 or 28? Show 1 or 2 on your fingers.",
+    "expected_hi": "1) 8",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "2) 28"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "One set of 21 sticks for every 4 children (the biggest example is 21).",
+   "18 sticks for the teacher, to share in I Do."
+  ],
+  "worksheet": {
+   "instructions_hi": "Share equally and write the answer. Remember: division means making equal groups, not subtracting.",
+   "instructions_en": "Share equally and write the answer. Remember: division means making equal groups, not subtracting.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "16 ÷ 4 = ___",
+    "answer": "4",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "14 ÷ 2 = ___",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "48 ÷ 6 = ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "90 ÷ 10 = ___",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "24 ÷ 2 = ___",
+     "answer": "12",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "50 ÷ 5 = ___",
+     "answer": "10",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Put 30 laddoos equally into 6 boxes. How many laddoos will go in one box?",
+     "answer": "5",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c20ae71431b0",
+  "cost_usd": 0.0096
+ }
+}

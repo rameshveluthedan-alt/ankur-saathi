@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.4.2__normal__short",
+ "skill_id": "N3.4.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children of yesterday in one sentence: 'The short hand tells the hour, the long hand tells the minutes.' Draw a clock on the board with the short hand on 4 and the long hand on 12, and say: 'Look, the long hand is on 12, so it is 4 o'clock.' Then move the long hand to 6 (short hand between 4 and 5) and say: 'The long hand is on 6, so it is half past 4.' After this, ask the group one quick question: 'What does the short hand tell us?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair a cardboard clock. If there is no clock, give a round paper plate, two sticks and a button (for the centre pin). Tell the children: 'Listen to the time, make it on the clock and read it to your partner: 2 o'clock, half past 7, quarter past 3.' The children finish the rest of the work at their seats in the next block. If there are no materials, they do the worksheet questions in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a clock on the board: short hand on 9, long hand on 12. What time is it? Write the number on your slate.",
+    "expected_hi": "9 o'clock",
+    "listen_for": [],
+    "shows_hi": "The child can tell the hour hand and the minute hand apart.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw a clock on the board: short hand between 2 and 3, long hand on 6. 1) half past 2 2) 6 o'clock. Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child knows that when the long hand is on 6, it is half an hour.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a big round clock on the board with the numbers 1 to 12.",
+   "For each pair, a cardboard clock, or a round paper plate, two sticks (one short, one long) and a button."
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Draw a clock in your notebook and draw both hands for the given time. Make the hour hand short and the minute hand long.",
+   "instructions_en": "Draw a clock in your notebook and draw both hands for the given time. Make the hour hand short and the minute hand long.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The teacher says a time (such as 2 o'clock, half past seven, quarter past three); the child sets both hands on the clock and reads the time aloud.",
+    "task_en": "The teacher says a time (such as 2 o'clock, half past seven, quarter past three); the child sets both hands on the clock and reads the time aloud.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Round paper plate",
+     "Sticks",
+     "Button"
+    ],
+    "look_for": {
+     "achieved_hi": "Sets and reads hours, half-hours and quarter-hours correctly.",
+     "partial_hi": "Sets hours correctly but places the minute hand wrongly for half or quarter hours.",
+     "not_yet_hi": "Cannot tell the hour hand from the minute hand, or cannot read the hour.",
+     "achieved_en": "Sets and reads hours, half-hours and quarter-hours correctly.",
+     "partial_en": "Sets hours correctly but places the minute hand wrongly for half or quarter hours.",
+     "not_yet_en": "Cannot tell the hour hand from the minute hand, or cannot read the hour."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a clock and draw the hands for 6 o'clock.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a clock and draw the hands for half past 10.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a clock and draw the hands for quarter past 5.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw a clock and draw the hands for 11 o'clock.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw a clock and draw the hands for half past 1.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7a2cc2262b38",
+  "cost_usd": 0.0515
+ }
+}

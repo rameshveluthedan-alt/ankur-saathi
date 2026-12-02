@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.5.1__1",
+ "skill_id": "N3.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "d7922a2409a9",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "title_hi": "Naming angles: right angle, acute angle, obtuse angle",
+  "source": "board",
+  "materials_hi": [
+   "A slate or notebook for each child",
+   "A paper corner for each child (the straight corner of any piece of paper, to check for a right angle)",
+   "8 angles drawn on the board (with chalk)"
+  ],
+  "board_hi": "Write at the top of the board:\n• Right angle = like the corner of a paper, exactly the same\n• Acute angle = smaller than the corner of a paper, sharp\n• Obtuse angle = bigger than the corner of a paper, wide open\nBelow this, draw 8 angles with chalk and write a letter next to each angle: a, b, c, d, e, f, g, h.\n• a: right angle (one line standing, one line lying down)\n• b: a very sharp acute angle\n• c: a very wide obtuse angle\n• d: right angle, drawn turned at a slant\n• e: acute angle, only a little smaller than a right angle\n• f: obtuse angle, only a little bigger than a right angle\n• g: acute angle with long arms\n• h: obtuse angle with short arms",
+  "core_hi": "Tell the children: 'There are 8 angles on the board. Write the letters a to h on your slate. Next to each letter, write R (right angle), A (acute angle) or O (obtuse angle). First look with your eyes. Then imagine putting your paper corner on the angle and think: is it the same, smaller or bigger?'",
+  "extras_hi": [
+   "Tell the children: 'Look at these things in your classroom: the corner of the door, open scissors, a book that is not fully open, the clock hands at 3 o'clock, a half-open window. Write the name of each thing and write R, A or O next to it.'",
+   "Tell the children: 'Draw 3 angles in your notebook by hand: first a right angle, then an acute angle, then an obtuse angle. Check the right angle with the paper corner. Write the name of each angle below it.'",
+   "Tell the children: 'Count the angles on the board and write: how many right angles, how many acute angles, how many obtuse angles? Then write: which letter is the sharpest angle and which letter is the widest angle?'"
+  ],
+  "check_hi": "Tell the children: 'When you finish, swap slates with your partner. Where your answers are different for an angle, both of you hold your paper corner in the air in front of that angle on the board. If it fits exactly, it is a right angle. If the angle stays inside the corner, it is an acute angle. If the angle opens out beyond the corner, it is an obtuse angle. Then correct your answer.' Right answers: a-R, b-A, c-O, d-R, e-A, f-O, g-A, h-O (count: 2 right angles, 3 acute angles, 3 obtuse angles)."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fb11f9ce7180",
+  "cost_usd": 0.0549
+ }
+}

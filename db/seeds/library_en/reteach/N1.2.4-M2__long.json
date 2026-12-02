@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.2.4-M2__long",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "N1.2.4-M2",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1f3a32c4116d",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt that we write tens on the left and ones on the right. Show 5 bundles and 4 loose sticks. Then first write the wrong way in the tens-ones box: 4 in the tens column, 5 in the ones column. Tell the children: 'Look, there are 5 bundles, so 5 goes in the tens column. This is written the wrong way round.' Then write it correctly: tens 5, ones 4, that is 54. After this, rub out the wrong box, so only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 'Eighty-six: tens 6, ones 8'. Count the sticks with the children, find the mistake and correct it: tens 8, ones 6. Then write: 'In 73, the tens digit is 3'. The children say where the mistake is and reach the right digit, 7. At the end, count 2 bundles and 9 loose sticks together and write 29 in the box.",
+   "you_do_hi": "Tell the children: 'First solve questions 1 to 3 on the worksheet. Those who finish early, do the rest of the questions.' The teacher first goes to the children who wrote tens and ones the wrong way round last time, and does this quietly during the usual round of the class. If more than one quarter of the children show a wrong answer in the show-me, do this step again with sticks before the worksheet."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 68. Which is the tens digit in it?",
+    "expected_hi": "6",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "8"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw 3 bundles and 1 loose stick on the board. Which number is this: 13 or 31?",
+    "expected_hi": "31",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "13"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 9 bundles of ten sticks each and 9 loose sticks (TLM-001).",
+   "Draw a big tens-ones box on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number carefully in the tens-ones box. Tens go on the left, ones on the right.",
+   "instructions_en": "Write each number carefully in the tens-ones box. Tens go on the left, ones on the right.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "5 tens 3 ones",
+    "answer": "53",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "5",
+    "row1_o": "3",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "5",
+    "answer_o": "3"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "How many tens and how many ones are in 47? Write in the box.",
+     "answer": "4 tens 7 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write sixty-two in the tens-ones box.",
+     "answer": "62",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Tens digit in 38 = ___",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "5 tens 9 ones = ___",
+     "answer": "59",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Ones digit in 71 = ___",
+     "answer": "1",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write ninety-four in numbers: ___",
+     "answer": "94",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "520a80e6a5f2",
+  "cost_usd": 0.0116
+ }
+}

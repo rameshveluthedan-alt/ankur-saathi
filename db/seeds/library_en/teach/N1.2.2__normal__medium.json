@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.2__normal__medium",
+ "skill_id": "N1.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Put 14 pebbles in a row in front of the children. Touch each pebble, move it to one side and count slowly: 'One, two, three...' At the end, say: 'The last number is fourteen, so there are fourteen pebbles in all.' Show that we touch each thing only once. We do not miss any, and we do not count any twice.",
+   "we_do_hi": "Now put 17 buttons in a row and tell the children: 'Count with me. Say one number for the button I move.' Ask the children, one by one, to say the next number. At the end, ask: 'How many buttons are there in all?' Ask them to repeat the last number.",
+   "you_do_hi": "Give each pair counting sticks. If there are no sticks, give up to 20 things, a mix of pebbles, buttons and bottle caps. One child counts between 11 and 20 things, touching and moving each one, and says 'how many in all'. Then the partner counts. If there are no things, the children do the worksheet drawn on the board in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 12 circles on the board and count them, touching each circle. Then ask: 'How many circles are there in all?' Show the number with your fingers or on your slate.",
+    "expected_hi": "12",
+    "listen_for": [],
+    "shows_hi": "The child knows that the last number counted is the total.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw 16 lines in a row on the board. The children count from their seats and write the total on their slates.",
+    "expected_hi": "16",
+    "listen_for": [],
+    "shows_hi": "The child counts each thing only once, even after 15.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "14 pebbles and 17 buttons (for I Do and We Do).",
+   "A pile of 20 things for each pair: counting sticks, or pebbles, buttons, bottle caps.",
+   "Keep space on the board to draw the worksheet pictures."
+  ],
+  "worksheet": {
+   "instructions_hi": "Touch each object once while counting and write how many in all.",
+   "instructions_en": "Touch each object once while counting and write how many in all.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child counts 11 to 20 objects, touching and moving each one, then says how many in all.",
+    "task_en": "The child counts 11 to 20 objects, touching and moving each one, then says how many in all.",
+    "kit_materials_hi": [
+     "Counting sticks"
+    ],
+    "local_materials_hi": [
+     "Pebbles",
+     "Buttons",
+     "Bottle caps",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Counts up to 20 touching each object once and states the total.",
+     "partial_hi": "Counts but skips or double-counts after 15, or cannot say the total.",
+     "not_yet_hi": "Cannot count beyond 10 with one-to-one tagging.",
+     "achieved_en": "Counts up to 20 touching each object once and states the total.",
+     "partial_en": "Counts but skips or double-counts after 15, or cannot say the total.",
+     "not_yet_en": "Cannot count beyond 10 with one-to-one tagging."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "●",
+      "count": 11
+     },
+     "b": {
+      "s": "●",
+      "count": 8
+     },
+     "ask": "more",
+     "problem_hi": "Count the circles in both boxes. Put a ✓ on the box that has more.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ●●●●●●●●●●●   |   B: ●●●●●●●●"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "★",
+      "count": 13
+     },
+     "b": {
+      "s": "★",
+      "count": 15
+     },
+     "ask": "less",
+     "problem_hi": "Count the stars in both boxes. Put a ✓ on the box that has fewer.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ★★★★★★★★★★★★★   |   B: ★★★★★★★★★★★★★★★"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw 18 lines in your notebook and write its number below each line.",
+     "answer": "18",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "780c51e2c1de",
+  "cost_usd": 0.011
+ }
+}

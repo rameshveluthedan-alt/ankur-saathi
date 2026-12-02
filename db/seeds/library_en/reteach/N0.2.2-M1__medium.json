@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.2-M1__medium",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "N0.2.2-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "07b4e9cb8067",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Last time we learnt to count things.' Put 6 pebbles in a row on the table and show a wrong count: touch one pebble twice and count 'one, two, three, four, five, six, seven'. Then ask: 'Are there seven here? Look, I counted this pebble two times.' Now count the same 6 pebbles again, sliding each pebble to one side as you count it. Leave the wrong count behind and say: 'Each thing only once. Keep the counted things aside: six.'",
+   "we_do_hi": "Put out 8 caps. Count one cap twice and say 'nine'. Ask the children: 'Which cap did we count two times?' Then fix the count together, sliding each cap. Next, put out 5 buttons, count one button twice again, and let the children catch the mistake. At the end, everyone counts 9 sticks together, sliding them one by one. Ask: 'How many in all?'",
+   "you_do_hi": "Give each pair a mix of pebbles, buttons and bottle caps. One child slides each thing while counting. The other child checks that nothing is counted twice. Then they swap turns. If there are no things to count, start the first problem on the worksheet. The children finish the rest later at their seats. First go quietly to the children who counted things twice last time. Watch the children shown in the app while they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 7 circles on the board: ○ ○ ○ ○ ○ ○ ○. How many circles are there? Show on your fingers.",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M1",
+      "misconception_name_hi": "Double-counting (touches object twice)",
+      "misconception_name_en": "Double-counting (touches object twice)",
+      "detect_en": "Reported total is consistently higher than actual count; observed tagging shows repeated touches on same object",
+      "wrong_answer_hi": "8"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw 4 stars on the board: ★ ★ ★ ★. While counting, put your finger on one star twice and say 'five'. Right or wrong? If it is right, show 1 finger. If it is wrong, show 2 fingers.",
+    "expected_hi": "Wrong (2 fingers)",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M1",
+      "misconception_name_hi": "Double-counting (touches object twice)",
+      "misconception_name_en": "Double-counting (touches object twice)",
+      "detect_en": "Reported total is consistently higher than actual count; observed tagging shows repeated touches on same object",
+      "wrong_answer_hi": "Right (1 finger)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "10 pebbles, 10 buttons, 10 bottle caps and 10 sticks: one set for showing the class, and one mixed heap of 10 things for each pair.",
+   "Keep space ready on the board to draw circles, stars and sticks."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count each object once. Tick each one as you count it, then write how many or draw that many.",
+   "instructions_en": "Count each object once. Tick each one as you count it, then write how many or draw that many.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Place 8 objects before the child. The child counts by touching and moving each one aside, then is asked 'How many are there?'",
+    "task_en": "Place 8 objects before the child. The child counts by touching and moving each one aside, then is asked 'How many are there?'",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Buttons",
+     "Bottle caps",
+     "Sticks"
+    ],
+    "look_for": {
+     "achieved_hi": "Touches and moves each object once and says 'eight' when asked.",
+     "partial_hi": "Counts right only with a reminder, or loses track after 7.",
+     "not_yet_hi": "Counts an object twice or skips objects.",
+     "achieved_en": "Touches and moves each object once and says 'eight' when asked.",
+     "partial_en": "Counts right only with a reminder, or loses track after 7.",
+     "not_yet_en": "Counts an object twice or skips objects."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Count the ● ● ● ● ● on the board and draw the same number of dots in your notebook.",
+     "answer": "5",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Count the △ △ △ △ △ △ △ on the board, putting a mark on each one. Then draw that many sticks.",
+     "answer": "7",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Count the ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ on the board, crossing them out one by one. Then draw that many dots.",
+     "answer": "10",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.2-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Count the □ □ □ □ □ □ on the board and draw that many sticks.",
+     "answer": "6",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Count the ○ ○ ○ ○ ○ ○ ○ ○ ○ on the board and draw that many circles.",
+     "answer": "9",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e6617e36a15d",
+  "cost_usd": 0.0151
+ }
+}

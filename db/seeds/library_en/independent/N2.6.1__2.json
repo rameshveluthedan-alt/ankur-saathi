@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.6.1__2",
+ "skill_id": "N2.6.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Picture graph card game",
+  "source": "kit",
+  "materials_hi": [
+   "Picture graph cards: 4 cards, one set for every 4 children (draw by hand on thick paper)",
+   "Question cards: 3 question cards for each picture graph, with the answer written on the back",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of 4 children Card 1 and its 3 question cards.\nDraw on Card 1: title 'Children's favourite fruits'. Mango: ● ● ● ● ●, Banana: ● ● ●, Apple: ● ● ● ● ● ● ●, Guava: ● ●. Write below: one ● = one child.\nQuestion cards (question on the front, answer on the back):\n• 'How many children like apples?' (Back: 7)\n• 'Which fruit do the fewest children like?' (Back: guava)\n• 'Mango or banana, which do more children like?' (Back: mango)\nTell the children: 'One child reads out the question card. All the children write the answer on their slates. Then turn the card over and check the answer. The next child reads the next question.'",
+  "extras_hi": [
+   "Give Card 2. Title 'Children who came to class'. Monday: ☺ ☺ ☺ ☺ ☺ ☺, Tuesday: ☺ ☺ ☺ ☺, Wednesday: ☺ ☺ ☺ ☺ ☺ ☺ ☺ ☺, Thursday: ☺ ☺ ☺ ☺ ☺. One ☺ = one child. Question cards: 'How many children came on Tuesday?' (Back: 4), 'On which day did the most children come?' (Back: Wednesday), 'Monday or Thursday, on which day did fewer children come?' (Back: Thursday).",
+   "Give Card 3. Title 'Birds in the garden'. Parrot: ▲ ▲ ▲, Myna: ▲ ▲ ▲ ▲ ▲ ▲, Crow: ▲ ▲ ▲ ▲ ▲ ▲ ▲ ▲ ▲, Sparrow: ▲. One ▲ = one bird. Question cards: 'How many crows are there?' (Back: 9), 'Which bird has the smallest count?' (Back: sparrow), 'How many more mynas are there than parrots?' (Back: 3).",
+   "Give Card 4. Title 'Toys sold in the shop'. Ball: ■ ■ ■ ■, Doll: ■ ■, Car: ■ ■ ■ ■ ■ ■ ■, Kite: ■ ■ ■ ■ ■. One ■ = one toy. Question cards: 'Which toy was sold the most?' (Back: car), 'How many kites were sold?' (Back: 5), 'How many balls and dolls were sold altogether?' (Back: 6)."
+  ],
+  "check_hi": "After each question, the children turn over the question card, look at the answer on the back and check it with their slates. If the answer is different, the children put a finger on the picture graph, count the marks again one by one and correct the answer."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "91e033812191",
+  "cost_usd": 0.0118
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.2__normal__short",
+ "skill_id": "N2.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ddb82850d45e",
+ "created": "2026-11-21T05:57:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "On the board, add a hundreds box to the tens-ones box and write 362 in it: 3 hundreds, 6 tens, 2 ones. Show the children: 'Look, 3 is in the hundreds place, so its value is 300. 6 is in the tens place, so 60. The value of 2 is 2.' Write on the board: 362 = 300 + 60 + 2. Then ask the group a short question: 'What is the value of 6 here?'",
+   "we_do_hi": "",
+   "you_do_hi": "'Now solve question 1 on the worksheet.' The children finish questions 2 and 3, and then the extra questions, at their seats in the next block. Those who finish early do the other questions. The teacher walks around and checks that each digit's value is written correctly, like 400 and not 4."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 400 + 0 + 9. Which number is this? 1) 49 2) 409",
+    "expected_hi": "2) 409",
+    "listen_for": [
+     {
+      "misconception_id": "N2.2.2-M1",
+      "misconception_name_hi": "Zero in middle causes confusion (e.g., 305)",
+      "misconception_name_en": "Zero in middle causes confusion (e.g., 305)",
+      "detect_en": "Errors concentrated on numbers with internal zero; other 3-digit numbers are fine",
+      "wrong_answer_hi": "1) 49"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 236. What is the value of 3 in it?",
+    "expected_hi": "30",
+    "listen_for": [
+     {
+      "misconception_id": "N2.2.2-M2",
+      "misconception_name_hi": "Expanded form errors: confuses face value and place value",
+      "misconception_name_en": "Expanded form errors: confuses face value and place value",
+      "detect_en": "Expanded form consistently uses face values not place values; but child can read the number correctly",
+      "wrong_answer_hi": "3"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw three boxes for hundreds, tens, ones on the board before the class.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Break each number into hundreds, tens and ones. Then write it in expanded form, for example 254 = 200 + 50 + 4.",
+   "instructions_en": "Break each number into hundreds, tens and ones. Then write it in expanded form, for example 254 = 200 + 50 + 4.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "254 = ___ + ___ + ___",
+    "answer": "200 + 50 + 4",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "2",
+    "row1_t": "5",
+    "row1_o": "4",
+    "row2_h": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_h": "200",
+    "answer_t": "50",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "473",
+     "answer": "400 + 70 + 3",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "608",
+     "answer": "600 + 0 + 8",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N2.2.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "529 = ___ + ___ + ___",
+     "answer": "500 + 20 + 9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N2.2.2-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "816 = ___ + ___ + ___",
+     "answer": "800 + 10 + 6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "391 = ___ + ___ + ___",
+     "answer": "300 + 90 + 1",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "740 = ___ + ___ + ___",
+     "answer": "700 + 40 + 0",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d780aed9070f",
+  "cost_usd": 0.0085
+ }
+}

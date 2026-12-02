@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.2.2-M1__short",
+ "skill_id": "N2.2.2",
+ "domain_id": "numeracy",
+ "mode": "N2.2.2-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "07da6493ec36",
+ "created": "2026-11-21T06:08:11Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt hundreds, tens and ones.' Write on the board: 403 = 43 and 403 = 400 + 30, then tell the children: 'Look, the middle zero was left out here, so the number changed.' Then write 4, 0, 3 in the tens-ones box (with the hundreds column added) and show: 403 = 400 + 0 + 3, 'There is nothing in the tens, so we write zero there.' Rub out the wrong lines so that only the right way stays on the board.",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'Now solve question 1 on the worksheet. Finish questions 2 and 3 at your seats later. If you finish early, do the other questions.' First go quietly to the children who made a mistake with the middle zero last time, as part of the usual round of the class. If more than a quarter of the children show a wrong answer in the show-me, show that step again in the box right now."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Ask the children: 'How will we write three hundred seven in digits? 1) 37 2) 307' Show 1 or 2 on your fingers.",
+    "expected_hi": "2) 307",
+    "listen_for": [
+     {
+      "misconception_id": "N2.2.2-M1",
+      "misconception_name_hi": "Zero in middle causes confusion (e.g., 305)",
+      "misconception_name_en": "Zero in middle causes confusion (e.g., 305)",
+      "detect_en": "Errors concentrated on numbers with internal zero; other 3-digit numbers are fine",
+      "wrong_answer_hi": "1) 37"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 504. Ask the children: 'How many tens are in it?' Write the number on the slate.",
+    "expected_hi": "0",
+    "listen_for": [
+     {
+      "misconception_id": "N2.2.2-M1",
+      "misconception_name_hi": "Zero in middle causes confusion (e.g., 305)",
+      "misconception_name_en": "Zero in middle causes confusion (e.g., 305)",
+      "detect_en": "Errors concentrated on numbers with internal zero; other 3-digit numbers are fine",
+      "wrong_answer_hi": "5"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw three boxes for hundreds, tens and ones on the board beforehand.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in hundreds, tens and ones. Write 0 in a place that has nothing.",
+   "instructions_en": "Write each number in hundreds, tens and ones. Write 0 in a place that has nothing.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "206 = 200 + 0 + 6",
+    "answer": "200 + 0 + 6",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "2",
+    "row1_t": "0",
+    "row1_o": "6",
+    "row2_h": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_h": "2",
+    "answer_t": "0",
+    "answer_o": "6"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "352 = ___ + ___ + ___",
+     "answer": "300 + 50 + 2",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "708 = ___ + ___ + ___",
+     "answer": "700 + 0 + 8",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N2.2.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write five hundred nine in digits: ___",
+     "answer": "509",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.2.2-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "461 = ___ + ___ + ___",
+     "answer": "400 + 60 + 1",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "905 = ___ + ___ + ___",
+     "answer": "900 + 0 + 5",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "623 = ___ + ___ + ___",
+     "answer": "600 + 20 + 3",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "67c328dc8578",
+  "cost_usd": 0.0089
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.3__1",
+ "skill_id": "N2.4.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8e04495e3fe9",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "title_hi": "Make amounts with coins and notes",
+  "source": "kit",
+  "materials_hi": [
+   "Paper coins: 10 of 1 rupee, 10 of 2 rupees, 6 of 5 rupees, 4 of 10 rupees (one bag for every four children)",
+   "Paper notes: 4 of 10 rupees, 2 of 20 rupees, 1 of 50 rupees (in each bag)",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "Make the amount:\n• 7 rupees\n• 12 rupees\n• 15 rupees\n• 20 rupees\n• 25 rupees",
+  "core_hi": "Give one bag to every four children. Tell the children: 'First put all the coins and notes from the bag in separate piles: 1 rupee, 2 rupees, 5 rupees, 10 rupees, 20 rupees, 50 rupees.' Then say: 'Make each amount written on the board with coins and notes. Then write in your notebook which coins you used, like 7 rupees = 5 + 2.' One child makes each amount in turn, and the other three watch.",
+  "extras_hi": [
+   "Tell the children: 'Make each amount in another way too.' For example, 10 rupees: first one 10 coin, then 5 + 5, then 5 + 2 + 2 + 1. Write two ways each for 10 rupees, 15 rupees and 20 rupees in your notebook.",
+   "Shop game: One child is the shopkeeper. Write the prices at the bottom of the board: pencil 5 rupees, eraser 3 rupees, notebook 20 rupees, ball 12 rupees, biscuits 10 rupees. The other children each choose one thing and give exactly that many rupees in coins and notes. The shopkeeper counts and checks. Then change the shopkeeper.",
+   "Counting game: One child puts some coins and notes together, like 10 + 5 + 2, or 20 + 5 + 1, or 10 + 10 + 2 + 2, or 50. The other children write the total amount on their slates and all show it together. Then change the child who puts the money."
+  ],
+  "check_hi": "After each amount is made, the next child in the group adds the coins and notes one by one and checks that the total is the same as the amount on the board. If it is not the same, all four children count again together and correct it in the notebook."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1ed8679dcc21",
+  "cost_usd": 0.0131
+ }
+}

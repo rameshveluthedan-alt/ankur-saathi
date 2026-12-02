@@ -1,0 +1,144 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.4.1__normal__long",
+ "skill_id": "N1.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we looked at things and said big or small.' Take two pencils, keep the ends of both in a line on the table and say: 'Look, both are level at the bottom, now we look at the top: this pencil is long, this one is short.' Then push one pencil forward to show that if the ends are not level, the comparison can be wrong, and put them back in a line.",
+   "we_do_hi": "Make two children stand back to back and ask the group: 'Who is taller?' Then take two ribbons or pieces of rope; the children say where to match the ends, and the teacher places them as the children say. Each time, the children say the full sentence: 'This is long', 'This is short'.",
+   "you_do_hi": "Give each pair three pairs of things: two pencils, two matchsticks and two leaves. Each pair keeps the ends level and says which is long and which is short; if there are no things, they draw the strips from the worksheet in their notebooks and do it. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw two strips on the board, with the left ends in a line: the first 8 boxes long, the second 3 boxes long. Which one is long? 1 or 2, show with your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "Can find the long strip when the ends are level.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw a tall tree on the board and a small plant next to it, both on the same ground line. Which one is taller? Show 1 finger for the tree, 2 fingers for the plant.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "Finds the taller one by comparing height from the ground.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Two pencils, two matchsticks and two leaves for the group (one pair of each, of different lengths, for every pair of children)",
+   "Two ribbons or pieces of rope of different lengths",
+   "Chalk to draw the strips and the tree on the board"
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Look at both bars. Tick the one that is asked for.",
+   "instructions_en": "Look at both bars. Tick the one that is asked for.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Place two objects with ends aligned and say which is longer and which is shorter.",
+    "task_en": "Place two objects with ends aligned and say which is longer and which is shorter.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pencils",
+     "Matchsticks",
+     "Leaves",
+     "Pieces of rope"
+    ],
+    "look_for": {
+     "achieved_hi": "Aligns ends unaided and names longer/shorter correctly for three pairs",
+     "partial_hi": "Correct but does not align ends, or mixes up the words",
+     "not_yet_hi": "Cannot pick the longer object even with ends aligned",
+     "achieved_en": "Aligns ends unaided and names longer/shorter correctly for three pairs",
+     "partial_en": "Correct but does not align ends, or mixes up the words",
+     "not_yet_en": "Cannot pick the longer object even with ends aligned"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "compare_bars",
+     "a": 9,
+     "b": 4,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_bars",
+     "a": 3,
+     "b": 7,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬   |   B: ▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 3,
+     "item_type": "compare_bars",
+     "a": 6,
+     "b": 5,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬   |   B: ▬▬▬▬▬"
+    },
+    {
+     "number": 4,
+     "item_type": "compare_bars",
+     "a": 12,
+     "b": 10,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "B",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬▬▬▬▬▬"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "217008bb08e3",
+  "cost_usd": 0.0149
+ }
+}

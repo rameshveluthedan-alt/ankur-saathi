@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__fishing_pond",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "fishing pond",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "998bff213d3d",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "title_hi": "The Village Fishing Pond",
+  "title_en": "The Village Fishing Pond",
+  "theme": "fishing pond",
+  "board_hi": "Draw a big round pond on the board, with a tree and a small boat at the edge. In the pond, draw three kinds of fish: red fish, yellow fish and blue fish. Next to each kind of fish, leave an empty circle where a number can be written. At the edge of the pond, draw two baskets: 'Ramu Kaka's basket' and 'Meena Didi's basket', with an empty circle under each basket for the number. Near the pond, draw a small shop and write on it: 'Fish food' and 'Net', with a blank ₹ ___ next to each one, so that the teacher can change the prices.",
+  "narration_hi": "Look, this is the pond in our village. Fish of many colours are swimming in it. Early in the morning, Ramu Kaka and Meena Didi have come to catch fish. Today we will count the fish and the baskets at this pond and solve their sums.",
+  "opening_question_hi": "Tell me, what colours of fish can you see in the pond?",
+  "closing_question_hi": "Today, which colour of fish was there the most in the pond? Point with your finger at a fish of that colour.",
+  "materials_hi": [
+   "Board and coloured chalk (red, yellow, blue)",
+   "A duster to clean the board, so that the numbers in the circles and the prices can be changed"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2d8aad0164e4",
+  "cost_usd": 0.0086
+ }
+}

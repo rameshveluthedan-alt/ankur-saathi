@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.5.2__2",
+ "skill_id": "N1.5.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Shape card sorting game",
+  "source": "kit",
+  "materials_hi": [
+   "1 card set for every 4 children: 16 picture cards (4 things for each shape: sphere - ball, laddu, orange, marble; cube - dice, chalk box, ice cube, cube block; cylinder - tin, pipe, glass, candle; cone - joker cap, ice cream cone, funnel, pencil tip)",
+   "4 name cards with each set: sphere, cube, cylinder, cone (each name card also has a small picture of that shape)",
+   "1 paper envelope for each set, with 'Answers' written on it (inside, a list of the 4 things for each shape)",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of 4 children one card set. Tell the children: 'Put the four name cards in a line on the floor: sphere, cube, cylinder, cone. Then turn the other cards face down and make a pile. Take turns. Pick up one card, say the name of the thing, and put it under the right name card.' When all 16 cards are placed, each name card should have 4 cards under it. The children draw on their slates the shape they found the most things for.",
+  "extras_hi": [
+   "Turn the cards face down again and mix them. Tell the children: 'One child picks a card. Without showing the picture to the other three, the child says: does it roll or not, does it have a point or not. The others write the name of the shape or draw it on their slates. Then show the card and check.' Each child takes 2 turns.",
+   "Put the name cards in the middle. Tell the children: 'Look around your classroom and find one real thing for each shape, like a round ball or a chalk box. Write the four names on your slate and draw a small picture of the thing you found next to each name.' The children do not pick up the things and bring them; they just look and draw.",
+   "Pairs game: Spread out all 16 picture cards and 4 name cards face down. Tell the children: 'Take turns to turn over two cards. If both are the same shape (like a ball and a laddu, or a funnel and the cone name card), keep the pair. If not, turn both face down again.' Play until all the cards are finished."
+  ],
+  "check_hi": "After the main part, the group opens the envelope and checks the 4 cards under each name card against the list inside. If a card is in the wrong place, put it under the right name card, and everyone says the name of the thing and the name of the shape once together. Each name card should have exactly 4 cards under it."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e0f03370c2c1",
+  "cost_usd": 0.0134
+ }
+}

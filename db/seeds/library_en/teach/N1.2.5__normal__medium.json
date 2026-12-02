@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.5__normal__medium",
+ "skill_id": "N1.2.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "70022d173132",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 63 ___ 58. Show the children: 'First look at the tens: 6 tens is more than 5 tens, so 63 > 58.' Then write 42 ___ 47 and say: 'The tens are the same, so look at the ones: 2 is less than 7, so 42 < 47. The open mouth of the sign always faces the bigger number.'",
+   "we_do_hi": "Write on the board one at a time: 71 ___ 39, 85 ___ 85, 26 ___ 29. Each time, ask the children: 'What do we look at first?' and 'If the tens are the same, what do we look at next?' The children answer, and the teacher fills in the right sign.",
+   "you_do_hi": "The children do sum 1 of the worksheet in their notebooks, then sums 2 and 3. First they do sums 1 to 3 on the worksheet; those who finish early do the other sums. The children finish the rest of the work at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 54 and 45. Which number is bigger? Write it on your slate.",
+    "expected_hi": "54",
+    "listen_for": [],
+    "shows_hi": "The child looks at the tens to find the bigger number and is not confused by the order of the digits.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 36 ___ 31. Write the right sign for the blank on your slate.",
+    "expected_hi": ">",
+    "listen_for": [],
+    "shows_hi": "When the tens are the same, the child compares the ones and puts the right sign.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: 63 ___ 58 and 42 ___ 47.",
+   "Write all three signs in a corner of the board: >  <  ="
+  ],
+  "worksheet": {
+   "instructions_hi": "Compare the two numbers. Look at the tens first; if the tens are equal, look at the ones. Write >, < or = in the blank.",
+   "instructions_en": "Compare the two numbers. Look at the tens first; if the tens are equal, look at the ones. Write >, < or = in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "25 ___ 52",
+    "answer": "<",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "5",
+    "row2_t": "5",
+    "row2_o": "2",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "82 ___ 47",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "53 ___ 58",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "66 ___ 66",
+     "answer": "=",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "38 ___ 83",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "95 ___ 92",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "40 ___ 14",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "546d181481bf",
+  "cost_usd": 0.0084
+ }
+}

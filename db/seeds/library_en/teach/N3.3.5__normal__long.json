@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.5__normal__long",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "9800a87ecc22",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we started sharing equally. Today we will also look at what is left over (the remainder). Take 15 sticks and share them one by one into 3 boxes, saying: 'Each box got 5, so 15 ÷ 3 = 5.' Then share 16 sticks; 1 stick is left over. Write on the board '16 ÷ 3 = 5 remainder 1' and say: 'What cannot be shared equally is the remainder.'",
+   "we_do_hi": "Write 18 ÷ 2 on the board and ask the children: 'How many groups of 2 can we make from 18?' The children take turns to put 2 sticks aside at a time and count the groups; the answer is 9. Then do 22 ÷ 5 together: make groups of 5. We get 4 groups and 2 are left over. Write on the board '22 ÷ 5 = 4 remainder 2'.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. Those who finish early, do the rest of the sums.' If needed, the children share using sticks or by drawing circles. The teacher first goes quietly to the children whose answer is big, as if they subtracted, or who leave sum 3 blank."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "27 ÷ 9",
+    "expected_hi": "3",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "18"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 42 ÷ 6 = 36. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 7",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "22 sticks and 3 boxes or small bowls, to show sharing",
+   "Write on the board beforehand: 15 ÷ 3, 16 ÷ 3, 18 ÷ 2, 22 ÷ 5"
+  ],
+  "worksheet": {
+   "instructions_hi": "Share equally or make equal groups in each problem. Write what is left over as the remainder.",
+   "instructions_en": "Share equally or make equal groups in each problem. Write what is left over as the remainder.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "14 ÷ 4 = ___",
+    "answer": "3 remainder 2",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "28 ÷ 4 = ___",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "36 ÷ 6 = ___",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "29 ÷ 3 = ___",
+     "answer": "9 remainder 2",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "40 ÷ 5 = ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "38 ÷ 8 = ___",
+     "answer": "4 remainder 6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "60 toffees are to be shared equally among 6 children. How many toffees will each child get?",
+     "answer": "10",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d6f84b993b0b",
+  "cost_usd": 0.0101
+ }
+}

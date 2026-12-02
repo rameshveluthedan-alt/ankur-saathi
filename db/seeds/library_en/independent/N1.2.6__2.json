@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.6__2",
+ "skill_id": "N1.2.6",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:59:53Z",
+ "content": {
+  "title_hi": "Ordering game with number cards",
+  "source": "kit",
+  "materials_hi": [
+   "One envelope for every four children, with 12 cards of numbers between 1 and 99 (made from cardboard or old notebook pages)",
+   "In each envelope, an answer slip with the cards of that envelope written in increasing order",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one envelope to each group of four children. The cards in the envelope: 14, 41, 27, 72, 9, 90, 35, 53, 66, 61, 18, 81. Tell the children: 'Put the cards face down in the middle. Each child, take four cards, one by one, by turns. Put your four cards on the floor in order from the smallest number to the biggest number, and write them on your slate in the same order.' After this, the children mix the cards again, pick again and play the game one more time.",
+  "extras_hi": [
+   "Tell the children: 'Now put your four cards in order from the biggest number to the smallest number and write them on your slate.' Mix the cards and play this game two times.",
+   "Put all 12 cards of the group in the middle. Tell the children: 'All four of you together, put all 12 cards in a line in order from the smallest number to the biggest number. Then each child, write this line in your notebook.'",
+   "The children make pairs. One child chooses any three cards, like 53, 35, 66, and gives them to the partner. The partner puts them in order from the biggest to the smallest and writes them on the slate. Then they swap turns. Each child orders the cards three times."
+  ],
+  "check_hi": "The group takes out the answer slip from the envelope. It says: 9, 14, 18, 27, 35, 41, 53, 61, 66, 72, 81, 90. The children check their line against this slip: if a number is in a different place, they move that card to the right place. For decreasing order, they read the slip from the end and check."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "9b022ae18107",
+  "cost_usd": 0.0093
+ }
+}

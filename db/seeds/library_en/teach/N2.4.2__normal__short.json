@@ -1,0 +1,110 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.2__normal__short",
+ "skill_id": "N2.4.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write the names of the seven days in order on the board: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Put a finger on each name, read it and say: 'After Sunday, Monday comes again.' Then show the class calendar, put a finger on today's date and read: 'This is the month, this is the date, this is the day.'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair seven paper slips with the names of the days of the week, all mixed up. The children put the slips in order, read them aloud to their partner, then say today's date and day from the calendar; if there are no slips, the children do the worksheet in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Which day comes after Wednesday? Write the first letter.",
+    "expected_hi": "T (Thursday)",
+    "listen_for": [],
+    "shows_hi": "The child knows the order of the days.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Which day comes after Sunday: 1) Saturday 2) Monday? Show on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child knows that the week starts again.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "One class calendar (a wall calendar or an old one)",
+   "Seven paper slips for each pair, with the name of one day on each slip"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the days and months in order.",
+   "instructions_en": "Write the days and months in order.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child arranges day slips in order and reads them, then reads today's date, month and day from the calendar.",
+    "task_en": "The child arranges day slips in order and reads them, then reads today's date, month and day from the calendar.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips with the names of the days",
+     "Old calendar",
+     "Slips with the names of the months"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 7 days and 12 months in order and reads today's date.",
+     "partial_hi": "Orders the days but needs help with months or reading the date.",
+     "not_yet_hi": "Cannot put the days of the week in order.",
+     "achieved_en": "Names all 7 days and 12 months in order and reads today's date.",
+     "partial_en": "Orders the days but needs help with months or reading the date.",
+     "not_yet_en": "Cannot put the days of the week in order."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Start from Monday and write all seven days of the week in order.",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write the names of the day before Friday and the day after Friday.",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Start from January and write the twelve months in order.",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "10346dfb2b5d",
+  "cost_usd": 0.0118
+ }
+}

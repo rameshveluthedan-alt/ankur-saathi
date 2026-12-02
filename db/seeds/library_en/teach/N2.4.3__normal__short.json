@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.3__normal__short",
+ "skill_id": "N2.4.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw these coins and notes on the board: ₹1, ₹2, ₹5, ₹10 coins and ₹10, ₹20 notes. Put your finger on each one and say its name, then show: 'Look, a ₹5 coin and a ₹2 coin together make ₹7.' After this, ask the children: 'How many rupees do a ₹10 note and a ₹1 coin make together?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair paper coins and notes (₹1, ₹2, ₹5, ₹10, ₹20); if there are none, give bottle caps with amounts written on them. Tell the children: 'First tell your partner the name of each coin and note, then make ₹8 in two different ways.' Those who finish quickly make ₹15. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a coin on the board and write 5 in the middle. How many rupees is this coin? Write the number on your slate.",
+    "expected_hi": "5",
+    "listen_for": [],
+    "shows_hi": "The child knows the value of a coin from the number written on it.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "We have to make ₹12. 1) A ₹10 note and a ₹2 coin 2) A ₹10 note and a ₹5 coin. Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child chooses the right notes and coins for a given amount.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Make coins by writing ₹1, ₹2, ₹5, ₹10 on round pieces of paper, and notes by writing ₹10, ₹20 on long slips: one set for each pair.",
+   "Draw ₹1, ₹2, ₹5, ₹10 coins and ₹10, ₹20 notes on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Draw the coins and notes from the board in your notebook and do each task.",
+   "instructions_en": "Draw the coins and notes from the board in your notebook and do each task.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "The child names each coin and note, then makes ₹8 in two different ways by combining coins and notes.",
+    "task_en": "The child names each coin and note, then makes ₹8 in two different ways by combining coins and notes.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper coins and notes",
+     "Bottle caps with amounts written on them",
+     "Paper slips with amounts written on them"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all coins and notes and makes ₹8 in two ways",
+     "partial_hi": "Names coins and notes but needs help to combine them into an amount",
+     "not_yet_hi": "Cannot name coins or notes other than ₹1 and ₹10",
+     "achieved_en": "Names all coins and notes and makes ₹8 in two ways",
+     "partial_en": "Names coins and notes but needs help to combine them into an amount",
+     "not_yet_en": "Cannot name coins or notes other than ₹1 and ₹10"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw ₹1, ₹2, ₹5 and ₹10 coins and write its amount in each coin.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw coins to make ₹7.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a ₹10 note and some coins to make ₹16.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw a ₹20 note and a ₹5 coin. Add and write the total amount.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw coins to show ₹9 in two different ways.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3dcbe9681879",
+  "cost_usd": 0.0131
+ }
+}

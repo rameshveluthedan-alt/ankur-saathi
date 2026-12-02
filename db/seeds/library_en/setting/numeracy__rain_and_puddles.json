@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__rain_and_puddles",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "rain and puddles",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "47e66e5292cc",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Rain and Puddles",
+  "title_en": "Rain and Puddles",
+  "theme": "rain and puddles",
+  "board_hi": "Draw a village lane on the board: clouds and raindrops at the top, and three puddles of water at the bottom. Next to each puddle, draw an empty box where a number can be written and changed (for example, how many frogs, how many paper boats, how many leaves are floating in the puddle). At the side of the lane, draw a small shop: an umbrella, a paper boat and rubber slippers, with an empty price box under each thing, so that the teacher can change the prices.",
+  "narration_hi": "Look, it rained heavily all night, and in the morning big puddles of water filled the lane. Frogs are jumping in the puddles, leaves are floating, and children are sailing paper boats. Today we will count and do sums with these puddles and the things in the shop.",
+  "opening_question_hi": "After the rain, what things have you seen in the puddles in your lane?",
+  "closing_question_hi": "Which numbers did we find in the rainy lane today? We did very good work today.",
+  "materials_hi": [
+   "Board and coloured chalk",
+   "One paper boat (to show the children)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3e60f13d559f",
+  "cost_usd": 0.0077
+ }
+}

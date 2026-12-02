@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__bird_watching",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "bird watching",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8dcce49434f1",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "title_hi": "Counting Birds by the Village Pond",
+  "title_en": "Counting Birds by the Village Pond",
+  "theme": "bird watching",
+  "board_hi": "Draw a pond in the middle of the board, with a tree and some bushes on the bank.\n• On the branch of the tree: parrots, with an empty box 'Parrots: ___'\n• In the pond: ducks, with an empty box 'Ducks: ___'\n• Near the bush: sparrows, with an empty box 'Sparrows: ___'\n• At the edge of the water: herons, with an empty box 'Herons: ___'\nDraw each bird as a small circle with a beak, so that birds can be added or rubbed out if the count has to change. In one corner of the board, leave two empty rows for 'Morning count' and 'Evening count'.",
+  "narration_hi": "Today we will go to the village pond to watch birds. Look, parrots are sitting on the tree, ducks are swimming in the water and herons are standing on the bank. Today we will count together how many birds came to the pond.",
+  "opening_question_hi": "Which birds have you seen near your home or village? Which bird is the first to call in the morning?",
+  "closing_question_hi": "Which bird had the biggest count at the pond today? Tomorrow morning, watch the birds near your home, count them and tell us.",
+  "materials_hi": [
+   "Chalk or markers (white and coloured)",
+   "A little time before class to draw the ducks, parrots and herons on the board"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1a2b838c7f52",
+  "cost_usd": 0.0088
+ }
+}

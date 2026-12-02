@@ -1,0 +1,115 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.2__normal__medium",
+ "skill_id": "N0.1.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Seat the children close by and put a line on the floor: leaf, pebble, leaf, pebble, leaf, pebble. Touch each thing and say softly: 'Leaf, pebble, leaf, pebble... Look, this pair comes again and again. Now it is the leaf's turn.' Then make a new line: button, lid, lid, button, lid, lid, and say: 'Here it is one button, then two lids, then the same again.'",
+   "we_do_hi": "Write on the board: ○ △ ○ △ ○ △ and ask the children what comes next. One child answers, then the whole group draws the shape in the air with a finger. After this, write ★ ● ● ★ ● ● and ask the children, one by one, for the next two shapes.",
+   "you_do_hi": "Give each pair some pebbles, leaves, buttons and bottle lids mixed together. Say: 'First continue a pattern: pebble, leaf, leaf, pebble, leaf, leaf... Then make a pattern of your own.' If there are no things, the children do the worksheet in their notebooks, and they finish the rest in the next block at their seats. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: □ ● □ ● □ ● □ . Draw the next shape on your slate.",
+    "expected_hi": "●",
+    "listen_for": [],
+    "shows_hi": "The child sees the repeating pair in an AB pattern.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: ▲ ○ ○ ▲ ○ ○ ▲ . Draw the next shape on your slate.",
+    "expected_hi": "○",
+    "listen_for": [],
+    "shows_hi": "The child catches the one-then-two order in an ABB pattern.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect pebbles, leaves, buttons and bottle lids (about 6 of each kind) for two pairs.",
+   "Write on the board beforehand: ○ △ ○ △ ○ △ and ★ ● ● ★ ● ●"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at each pattern and draw the shapes that come next.",
+   "instructions_en": "Look at each pattern and draw the shapes that come next.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child extends an AB and an ABB pattern of objects for three more repeats, then makes a pattern of their own.",
+    "task_en": "The child extends an AB and an ABB pattern of objects for three more repeats, then makes a pattern of their own.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "pebbles",
+     "leaves",
+     "buttons",
+     "bottle lids"
+    ],
+    "look_for": {
+     "achieved_hi": "Extends both AB and ABB without help and makes own pattern.",
+     "partial_hi": "Extends AB but struggles with ABB or needs hints.",
+     "not_yet_hi": "Cannot find the repeating unit in an AB pattern.",
+     "achieved_en": "Extends both AB and ABB without help and makes own pattern.",
+     "partial_en": "Extends AB but struggles with ABB or needs hints.",
+     "not_yet_en": "Cannot find the repeating unit in an AB pattern."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Continue the pattern: ○ □ ○ □ ○ □ ___ ___",
+     "answer": "○ □",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Continue the pattern: △ ● ● △ ● ● ___ ___ ___",
+     "answer": "△ ● ●",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Continue the pattern: ■ ★ ★ ■ ★ ★ ■ ___ ___",
+     "answer": "★ ★",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Continue the pattern: ◇ ▲ ◇ ▲ ◇ ___ ___",
+     "answer": "▲ ◇",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f1be15fc11c8",
+  "cost_usd": 0.0111
+ }
+}

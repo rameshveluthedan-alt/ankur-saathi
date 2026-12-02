@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.1__normal__medium",
+ "skill_id": "N1.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Put up a counting chart from 1 to 100 on the board, or write it in rows of ten. Count slowly from 21 to 40. Each time the ten changes, stop and put your finger on the chart: 'After twenty-nine comes thirty. After thirty-nine comes forty.' Tell the children: 'Listen, after every nine a new ten begins.'",
+   "we_do_hi": "Point to the chart and count from 41 to 70 together with the children. Each time the ten changes, stop and ask: 'What comes after forty-nine?' Now count from 71 to 100 in turns: the teacher says one number and the children say the next number. Where the children get stuck, put a finger on the chart and say it again.",
+   "you_do_hi": "Give each pair sticks or pebbles. In each pair, one child counts from 1 to 100 and puts one stick aside at every ten. The other child listens. Then they change turns. In this block, the children start the first turn. They finish the rest at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: fifty-nine. Which number comes after it? Write it in digits on your slate.",
+    "expected_hi": "60",
+    "listen_for": [],
+    "shows_hi": "The child knows the right next number when the ten changes.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: eighty-nine. Which number comes after it? Write it in digits on your slate.",
+    "expected_hi": "90",
+    "listen_for": [],
+    "shows_hi": "The child keeps the counting order even with the bigger tens.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write a counting chart from 1 to 100 on the board in rows of ten, or put up a chart.",
+   "Collect 10 sticks or 10 pebbles for each pair."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the missing number in each gap. Then say the count aloud to check.",
+   "instructions_en": "Write the missing number in each gap. Then say the count aloud to check.",
+   "required_count": 3,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child recites 1 to 100, setting aside one stick at every ten.",
+    "task_en": "The child recites 1 to 100, setting aside one stick at every ten.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Sticks",
+     "Pebbles",
+     "Bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "Recites to 100 fluently, crosses 29 to 30 and 39 to 40 correctly",
+     "partial_hi": "Reaches 100 but stumbles at decade changes, self-corrects",
+     "not_yet_hi": "Stops before 50 or errs often at decade changes",
+     "achieved_en": "Recites to 100 fluently, crosses 29 to 30 and 39 to 40 correctly",
+     "partial_en": "Reaches 100 but stumbles at decade changes, self-corrects",
+     "not_yet_en": "Stops before 50 or errs often at decade changes"
+    }
+   },
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "18, 19, ___, 21",
+     "answer": "20",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "38, 39, ___, 41",
+     "answer": "40",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "68, 69, ___, 71",
+     "answer": "70",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "97, 98, ___, 100",
+     "answer": "99",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3f871055c30b",
+  "cost_usd": 0.0086
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.2.4-M2__short",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "N1.2.4-M2",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "730b143e787d",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt that we write tens on the left and ones on the right. Draw a tens-ones box on the board and show 3 bundles and 8 loose sticks. First write it the wrong way round: 8 in the tens column, 3 in the ones column, and say: 'Look, this has become eighty-three, but we have only 3 bundles.' Now write the same number correctly: 3 in the tens column, 8 in the ones column. Rub out the wrong writing and ask: 'Which column do the bundles go in?'",
+   "we_do_hi": "",
+   "you_do_hi": "If more than one quarter of the children give wrong answers in the show-me questions, teach this same step again with sticks at once, before You Do. Tell the children: 'First solve questions 1 to 3 on the worksheet. Those who finish early, do the rest of the questions. What is not finished now, finish at your seats next time.' While going around, first go gently to the children who swapped tens and ones last time, without saying anyone's name."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 27. Which is the tens digit in it? Write it on your slate.",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "7"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: fifty-six. The children write it in numbers on their slates.",
+    "expected_hi": "56",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "65"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 3 bundles of ten sticks each and 8 loose sticks.",
+   "Draw a tens-ones box on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in the tens-ones box in the right place. Tens on the left, ones on the right.",
+   "instructions_en": "Write each number in the tens-ones box in the right place. Tens on the left, ones on the right.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "24 = ___ tens ___ ones",
+    "answer": "2 tens, 4 ones",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "4",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "2",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "How many tens and how many ones are in 52?",
+     "answer": "5 tens, 2 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write forty-seven",
+     "answer": "47",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write the tens digit in 81",
+     "answer": "8",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "How many tens and how many ones are in 29?",
+     "answer": "2 tens, 9 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write sixty-three",
+     "answer": "63",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write the number made of 6 tens and 4 ones",
+     "answer": "64",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f200724ad67c",
+  "cost_usd": 0.0116
+ }
+}

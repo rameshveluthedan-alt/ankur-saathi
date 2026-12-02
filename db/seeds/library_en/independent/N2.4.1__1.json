@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.1__1",
+ "skill_id": "N2.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dd00361c5c72",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "title_hi": "Measure with hand spans and steps, write in the notebook",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil for each child",
+   "For every four children, one old book and one mat or durrie (whatever the class has)"
+  ],
+  "board_hi": "Measure with hand spans and steps\n\nMeasure with hand spans, write in your notebook:\n• Your notebook: ___ hand spans\n• Your desk or bench: ___ hand spans\n• The classroom door (width): ___ hand spans\n\nMeasure with steps, write in your notebook:\n• From the classroom door to the board: ___ steps\n• From your seat to the door: ___ steps\n\nRemember:\n• Hand span: spread your hand from the thumb to the little finger.\n• Start each hand span where the last one ended.\n• Step: put your heel right against the toe of your other foot.",
+  "core_hi": "Show the children the list on the board and say: 'Five things are written on the board. Measure each thing with hand spans or steps and write the count in your notebook.'\n• The children first measure their notebook, then their desk or bench, then the width of the door, with hand spans.\n• After that they count the steps from the door to the board, and from their seat to the door.\n• For measuring with steps, only two children get up at a time; the rest stay seated and do the hand span work.\n• Next to each measure, they write the number and the word 'hand spans' or 'steps', like this: desk 6 hand spans.",
+  "extras_hi": [
+   "Say: 'Look in your notebook. Of the desk, the notebook and the door, which is the longest? Draw a circle around it. Draw a line under the shortest.' The children compare the numbers they wrote: more hand spans means longer.",
+   "Make pairs. Say: 'Both of you measure the same desk with your own hand spans and write both numbers in your notebook. Put a tick next to the name of the child who got more hand spans.' The children see that for the same desk the two counts can be different, because their hands are different.",
+   "Give one book and one mat or durrie to every four children. Say: 'Measure the length of the book with hand spans. Measure the length of the mat with steps. Write both in your notebook, like this: book 2 hand spans, mat 4 steps.' Then the children write whether a hand span or a step was better for measuring the book: one word, 'hand span' or 'step'."
+  ],
+  "check_hi": "Do each measure twice: if the count is the same the second time, put a tick; if it is different, measure a third time, slowly. In pairs, the partner checks that each hand span started right where the last one ended and that no gap was left between steps. Also check that 'hand spans' or 'steps' is written next to each number."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "67d90367b48a",
+  "cost_usd": 0.0129
+ }
+}

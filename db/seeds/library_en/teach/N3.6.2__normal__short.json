@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.6.2__normal__short",
+ "skill_id": "N3.6.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "06c2736a4e05",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 'mango, banana, mango, apple, mango, banana, mango'. Draw one standing line for each fruit. Draw the fifth line slanting across the four lines and say: 'Look, this is one bunch of five.' Then write the fruit and the total number in the table: mango 4, banana 2, apple 1. Ask the children: 'Which fruit is there the most?'",
+   "we_do_hi": "",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet. Those who finish early do the rest of the questions. The children start the work at their seats and finish the rest of the work later. Go round the class and check that the fifth line is drawn slanting."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: four standing lines and one slanting line across them, then two standing lines. How many are there altogether? Write the number on your slate.",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child can count a bunch of five as five at once.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 'ball, kite, ball, ball, kite, ball, ball'. How many lines will we draw for the ball? Write the number on your slate.",
+    "expected_hi": "5",
+    "listen_for": [],
+    "shows_hi": "The child can pick out one thing from the list and count it correctly.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write the list of fruits on the board: mango, banana, mango, apple, mango, banana, mango",
+   "Draw an empty table with three rows on the board: fruit, lines, total number"
+  ],
+  "worksheet": {
+   "instructions_hi": "Read the list, draw tally marks for each item, then write the total.",
+   "instructions_en": "Read the list, draw tally marks for each item, then write the total.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "List: cat, dog, cat, cat, dog. How many cats are there? Total number = ___",
+     "answer": "3",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Lines: four standing lines and one slanting line across them, then four standing lines. Total number = ___",
+     "answer": "9",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "List: red, yellow, red, green, red, yellow, red, red, green, red. Draw lines for red and write the total number: ___",
+     "answer": "6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "List: cow, goat, cow, goat, goat, goat. How many goats are there? Total number = ___",
+     "answer": "4",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Lines: two bunches (each bunch has four standing lines and one slanting line), then two standing lines. Total number = ___",
+     "answer": "12",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Table: mango 5, banana 8, apple 2. How many fruits are there altogether?",
+     "answer": "15",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5197e5044f56",
+  "cost_usd": 0.0099
+ }
+}

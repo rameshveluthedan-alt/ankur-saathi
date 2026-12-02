@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.4__normal__long",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "54cc1acda628",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we made a bundle of ten sticks.' Show 3 bundles and 4 loose sticks. Draw a tens-ones box on the board and write 3 in the tens and 4 in the ones. Then say: 'Look, this 3 is not just three. It is 3 tens, that is 30. 34 means 30 and 4.'",
+   "we_do_hi": "Show 5 bundles and 2 loose sticks and ask the children: 'How many tens and how many ones?' The children show on their fingers. Then write 52 in the box and ask what the value of 5 is. Next, say 71 and ask the children how many bundles and how many loose sticks to take. Count the bundles together to check.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' Go first to the children whose digits in the box look reversed, and gently ask them to count with sticks. The children finish any unfinished work later at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 74. What is the value of 7?",
+    "expected_hi": "70",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M1",
+      "misconception_name_hi": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "misconception_name_en": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "detect_en": "When asked \"what does the 2 in 23 mean?\" child says \"2\" not \"20\" or \"2 tens\"",
+      "wrong_answer_hi": "7"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: sixty-eight. Write it in digits on your slate.",
+    "expected_hi": "68",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "86"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 9 bundles of sticks (10 in each bundle) and 9 loose sticks.",
+   "Draw a big tens-ones box on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in the tens-ones box and answer the question.",
+   "instructions_en": "Write each number in the tens-ones box and answer the question.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "How many tens and how many ones are in 25?",
+    "answer": "2 tens, 5 ones",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "5",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "2",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "How many tens and how many ones are in 46?",
+     "answer": "4 tens, 6 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write the value of 3 in 38.",
+     "answer": "30",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write fifty-seven in digits in the box.",
+     "answer": "57",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "How many tens and how many ones are in 29?",
+     "answer": "2 tens, 9 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write the value of 8 in 85.",
+     "answer": "80",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "6 tens and 3 ones = ___",
+     "answer": "63",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f9f97ebd8087",
+  "cost_usd": 0.0095
+ }
+}

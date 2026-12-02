@@ -1460,7 +1460,7 @@ async def _generate_dainik_yojana(
         await ai_budget.check(db, teacher_id, "plan")
     except ai_budget.AICapReached:
         # no AI: first a plan built by code from the recorded-block library (any skill, any choices); else a recorded plan for the same skill
-        if os.environ.get("LIBRARY_FALLBACK", "1") != "0" and ctx.medium == "hi":       # the block library is Hindi: an English-medium class gets no Hindi quick plan (1 Dec)
+        if os.environ.get("LIBRARY_FALLBACK", "1") != "0":          # an English-medium class's maths comes from the English library (library_assembler.root_for, 2 Dec); a missing piece = no quick plan, never a Hindi one
             try:
                 from app.services import library_assembler
                 prev = await db.fetchval("""SELECT plan_content->'library'->>'setting' FROM daily_plans WHERE teacher_id = $1 AND domain_id = $2

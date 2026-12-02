@@ -1,0 +1,110 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.6.1__normal__medium",
+ "skill_id": "N2.6.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "97281c2698e8",
+ "created": "2026-11-21T06:10:44Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a picture graph on the board and write at the top 'One ○ = one fruit'. Draw three rows: Mango ○○○○, Banana ○○, Apple ○○○○○○○. Put a finger on the circles in each row, count them and say: 'Look, mango has four circles, so there are four mangoes.' Then show that the longest row is apples, so apples are the most, and the shortest row is bananas.",
+   "we_do_hi": "Draw another picture graph on the board: 'Favourite colour', one ★ = one child. Rows: Red ★★★★★, Blue ★★★, Green ★★★★★★. Ask the children: 'How many children like blue?', 'Which colour is liked the most?' and 'Which is liked the least?' After each answer, ask one child how they found it.",
+   "you_do_hi": "Tell the children: 'Look carefully at the picture graph on the worksheet and do question 1.' Those who finish early do questions 2 and 3; questions 4 to 6 are extra. The children finish the remaining questions at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: Ball ●●●●●●●● (one ● = one ball). How many balls are there? Write the number on your slate.",
+    "expected_hi": "8",
+    "listen_for": [],
+    "shows_hi": "The child takes one mark in a picture graph as one thing and reads the right count.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) Kite ■■■  2) Top ■ (one ■ = one toy). Which toy is more? Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can compare rows and tell which thing is more.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw two picture graphs on the board beforehand: Fruits (mango 4, banana 2, apple 7, one ○ = one fruit) and Favourite colour (red 5, blue 3, green 6, one ★ = one child).",
+   "Each child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pictograph carefully. One ● = one child. Cow 6, Cat 3, Dog 8, Parrot 5 (shown as dots). Read the pictograph and answer the questions.",
+   "instructions_en": "Look at the pictograph carefully. One ● = one child. Cow 6, Cat 3, Dog 8, Parrot 5 (shown as dots). Read the pictograph and answer the questions.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "How many children like cats? ___",
+     "answer": "3",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Which animal do the most children like? ___",
+     "answer": "Dog",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "How many children like cows and cats altogether? ___",
+     "answer": "9",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "How many children like cows? ___",
+     "answer": "6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Which animal do the fewest children like? ___",
+     "answer": "Cat",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "How many more children like dogs than cows? Write the answer.",
+     "answer": "2",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f5e995183368",
+  "cost_usd": 0.0118
+ }
+}

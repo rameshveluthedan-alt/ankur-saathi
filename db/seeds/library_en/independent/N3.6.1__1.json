@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.6.1__1",
+ "skill_id": "N3.6.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "c996e0fdd4a0",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Bar graph on the board: Fruits of our village",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil (or a slate) for each child"
+  ],
+  "board_hi": "Draw a bar graph on the board. Write the title: 'Fruits sold in one day at the fruit shop'. On the left side, write 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 from bottom to top, and draw a light line across at each number. At the bottom, write the names of five fruits and draw a bar above each name:\n• Mango: up to 8\n• Banana: up to 5\n• Apple: up to 3\n• Guava: up to 6\n• Papaya: up to 2\nDo not write the number on top of a bar: the children read it by looking at the height of the bar.",
+  "core_hi": "Tell the children: 'Look carefully at the bar graph on the board. Find the top of each bar and read the number next to it on the left. In your notebook, write questions 1 to 6 and write the answers.'\nWrite these questions on the board:\n• 1. How many mangoes were sold?\n• 2. How many bananas were sold?\n• 3. How many apples were sold?\n• 4. Which fruit was sold the most?\n• 5. Which fruit was sold the least?\n• 6. How many more guavas than bananas were sold?",
+  "extras_hi": [
+   "Write on the board. The children write the answers in their notebooks:\n• 7. How many mangoes and bananas were sold altogether?\n• 8. How many apples and papayas were sold altogether?\n• 9. How many more mangoes than apples were sold?\n• 10. Which fruit was sold exactly 6 times?",
+   "Write on the board. The children write the answers in their notebooks:\n• 11. How many of all five fruits were sold altogether?\n• 12. Which two fruits together make exactly 8? (Do not use mango.)\n• 13. Write the names of the fruits in order, from the least sold to the most sold.",
+   "Tell the children: 'Yesterday the shop also sold 4 oranges. In your notebook, draw a bar graph like the one on the board and add a bar for oranges.' Then write on the board, and the children write the answers:\n• 14. Up to which number will the orange bar go?\n• 15. How many more oranges than papayas were sold?\n• 16. Which fruits were sold more than oranges?"
+  ],
+  "check_hi": "When the work is done, the children sit in pairs and swap notebooks. They check each answer against the bars on the board: move a finger straight from the top of the bar to the number on the left. Where the two answers are different, both children read the bar again together and correct the answer. Answer key (for the teacher only): 1) 8 2) 5 3) 3 4) Mango 5) Papaya 6) 1 7) 13 8) 5 9) 5 10) Guava 11) 24 12) Banana and apple; or guava and papaya 13) Papaya, apple, banana, guava, mango 14) 4 15) 2 16) Mango, banana, guava."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c30cd6e01a7a",
+  "cost_usd": 0.0162
+ }
+}

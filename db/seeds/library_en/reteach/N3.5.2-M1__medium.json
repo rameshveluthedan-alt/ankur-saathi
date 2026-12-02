@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.5.2-M1__medium",
+ "skill_id": "N3.5.2",
+ "domain_id": "numeracy",
+ "mode": "N3.5.2-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "f9719dd3d99a",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we found the perimeter of a rectangle, that is, the sum of all four sides. Draw a rectangle on the board, 6 cm long and 4 cm wide, and first write: 6 + 4 = 10 cm. Ask the children: 'How many sides does a rectangle have?' Run your finger along all four sides and show that we added only two sides. Then, for the same rectangle, write 6 + 4 + 6 + 4 = 20 cm, that is, 2 × (6 + 4) = 20 cm. Rub out the wrong line so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: Rectangle 7 cm × 2 cm, perimeter = 9 cm. Ask the children: 'Which sides were left out?' and correct it together: 7 + 2 + 7 + 2 = 18 cm. Then draw a new rectangle, 8 cm × 5 cm. Have the children say the length of each side as you write it, and find the perimeter together: 26 cm.",
+   "you_do_hi": "Say to the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the rest of the sums.' Here, have them start only sums 1 and 2. The children finish the rest in the next block at their seats. On the usual round of the class, first look quietly at the notebooks of the children who added only two sides yesterday, without naming anyone."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "A rectangle is 9 cm long and 3 cm wide. What is its perimeter in cm?",
+    "expected_hi": "24 cm",
+    "listen_for": [
+     {
+      "misconception_id": "N3.5.2-M1",
+      "misconception_name_hi": "Adds only 2 sides for rectangle perimeter",
+      "misconception_name_en": "Adds only 2 sides for rectangle perimeter",
+      "detect_en": "Answer is exactly half the correct perimeter",
+      "wrong_answer_hi": "12 cm"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: Rectangle 10 cm × 4 cm, perimeter = 14 cm. Right or wrong?",
+    "expected_hi": "Wrong",
+    "listen_for": [
+     {
+      "misconception_id": "N3.5.2-M1",
+      "misconception_name_hi": "Adds only 2 sides for rectangle perimeter",
+      "misconception_name_en": "Adds only 2 sides for rectangle perimeter",
+      "detect_en": "Answer is exactly half the correct perimeter",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep space on the board to draw two rectangles: 6 cm × 4 cm and 8 cm × 5 cm.",
+   "In one corner of the board, write: Rectangle 7 cm × 2 cm, perimeter = 9 cm.",
+   "Every child should have a slate or a blank notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add all the sides of each shape to find its perimeter. For a rectangle, count all four sides.",
+   "instructions_en": "Add all the sides of each shape to find its perimeter. For a rectangle, count all four sides.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Rectangle: length 4 cm, width 2 cm. Perimeter = 4 + 2 + 4 + 2 = 12 cm",
+    "answer": "12 cm",
+    "show_pv_grid": false,
+    "pv_columns": 2
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Each side of a square is 8 cm. Perimeter = ___ cm",
+     "answer": "32",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Rectangle: length 12 cm, width 5 cm. Perimeter = ___ cm",
+     "answer": "34",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.5.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Rectangle: length 15 cm, width 4 cm. Perimeter = ___ cm",
+     "answer": "38",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.5.2-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "The sides of a triangle are 6 cm, 8 cm and 9 cm. Perimeter = ___ cm",
+     "answer": "23",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Rectangle: length 13 cm, width 7 cm. Perimeter = ___ cm",
+     "answer": "40",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A field is shaped like a rectangle. It is 20 m long and 10 m wide. How many m of wire are needed to put a fence all around it?",
+     "answer": "60",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d691d1c6e777",
+  "cost_usd": 0.0154
+ }
+}

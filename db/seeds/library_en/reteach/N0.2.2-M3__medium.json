@@ -1,0 +1,134 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.2-M3__medium",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "N0.2.2-M3",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "3884098a0ed6",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we counted things up to 10, one by one. Put 6 pebbles in a row. Touch each pebble and count from 1 to 6. Then ask the children, 'How many are there?' and start counting again yourself: '1, 2, 3...' Tell the children, 'Look, we had already counted. The last number, 6, is the answer.' Now count the same 6 pebbles again. Stop at the last pebble and say, 'Six, so there are 6 pebbles altogether.' Then rub out the wrong work on the board and leave only 6.",
+   "we_do_hi": "Count 4 bottle caps in front of the children. When asked 'How many?', start counting again. The children raise a finger to say what went wrong and show the answer on their fingers. Then everyone touches and counts 8 buttons together. Stop at the last button and ask, 'How many altogether?' The children show it on their fingers.",
+   "you_do_hi": "Give each pair a mix of pebbles, buttons and bottle caps. One child counts 5 to 9 things and says how many in all. Then the partner counts. If there are no things, the children count the worksheet shapes drawn on the board in their notebooks. First, go quietly to the pairs where children start counting again. The children finish the rest of the work later at their seats. Watch the children shown in the app while they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 7 circles on the board. Touch and count them: 1 to 7. Now ask: 'How many circles altogether?' Show on your fingers.",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M3",
+      "misconception_name_hi": "No cardinality understanding",
+      "misconception_name_en": "No cardinality understanding",
+      "detect_en": "After counting 7 objects, when asked \"how many are there?\" child does not say 7 or restarts counting",
+      "wrong_answer_hi": "1 (starts counting again)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw 5 stars on the board and count: 1, 2, 3, 4, 5. Now ask: 'How many stars are there? 1) one 2) five'. Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M3",
+      "misconception_name_hi": "No cardinality understanding",
+      "misconception_name_en": "No cardinality understanding",
+      "detect_en": "After counting 7 objects, when asked \"how many are there?\" child does not say 7 or restarts counting",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep 6 pebbles, 4 bottle caps and 8 buttons for the teacher to show.",
+   "Put 9 things (a mix of pebbles, buttons and bottle caps) in a bag for each pair.",
+   "Keep space on the board to draw 7 circles, 5 stars and 9 sticks for the CFU."
+  ],
+  "worksheet": {
+   "instructions_hi": "Touch and count the shapes in each box one by one. Write how many there are in all.",
+   "instructions_en": "Touch and count the shapes in each box one by one. Write how many there are in all.",
+   "required_count": 3,
+   "practice": true,
+   "sheet_kind": "observed",
+   "observe": {
+    "task_hi": "The child counts 5 to 9 pebbles or buttons touching each once, then answers 'how many in all?' with the last number, without recounting.",
+    "task_en": "The child counts 5 to 9 pebbles or buttons touching each once, then answers 'how many in all?' with the last number, without recounting.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "pebbles",
+     "buttons",
+     "bottle caps",
+     "seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Counts each object once and says the last number when asked how many.",
+     "partial_hi": "Counts correctly but sometimes recounts or needs help to say the total.",
+     "not_yet_hi": "Restarts counting or says another number when asked how many.",
+     "achieved_en": "Counts each object once and says the last number when asked how many.",
+     "partial_en": "Counts correctly but sometimes recounts or needs help to say the total.",
+     "not_yet_en": "Restarts counting or says another number when asked how many."
+    }
+   },
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw 4 ○ on the board. The children draw the same number of ○ in their notebooks, count them and write how many in all.",
+     "answer": "4",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw 7 ★ on the board. The children count, putting a mark on each ★, and at the end write how many in all.",
+     "answer": "7",
+     "diagnostic_for_misconception": "N0.2.2-M3"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw 9 △ on the board. The children count and draw a circle around the number for how many in all: 1 or 9.",
+     "answer": "9",
+     "diagnostic_for_misconception": "N0.2.2-M3"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw 6 □ on the board. The children count and write how many in all.",
+     "answer": "6",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw 8 ● on the board. The children count and write how many in all.",
+     "answer": "8",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "274ea2a713d3",
+  "cost_usd": 0.0501
+ }
+}

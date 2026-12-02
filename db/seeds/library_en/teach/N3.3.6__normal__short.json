@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.6__normal__short",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "d4ad96e35410",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: '4 boxes have 15 laddoos each. 9 laddoos were eaten. How many laddoos are left?' First write 4 × 15 = 60 and ask: 'Is the problem finished? No, we still have to subtract the laddoos that were eaten.' Then write 60 − 9 = 51 and say: 'Look, this problem has two steps. Step 1, then Step 2.'",
+   "we_do_hi": "",
+   "you_do_hi": "The children first solve problems 1 to 3 on the worksheet. In each problem they first write 'Step 1', then 'Step 2'. Children who finish early do the rest of the problems. Go first to the children who wrote the answer after doing only one step."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: '3 packets have 25 pencils each. 6 pencils were given away. How many pencils are left?' Is the answer 69 or 75?",
+    "expected_hi": "69",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "75"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 'There were 34 people on a bus. 12 people got on, then 9 people got off. How many people are on the bus now?' How many steps will this problem take? Show on your fingers: 1 or 2.",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write the I Do laddoo problem on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Write step 1, then step 2, then the answer.",
+   "instructions_en": "Read each problem carefully. Write step 1, then step 2, then the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Raju had 45 marbles. He got 28 more marbles. Then he gave 20 marbles to a friend. How many marbles does Raju have now?",
+     "answer": "53",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There are 7 packets. Each packet has 14 biscuits. The children ate 25 biscuits. How many biscuits are left?",
+     "answer": "73",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "A shop had 236 kilos of rice. 5 more sacks came, with 40 kilos of rice in each sack. How many kilos of rice are in the shop altogether now?",
+     "answer": "436",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "A garden has 8 rows. Each row has 12 plants. 15 plants dried up. How many plants are left?",
+     "answer": "81",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Seema had ₹150. She bought 3 notebooks for ₹35 each. How many rupees are left with her?",
+     "answer": "45",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "6 baskets have 25 apples each. 18 more apples were brought. How many apples are there altogether?",
+     "answer": "168",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5b829c988083",
+  "cost_usd": 0.0122
+ }
+}

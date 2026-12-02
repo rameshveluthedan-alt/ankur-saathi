@@ -1,0 +1,119 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.4__normal__long",
+ "skill_id": "N0.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2bcf8952a386",
+ "created": "2026-11-21T06:03:32Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we counted from 1 to 9. Today we will write the numbers.' Write a big 2, 3 and 5 slowly on the board, and each time say: 'We start from the top. See which way it opens.' Draw the same number of dots next to each number and count them with the children.",
+   "we_do_hi": "First the children draw 4, 6 and 9 in the air with their finger, along with you. Then each child writes the same numbers on the slate, and you go around and check that they start from the top. If a child's number is reversed, look at the number on the board together and draw it in the air again.",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet; children who finish early do the rest. Read aloud the questions that have the number name written. While going around, check that the numbers are not reversed, especially 3 and 9."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write two forms on the board: 1) a correct 3  2) a reversed 3 that opens to the left. Which one is right? Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child knows the right direction of 3 and can tell it apart from a reversed number.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: seven. Write that number on your slate.",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child can write a number they hear as the right digit.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A slate and chalk, or a notebook and pencil, for each child",
+   "Leave space on the board to write a big 2, 3 and 5, with the same number of dots next to each number"
+  ],
+  "worksheet": {
+   "instructions_hi": "Count the dots or listen to the number, then write the numeral in the space.",
+   "instructions_en": "Count the dots or listen to the number, then write the numeral in the space.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "● ● Count and write the number",
+    "answer": "2",
+    "show_pv_grid": false,
+    "pv_columns": 1
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "● ● ● ● Count and write the number: ___",
+     "answer": "4",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write three: ___",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write nine: ___",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "● ● ● ● ● ● Count and write the number: ___",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write seven: ___",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "● ● ● ● ● ● ● ● Count and write the number: ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d1d652986ef8",
+  "cost_usd": 0.0082
+ }
+}

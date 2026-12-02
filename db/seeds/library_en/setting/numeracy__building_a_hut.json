@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__building_a_hut",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "building a hut",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "9b4f9585d9db",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Ramu Kaka's New Hut",
+  "title_en": "Ramu Kaka's New Hut",
+  "theme": "building a hut",
+  "board_hi": "Draw a small hut in the middle of the board: four walls, a straw roof on top and a door. Next to the hut, write a list of things. Leave a blank space next to each thing for the number or the price:\n• Bamboo poles: ___\n• Bundles of straw: ___\n• Baskets of mud: ___\n• Bundles of rope: ___\n• Bricks: ___\nAt the bottom, write 'Total' and leave an empty line, so the numbers can be changed for each group's work.",
+  "narration_hi": "Look, Ramu Kaka is building a new hut for his family in the village. He needs bamboo, straw, mud and rope, and he has to count each thing and bring it. Today we will help Kaka and finish the hut by counting.",
+  "opening_question_hi": "What is the first thing we will need to build a hut? Tell me the name of one thing from the list on the board.",
+  "closing_question_hi": "How many things did we count today for Kaka's hut? Which thing did he need the most?",
+  "materials_hi": [
+   "Chalk or a board pen",
+   "The picture of the hut and the list of things on the board (draw them before the class)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "566eecf16243",
+  "cost_usd": 0.008
+ }
+}

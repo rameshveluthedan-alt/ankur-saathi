@@ -1,0 +1,126 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.4.3__normal__long",
+ "skill_id": "N3.4.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Last time we used a weighing scale to see which thing is heavier.' Put a 1 kg weight in one pan of the scale and put a bag of atta in the other pan until both pans are level, and show the children: 'Look, the pans are level, so the atta is 1 kilogram.' Write on the board: 1 kilogram = 1000 grams. Then put two 500 gram weights in a pan and show that they are also equal to the 1 kg weight.",
+   "we_do_hi": "Put a bag of books in one pan and ask the children: 'Which weight shall we put?' Keep changing the weights as the children suggest until the pans are level. Then everyone reads the total of the weights together. After that, write 2 kg on the board and ask the children how many grams it is. One child answers, and the others show a thumbs up if they agree.",
+   "you_do_hi": "Make groups of four children. Give each group a weighing scale, a set of weights, and a stone, a water bottle and a bag of vegetables. Each group weighs one thing, adds the weights to find its weight, and says it in grams or kilograms. Where there is no scale, the children copy the worksheet from the board into their notebooks and solve it. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "How many grams are 3 kilograms? Write on your slate.",
+    "expected_hi": "3000 grams",
+    "listen_for": [],
+    "shows_hi": "The child knows that 1 kilogram has 1000 grams.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "One pan has two 500 gram weights. Which one weight should we put in the other pan so the pans are level: 1) 1 kilogram 2) 100 grams? Show on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child understands that when the pans are level, the weight on both sides is equal.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A weighing scale and a set of weights (1 kg, 500 grams, 200 grams, 100 grams) for the teacher. If there are not enough weights, make bags filled with sand by weighing them on a kitchen scale.",
+   "A 1 kilogram bag of atta and a bag of books.",
+   "One weighing scale and a set of weights for every four children; a stone, a water bottle and a bag of vegetables to weigh.",
+   "Write on the board: 1 kilogram = 1000 grams"
+  ],
+  "worksheet": {
+   "instructions_hi": "Copy each item into your notebook and solve it.",
+   "instructions_en": "Copy each item into your notebook and solve it.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "sheet_kind": "observed",
+   "observe": {
+    "task_hi": "The child balances an object with weights, states its weight and converts it between g and kg.",
+    "task_en": "The child balances an object with weights, states its weight and converts it between g and kg.",
+    "kit_materials_hi": [
+     "Weighing scale and weights"
+    ],
+    "local_materials_hi": [
+     "Water bottle",
+     "Stone",
+     "Bag of vegetables",
+     "Bags filled with sand"
+    ],
+    "look_for": {
+     "achieved_hi": "Balances unaided, states the correct weight, converts kg to g",
+     "partial_hi": "Balances but needs help adding weights or converting units",
+     "not_yet_hi": "Cannot find weight with a balance or does not understand g and kg",
+     "achieved_en": "Balances unaided, states the correct weight, converts kg to g",
+     "partial_en": "Balances but needs help adding weights or converting units",
+     "not_yet_en": "Cannot find weight with a balance or does not understand g and kg"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "4 kilograms = ___ grams",
+     "answer": "4000",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The pan has weights of 500 grams, 200 grams and 100 grams. Weight altogether = ___ grams",
+     "answer": "800",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "2000 grams = ___ kilograms",
+     "answer": "2",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "The pan has weights of 1 kilogram and 500 grams. Weight altogether = ___ grams",
+     "answer": "1500",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Which of these will we weigh in grams: 1) a pencil 2) a sack of wheat? Write the right number.",
+     "answer": "1",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "cfa6c6839fe1",
+  "cost_usd": 0.0148
+ }
+}

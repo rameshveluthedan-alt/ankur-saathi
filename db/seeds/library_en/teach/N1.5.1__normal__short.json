@@ -1,0 +1,172 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.1__normal__short",
+ "skill_id": "N1.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a big triangle and a big rectangle on the board. Put your finger on each side and count: 'Look, one, two, three sides', then put a dot on each corner and count the corners. Draw a square next to the rectangle and show: 'All four sides of a square are equal. A rectangle has two long sides and two short sides.'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair sticks, a matchbox and a bangle. The children make a triangle, a square and a rectangle with the sticks and tell their partner how many sides and how many corners each shape has; children who do not have these things draw the shapes in their notebooks and count the sides. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a triangle on the board. How many corners does it have? Show on your fingers.",
+    "expected_hi": "3",
+    "listen_for": [],
+    "shows_hi": "The child can count the corners of a shape one by one.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two shapes on the board: 1) all four sides equal 2) two long sides, two short sides. Which one is the square? Show 1 or 2 fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can tell a square from a rectangle by the length of the sides.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect 4 sticks, a matchbox and a bangle for each pair.",
+   "Keep space on the board to draw a triangle, a square and a rectangle."
+  ],
+  "worksheet": {
+   "instructions_hi": "Draw each shape in your notebook and count its sides and corners.",
+   "instructions_en": "Draw each shape in your notebook and count its sides and corners.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "The child makes a triangle, square and rectangle with sticks, says the number of sides and corners of each, and tells how a square differs from a rectangle.",
+    "task_en": "The child makes a triangle, square and rectangle with sticks, says the number of sides and corners of each, and tells how a square differs from a rectangle.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "sticks",
+     "a matchbox",
+     "a bangle",
+     "bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "States sides and corners of all four shapes correctly and tells square from rectangle",
+     "partial_hi": "Counts triangle and square correctly but confuses the rectangle",
+     "not_yet_hi": "Cannot count sides or corners",
+     "achieved_en": "States sides and corners of all four shapes correctly and tells square from rectangle",
+     "partial_en": "Counts triangle and square correctly but confuses the rectangle",
+     "not_yet_en": "Cannot count sides or corners"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Draw a circle around every △.",
+     "answer": "4 (boxes 1, 3, 6, 9)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      6,
+      9
+     ],
+     "board_hi": "big △  big □  small △  big ○  small □  big △  small ○  big □  small △"
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a square in your notebook. Put a dot on each corner.",
+     "answer": "4 dots",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a rectangle in your notebook. Colour the long sides red.",
+     "answer": "2 long sides red",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw a triangle in your notebook. Put a dot next to each side.",
+     "answer": "3 dots",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d101198fb771",
+  "cost_usd": 0.0122
+ }
+}

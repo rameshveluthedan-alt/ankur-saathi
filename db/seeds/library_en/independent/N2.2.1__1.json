@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.1__1",
+ "skill_id": "N2.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8a7e483d9237",
+ "created": "2026-11-21T05:17:30Z",
+ "content": {
+  "title_hi": "Reading and writing 3-digit numbers with number cards",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A slate or notebook for each child",
+   "A set of digit cards from 0 to 9 for pair work (one set for every two children, made from paper)"
+  ],
+  "board_hi": "Part 1 – Read the words, write the number in digits:\n• two hundred forty-five\n• five hundred seven\n• eight hundred thirty\n• three hundred nineteen\n• nine hundred sixty-six\n• six hundred\nPart 2 – Read the number, write it in words:\n• 152\n• 408\n• 790\n• 333\n• 621",
+  "core_hi": "Tell the children: 'Look at Part 1 on the board. Read each number name carefully and write its number in digits on your slate or in your notebook. Then read each number in Part 2 softly and write it in words in your notebook.' The children look at the hundreds first, then the tens, then the ones, and write. Where there are no tens or no ones, they must remember to write zero there.",
+  "extras_hi": [
+   "Digit card game in pairs: one child picks up three cards and puts them on the desk (the first card must not be 0). The other child reads the number softly and writes it in words in the notebook. Then they change turns. Each child makes four numbers.",
+   "Write on the board: 'Write these numbers with zero in digits: three hundred four, seven hundred, five hundred sixty, nine hundred nine, one hundred ten.' The children write each number in digits. Below it, they write the hundreds, tens and ones digits separately.",
+   "Write on the board: 'Practise reading these numbers aloud from your notebook. Then write the next number after each one: 199, 459, 609, 899.' The children first read each number aloud to their partner. Then they write the next number in digits and in words."
+  ],
+  "check_hi": "When the work is done, partners exchange notebooks. One child reads aloud the numbers the other child wrote. The other child says if this is the number they wanted to write. Where something looks different, both count the hundreds, tens and ones together, correct it and draw a circle next to the right answer."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b683339357ce",
+  "cost_usd": 0.0089
+ }
+}

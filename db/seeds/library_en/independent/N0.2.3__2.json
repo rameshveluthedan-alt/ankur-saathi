@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.3__2",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Matching game with number cards",
+  "source": "kit",
+  "materials_hi": [
+   "One set of number cards for every four children: 9 cards from 1 to 9 (big numbers on thick paper)",
+   "One set of counting cards for every four children: 9 cards from 1 to 9, each card with that many circles drawn on it",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of four children one set of number cards. Tell the children: 'Mix the cards and put them face down. Take turns to pick up a card, say the name of the number and show the card to everyone.' When all the cards are picked up, the children put them in a line in order from 1 to 9.",
+  "extras_hi": [
+   "Give both sets, the number cards and the counting cards. Tell the children: 'Count the circles on each counting card and put the same number card below it.' For example, the 4 card below 4 circles, the 7 card below 7 circles.",
+   "Spread out the number cards face up. One child says a number, like 6, 3, 8, 1, 9. The other children find that card and pick it up. Each child says the numbers two times.",
+   "Each child chooses a number card from their group and writes the same number on their slate, then draws that many small circles. For example, if you choose 5, write 5 and draw 5 circles. Do the same with 3 different cards from the group."
+  ],
+  "check_hi": "The children read the line in order from 1 to 9, putting a finger on each card. If a card is in the wrong place, they fix it. In the matching, they count the circles on each counting card again and see that the same number is below it. On the slates, the children count each other's circles and see that they are equal to the number written."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8b47ccdb605f",
+  "cost_usd": 0.0103
+ }
+}

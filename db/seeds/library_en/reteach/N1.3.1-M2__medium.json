@@ -1,0 +1,155 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.3.1-M2__medium",
+ "skill_id": "N1.3.1",
+ "domain_id": "numeracy",
+ "mode": "N1.3.1-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "7c482eabb134",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt to add by counting on from the bigger number.' Write 6 + 3 on the board and show the wrong way: 'Six, seven, eight, so 8'. Tell the children that we already have six, so the first jump is seven. Then do the same sum the right way: 'Keep 6 in your head, now seven, eight, nine, so 6 + 3 = 9'. After this, rub out the wrong line, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 4 + 3 = 6 and 3 + 5 = 7. Find the mistake with the children: keep 4 in your head, then five, six, seven, so the answer is 7. Keep 5 in your head, then six, seven, eight, so the answer is 8. After this, do a new sum together: 8 + 3. Keep 8 in your head, then nine, ten, eleven, so the answer is 11.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet.' In this short time only these three sums can be done. The group finishes the rest of the sums next time at their seats, and those who finish early do the rest of the sums. On the usual round of the class, first go quietly to the children who made this mistake yesterday, and see where they start the first jump."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "What is 9 + 4? Write it on your slate.",
+    "expected_hi": "13",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.1-M2",
+      "misconception_name_hi": "Off-by-one error in counting-on",
+      "misconception_name_en": "Off-by-one error in counting-on",
+      "detect_en": "Answers are consistently exactly 1 less than correct: 5+3=7, 4+2=5, 6+3=8",
+      "wrong_answer_hi": "12"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "8 + 7: 14 or 15?",
+    "expected_hi": "15",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.1-M2",
+      "misconception_name_hi": "Off-by-one error in counting-on",
+      "misconception_name_en": "Off-by-one error in counting-on",
+      "detect_en": "Answers are consistently exactly 1 less than correct: 5+3=7, 4+2=5, 6+3=8",
+      "wrong_answer_hi": "14"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write 6 + 3 on the board beforehand.",
+   "For We Do, write these lines in one corner of the board beforehand: 4 + 3 = 6 and 3 + 5 = 7.",
+   "Each child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Keep the first number in your head, count on, and write the answer in the blank.",
+   "instructions_en": "Keep the first number in your head, count on, and write the answer in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "2 + 6 = ___",
+    "answer": "8",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "2",
+    "row2_t": "",
+    "row2_o": "6",
+    "answer_t": "",
+    "answer_o": "8"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "2 + 3 = ___",
+     "answer": "5",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "6 + 4 = ___",
+     "answer": "10",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.3.1-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "7 + 6 = ___",
+     "answer": "13",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.3.1-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "8 + 4 = ___",
+     "answer": "12",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "5 + 9 = ___",
+     "answer": "14",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket has 7 mangoes. 9 more mangoes are put in it. How many mangoes are in the basket now?",
+     "answer": "16",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "810041122061",
+  "cost_usd": 0.0093
+ }
+}

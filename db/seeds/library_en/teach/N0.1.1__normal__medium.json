@@ -1,0 +1,292 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.1__normal__medium",
+ "skill_id": "N0.1.1",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:36:27Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Mix red, yellow and green bottle caps in front of the children. Say: 'Look, now we sort by colour: all the red caps here, all the yellow here, all the green here.' At the end, say the rule: 'We sorted by colour.'",
+   "we_do_hi": "Mix pebbles and leaves, some big and some small. Ask the children: 'Is this big or small? Which heap should we put it in?' One child at a time puts one thing in the right heap, then everyone says the rule together: 'Big and small.'",
+   "you_do_hi": "Give each pair a mix of buttons, bottle caps and pebbles. Say: 'Choose one rule, colour or size, sort all the things by it and tell your partner the rule.' If there are no things, the children do the first worksheet question from the board in their notebooks; the children finish the rest at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: a big circle, a small circle, a big triangle, a small triangle. 'How many things will go in the circle heap? Show on your fingers.'",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child sorts by the shape rule and ignores big and small.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw on the board: three red circles and one blue circle. 'Which one is different? Show 1 finger if it is red, 2 fingers if it is blue.'",
+    "expected_hi": "2 (the blue circle)",
+    "listen_for": [],
+    "shows_hi": "The child finds the different thing by colour.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Red, yellow and green bottle caps (3-4 of each colour) for I Do.",
+   "Some big and small pebbles and leaves for We Do.",
+   "A bag of 10-12 things for each pair: a mix of buttons, bottle caps and pebbles.",
+   "If there are not enough things, keep the first worksheet question drawn on the board."
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Sort the objects by one rule and say the rule. Copy the board drawing into the notebook and do the task.",
+   "instructions_en": "Sort the objects by one rule and say the rule. Copy the board drawing into the notebook and do the task.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child sorts 10-12 mixed objects by one rule (colour or size) and says the rule used.",
+    "task_en": "The child sorts 10-12 mixed objects by one rule (colour or size) and says the rule used.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Bottle caps",
+     "Buttons",
+     "Pebbles",
+     "Leaves"
+    ],
+    "look_for": {
+     "achieved_hi": "Sorts all objects by one rule without help and states the rule.",
+     "partial_hi": "Puts one or two objects in the wrong pile, or names the rule only when prompted.",
+     "not_yet_hi": "Groups objects randomly with no rule.",
+     "achieved_en": "Sorts all objects by one rule without help and states the rule.",
+     "partial_en": "Puts one or two objects in the wrong pile, or names the rule only when prompted.",
+     "not_yet_en": "Groups objects randomly with no rule."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Circle all the △.",
+     "answer": "4 (boxes 1, 3, 6, 8)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "board_hi": "big △  big ○  small △  small □  small ○  big △  big □  small △  big ○  small □"
+    },
+    {
+     "number": 2,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "★",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "★",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "★",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      }
+     ],
+     "target": {
+      "size": "big"
+     },
+     "problem_hi": "Circle all the big things.",
+     "answer": "5 (boxes 1, 3, 5, 7, 9)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     "board_hi": "big ○  small ○  big ★  small ★  big □  small □  big ○  small ★  big □  small ○"
+    },
+    {
+     "number": 3,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "■",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "●",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "odd_one_out": true
+     },
+     "problem_hi": "Cross out the odd one out.",
+     "answer": "Box 5",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      5
+     ],
+     "board_hi": "●  ●  ●  ●  ■  ●  ●  ●"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "abb6f445f07d",
+  "cost_usd": 0.0133
+ }
+}

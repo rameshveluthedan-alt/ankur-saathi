@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__tailor_s_shop",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "tailor's shop",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34726dccffec",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Tailor Uncle's Shop",
+  "title_en": "Tailor Uncle's Shop",
+  "theme": "tailor's shop",
+  "board_hi": "Draw a small shop on the board and write at the top: 'Tailor's Shop'. Draw four things in the shop. Under each thing, leave an empty space where a price can be written:\n• Kurta: ₹___\n• Frock: ₹___\n• Card of buttons: ₹___\n• Reel of thread: ₹___\nIn one corner, draw a table with a box of buttons on it, and write below it: 'Buttons in the box: ___'. Write the prices and the count in chalk, so that they can be changed to suit today's work.",
+  "narration_hi": "Look, this is the shop of the tailor uncle in our village. He stitches kurtas and frocks here. Today, before the festival, many people have come to the shop, and Uncle needs our help to work out the amounts. Today we will count prices and buttons and make Uncle's work easy.",
+  "opening_question_hi": "Ask the children: 'What things can we get at a tailor's shop? Count the buttons on your clothes and show the number on your fingers.'",
+  "closing_question_hi": "Ask the children: 'What did we work out today at the tailor uncle's shop? When you go home, count the buttons on your shirt and tell us tomorrow.' Then say: 'We did very good work today.'",
+  "materials_hi": [
+   "Board and coloured chalk",
+   "A small piece of cloth and some buttons, to show near the board (only the teacher has these)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "affb0556fbf4",
+  "cost_usd": 0.0092
+ }
+}

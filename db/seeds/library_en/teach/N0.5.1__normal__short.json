@@ -1,0 +1,275 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.5.1__normal__short",
+ "skill_id": "N0.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw four shapes on the board: circle, square, triangle, rectangle. Say the name of each one and move your finger along its edge. Tell the children: 'Look, a triangle has three sides, all four sides of a square are equal, a rectangle has two long sides and two short sides, a circle is round.' Then show one thing in the class, like the door, and ask: 'Which shape does this look like?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair a mix of a bangle or a bottle cap, a matchbox, a square cut from paper and a triangle cut from paper. Tell the children: 'Pick up each thing and tell your partner the name of its shape.' If there are no things, the children do the worksheet sums from the board in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a triangle on the board. Show on your fingers: how many sides does it have?",
+    "expected_hi": "3",
+    "listen_for": [],
+    "shows_hi": "The child knows that a triangle has three sides.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two shapes on the board: 1) a square with all four sides equal 2) a long rectangle. Show on your fingers: which one is the square, 1 or 2?",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can tell the difference between a square and a rectangle.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a big circle, square, triangle and rectangle on the board before the class.",
+   "Keep one set for each pair: a bangle or a bottle cap, a matchbox, a square cut from paper and a triangle cut from paper."
+  ],
+  "worksheet": {
+   "instructions_hi": "Copy the shapes from the board into your notebook and do as asked.",
+   "instructions_en": "Copy the shapes from the board into your notebook and do as asked.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child picks up each object and names its shape: circle, square, triangle or rectangle.",
+    "task_en": "The child picks up each object and names its shape: circle, square, triangle or rectangle.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Bangle or bottle cap",
+     "Matchbox",
+     "Square cut from paper",
+     "Triangle cut from paper"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all four shapes correctly without help.",
+     "partial_hi": "Names two or three shapes and mixes up square and rectangle.",
+     "not_yet_hi": "Names one shape or none reliably.",
+     "achieved_en": "Names all four shapes correctly without help.",
+     "partial_en": "Names two or three shapes and mixes up square and rectangle.",
+     "not_yet_en": "Names one shape or none reliably."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Draw a ring around all the triangles.",
+     "answer": "3 (boxes 1, 3, 6)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      6
+     ],
+     "board_hi": "big △  big ○  small △  big □  small ○  big △  small □  big ○"
+    },
+    {
+     "number": 2,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "○"
+     },
+     "problem_hi": "Draw a ring around all the circles.",
+     "answer": "4 (boxes 1, 3, 5, 8)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "board_hi": "small ○  big □  big ○  small △  small ○  small □  big △  big ○"
+    },
+    {
+     "number": 3,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "odd_one_out": true
+     },
+     "problem_hi": "Cross out the odd one out.",
+     "answer": "box 4",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      4
+     ],
+     "board_hi": "□  □  □  △  □  □  □  □"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw all four shapes from the board in your notebook: circle, square, triangle, rectangle.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d7c531ddc4bd",
+  "cost_usd": 0.0134
+ }
+}

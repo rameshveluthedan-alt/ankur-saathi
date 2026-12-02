@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.6__normal__medium",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "59bc74964a49",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 'A shop has 4 boxes. Each box has 15 laddoos. 12 laddoos were sold. How many laddoos are left now?' First do 4 × 15 = 60, stop and ask: 'Did we get the answer to the question?' Then explain that the question asks for the laddoos left, so Step 2 is 60 - 12 = 48. Write 'Step 1' and 'Step 2' on the two steps.",
+   "we_do_hi": "Write on the board: '5 bags of mangoes came from a garden, with 20 mangoes in each bag. 18 mangoes were bad. How many good mangoes are left?' Ask the children: 'What will we do first?' The children write 5 × 20 = 100 in their notebooks. Then ask: 'Shall we stop here?' and do Step 2 together: 100 - 18 = 82.",
+   "you_do_hi": "Tell the children: 'First solve problem 1 on the worksheet. Write its two steps separately.' Children who finish problem 1 do problems 2 and 3 at their seats. The other problems are extra, for children who finish early. Walk around and check whether every child has written Step 2."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "A class has 6 benches. 3 children sit on each bench. 5 more children came. How many children are there altogether: 18 or 23?",
+    "expected_hi": "23",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "18"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Write on the board: 'There are 7 packets. Each packet has 10 pens. 9 pens were sold. How many pens are left? Answer: 70'. Is this answer right or wrong?",
+    "expected_hi": "Wrong, 61",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write the I Do laddoo problem and the We Do mango problem on the board beforehand.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Write step 1 and step 2 separately, then write the answer.",
+   "instructions_en": "Read each problem carefully. Write step 1 and step 2 separately, then write the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "8 bags have 5 apples each. 7 more apples were bought. How many apples are there altogether?",
+     "answer": "47",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "6 boxes have 24 chalks each. 35 chalks were used. How many chalks are left?",
+     "answer": "109",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "A ground has 9 rows with 45 chairs in each row. 128 more chairs were brought. How many chairs are there altogether now?",
+     "answer": "533",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "7 buses have 32 passengers each. 50 passengers got off. How many passengers are on the buses now?",
+     "answer": "174",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Rita had ₹250. She bought 3 notebooks for ₹40 each. How many rupees are left with her?",
+     "answer": "130",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "12 packets have 15 biscuits each. 65 more biscuits came. How many biscuits are there altogether?",
+     "answer": "245",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1ae545703600",
+  "cost_usd": 0.0122
+ }
+}

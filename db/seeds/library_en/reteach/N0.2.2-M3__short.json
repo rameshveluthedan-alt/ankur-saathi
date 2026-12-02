@@ -1,0 +1,185 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.2-M3__short",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "N0.2.2-M3",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ca26747745d4",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we counted things by touching them one by one. Put 6 pebbles on the table. Touch and count them one by one from 1 to 6. Then ask, 'How many are there?' and start counting again: 1, 2, 3... 'Look, this is not right. We just counted them!' Now count the same 6 pebbles again. Stop at the last pebble and say, 'The last number is 6, so there are 6 pebbles altogether.' Move your hand around all the pebbles.",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair 5 to 9 pebbles, buttons or bottle caps. One child counts. The other asks, 'How many are there?' The child who counted says the last number without counting again. Then they swap turns. If there are no things, draw the worksheet questions on the board and have the children do them. On your round, first go quietly to the children who started counting again last time. Watch the children shown in the app while they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 5 circles on the board. Put a finger on each one and say 1, 2, 3, 4, 5. Ask: 'How many circles are there?' Show on your fingers.",
+    "expected_hi": "5",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M3",
+      "misconception_name_hi": "No cardinality understanding",
+      "misconception_name_en": "No cardinality understanding",
+      "detect_en": "After counting 7 objects, when asked \"how many are there?\" child does not say 7 or restarts counting",
+      "wrong_answer_hi": "1 finger (starts counting again)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw 8 stars on the board. Touch and count them one by one from 1 to 8. Ask: 'How many stars altogether: 1) 8 2) 1?' Show 1 or 2 on your fingers.",
+    "expected_hi": "1) 8",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M3",
+      "misconception_name_hi": "No cardinality understanding",
+      "misconception_name_en": "No cardinality understanding",
+      "detect_en": "After counting 7 objects, when asked \"how many are there?\" child does not say 7 or restarts counting",
+      "wrong_answer_hi": "2) 1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "6 pebbles for I Do.",
+   "5 to 9 pebbles, buttons or bottle caps for each pair."
+  ],
+  "worksheet": {
+   "instructions_hi": "Touch each object once while counting. Then say how many there are in all.",
+   "instructions_en": "Touch each object once while counting. Then say how many there are in all.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "sheet_kind": "observed",
+   "observe": {
+    "task_hi": "The child counts 7 pebbles touching each once; when asked 'how many?', the child says 7 without recounting.",
+    "task_en": "The child counts 7 pebbles touching each once; when asked 'how many?', the child says 7 without recounting.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "pebbles",
+     "buttons",
+     "bottle caps",
+     "seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Touches each pebble once and says 7 at once when asked.",
+     "partial_hi": "Counts correctly but recounts or needs help before saying 7.",
+     "not_yet_hi": "Skips or double-counts, or gives another number when asked.",
+     "achieved_en": "Touches each pebble once and says 7 at once when asked.",
+     "partial_en": "Counts correctly but recounts or needs help before saying 7.",
+     "not_yet_en": "Skips or double-counts, or gives another number when asked."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "○"
+     },
+     "problem_hi": "Draw a ring around every ○. Then count and say how many there are.",
+     "answer": "4 (boxes 1, 2, 3, 4)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "board_hi": "○  ○  ○  ○"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "★",
+      "count": 6
+     },
+     "b": {
+      "s": "★",
+      "count": 3
+     },
+     "ask": "more",
+     "problem_hi": "Count the stars in each box. Put a ✓ on the box that has more.",
+     "answer": "A",
+     "diagnostic_for_misconception": "N0.2.2-M3",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ★★★★★★   |   B: ★★★"
+    },
+    {
+     "number": 3,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "●",
+      "count": 5
+     },
+     "b": {
+      "s": "●",
+      "count": 9
+     },
+     "ask": "less",
+     "problem_hi": "Count the dots in each box. Put a ✓ on the box that has fewer.",
+     "answer": "A",
+     "diagnostic_for_misconception": "N0.2.2-M3",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ●●●●●   |   B: ●●●●●●●●●"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5b1cbb57741d",
+  "cost_usd": 0.0484
+ }
+}

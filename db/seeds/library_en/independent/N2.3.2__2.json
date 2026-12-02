@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.2__2",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:18:20Z",
+ "content": {
+  "title_hi": "Addition card game: addition with carry",
+  "source": "kit",
+  "materials_hi": [
+   "6 sum cards (thick paper) for every two children: the sum on the front, the answer written small in pencil on the back",
+   "For Extra Part 1, 4 sum cards and 4 answer cards for each pair",
+   "For Extra Part 2, 4 number cards for each pair: 29, 34, 46, 57",
+   "For Extra Part 3, 3 word problem cards for each pair",
+   "Each child's notebook or slate",
+   "10 bundles and 20 loose sticks for each pair (for checking, if needed)"
+  ],
+  "board_hi": "Draw the tens-ones box and write:\n• First add the ones.\n• If it is 10 or more, write the carry 1 ten above.\n• Then add the tens, and add the carry too.",
+  "core_hi": "The children sit in pairs. Keep the cards face down, with the answer side down. Tell the children: 'Take turns to pick a card. Write the sum in the tens-ones box in your notebook and solve it. Your partner also solves the same sum in their notebook.' Cards:\n• 27 + 36\n• 48 + 25\n• 19 + 45\n• 36 + 29\n• 54 + 18\n• 45 + 35\nWhen both answers match, turn the card over and check.",
+  "extras_hi": [
+   "Match the answer cards: Place the answer cards 85, 83, 92, 75 face up. Tell the children: 'Solve each sum card and put it next to the right answer card.' Sum cards: 38 + 47, 26 + 57, 64 + 28, 17 + 58.",
+   "Find the pair: Place the number cards 29, 34, 46, 57 in front. Write on the board: 75, 91, 63. Tell the children: 'Choose two cards that add up to this number. Show the addition in your notebook.' (75 = 29 + 46, 91 = 34 + 57, 63 = 29 + 34)",
+   "Word problem cards: The children read each card and solve it by writing the addition in their notebook.\n• One bag has 47 mangoes, another bag has 35 mangoes. How many mangoes are there altogether?\n• There are 28 girls and 39 boys in the class. How many children are there altogether?\n• 56 leaves fell from one tree, and 27 from another. How many leaves fell altogether?"
+  ],
+  "check_hi": "After each sum, both partners check their answers with each other, then look at the answer written on the back of the card. If the answers are different, add with sticks to check: make a bundle of 10 loose sticks from the ones and add it to the tens. When it is right, put a tick next to the sum in the notebook."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0776eae7f725",
+  "cost_usd": 0.0178
+ }
+}

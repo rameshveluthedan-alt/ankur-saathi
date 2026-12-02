@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.2__1",
+ "skill_id": "N2.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a97d6b309b8b",
+ "created": "2026-11-21T05:59:54Z",
+ "content": {
+  "title_hi": "Break a number, build a number: hundreds, tens, ones",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil (or a slate) for each child",
+   "An answer list written on paper to check answers, kept by the group monitor"
+  ],
+  "board_hi": "Part 1 (Break each number and write it):\n• 357 = ___ hundreds + ___ tens + ___ ones\n• 482 = ___ hundreds + ___ tens + ___ ones\n• 609 = ___ hundreds + ___ tens + ___ ones\n• 740 = ___ hundreds + ___ tens + ___ ones\n• 215 = ___ + ___ + ___\n• 938 = ___ + ___ + ___\n\nExample: 563 = 5 hundreds + 6 tens + 3 ones = 500 + 60 + 3",
+  "core_hi": "Write Part 1 and the example on the board before the class. Tell the children: 'Look at the example. Break each number in the same way and write it in your notebook. In the first four numbers, count the hundreds, tens and ones. In the last two, write the number as hundreds, tens and ones added together, like 500 + 60 + 3 in the example.' Where a digit is 0, the children write 0. They do not leave the space empty. Right answers: 357 = 3 hundreds + 5 tens + 7 ones; 482 = 4 hundreds + 8 tens + 2 ones; 609 = 6 hundreds + 0 tens + 9 ones; 740 = 7 hundreds + 4 tens + 0 ones; 215 = 200 + 10 + 5; 938 = 900 + 30 + 8.",
+  "extras_hi": [
+   "The other way round: Write on the board and tell the children, 'Add the parts and write the whole number.'\n• 4 hundreds + 2 tens + 6 ones\n• 8 hundreds + 0 tens + 3 ones\n• 300 + 70 + 1\n• 600 + 50\n• 2 hundreds + 9 ones\nRight answers: 426, 803, 371, 650, 209.",
+   "Value of the underlined digit: Write the numbers on the board and draw a line under one digit in each number: under the 5 in 534, under the 6 in 168, under the 7 in 927, under the 4 in 401, under the 9 in 395. Tell the children: 'Write the value of the underlined digit, like 100, 10 or 1.' Right answers: 500, 60, 7, 400, 90.",
+   "Puzzle numbers: Write on the board and tell the children, 'Read and write the number.'\n• I have 6 hundreds, 3 tens and 4 ones. Which number am I?\n• I have 1 hundred, 0 tens and 7 ones. Which number am I?\n• I have 9 hundreds, 5 tens and 0 ones. Which number am I?\n• I have 2 hundreds, 8 tens and 3 ones. Which number am I?\nRight answers: 634, 107, 950, 283."
+  ],
+  "check_hi": "Children who finish the work swap notebooks with the partner next to them and check each other's work with the answer list. They also check each answer the other way round: add the parts again, like 300 + 50 + 7 = 357, and see if they get the same number. If an answer does not match, they draw a small circle next to it and solve it again together. They look very carefully at answers where a digit is 0."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0ee1c9a51ff0",
+  "cost_usd": 0.0085
+ }
+}

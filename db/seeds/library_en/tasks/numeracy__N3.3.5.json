@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N3.3.5",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:15Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__festival_sweets",
+    "task_hi": "On the board, write 24 laddoos on a plate of laddoos. Ask the children: '24 laddoos are to be shared equally among 4 children. How many laddoos will each child get?' Then ask: 'If we make boxes of 6 laddoos each from 24 laddoos, how many boxes will we get?' The children write the answers on their slates.",
+    "answer_hi": "6 laddoos for each child; 4 boxes"
+   },
+   {
+    "setting": "numeracy__kitchen_and_cooking",
+    "task_hi": "On the board, write 30 next to a plate of rotis. Ask the children: 'Grandmother made 30 rotis. If we share them equally among 5 people, how many rotis will each one get?' Then ask: 'There are 36 potatoes in a basket. If we make heaps of 9 potatoes each, how many heaps will we get?' The children write the answers on their slates.",
+    "answer_hi": "6 rotis for each one; 4 heaps"
+   },
+   {
+    "setting": "numeracy__school_garden",
+    "task_hi": "On the board, write 40 flowers below a marigold flower bed. Ask the children: 'If we share 40 flowers equally among 8 children, how many flowers will each child get?' Then write 28 below a tomato bed and ask: 'If we make baskets of 7 tomatoes each from 28 tomatoes, how many baskets will we get?' The children write the answers on their slates.",
+    "answer_hi": "5 flowers for each child; 4 baskets"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "688340bc8942",
+  "cost_usd": 0.0101
+ }
+}

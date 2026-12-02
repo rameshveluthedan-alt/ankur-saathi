@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.2__normal__medium",
+ "skill_id": "N2.3.2",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:38:57Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw the tens-ones box on the board and write 46 + 27. Show the children that we add the ones first: 6 + 7 = 13. Write 3 in the ones and write the carry 1 above the tens. Then add the tens: 4 + 2 + 1 = 7, the answer is 73. Show it with sticks by making a bundle of ten loose sticks.",
+   "we_do_hi": "Write 38 + 45 on the board and ask the children: 'What do we add first, the ones or the tens?' Add the ones with the children: 8 + 5 = 13, write 3 and keep the carry 1. Then ask: 'How much will the tens be?' 3 + 4 + 1 = 8, the answer is 83.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet; those who finish early do the rest of the sums.' Start sums 1 and 2 now; the children finish the rest later at their seats. Go round and check that the carry is written above the tens."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 39 + 24",
+    "expected_hi": "63",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "53"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: it says 26 + 17 = 313. Right or wrong? Write the right answer.",
+    "expected_hi": "Wrong, 43",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M2",
+      "misconception_name_hi": "Writes full ones sum without carrying",
+      "misconception_name_en": "Writes full ones sum without carrying",
+      "detect_en": "Answer has 3 digits where 2 expected, or ones column shows 2 digits (e.g., 34+28 → 512 where ones shows 12)",
+      "wrong_answer_hi": "Right, 313"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw the tens-ones box on the board.",
+   "Keep ready 10 bundles of ten sticks each and 20 loose sticks."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add. Add the ones first, write the carry in the carry cell, then add the tens.",
+   "instructions_en": "Add. Add the ones first, write the carry in the carry cell, then add the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "36 + 25",
+     "answer": "61",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "47 + 38",
+     "answer": "85",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "29 + 51 = ___",
+     "answer": "80",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "18 + 56 = ___",
+     "answer": "74",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "63 + 19 = ___",
+     "answer": "82",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "One basket has 45 mangoes. Another basket has 49 mangoes. How many mangoes are there in both baskets altogether?",
+     "answer": "94",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "125106399472",
+  "cost_usd": 0.0178
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.5__2",
+ "skill_id": "N1.2.5",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "Number card pair game: Which is bigger?",
+  "source": "kit",
+  "materials_hi": [
+   "40 cards with numbers from 10 to 99 (numbers written in big, thick letters on pieces of cardboard), one pack for every four children",
+   "Three sign cards with each pack: >, <, =",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "",
+  "core_hi": "Give every four children one pack and three sign cards. Tell the children: 'Make pairs. Each child picks one card from the pack. Put both cards side by side and put the right sign card in the middle: >, < or =. Then write it on your slate, like 47 > 38.' Each pair plays 6 times, so they write 6 comparisons. The child with the bigger card gets one point.",
+  "extras_hi": [
+   "Find these pairs in the cards, place them and put a sign: 56 and 65, 39 and 93, 71 and 17, 48 and 84. Then write all four on the slate.",
+   "Pairs with the same tens: 62 and 68, 45 and 41, 83 and 83, 27 and 29. Put the right sign card between each pair and write it on the slate.",
+   "Each child picks four cards from the pack and puts them in order from smallest to biggest. Then they copy them onto the slate with < between each two cards next to each other, like 23 < 41 < 58 < 90."
+  ],
+  "check_hi": "Partners swap slates and check: 'First look at the tens. If the tens are the same, look at the ones. The open mouth of the sign faces the bigger number.' If something looks wrong, both children place the cards again and correct it together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d81302e71e16",
+  "cost_usd": 0.0084
+ }
+}

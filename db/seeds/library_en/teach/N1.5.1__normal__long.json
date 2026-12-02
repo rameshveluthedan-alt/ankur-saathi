@@ -1,0 +1,176 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.1__normal__long",
+ "skill_id": "N1.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T05:57:58Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt the names of shapes.' Draw a big triangle on the board. Run your finger along each side and count: 'Look, one, two, three sides', then put a dot on each corner and count the corners. Show a square and a rectangle in the same way and say: 'All four sides of a square are equal. A rectangle has two long sides and two short sides.' Run your finger around a circle and show that it has no straight side and no corner.",
+   "we_do_hi": "Draw a rectangle on the board and ask the children: 'How many sides are there?' The children count in the air with a finger over their notebooks, then check their count with the teacher. Next, draw a square and a triangle and have the children count the corners. Ask: 'What is the difference between a square and a rectangle?' Listen to the reasons from two children.",
+   "you_do_hi": "Give sticks to each pair (if there are no sticks, use twigs or leaf stalks). The children make a triangle, a square and a rectangle with the sticks and tell their partner how many sides and how many corners each shape has; for the square, four sticks of the same size, for the rectangle, two long and two short. If there are no materials, the children do the worksheet questions in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a triangle on the board. 'How many corners does it have? Show on your fingers.'",
+    "expected_hi": "3",
+    "listen_for": [],
+    "shows_hi": "The child can count the corners one by one.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two shapes on the board: 1) all four sides equal, 2) two long sides and two short sides. 'Which one is the rectangle? 1 or 2? Show with your fingers.'",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child can tell a square from a rectangle by the length of the sides.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect 4 long and 4 short sticks (or twigs) for every two children.",
+   "Keep space on the board to draw a triangle, a square, a rectangle and a circle."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at each shape carefully and do the task.",
+   "instructions_en": "Look at each shape carefully and do the task.",
+   "required_count": 3,
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Make a triangle, square and rectangle with sticks, say the number of sides and corners of each, and tell how a square differs from a rectangle.",
+    "task_en": "Make a triangle, square and rectangle with sticks, say the number of sides and corners of each, and tell how a square differs from a rectangle.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "sticks",
+     "twigs",
+     "leaf stalks"
+    ],
+    "look_for": {
+     "achieved_hi": "Makes all three shapes, counts sides and corners correctly, tells square from rectangle",
+     "partial_hi": "Counts triangle and square correctly but confuses the rectangle",
+     "not_yet_hi": "Cannot count sides or corners",
+     "achieved_en": "Makes all three shapes, counts sides and corners correctly, tells square from rectangle",
+     "partial_en": "Counts triangle and square correctly but confuses the rectangle",
+     "not_yet_en": "Cannot count sides or corners"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a triangle in your notebook and put a small line on each side.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a square in your notebook and put a dot on each corner.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a rectangle in your notebook and colour its long sides.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Draw a circle around all the shapes that have three sides.",
+     "answer": "4 (boxes 1, 3, 6, 9)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      3,
+      6,
+      9
+     ],
+     "board_hi": "big △  big □  small △  big ○  small □  big △  small ○  big □  small △  big ○"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "432c1deab427",
+  "cost_usd": 0.0122
+ }
+}

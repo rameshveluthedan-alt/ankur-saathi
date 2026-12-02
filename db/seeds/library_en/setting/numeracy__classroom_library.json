@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__classroom_library",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "classroom library",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "79655d89b183",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Our Classroom Library",
+  "title_en": "Our Classroom Library",
+  "theme": "classroom library",
+  "board_hi": "Draw a wooden cupboard with three shelves on the board. In front of each shelf, draw a book and write a name on it: 'Story book', 'Picture book', 'Poem book'. Below each book, draw a small board and write on it: 'How many books: ___'. The teacher can write and change the numbers in these blanks to match today's work. Near the cupboard, draw a table and a register, and write on it: 'How many books came today: ___'. Leave some space empty on the right, so that new books and new numbers can be added.",
+  "narration_hi": "Look, our class has a small library with story books, picture books and poem books. Today new books have come to our village school, and we have to arrange them in the cupboard. Today we will count together how many books are on each shelf.",
+  "opening_question_hi": "Ask the children: 'Which book do you like to read best: a story book, a picture book or a poem book?'",
+  "closing_question_hi": "Ask the children: 'Now how many books are there in our cupboard altogether? How did you find out?' Then say: 'We did very good work today.'",
+  "materials_hi": [
+   "Board and chalk",
+   "Some real books or old notebooks, to show the cupboard (if available)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6805bcb69e7b",
+  "cost_usd": 0.0083
+ }
+}

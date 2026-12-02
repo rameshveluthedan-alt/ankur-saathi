@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.5__normal__short",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "f27c67c0d1e7",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 'There were 52 toys in a shop. 17 toys were sold. How many toys are left now?' Underline the words 'were sold' and tell the children: 'Look, the toys became fewer, so we will subtract.' Solve 52 − 17 = 35 on the board. Then ask the group: 'If 17 more toys had come, what would we do?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First solve questions 1 to 3 on the worksheet. In each question, first write the add or subtract sentence, then write the answer. Those who finish early, do the remaining questions.' As you walk around, check each child's add or subtract sign."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Listen: 'Reena had 64 toffees. She gave away 25 toffees. How many are left now?' What will we do here? 1) Add 2) Subtract",
+    "expected_hi": "2) Subtract",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "1) Add"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Listen: 'There were 38 people on a bus. 26 people got off. How many people are left on the bus now?' Write the answer.",
+    "expected_hi": "12",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "64"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: 'There were 52 toys in a shop. 17 toys were sold. How many toys are left now?'",
+   "One worksheet for each child, and a slate or a notebook page"
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First write the addition or subtraction sentence, then write the answer.",
+   "instructions_en": "Read each problem carefully. First write the addition or subtraction sentence, then write the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Meena had 34 mangoes. Her mother gave her 25 more mangoes. How many mangoes does Meena have now?",
+     "answer": "59",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There were 72 balloons at the fair. 38 balloons burst. How many balloons are left now?",
+     "answer": "34",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "A book has 91 pages. Ravi has read 46 pages. How many pages are still left to read?",
+     "answer": "45",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There are 47 boys and 38 girls in a class. How many children are there in the class altogether?",
+     "answer": "85",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "A farmer had 80 eggs. He sold 24 eggs. How many eggs are left now?",
+     "answer": "56",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 29 bananas in one basket and 41 bananas in another basket. How many bananas are there in both baskets altogether?",
+     "answer": "70",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "70ff1e488394",
+  "cost_usd": 0.0122
+ }
+}

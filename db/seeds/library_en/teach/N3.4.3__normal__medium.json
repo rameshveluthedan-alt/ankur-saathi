@@ -1,0 +1,110 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.4.3__normal__medium",
+ "skill_id": "N3.4.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Show a weighing scale (or two bags hanging from a stick) and a 1 kg weight: 'Look, one pan has the weight, and we put potatoes in the other. When the pans are level, the potatoes are 1 kilogram.' Write on the board: 1 kg = 1000 grams. Say to the children: 'Heavy things are weighed in kilograms, light things in grams.'",
+   "we_do_hi": "Put a 500 gram weight in one pan and a little dal in the other, and ask the children: 'Which pan is down? Is there less dal or more?' Add or take out dal as the children say until the pans are level. Then ask: 'How much do two 500 gram weights make together?' and write on the board: 500 grams + 500 grams = 1 kg.",
+   "you_do_hi": "Give every four children a weighing scale (or a stick-and-bag scale), with a 500 gram weight or a 500 gram packet of salt, and pebbles, bottle caps and seeds. First the children weigh pebbles to match the weight and say which is heavier. They finish the rest of the work at their seats in the next section. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "What will we weigh a sack of wheat in? 1) grams 2) kilograms. Show with your fingers.",
+    "expected_hi": "2) kilograms",
+    "listen_for": [],
+    "shows_hi": "Chooses the right unit for a heavy thing.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 2 kg = ___ grams. The children write the number on their slates.",
+    "expected_hi": "2000",
+    "listen_for": [],
+    "shows_hi": "Knows how to change kilograms into grams.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "One weighing scale for every four children (or a scale made by tying two bags to a stick)",
+   "1 kg and 500 gram weights, or closed 1 kg and 500 gram packets (salt, atta)",
+   "Pebbles, bottle caps, seeds and a little dal",
+   "Write on the board: 1 kg = 1000 grams"
+  ],
+  "worksheet": {
+   "instructions_hi": "Copy each item into your notebook and solve it.",
+   "instructions_en": "Copy each item into your notebook and solve it.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "Put a 500 g weight on one pan, add pebbles to the other until the pans balance, say the pebbles' weight in grams, then say how many kilograms two such heaps make.",
+    "task_en": "Put a 500 g weight on one pan, add pebbles to the other until the pans balance, say the pebbles' weight in grams, then say how many kilograms two such heaps make.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Bottle caps",
+     "Seeds",
+     "A 500 gram packet of salt or atta"
+    ],
+    "look_for": {
+     "achieved_hi": "Balances the pans alone, says 500 g and that two heaps make 1 kg",
+     "partial_hi": "Balances the pans but needs help to state grams or convert to kg",
+     "not_yet_hi": "Cannot tell heavier or lighter on the balance even with help",
+     "achieved_en": "Balances the pans alone, says 500 g and that two heaps make 1 kg",
+     "partial_en": "Balances the pans but needs help to state grams or convert to kg",
+     "not_yet_en": "Cannot tell heavier or lighter on the balance even with help"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a weighing scale where the pan with the mango is down and the pan with the feather is up.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write these things in the grams box or the kilograms box: a sack of rice, a pencil, a watermelon, a spoon.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Change 3 kg into grams and write it.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d1f637029f3c",
+  "cost_usd": 0.0148
+ }
+}

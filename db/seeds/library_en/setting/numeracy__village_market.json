@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__village_market",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "village market",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5682226d963f",
+ "created": "2026-11-21T05:16:03Z",
+ "content": {
+  "title_hi": "The Village Market",
+  "title_en": "The Village Market",
+  "theme": "village market",
+  "board_hi": "Draw a market stall on the board: a thatched roof at the top and a long table below it. Draw four things on the table: a bunch of bananas, a basket of mangoes, a clay pot and a kite. Below each thing, draw a small empty box where a price or a count can be written, like 'Bananas ₹___', 'Mangoes ___'. These numbers should change to match each group's work, so write them in chalk. In one corner of the stall, draw an empty bag where the things bought can be counted. Leave an empty space on one side of the board to write the children's answers.",
+  "narration_hi": "Today we will go to the village market. Look, Ramu Uncle's stall has bananas, mangoes, pots and kites. We must look carefully to see the price of each thing and how many things go into the bag.",
+  "opening_question_hi": "Tell me, what do you like to buy most at the market?",
+  "closing_question_hi": "Which things did we count at the market today? We did very good work today.",
+  "materials_hi": [
+   "Board and coloured chalk",
+   "Duster, to change the prices and counts"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "53e6b07e024e",
+  "cost_usd": 0.0077
+ }
+}

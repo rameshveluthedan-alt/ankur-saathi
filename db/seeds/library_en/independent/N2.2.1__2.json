@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.1__2",
+ "skill_id": "N2.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:17:41Z",
+ "content": {
+  "title_hi": "Number card pair game: match digits and words",
+  "source": "kit",
+  "materials_hi": [
+   "One envelope for every 4 children, with 12 cards: 6 cards with numbers in digits and 6 cards with the same numbers in words (made from thick paper)",
+   "A slate or notebook and chalk or a pencil for each child",
+   "An answer slip in each envelope (each number and its words written side by side), kept folded shut"
+  ],
+  "board_hi": "",
+  "core_hi": "• Give one envelope to each group of 4 children. The digit cards in the envelope: 254, 307, 480, 619, 735, 902. Write these same six numbers in words on the word cards.\n• Tell the children: 'Spread out all the cards face down. Take turns to turn over two cards. If you get a digit card and the word card for the same number, the pair is yours. Read the number aloud and write it in digits on your slate.'\n• Play until all the pairs are found.",
+  "extras_hi": [
+   "Another set (a separate envelope): digit cards 160, 418, 573, 806, 691, 340 and their word cards. Play the same game again. Tell the children: 'When you find a pair, read the number and write it in digits in your notebook.'",
+   "Use only the word cards: one child picks up a word card and reads it. The other three children write that number in digits on their slates and check together. Each child reads at least two cards.",
+   "Use only the digit cards: one child shows a digit card. The other children write that number in words in their notebooks. Then they check it with the word card. Keep changing turns until all the cards are done."
+  ],
+  "check_hi": "At the end of each game, the group opens the answer slip. They check every pair and every number written on their slates or in their notebooks against it. If a number does not match, the children sit together, read it again and write it correctly."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "945183b3aa61",
+  "cost_usd": 0.0089
+ }
+}

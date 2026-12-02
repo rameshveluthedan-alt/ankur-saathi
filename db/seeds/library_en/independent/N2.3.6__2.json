@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.6__2",
+ "skill_id": "N2.3.6",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Group-card game: equal groups, repeated addition, multiplication",
+  "source": "kit",
+  "materials_hi": [
+   "Card kit: 12 cards, each with a picture of equal groups (for example, 3 circles with 4 dots in each circle); one kit for every 4 children",
+   "The right answer written in small letters on the back of each card",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Make the kit cards beforehand (front and back):\n• 2 circles, 3 dots in each circle (back: 3 + 3 = 6, 2 × 3 = 6)\n• 4 circles, 2 dots in each circle (back: 2 + 2 + 2 + 2 = 8, 4 × 2 = 8)\n• 3 circles, 5 dots in each circle (back: 5 + 5 + 5 = 15, 3 × 5 = 15)\n• 5 circles, 4 dots in each circle (back: 4 + 4 + 4 + 4 + 4 = 20, 5 × 4 = 20)\n• 2 circles, 7 dots in each circle (back: 7 + 7 = 14, 2 × 7 = 14)\n• 3 circles, 6 dots in each circle (back: 6 + 6 + 6 = 18, 3 × 6 = 18)\nTell the children: 'Keep the cards face down. Take turns to turn over one card. Everyone writes the addition on their slate first, then the multiplication, then the answer. Then look at the back of the card and check.'",
+  "extras_hi": [
+   "Reverse game. The other cards in the kit have only a multiplication: 4 × 3, 2 × 6, 5 × 5, 3 × 7. Tell the children: 'For each card, draw circles and dots on your slate, then write the repeated addition and the answer.' (Answers: 12, 12, 25, 21)",
+   "From addition to multiplication. The kit cards have only an addition: 6 + 6 + 6 + 6, 9 + 9, 8 + 8 + 8, 10 + 10 + 10 + 10. Tell the children: 'Write each addition as a multiplication and write the answer.' (Answers: 4 × 6 = 24, 2 × 9 = 18, 3 × 8 = 24, 4 × 10 = 40)",
+   "Matching pairs game. 8 cards: four with a multiplication (2 × 8, 5 × 3, 4 × 4, 3 × 9) and four with an addition (8 + 8, 3 + 3 + 3 + 3 + 3, 4 + 4 + 4 + 4, 9 + 9 + 9). Tell the children: 'Spread the cards face down. Turn over two cards. If the multiplication and the addition are equal, the pair is yours. Write the answer on your slate.' (Answers: 16, 15, 16, 27)"
+  ],
+  "check_hi": "After each card, the children look at the answer on the back of the card and check their slates. Where the answer is different, they count the dots in the circles again, one by one. In the extra parts, the children work in pairs, check each other's slates and count the dots to make sure of the answer."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e5821dd70e8c",
+  "cost_usd": 0.0109
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.4__normal__medium",
+ "skill_id": "N0.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8c9012ba14f1",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write a big 3 on the board and say: 'See, we start from the top, half a circle, then another half circle.' Then write 5 and 7 slowly in the same way, saying the direction as you write each number. Draw the same number of dots below each number.",
+   "we_do_hi": "Tell the children: 'Lift your finger in the air and make 2 with me.' Then have them make 4, 6 and 9 in the air and on the slate together. Each time, ask whether the number started from the top or from the bottom.",
+   "you_do_hi": "Tell the children: 'Do question 1 on the worksheet.' The children finish the rest later at their seats; children who finish early do the rest of the questions. Go around and check that the numbers are not reversed."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw four dots on the board: ● ● ● ●. Write this number on your slate.",
+    "expected_hi": "4",
+    "listen_for": [],
+    "shows_hi": "The child can write a count as the right number.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: eight. Write it on your slate.",
+    "expected_hi": "8",
+    "listen_for": [],
+    "shows_hi": "The child can write a number they hear with the right shape.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Leave space on the board to write the numbers 1 to 9 big.",
+   "A slate and chalk, or a notebook and pencil, for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count the dots and write the numeral in the box.",
+   "instructions_en": "Count the dots and write the numeral in the box.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "● ●",
+    "answer": "2",
+    "show_pv_grid": false,
+    "pv_columns": 1
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "● ● ●",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "● ● ● ● ● ●",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "● ● ● ● ● ● ● ● ●",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "●",
+     "answer": "1",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "● ● ● ● ●",
+     "answer": "5",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "● ● ● ● ● ● ●",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "199cfed023b1",
+  "cost_usd": 0.0082
+ }
+}

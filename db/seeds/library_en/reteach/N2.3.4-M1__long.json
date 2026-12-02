@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.4-M1__long",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "N2.3.4-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "23cd94c13959",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to subtract with borrowing. Write 53 - 28 on the board and first show the wrong way: 'In the ones column, 8 cannot be taken from 3, so we took 3 from 8 and got 5; in the tens column, 5 - 2 = 3, answer 35.' Tell the children: 'We always subtract from the top number, not the other way round.' Then do the same sum the right way with sticks: 'Open one ten, 13 - 8 = 5, in the tens column 4 - 2 = 2, answer 25.' At the end, rub out the wrong working, so only the right working stays on the board.",
+   "we_do_hi": "Write on the board: 61 - 34 = 33 and 84 - 56 = 32. Ask the children: 'In the ones column, what was taken from what?' Then correct both sums together: 61 - 34 = 27 and 84 - 56 = 28. After this, solve a new sum together: 91 - 47 = 44. At each step, the children say where the borrow came from.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet; those who finish early can do the rest of the sums.' While going round, the teacher first goes to the children who subtracted the wrong way round in the ones column yesterday, calmly, as part of the usual round of the class. If more than a quarter of the children show a wrong answer in show-me, first have them do that step again with sticks."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 66 - 29",
+    "expected_hi": "37",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M1",
+      "misconception_name_hi": "Smaller-from-larger reversal in ones column",
+      "misconception_name_en": "Smaller-from-larger reversal in ones column",
+      "detect_en": "In ones column, child always subtracts the smaller digit from the larger regardless of position. Tens column is unchanged (no borrowing attempted). Very common and persistent.",
+      "wrong_answer_hi": "43"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "What is the answer to 85 - 29: 56 or 64?",
+    "expected_hi": "56",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M1",
+      "misconception_name_hi": "Smaller-from-larger reversal in ones column",
+      "misconception_name_en": "Smaller-from-larger reversal in ones column",
+      "detect_en": "In ones column, child always subtracts the smaller digit from the larger regardless of position. Tens column is unchanged (no borrowing attempted). Very common and persistent.",
+      "wrong_answer_hi": "64"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Bundles of tens and loose sticks (to show borrowing)",
+   "Write on the board beforehand: 61 - 34 = 33 and 84 - 56 = 32"
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract each problem. If the top ones digit is smaller, borrow from the tens.",
+   "instructions_en": "Subtract each problem. If the top ones digit is smaller, borrow from the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "45 - 18 = ___",
+    "answer": "27",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "4",
+    "row1_o": "5",
+    "row2_t": "1",
+    "row2_o": "8",
+    "answer_t": "2",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "52 - 27",
+     "answer": "25",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "43 - 19",
+     "answer": "24",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "80 - 34 = ___",
+     "answer": "46",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "71 - 45 = ___",
+     "answer": "26",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "94 - 57 = ___",
+     "answer": "37",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket had 60 mangoes. 28 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "32",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b5aabc25eb53",
+  "cost_usd": 0.0101
+ }
+}

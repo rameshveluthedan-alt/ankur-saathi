@@ -52,6 +52,13 @@ check("checks: Devanagari digits count as numbers", tl.check_strings({"b": "५ 
 check("checks: a missing and an added path", any("missing" in x for x in tl.check_strings(hindi, {"a": "34 28 62", "c": "x"})) and any("added" in x for x in tl.check_strings(hindi, {"a": "34 28 62", "b": "5", "c": "x"})))
 check("checks: a reply that is not an object", tl.check_strings(hindi, ["x"]) != [])
 
+# ── reading a reply ──
+check("reply: plain JSON", tl.parse_reply('{"K": {"a": "x"}}') == {"K": {"a": "x"}})
+check("reply: wrapped in a ```json fence (5 replies of the full run)", tl.parse_reply('```json\n{"K": {"a": "x"}}\n```') == {"K": {"a": "x"}})
+check("reply: text after the object is ignored, the first object judged", tl.parse_reply('{"K": {"a": "x"}}\n\nCorrection: I must not add keys. Here is the full {"K": {}}') == {"K": {"a": "x"}})
+check("reply: a fence with no closing line", tl.parse_reply('```json\n{"K": {"a": "x"}}') == {"K": {"a": "x"}})
+check("reply: not JSON at all", tl.parse_reply("Sorry, I cannot") is None)
+
 # ── the English piece ──
 rec = {"format": 1, "key": "K", "skill_id": "N2.3.2", "content": content, "checks": {"ok": True}, "cost_usd": 0.1, "review_status": "ai_drafted"}
 out, reasons = tl.english_piece(rec, {"steps[0]": "Write 34 + 28 on the board", "steps[1].say_hi": "Look: 62"})

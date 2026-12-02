@@ -1,0 +1,152 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.3__normal__short",
+ "skill_id": "N1.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6a56dfc0edf2",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw the tens-ones box on the board. Say 'thirteen', write 1 in the tens column and 3 in the ones column of the box, and say: 'Look, thirteen has one ten and three ones, so first 1, then 3.' In the same way, say 'fifty-two', write 5 in the tens column and 2 in the ones column, then put your finger on it and read from left to right.",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet; those who finish quickly can do the rest of the questions.' In this short time, get the children started on questions 1 to 3; they finish the rest of the work at their seats later. Walk around and see who is writing the digits the wrong way round and who is getting stuck on eleven to nineteen."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Say a number: twenty-four. Write on the board: 1) 24 2) 42. Children show the number of the right answer on their fingers.",
+    "expected_hi": "1",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.3-M1",
+      "misconception_name_hi": "Digit reversal in writing (writes 31 for 13)",
+      "misconception_name_en": "Digit reversal in writing (writes 31 for 13)",
+      "detect_en": "Consistently writes digits in wrong order: \"thirteen\" → writes 31; but reads 31 correctly as thirty-one",
+      "wrong_answer_hi": "2"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: eighteen. Children write this number in digits on their slates.",
+    "expected_hi": "18",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.3-M2",
+      "misconception_name_hi": "Teen number confusion (11-19)",
+      "misconception_name_en": "Teen number confusion (11-19)",
+      "detect_en": "Errors concentrated in 11-19 range; numbers 20+ are written correctly",
+      "wrong_answer_hi": "80"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a big tens-ones box on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read the number name and write it in digits. Write the tens digit first, then the ones digit.",
+   "instructions_en": "Read the number name and write it in digits. Write the tens digit first, then the ones digit.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write twenty-seven",
+    "answer": "27",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "2",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write forty-two",
+     "answer": "42",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write thirty-eight",
+     "answer": "38",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write seventeen",
+     "answer": "17",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write fifty-nine",
+     "answer": "59",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write fifteen",
+     "answer": "15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write eighty-one",
+     "answer": "81",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "dd4ed1b882cf",
+  "cost_usd": 0.0087
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.3__2",
+ "skill_id": "N0.1.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "title_hi": "Pair-card game: more, less or equal",
+  "source": "kit",
+  "materials_hi": [
+   "Dot cards: one set for each group, cards with 1 to 5 dots, 2 cards for each number (10 cards in all)",
+   "Three sign cards for each group: one with a big tree (more), one with a small plant (less), one with two leaves that look the same (equal)",
+   "Pebbles: 10 for each group",
+   "One box or bag for each group, to keep the cards and pebbles"
+  ],
+  "board_hi": "",
+  "core_hi": "• Before the class, make the dot cards: on thick paper, draw 1, 2, 3, 4 and 5 big round dots, two cards for each number.\n• The children sit in pairs. They put the cards face down in the middle and keep the three sign cards in front of them.\n• Tell the children: 'Both of you turn over one card each. Count your dots, touching each with your finger. The one whose card has more dots picks up the tree card. The other child picks up the plant card. If both cards are equal, both of you touch the leaves card together.'\n• After one turn, they put both cards aside and turn over the next cards. They play until all the cards are finished.",
+  "extras_hi": [
+   "Matching with pebbles: one child turns over a dot card, for example the card with 3 dots. The other child puts the same number of pebbles, one pebble under each dot, to match. Then say: 'Take away one pebble. Now are there more pebbles or fewer?' After this, the children change turns. They do this with the cards with 1, 2, 4 and 5 dots too.",
+   "Find the equal ones: spread all 10 cards face down. The children take turns to turn over two cards. If both have equal dots, the child keeps the pair. If they are not equal, the child says which one has more and puts the cards face down again. They play until all the pairs are found.",
+   "The card with less: one child puts down the card with 4 dots. The other child takes out all the cards from the pile that have fewer dots than this (1, 2, 3). Then they put down the card with 2 dots and take out the cards with more (3, 4, 5). Last, they put down the card with 5 and find the card that is equal."
+  ],
+  "check_hi": "If the children are not sure, they put one pebble under each dot on both cards and make pairs. The card with pebbles left over has more dots. If no pebble is left over, the two cards are equal. The children turn over the next card only when both children in the pair agree."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7d15c4104993",
+  "cost_usd": 0.0143
+ }
+}

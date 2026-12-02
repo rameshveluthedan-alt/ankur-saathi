@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N2.5.1",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:05Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__kite_making",
+    "task_hi": "On the board, draw a kite in a shop: long from top to bottom, equal on the left and right (like a diamond). Draw a straight line through the middle of the kite, from top to bottom. Ask the children: 'Does this line divide the kite into two equal parts that fit exactly on each other when we fold? Write right or wrong on your slate.' Then draw a straight line across the kite from left to right, a little above the middle, and ask the same question.",
+    "answer_hi": "Top-to-bottom line: right; left-to-right line: wrong"
+   },
+   {
+    "setting": "numeracy__festival_sweets",
+    "task_hi": "On the board, draw four shapes on four plates: plate 1, a square barfi; plate 2, a round laddu; plate 3, a twisty jalebi; plate 4, a long rectangle chamcham. Draw a straight line through the middle of each shape, from top to bottom. Ask the children: 'On which plate does the sweet not match exactly when we fold it on this line? Show the plate number on your fingers.'",
+    "answer_hi": "Plate 3 (jalebi)"
+   },
+   {
+    "setting": "numeracy__village_fair",
+    "task_hi": "On the board, draw a big square near the fair flag. Draw four straight lines on it and write 1, 2, 3, 4 on them: line 1 from top to bottom through the middle, line 2 from left to right through the middle, line 3 from one corner to the opposite corner, line 4 from top to bottom but away from the middle. Ask the children: 'On which line will the two parts not match exactly when we fold? Write its number on your slate.'",
+    "answer_hi": "Line 4"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a9f7fbc267df",
+  "cost_usd": 0.0116
+ }
+}

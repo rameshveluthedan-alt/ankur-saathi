@@ -1,0 +1,151 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.2-M2__long",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "N2.3.2-M2",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34d866dc4f00",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt that if the ones add up to 10 or more, one ten is carried to the tens column. Write 46 + 37 in the tens-ones box on the board and first show the wrong method: 'Look, 6 + 7 = 13, the whole 13 was written in the ones column, then 4 + 3 = 7, and the answer became 713. But how can adding two 2-digit numbers give more than seven hundred? Only one digit goes in the ones box.' Now do the same sum the right way with sticks: from the 13 loose sticks, make a bundle of 10 and put the carry 1 in the tens column, 3 in the ones column, in the tens column 4 + 3 + 1 = 8, answer 83; then rub out the wrong line so that only the right method stays on the board.",
+   "we_do_hi": "Write on the board: 25 + 48 = 613 and ask the children: 'How much is written in the ones column? Can two digits go in the ones column?' Correct it with the children: 5 + 8 = 13, 3 in the ones column, carry 1 on top, tens column 2 + 4 + 1 = 7, answer 73. Then do a new sum together: 59 + 26; at each step ask the children, 'What do we write in the ones column, where do we put the carry?', answer 85.",
+   "you_do_hi": "Tell the children: 'First solve questions 1 to 3 on the worksheet; those who finish early, do the rest of the questions. Write the carry in the empty space on top.' During the usual round of the class, the teacher goes quietly first to the children who wrote the whole sum in the ones column last time, and only asks them: 'How many digits have you written in the ones column?' If in the show-me more than one quarter of the children showed a wrong answer, do the carry step with sticks again before the worksheet."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 27 + 55",
+    "expected_hi": "82",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M2",
+      "misconception_name_hi": "Writes full ones sum without carrying",
+      "misconception_name_en": "Writes full ones sum without carrying",
+      "detect_en": "Answer has 3 digits where 2 expected, or ones column shows 2 digits (e.g., 34+28 → 512 where ones shows 12)",
+      "wrong_answer_hi": "712"
+     },
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "72"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 39 + 45 = 714. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 84",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M2",
+      "misconception_name_hi": "Writes full ones sum without carrying",
+      "misconception_name_en": "Writes full ones sum without carrying",
+      "detect_en": "Answer has 3 digits where 2 expected, or ones column shows 2 digits (e.g., 34+28 → 512 where ones shows 12)",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Tens sticks: 8 bundles (of 10 each) and 13 loose sticks, to show 46 + 37.",
+   "Draw the tens-ones box on the board beforehand, with space on top to write the carry.",
+   "Write in one corner of the board beforehand: 25 + 48 = 613 (to correct in We Do)."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add the ones first. Write only one digit in the ones box, write the carry above the tens, then add the tens.",
+   "instructions_en": "Add the ones first. Write only one digit in the ones box, write the carry above the tens, then add the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "36 + 25",
+     "answer": "61",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "48 + 39",
+     "answer": "87",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "19 + 56 = ___",
+     "answer": "75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "34 + 26 = ___",
+     "answer": "60",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "45 + 27 = ___",
+     "answer": "72",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 18 mangoes in one basket. There are 47 mangoes in another basket. How many mangoes are there in both baskets altogether? Add and write.",
+     "answer": "65",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "03b7f8f88aba",
+  "cost_usd": 0.0513
+ }
+}

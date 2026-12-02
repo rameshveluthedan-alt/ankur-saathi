@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.3__1",
+ "skill_id": "N1.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e80266432d7c",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Board stories: add or subtract",
+  "source": "board",
+  "materials_hi": [
+   "One slate or notebook for each child",
+   "9 pebbles or 9 sticks for every two children (for counting)",
+   "One chalk or pencil for every two children"
+  ],
+  "board_hi": "Write at the top of the board: 'Read the story. Count with pebbles. Write the answer on your slate.'\nThen write these sums:\n• Sum 1: Reena has 3 mangoes. Mother gave her 2 more mangoes. How many mangoes are there now?\n• Sum 2: There were 6 birds on the tree. 2 birds flew away. How many birds are there now?\n• Sum 3: There are 4 bananas in the basket. 3 more bananas were put in. How many bananas are there now?\n• Sum 4: There were 8 pencils on the table. 3 pencils were taken. How many pencils are there now?",
+  "core_hi": "Tell the children: 'Solve sums 1 to 4 on the board one by one. First read the story. If things come in, add. If things go away, subtract. Count with pebbles, then write the sum number and the answer on your slate.'\nThe children sit in pairs: one child reads the story, the other child puts down the pebbles. They swap jobs for the next sum.",
+  "extras_hi": [
+   "Tell the children: 'Solve these two sums.'\n• There were 5 toffees in the glass. 4 more toffees were put in. How many toffees are there now?\n• There were 7 balls in the bag. 4 balls fell out. How many balls are there now?",
+   "Tell the children: 'Before each sum, first write + or –, then write the answer.'\n• 2 children were sitting in the class. 6 more children came. How many children are there now?\n• There were 9 flowers on the branch. 5 flowers were picked. How many flowers are there now?",
+   "Tell the children: 'Take turns with your partner.'\n• One child reads out one of sums 1 to 4 from the board. The other child solves it with pebbles and writes the answer on the slate.\n• After this, do these two sums: 'There was 1 cow in the field. 7 more cows came. How many cows are there now?' and 'There were 6 laddoos in the box. 5 laddoos were eaten. How many laddoos are there now?'"
+  ],
+  "check_hi": "Stick a sheet of paper face down in the corner of the board and write the answers on it:\n• Sum 1: 5, Sum 2: 4, Sum 3: 7, Sum 4: 5\n• Extra 1: 9, 2\n• Extra 2: + 8, – 4\n• Extra 3: 8, 1\nTell the children: 'When you finish, turn the paper over and check your answers. If an answer does not match, count that sum again with pebbles.'"
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ce0368cdae81",
+  "cost_usd": 0.0133
+ }
+}

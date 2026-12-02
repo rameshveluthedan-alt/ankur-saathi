@@ -1,0 +1,115 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.6.1__normal__short",
+ "skill_id": "N2.6.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8a4cb5f26266",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a picture graph on the board: Mango 🙂🙂🙂, Banana 🙂🙂🙂🙂🙂, Apple 🙂🙂, and write below 'One 🙂 = one fruit'. Put a finger on the pictures in each row, count them and show the children that bananas are the most and apples are the least. Then ask the children: 'How many mangoes are there?'",
+   "we_do_hi": "",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet; those who finish early do the rest of the questions. The teacher first checks that the children put a finger on each picture as they count. Children who cannot finish now complete the rest at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: Kite ⭐⭐⭐⭐. One ⭐ = one kite. How many kites are there?",
+    "expected_hi": "4",
+    "listen_for": [],
+    "shows_hi": "The child counts the pictures in one row and reads its number.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: Ball ⭐⭐⭐⭐⭐⭐, Doll ⭐⭐. Which is more? If it is the ball, show 1 finger; if it is the doll, show 2 fingers.",
+    "expected_hi": "1 (ball)",
+    "listen_for": [],
+    "shows_hi": "The child compares two rows and finds the row with more.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a picture graph on the board: Mango 🙂🙂🙂, Banana 🙂🙂🙂🙂🙂, Apple 🙂🙂; write below 'One 🙂 = one fruit'.",
+   "A slate or a notebook page for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pictograph carefully. One ⭐ = one child. Count each picture and write the answer.\nFavourite animals of the class:\nDog 6 stars, Cat 4 stars, Parrot 2 stars, Cow 7 stars.",
+   "instructions_en": "Look at the pictograph carefully. One ⭐ = one child. Count each picture and write the answer.\nFavourite animals of the class:\nDog 6 stars, Cat 4 stars, Parrot 2 stars, Cow 7 stars.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "How many children like cats? ___",
+     "answer": "4",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Which animal do the most children like? ___",
+     "answer": "Cow",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Which animal do the fewest children like? ___",
+     "answer": "Parrot",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "How many children like dogs? ___",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "How many children like parrots? ___",
+     "answer": "2",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Dog or cat, which do more children like? ___",
+     "answer": "Dog",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "31d6a69d8068",
+  "cost_usd": 0.0118
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.4-M2__short",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "N2.3.4-M2",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "117b0f0ef635",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to subtract with borrowing; today we will see what happens to the tens after they give one away. Write 63 - 28 on the board and first show the wrong way: in the ones column 13 - 8 = 5, in the tens column 6 - 2 = 4, answer 45. Then say: 'Look, the 6 tens gave one ten to the ones, so now there are not 6 tens left, but 5.' Now do the same sum the right way: cross out 6 and write 5 above it, 13 - 8 = 5, 5 - 2 = 3, answer 35. After this, rub out the wrong working, so only the right working stays on the board. At the end, ask the group: 'After giving one away, how many of the 6 tens are left?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First copy sums 1 to 3 from the worksheet into your notebook and solve them; those who finish early can do the rest of the sums.' In every sum, the children cross out the tens digit that gave the borrow and write one less above it. In the usual round of the class, the teacher first calmly goes to the children who did not reduce the tens last time; the groups finish the remaining work at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 52 - 26",
+    "expected_hi": "26",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "36"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 71 - 34 = 47 is written. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 37",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a tens-ones box on the board and write 63 - 28 in it beforehand.",
+   "Leave space in one corner of the board to write the show-me sums: 52 - 26, 71 - 34 = 47, 84 - 59."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract. When you borrow, cross out the tens digit and write one less above it.",
+   "instructions_en": "Subtract. When you borrow, cross out the tens digit and write one less above it.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "45 - 18 = ___",
+    "answer": "27",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "4",
+    "row1_o": "5",
+    "row2_t": "1",
+    "row2_o": "8",
+    "answer_t": "2",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "61 - 25",
+     "answer": "36",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "73 - 46",
+     "answer": "27",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "92 - 58 = ___",
+     "answer": "34",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "43 - 18 = ___",
+     "answer": "25",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "95 - 67 = ___",
+     "answer": "28",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket had 64 mangoes. 27 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "37",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0ddc8b893baa",
+  "cost_usd": 0.0101
+ }
+}

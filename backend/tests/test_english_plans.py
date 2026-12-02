@@ -16,8 +16,10 @@ import copy
 import io
 import json
 import os
+import pathlib
 import re
 import sys
+import tempfile
 from datetime import date, timedelta
 from types import SimpleNamespace
 
@@ -87,14 +89,17 @@ async def main():
         check("the Hindi the fake model wrote is named in the warnings (an English plan must not carry it)", any("Hindi in an English-medium plan" in x for x in w), w[:3])
         check("...at most 12 named, then a count", sum("Hindi in an English-medium plan" in x for x in w) <= 13)
 
-        print("an English-medium class: no Hindi filled in")
+        print("an English-medium class: no Hindi filled in (a skill with no English piece)")
         os.environ["LIBRARY_FALLBACK"] = "1"
+        from app.services import library_assembler
+        real_en, empty_en = library_assembler.ROOT_EN, tempfile.mkdtemp()
+        library_assembler.ROOT_EN = pathlib.Path(empty_en)          # an English library with nothing in it (the real one is filled by translate_library.py)
         try:
             with contextlib.redirect_stdout(io.StringIO()):
                 await plan_service.generate_dainik_yojana(db, t_en, "N2.3.2", "numeracy", DAY + timedelta(days=1), session_minutes=60, source="library", store=False)
-            check("a quick plan is refused (the block library is Hindi until it is translated)", False, "a plan was made")
+            check("a quick plan is refused (no English piece for the skill: never a Hindi one)", False, "a plan was made")
         except plan_service.LibraryPlanUnavailable:
-            check("a quick plan is refused (the block library is Hindi until it is translated)", True)
+            check("a quick plan is refused (no English piece for the skill: never a Hindi one)", True)
 
         async def cap(*a, **k):
             raise ai_budget.AICapReached("teacher_daily")
@@ -108,6 +113,7 @@ async def main():
         finally:
             ai_budget.check = real_check
             os.environ["LIBRARY_FALLBACK"] = "0"
+            library_assembler.ROOT_EN = real_en
 
         print("Hindi literacy stays Hindi, in every class")
         lit = json.load(open(os.path.join(ROOT, "db", "seeds", "sample_plans", "L2.5.1.json"), encoding="utf-8"))

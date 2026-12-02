@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.3__1",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "bbf7c55c59b6",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Know the number and put down pebbles",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards from 1 to 9: one set for every 3 children (9 cards)",
+   "Pebbles: 45 pebbles in a bag with each set",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "Write one row in big letters on the board: 1 2 3 4 5 6 7 8 9\nUnder each number, draw that many circles (one circle under 1, nine circles under 9).",
+  "core_hi": "Give each group of 3 children one set of number cards and a bag of pebbles. Tell the children: 'Put the cards face down in the middle. Take turns to turn over one card, say the name of the number, and put that many pebbles next to the card. Then find the same number on the board, count the circles and check.' When all 9 cards are turned over, the children put the cards in a line in order from 1 to 9.",
+  "extras_hi": [
+   "Number matching: one child makes a heap of 1 to 9 pebbles (for example, 6 pebbles). The other two children count and pick up the right number card. Tell the children: 'Each child makes a heap three times.'",
+   "Which card is missing: one child puts the cards 1 to 9 in order. The other two close their eyes, and the child hides one card (for example, 7). The other children say the missing number and write it on the slate. Each child hides a card two times.",
+   "Numbers on the slate: tell the children: 'Write on your slate the number your partner shows on the card, and draw that many circles next to it.' Show the cards in this order: 3, 8, 5, 1, 9, 4, 2, 7, 6."
+  ],
+  "check_hi": "The children match the pebbles or circles for each card one by one with the circles under the same number on the board. If the count does not match, they count the pebbles again. At the end, they put the cards in order from 1 to 9 like the row on the board and check."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e76fbd962662",
+  "cost_usd": 0.0103
+ }
+}

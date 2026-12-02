@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.3__1",
+ "skill_id": "N0.1.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e3d88806145f",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "Comparing pictures on the board: more, less or equal",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A slate and chalk for each child",
+   "5 pebbles for each child (in a small bag)"
+  ],
+  "board_hi": "Draw five pairs of pictures on the board. Write its number in front of each pair:\n• 1) Left 3 circles, right 5 circles\n• 2) Left 4 stars, right 2 stars\n• 3) Left 3 flowers, right 3 flowers\n• 4) Left 1 leaf, right 4 leaves\n• 5) Left 5 sticks, right 5 sticks\nBelow these on the board, draw three signs: an up arrow ↑ for more, a down arrow ↓ for less, and = for equal.",
+  "core_hi": "Before the class begins, show the children the three signs on the board and say: 'Look at the things on the left side of each pair on the board. If the left side has more, draw ↑ on your slate. If it has less, draw ↓. If they are equal, draw =.'\n• For each pair, the children first put that many pebbles on the left and that many on the right. Then they match the pebbles of the two rows one by one, face to face.\n• The row that has pebbles left over has more. If no pebbles are left over, the two are equal.\n• The children write the pair number and its sign on the slate, like 1 ↓. They do all five pairs.",
+  "extras_hi": [
+   "Say: 'Make two heaps: one with 2 pebbles and another with 5 pebbles. Put your finger on the heap that has more.' Then do the same with 4 and 1 pebbles, then with 3 and 3. Each time, the children draw a sign on the slate for the first heap: ↑, ↓ or =.",
+   "Say: 'Draw 2 circles on your slate. Now, below them, draw enough circles so that the bottom row is equal.' Then the children draw 4 circles on top and an equal number below, and 1 circle on top and an equal number below. Each time, they join the top and bottom circles one by one with a line to check.",
+   "Say: 'Draw 3 sticks on your slate. Now, below them, draw fewer sticks.' Then the children draw 2 sticks on top and more sticks below (not more than 5), and 5 sticks on top and fewer sticks below. They join the top and bottom sticks with lines and see which row has sticks left over."
+  ],
+  "check_hi": "The children check each pair again with pebbles: they put the pebbles of the two rows face to face, one by one. The row with pebbles left over has more. If none are left over, they are equal. If this does not match the sign on the slate, they rub out the sign and draw the right one. Then they compare slates with the child sitting next to them. Where the signs are different, the two children check that pair again together with pebbles."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e44ef4e2dc10",
+  "cost_usd": 0.0143
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.4__normal__short",
+ "skill_id": "N2.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a number strip from 0 to 100 on the board. Say: 'Look, when we count in 2s, we jump 2 ahead each time: 2, 4, 6, 8, 10,' and draw a circle around each number as you say it. In the same way, show counting in 10s up to 10, 20, 30, then ask the group: 'Which number comes after 30?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair sticks or pebbles. The children make heaps of 5 and count on, saying 5, 10, 15, then count in 2s aloud for their partner; they finish the rest of the work at their seats. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Count in 5s: 35, 40, 45, ___. Which number goes in the blank?",
+    "expected_hi": "50",
+    "listen_for": [],
+    "shows_hi": "Can count on in 5s and is ready to go past 50.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Count in 2s: 64, 66, 68, ___. Write the next number.",
+    "expected_hi": "70",
+    "listen_for": [],
+    "shows_hi": "Counts on correctly in 2s even when the tens change.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write a number strip from 0 to 100 on the board (in rows of ten).",
+   "Keep about 25 sticks or pebbles for each pair."
+  ],
+  "worksheet": {
+   "instructions_hi": "Fill in the missing numbers. You may count with sticks to check.",
+   "instructions_en": "Fill in the missing numbers. You may count with sticks to check.",
+   "required_count": 3,
+   "sheet_kind": "observed",
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child makes piles of 5 sticks and counts aloud 5, 10, 15 ... up to 50, then counts on by 2s and by 10s.",
+    "task_en": "The child makes piles of 5 sticks and counts aloud 5, 10, 15 ... up to 50, then counts on by 2s and by 10s.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Sticks",
+     "Pebbles",
+     "Seeds",
+     "Bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "Counts by 2s, 5s and 10s to 100 without error.",
+     "partial_hi": "Correct by 2s and 10s but slips with 5s or stops after 50.",
+     "not_yet_hi": "Cannot go beyond the first five terms in any skip count.",
+     "achieved_en": "Counts by 2s, 5s and 10s to 100 without error.",
+     "partial_en": "Correct by 2s and 10s but slips with 5s or stops after 50.",
+     "not_yet_en": "Cannot go beyond the first five terms in any skip count."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Count on in 10s: 10, 20, 30, ___, ___",
+     "answer": "40, 50",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Count on in 2s: 22, 24, 26, ___, ___",
+     "answer": "28, 30",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Count on in 5s: 55, 60, 65, ___, ___",
+     "answer": "70, 75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Count on in 10s: 60, 70, ___, ___",
+     "answer": "80, 90",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Count on in 5s: 80, 85, ___, ___",
+     "answer": "90, 95",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b34fd75cfc6f",
+  "cost_usd": 0.0107
+ }
+}

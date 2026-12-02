@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M2__medium",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "7eb530cde46d",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we chose the right operation in a word problem.' Write on the board: 'A shop had 52 bananas. 27 were sold. How many are left?' Then solve it as 52 − 27 = 35 (in each column the smaller number is taken from the bigger one) and say: 'Look, we cannot take 7 from 2, so we had to break one ten.' Then correct the same sum: 12 − 7 = 5, 4 − 2 = 2, the answer is 25. At the end, rub out the wrong working, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 'There were 38 people on a bus. 26 more got on. How many altogether?' 38 + 26 = 54. Ask the children: 'Where did the carry go?' Then make it 64 together. Next, write: 'A bag had 63 toffees. 28 were given away. How many are left?' 63 − 28 = 45. The children find the mistake and make it 35 together. At the end, solve a new problem together: 'A fair had 81 balloons. 45 were sold. How many are left?' (Answer: 36).",
+   "you_do_hi": "Tell the children: 'Now solve problem 1 on the worksheet. Finish the rest of problems 1 to 3 at your seats. If you finish early, do the remaining problems.' First, go quietly to the children who made this mistake last time. If more than a quarter of the children give a wrong answer in the show-me, explain the same step again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "There were 64 birds in a tree. 37 flew away. How many are left? 64 − 37",
+    "expected_hi": "27",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "33"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "56 + 29: 75 or 85?",
+    "expected_hi": "85",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "75"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw the tens-ones box on the board and keep it ready.",
+   "Keep the TLM-001 sticks (bundles of ten and loose sticks) nearby, so that you can show the carry and the borrow again if needed.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First decide whether to add or subtract, then solve. Write the carry in the carry cell.",
+   "instructions_en": "Read each problem carefully. First decide whether to add or subtract, then solve. Write the carry in the carry cell.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Reena had 27 beads. She got 15 more. How many beads does she have altogether? 27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "A class has 34 boys and 25 girls. How many children are there altogether?",
+     "answer": "59",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "A basket had 72 mangoes. 46 were sold. How many mangoes are left?",
+     "answer": "26",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "A village has 48 goats and 36 cows. How many animals are there altogether? Answer: ___",
+     "answer": "84",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "A library had 65 books. The children took 28 books. How many books are left? Answer: ___",
+     "answer": "37",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Raju collected 57 stones. Then he collected 33 more. How many stones does he have altogether? Answer: ___",
+     "answer": "90",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A market had 90 balloons. 62 of them were sold. How many balloons are left?",
+     "answer": "28",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "47a5661d3495",
+  "cost_usd": 0.0144
+ }
+}

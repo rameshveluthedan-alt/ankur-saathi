@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.2__1",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ac5a9be7d972",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Subtraction with borrowing: solve and check by adding",
+  "source": "board",
+  "materials_hi": [
+   "Each child's own notebook and pencil",
+   "One slate for each child (for checking)",
+   "Sums written on the board (before the class)"
+  ],
+  "board_hi": "Part 1 (main practice):\n• 352 − 128\n• 541 − 263\n• 604 − 357\n• 723 − 481\nExtra 1:\n• 815 − 279\n• 932 − 456\n• 460 − 185\nExtra 2 (right or wrong?):\n• 534 − 216 = 322\n• 742 − 358 = 384\n• 900 − 463 = 563\nExtra 3 (word problem):\n• The school library had 625 books. 348 books were given to the children. How many books are left now?\n• 503 − 176",
+  "core_hi": "Tell the children: 'Copy the four Part 1 sums from the board into your notebook. Write the numbers one below the other, with the hundreds, tens and ones in a straight line. Start each sum from the ones. If the top digit is smaller, borrow from the next place. After borrowing, write the changed digit small on top.' Remind the children: 'In the third sum, the tens column has a zero. So first borrow from the hundreds, then give from the tens to the ones.' The children solve all four sums in about 7 minutes. Those who finish early start the check given below.",
+  "extras_hi": [
+   "Extra 1 (about 5 minutes): Tell the children: 'Copy the three Extra 1 sums from the board into your notebook and solve them. In each sum, first see which place needs a borrow, then solve it.'",
+   "Extra 2 (about 5 minutes): Tell the children: 'Look at the three Extra 2 lines on the board. Solve the sum in each line yourself in your notebook. Then write right or wrong next to it. If it is wrong, write the right answer.'",
+   "Extra 3 (about 5 minutes): Tell the children: 'Read the word problem about the books carefully. Make a subtraction sum in your notebook and solve it. Write the answer with its unit: books. After that, solve 503 − 176.'"
+  ],
+  "check_hi": "Tell the children: 'Check each answer by adding: add the number you took away to your answer. If the total is the same as the big number on top, your answer is right. If it is not the same, solve the sum again.' For example, if the answer to 352 − 128 is 224, add 224 + 128 on the slate. Then the children work in pairs. They swap notebooks and quietly check each other's answers by adding. Answers for the teacher: 224, 278, 247, 242; 536, 476, 275; first line wrong (right answer 318), second right, third wrong (right answer 437); 277 books, 327."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5ad8ba780136",
+  "cost_usd": 0.0101
+ }
+}

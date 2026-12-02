@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.6__normal__long",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "644fc751f636",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the class in one sentence: 'Yesterday we solved multiplication and subtraction sums.' Write on the board: 4 boxes have 15 mangoes each. 9 mangoes were bad. How many good mangoes are left? Below the problem write 'Step 1: 4 × 15 = 60', then 'Step 2: 60 - 9 = 51', and say: 'Look, we do not stop at 60, because the question asks how many are left.'",
+   "we_do_hi": "Write on the board: 5 packets have 18 biscuits each. 14 biscuits were eaten. How many are left? Ask the children: 'What do we find first? Then what?' The children write both steps in their notebooks: 5 × 18 = 90, then 90 - 14 = 76. Each child writes the full answer below: 76 biscuits.",
+   "you_do_hi": "Tell the children: 'First solve problems 1 to 3 on the worksheet. If you finish early, do the rest of the problems.' In every problem they write 'Step 1' and 'Step 2' separately. Walk around and check that no child stops at the answer of Step 1."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "3 bags have 10 mangoes each. 7 more mangoes came. How many mangoes are there altogether now: 30 or 37?",
+    "expected_hi": "37",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "30"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "6 boxes have 12 pencils each. 15 pencils were given away. How many pencils are left?",
+    "expected_hi": "57",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "72"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write the I Do problem on the board beforehand: 4 boxes with 15 mangoes each, 9 bad mangoes.",
+   "Write in one corner of the board: 'Step 1' and 'Step 2'."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Write step 1 and step 2 separately, then write the full answer.",
+   "instructions_en": "Read each problem carefully. Write step 1 and step 2 separately, then write the full answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "2 bags have 30 toffees each. 12 toffees were given away. How many are left? Step 1: 2 × 30 = 60, Step 2: 60 - 12 = 48",
+    "answer": "48",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "4",
+    "answer_o": "8"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 rows have 14 plants each. 6 more plants were planted. How many plants are there altogether now?",
+     "answer": "48",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "5 sacks have 24 kilos of rice each. 35 kilos of rice were sold. How much rice is left?",
+     "answer": "85",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "7 packets have 36 balloons each. 48 balloons burst. How many balloons are left?",
+     "answer": "204",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "6 buses have 45 passengers each. 38 passengers got off. How many passengers are on the buses now?",
+     "answer": "232",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "8 baskets have 15 eggs each. 27 more eggs came. How many eggs are there altogether now?",
+     "answer": "147",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Reena has ₹150. She bought 3 books for ₹40 each. How many rupees are left with her?",
+     "answer": "30",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "49943977b2ff",
+  "cost_usd": 0.0122
+ }
+}

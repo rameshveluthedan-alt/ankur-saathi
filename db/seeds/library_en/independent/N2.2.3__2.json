@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.3__2",
+ "skill_id": "N2.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Bigger-smaller game with number cards",
+  "source": "kit",
+  "materials_hi": [
+   "12 number cards for each pair (numbers from 100 to 999, written on thick paper)",
+   "3 sign cards for each pair: >, <, =",
+   "A slate or notebook for each child",
+   "One answer card for each pair (with the pairs of cards and the right signs written on it)"
+  ],
+  "board_hi": "",
+  "core_hi": "Before class, make 12 number cards for each pair: 345, 354, 628, 682, 507, 570, 199, 201, 816, 816, 430, 403. Tie them with rubber bands into six pairs: 345 and 354, 628 and 682, 507 and 570, 199 and 201, 816 and 816, 430 and 403. Tell the children: 'Open one pair at a time. Put the two cards facing each other and put the right sign card (>, < or =) in the middle. Then write the whole line in your notebook, like 345 < 354.' The two children take turns to put the sign. The other child looks and says if he or she agrees or not.",
+  "extras_hi": [
+   "Card game: Put all 12 cards face down. Each child picks up one card. The child with the bigger number takes both cards. Write the line in the notebook, like 682 > 199. If they are the same, both write = and each child takes one card. Play until all the cards are finished.",
+   "Pick out four cards: 403, 430, 345, 354. Put them in order from smallest to biggest, and write them in the notebook with < between them. Then do the same with 570, 507, 628, 682.",
+   "Each child chooses three digits from their cards: 2, 7, 5. Make two numbers with these same digits: 275 and 257. Write the right sign between them. Then make 816 and 861 with 8, 1, 6 and compare them, and make 394 and 349 with 3, 9, 4 and compare them."
+  ],
+  "check_hi": "When the work is finished, the pair opens the answer card and checks each line: 345 < 354, 628 < 682, 507 < 570, 199 < 201, 816 = 816, 430 > 403; order 345 < 354 < 403 < 430 and 507 < 570 < 628 < 682; in the digit game 275 > 257, 816 < 861, 394 > 349. For a wrong line, both children check the hundreds digit first, then the tens, then the ones, and correct the sign."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c5b17f00e299",
+  "cost_usd": 0.0084
+ }
+}

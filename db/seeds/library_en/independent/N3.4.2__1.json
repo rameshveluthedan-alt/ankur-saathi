@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.4.2__1",
+ "skill_id": "N3.4.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1f35689cfa9a",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "Read the clock pictures and write the time",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil (or a slate) for each child",
+   "A round lid or a bangle for each child, to draw the clock circle"
+  ],
+  "board_hi": "Draw six clocks on the board. Each clock has the numbers 1 to 12 and two hands (the short hand is the hour hand, the long hand is the minute hand). Write a letter under each clock:\n• A: short hand on 3, long hand on 12\n• B: short hand on 7, long hand on 12\n• C: short hand between 4 and 5, long hand on 6\n• D: short hand between 9 and 10, long hand on 6\n• E: short hand between 2 and 3, long hand on 3\n• F: short hand a little past 11, long hand on 2\nBelow them, write: 'Short hand = hour. Long hand on 12 = o'clock. Long hand on 6 = half past. Each number for the long hand = 5 minutes.'\nWrite the answers in a corner of the board and cover them with paper: A 3:00, B 7:00, C 4:30, D 9:30, E 2:15, F 11:10.",
+  "core_hi": "Tell the children: 'Look at the clocks A to F on the board. For each clock, write its letter in your notebook and write the time next to it, like 3:00. First look at the short hand, then the long hand.' The children write the time for clocks A to F. Then they check their answers with the covered answers in the corner of the board.",
+  "extras_hi": [
+   "Tell the children: 'Use the lid or bangle to draw four circles in your notebook. Write the numbers 1 to 12 in each circle. Draw the hands for these times: 6:00, 1:30, 8:30, 12:00.' Remind them: 'For half past, the short hand is between two numbers.'",
+   "Write on the board: '1) What time will it be half an hour after 5 o'clock?  2) What time will it be one hour after 10:00?  3) What time will it be half an hour after 7:30?' Tell the children: 'Write the time for each question in your notebook.' (Answers: 5:30, 11:00, 8:00)",
+   "Tell the children: 'Draw three circles in your notebook and write the numbers 1 to 12. Draw the hands for these times: 4:15, 9:45, 6:20.' Remind them: 'Each number for the long hand is 5 minutes. On 3 it is 15 minutes, on 9 it is 45 minutes, on 4 it is 20 minutes.'"
+  ],
+  "check_hi": "For the main part, the children check their answers with the covered answers in the corner of the board and put a tick on each right answer. For a wrong answer, the children read the rule lines on the board again and write the answer again. For the parts where they draw hands, children swap notebooks in pairs. They check that the short hand is on the right number (or between two numbers for half past) and that the long hand is on the right number."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e2610b756cdf",
+  "cost_usd": 0.0505
+ }
+}

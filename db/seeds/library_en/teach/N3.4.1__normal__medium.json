@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.4.1__normal__medium",
+ "skill_id": "N3.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "22e4736a292f",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a strip on the board, put a scale below it and show that measuring starts from the 0 mark, not from 1. The other end of the strip is at 9, so the length is 9 cm. Then write on the board: 1 m = 100 cm, and say: 'Look, 3 m means 3 times 100 cm, that is 300 cm.'",
+   "we_do_hi": "The children put their pencil on the scale, lined up with 0, and say which number its end is at. Then write on the board: 5 m = ___ cm, and ask the children: 'How many times 100?' Then fill in 700 cm = ___ m together.",
+   "you_do_hi": "The children solve sum 1 on the worksheet: put the scale at 0, measure the line and write it in cm. The teacher goes around and checks whether the scale is placed at 0. The children finish the rest of the sums later at their seats: first 2 and 3, then the extra sums."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: a strip starts at 0 on the scale and its other end is at 12. How many cm long is the strip?",
+    "expected_hi": "12 cm",
+    "listen_for": [],
+    "shows_hi": "The child can read the scale from 0 and say the length correctly.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 4 m = ___ cm. What goes in the blank?",
+    "expected_hi": "400",
+    "listen_for": [],
+    "shows_hi": "The child knows that 1 m has 100 cm and can change m into cm.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A big scale (or a 30 cm scale) to mark and show on the board",
+   "A 15 cm scale and a pencil for each child",
+   "Write on the board: 1 m = 100 cm",
+   "Print the worksheet lines at the exact size: 6 cm, 11 cm"
+  ],
+  "worksheet": {
+   "instructions_hi": "Always place the ruler at the 0 mark. Measure the line and write its length in cm. Convert metres and centimetres: 1 m = 100 cm.",
+   "instructions_en": "Always place the ruler at the 0 mark. Measure the line and write its length in cm. Convert metres and centimetres: 1 m = 100 cm.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Measure with the scale: how many cm long is this line? (a 6 cm line) ___ cm",
+     "answer": "6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "2 m = ___ cm",
+     "answer": "200",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "800 cm = ___ m",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Measure with the scale: how many cm long is this line? (an 11 cm line) ___ cm",
+     "answer": "11",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "9 m = ___ cm",
+     "answer": "900",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A rope is 1 m long. How many cm long is it?",
+     "answer": "100 cm",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5d88e9a416de",
+  "cost_usd": 0.0127
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.4__normal__long",
+ "skill_id": "N3.3.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6768e90b98fb",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children: 'We learnt that 3 × 4 means 3 groups of 4.' Write 24 × 3 on the board and show 3 groups of 2 bundles and 4 loose sticks. Say: 'First the ones: 4 × 3 = 12, that is 1 ten and 2 ones. Write 2 in the ones, 1 is the carry. Then the tens: 2 × 3 = 6, add the carry 1, that makes 7. The answer is 72.'",
+   "we_do_hi": "Write 27 × 3 on the board and ask the children at each step: 'What do we multiply in the ones? How many ones do we write, how much is the carry?' At 7 × 3 = 21, write 1, carry 2. Then 2 × 3 = 6, add the carry to make 8. The answer is 81. Then ask: 'Do we multiply the tens digit too, or add it?' and solve 16 × 5 = 80 together.",
+   "you_do_hi": "Say to the children: 'First solve sums 1 to 3 on the worksheet. Those who finish early, do the rest of the sums.' Ask them to write the carry in the carry box. As you go round, check that no one is writing two answers side by side, and that they multiply the tens, not add."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 13 × 6",
+    "expected_hi": "78",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.4-M1",
+      "misconception_name_hi": "Multiplies each digit independently without carrying",
+      "misconception_name_en": "Multiplies each digit independently without carrying",
+      "detect_en": "Answer structure looks like concatenation of two separate products rather than proper column multiplication",
+      "wrong_answer_hi": "618"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 25 × 3 = 65. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 75",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.4-M2",
+      "misconception_name_hi": "Adds instead of multiplying one digit",
+      "misconception_name_en": "Adds instead of multiplying one digit",
+      "detect_en": "Ones column is correct (multiplied) but tens result looks like addition rather than multiplication",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "8 bundles of 10 sticks each and 25 loose sticks (to show 24 × 3 and 27 × 3).",
+   "Draw the tens-ones box on the board beforehand, with space on top to write the carry."
+  ],
+  "worksheet": {
+   "instructions_hi": "Multiply each problem. Multiply the ones first, then the tens. Write the carry in the carry cell and add it to the tens product.",
+   "instructions_en": "Multiply each problem. Multiply the ones first, then the tens. Write the carry in the carry cell and add it to the tens product.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "15 × 4 = ___",
+    "answer": "60",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "1",
+    "row1_o": "5",
+    "row2_t": "",
+    "row2_o": "4",
+    "answer_t": "6",
+    "answer_o": "0"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "12 × 4",
+     "answer": "48",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "17 × 5",
+     "answer": "85",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "19 × 4 = ___",
+     "answer": "76",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N3.3.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "29 × 3 = ___",
+     "answer": "87",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "46 × 2 = ___",
+     "answer": "92",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A box has 16 laddoos. How many laddoos are there in 6 such boxes altogether?",
+     "answer": "96",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "400157cfc92b",
+  "cost_usd": 0.009
+ }
+}

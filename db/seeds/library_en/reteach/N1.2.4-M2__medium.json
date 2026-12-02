@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.2.4-M2__medium",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "N1.2.4-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2298a50c0620",
+ "created": "2026-11-21T06:06:03Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to split a number into tens and ones. On the board, draw 6 bundles and 2 loose sticks for sixty-two. Then in the tens-ones box, write 2 in the tens column and 6 in the ones column, and ask: 'Look, did the 6 bundles go in the tens column or the ones column? Here the digits are the wrong way round, it has become 26.' Now write the same number correctly: count the bundles and write 6 in the tens column, count the loose sticks and write 2 in the ones column, that is 62. Then rub out the wrong writing, so only 62 stays on the board.",
+   "we_do_hi": "Write on the board: 'Thirty-seven: tens 7, ones 3'. Ask the children how many bundles there will be and where the mistake is. Then correct it together: tens 3, ones 7. After this, show 5 bundles and 8 loose sticks: the children first count the bundles and write in the tens column, then count the loose sticks and write in the ones column. Everyone repeats the rule together: 'First the bundles, then the loose sticks.'",
+   "you_do_hi": "First solve questions 1 to 3 on the worksheet. Those who finish early, do the rest of the questions, and finish the remaining work at your seats. As part of the usual round of the class, the teacher first goes quietly to the children who wrote the digits the wrong way round yesterday. If more than one quarter of the children give answers the wrong way round in the show-me, do this same step again with sticks."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "4 bundles and 9 loose sticks. Which is the number: 1) 49 2) 94?",
+    "expected_hi": "1) 49",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "2) 94"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 81. Which is the tens digit in it?",
+    "expected_hi": "8",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "6 bundles of sticks (10 in each bundle) and 8 loose sticks",
+   "Draw a big tens-ones box on the board"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in the tens-ones box. Tens first, then ones.",
+   "instructions_en": "Write each number in the tens-ones box. Tens first, then ones.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "3 tens and 4 ones",
+    "answer": "34",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "3",
+    "row1_o": "4",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "3",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 tens and 9 ones",
+     "answer": "39",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write seventy-two",
+     "answer": "72",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "6 ones and 4 tens",
+     "answer": "46",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write eighty-five",
+     "answer": "85",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "1 ten and 8 ones",
+     "answer": "18",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write sixty-one",
+     "answer": "61",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fbccc0cd1959",
+  "cost_usd": 0.0116
+ }
+}

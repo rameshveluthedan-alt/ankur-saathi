@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.2__1",
+ "skill_id": "N2.4.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dae8b4d76b6f",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Questions from a calendar page",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook or slate for each child",
+   "7 cards with the names of the days (Monday to Sunday), one set for every 4 children"
+  ],
+  "board_hi": "Draw a calendar for one month on the board. At the very top, write: March. Below it, write the names of the seven days in one row: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Write the date 1 under Wednesday, then fill in the dates in order up to 31. Below the calendar, write the names of the twelve months of the year in order: January to December.",
+  "core_hi": "Tell the children: 'Look at the calendar on the board and write the answers in your notebook.'\n• Which day is on the 5th?\n• Which day is on the 12th?\n• On which date is the first Sunday of this month?\n• Which day is on the date just after the 20th?\n• How many days are there in this month altogether?\n• What is the name of this month?",
+  "extras_hi": [
+   "Tell the children: 'Put the day cards in order, then write in your notebook.'\n• Which day comes after Monday?\n• Which day comes before Friday?\n• Which day is between Saturday and Monday?\n• How many days are there in a week?",
+   "Tell the children: 'Look at the names of the months written on the board and write the answers.'\n• Which month comes after March?\n• Which month comes before July?\n• Which is the first month of the year?\n• Which is the last month of the year?\n• How many months are there in a year?",
+   "Tell the children: 'Look at the calendar on the board again and write the answers.'\n• How many Tuesdays are there in this month?\n• Which day is on the 15th?\n• On which date is the last Saturday of this month?\n• Which date will it be one week after the 9th?"
+  ],
+  "check_hi": "When the work is done, the children swap notebooks in pairs. For each answer, they find the date on the calendar on the board with a finger and match the name of the day written above it. They check the answers about the order of days and months against the cards or the list on the board. If an answer is different, both children count again on the calendar together and correct it."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7f6fbb17b731",
+  "cost_usd": 0.0118
+ }
+}

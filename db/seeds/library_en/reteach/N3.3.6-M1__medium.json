@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.6-M1__medium",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "N3.3.6-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a91d24ea4b0e",
+ "created": "2026-11-21T06:05:33Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we solved two-step sums.' Write on the board: '3 packets, 14 pens in each packet. 9 pens were given away. How many are left?' First write an unfinished solution: 3 × 14 = 60... no: 3 × 14 = 42, answer 42. Then ask: 'What does the question ask? The pens that are left. Did we take away the 9 pens?' Now solve the same question fully: Step 1: 3 × 14 = 42, Step 2: 42 − 9 = 33, answer 33. Rub out the unfinished solution, so that only the right solution stays on the board.",
+   "we_do_hi": "Write on the board: '5 bags, 11 marbles in each bag. We got 6 more marbles. How many in all?' Answer: 55. Ask the children: 'Which step is missing?' Do 55 + 6 = 61 all together. Then do a new question together: '2 boxes, 24 laddoos in each box. 13 laddoos were eaten. How many are left?' The children tell what the first step is and what the second step is: 2 × 24 = 48, 48 − 13 = 35.",
+   "you_do_hi": "Tell the children: 'In each question, write two steps, Step 1 and Step 2.' First solve questions 1 to 3 on the worksheet; if you finish early, do the other questions. During the usual round of the class, the teacher first goes calmly to the children who did only one step last time."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: '4 boxes, 15 laddoos in each box. 9 laddoos were given away. How many are left?' 1) 60 2) 51",
+    "expected_hi": "2) 51",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "1) 60"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: '3 bags, 20 mangoes in each bag. 8 more mangoes came. How many mangoes in all?'",
+    "expected_hi": "68",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.6-M1",
+      "misconception_name_hi": "Performs only one step",
+      "misconception_name_en": "Performs only one step",
+      "detect_en": "Answer matches the result of only the first operation; no evidence of second step attempted",
+      "wrong_answer_hi": "60"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write in one corner of the board: 'Step 1 ... Step 2 ... Answer'",
+   "Each child should have a slate or one notebook page"
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Write step 1, then step 2. Do the second-step addition in the box and write the carry on top.",
+   "instructions_en": "Read each problem carefully. Write step 1, then step 2. Do the second-step addition in the box and write the carry on top.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There are 4 packets, 13 biscuits in each packet. 19 more biscuits were brought. How many biscuits in all?",
+     "answer": "71",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There are 3 bags, 16 toffees in each bag. We got 27 more toffees. How many toffees in all?",
+     "answer": "75",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There are 6 rows, 15 plants in each row. 23 plants dried up. How many plants are left? = ___",
+     "answer": "67",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.6-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There are 5 boxes, 14 pencils in each box. 18 pencils were given away. How many pencils are left? = ___",
+     "answer": "52",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There are 2 classes, 38 children in each class. 9 more children came. How many children in all? = ___",
+     "answer": "85",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 7 boxes, 12 eggs in each box. 11 eggs broke. How many eggs are left?",
+     "answer": "73",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2bd74161c5f5",
+  "cost_usd": 0.0141
+ }
+}

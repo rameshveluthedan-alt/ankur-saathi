@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.1-M1__long",
+ "skill_id": "N2.3.1",
+ "domain_id": "numeracy",
+ "mode": "N2.3.1-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "b975165b4351",
+ "created": "2026-11-21T06:01:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt addition without carry: ones with ones, tens with tens. Draw the tens-ones box on the board. Add 32 + 45 the muddled way (3 + 5 = 8 and 2 + 4 = 6, answer 86) and say: 'Look, here the tens were added to the ones. This is wrong.' Then write the same 32 + 45 correctly in the box: ones 2 + 5 = 7, tens 3 + 4 = 7, answer 77. At the end, rub out the wrong working, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 51 + 34 = 94 and 24 + 52 = 49. Ask the children: 'Which digit was added to which digit?' Then correct both with them in the tens-ones box (85 and 76). After this, do a new sum together, 61 + 17: first the ones, then the tens (78).",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet in the box. Those who finish early, do the rest of the sums.' As part of the usual round of the class, first go quietly to the children who mixed up the columns yesterday. If more than one quarter of the children are wrong in the show-me question, first do the same step again with sticks."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "43 + 25: 68 or 95?",
+    "expected_hi": "68",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "95"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "compute",
+    "question_hi": "13 + 41",
+    "expected_hi": "54",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "27"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a big tens-ones box on the board before the class.",
+   "Keep a slate or a notebook page ready for each child.",
+   "Keep a few bundles of ten sticks and some loose sticks nearby, to explain again if needed."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the numbers in the Tens-Ones box in the right places. Add the ones first, then the tens.",
+   "instructions_en": "Write the numbers in the Tens-Ones box in the right places. Add the ones first, then the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "21 + 15 = ___",
+    "answer": "36",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "1",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "3",
+    "answer_o": "6"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "40 + 27",
+     "answer": "67",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "23 + 51",
+     "answer": "74",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "15 + 72",
+     "answer": "87",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "33 + 60",
+     "answer": "93",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "26 + 31",
+     "answer": "57",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "44 + 54",
+     "answer": "98",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ba410529678a",
+  "cost_usd": 0.0087
+ }
+}

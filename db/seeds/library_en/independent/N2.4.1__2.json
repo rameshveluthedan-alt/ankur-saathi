@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.1__2",
+ "skill_id": "N2.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "Measuring card game: measure with hand spans and steps",
+  "source": "kit",
+  "materials_hi": [
+   "10 measuring cards (thick paper), each card with the name of a thing and the unit to measure it with",
+   "A notebook and pencil for each child",
+   "One slate for each pair (for writing answers)"
+  ],
+  "board_hi": "",
+  "core_hi": "Make the cards beforehand:\n• Card 1: length of the desk, with hand spans\n• Card 2: length of a book, with hand spans\n• Card 3: the classroom door (width), with hand spans\n• Card 4: length of the classroom, with steps\n• Card 5: from the door to the board, with steps\nSeat the children in pairs and give them cards 1 to 5, placed face down. Tell the children: 'Pick up a card, read it, and measure that thing. If it says hand span, spread your hand from the thumb to the little finger, and each time put your hand where the last hand span ended. If it says step, walk with your heel right against the toe of your other foot. Write the count in your notebook: the name of the thing and how many hand spans or how many steps.' In each pair, one child measures and the other counts; they swap turns for the next card.",
+  "extras_hi": [
+   "Give cards 6 and 7: 'Card 6: length of your notebook, with hand spans. Card 7: width of the window, with hand spans.' Tell the children: 'Both of you measure separately and write both counts in your notebook.'",
+   "Give card 8: 'Card 8: width of the classroom, with steps.' Tell the children: 'First guess how many steps it will be and write it in your notebook. Then measure and write the real count next to your guess.'",
+   "Give cards 9 and 10: 'Card 9: length of the desk, with hand spans. Card 10: length of the board, with hand spans.' Tell the children: 'Measure both. On the slate, write the name of the thing that took more hand spans.'"
+  ],
+  "check_hi": "Both children in the pair measure the same thing once more. If the counts differ by more than one or two, check that no gap was left between the hand spans or steps, and measure again. Put a tick in the notebook next to a count that matches."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "42ab102b8837",
+  "cost_usd": 0.0129
+ }
+}

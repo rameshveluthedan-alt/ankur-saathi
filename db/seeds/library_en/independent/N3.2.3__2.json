@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.2.3__2",
+ "skill_id": "N3.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "title_hi": "Number card game: which is bigger, put them in order",
+  "source": "kit",
+  "materials_hi": [
+   "12 number cards for every four children (made from old cardboard, with one 4-digit number on each card): 3456, 3465, 4356, 5634, 6543, 3546, 2789, 2798, 7298, 8927, 9872, 2879",
+   "A slate and chalk for each child",
+   "An envelope for each group to keep the cards in"
+  ],
+  "board_hi": "",
+  "core_hi": "• Make teams of four children and give each team an envelope of cards.\n• Tell the children: 'Put the cards face down and mix them. Two children each pick up one card and turn them over together.'\n• 'The child with the bigger number takes both cards. First match the thousands digit. If it is the same, look at the hundreds, then the tens, then the ones.'\n• 'Each time, write both numbers on your slate and put > or < between them, like 3456 < 3465.'\n• Then the other two children play. They take turns until all the cards are finished.",
+  "extras_hi": [
+   "'Take the first six cards: 3456, 3465, 4356, 5634, 6543, 3546. Put them on the table in order from the smallest number to the biggest number, and write the order on your slate.'",
+   "'Now take the other six cards: 2789, 2798, 7298, 8927, 9872, 2879. Put them in order from the biggest number to the smallest number, and write the order on your slate.'",
+   "'Put all 12 cards face down. Each child picks up three cards and puts their three numbers in order from smallest to biggest. Then all four children in the team compare their biggest numbers. The child with the biggest number picks cards first in the next turn.'"
+  ],
+  "check_hi": "• After each comparison, another child in the team matches the numbers digit by digit and checks that > or < is right.\n• Right answer for the first order: 3456, 3465, 3546, 4356, 5634, 6543.\n• Right answer for the second order: 9872, 8927, 7298, 2879, 2798, 2789.\n• Write both right orders on a piece of paper, fold it and keep it in the envelope. The children open it only after they finish their work, and then match their answers."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d44fb0f1b674",
+  "cost_usd": 0.0106
+ }
+}

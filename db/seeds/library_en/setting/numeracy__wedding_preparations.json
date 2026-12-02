@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__wedding_preparations",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "wedding preparations",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2f3027c539fc",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "Getting Ready for Didi's Wedding",
+  "title_en": "Getting Ready for Didi's Wedding",
+  "theme": "wedding preparations",
+  "board_hi": "Draw a decorated courtyard on the board: a door garland and small flags at the top. Below it, draw a shop signboard and write on it 'Wedding Things'. Draw four things in the shop. Leave an empty space below each thing, where a price or a count can be written:\n• Marigold garland\n• Diyas\n• Box of laddoos\n• Set of bangles\nOn the right side, draw an empty basket with the title 'Our Basket'. Later, the chosen things and their numbers will be written in it. Keep a little empty space in one corner too, so new things can be added if needed.",
+  "narration_hi": "Look, there is a wedding in the village. Didi is getting married, and the whole house is getting ready. We need to bring garlands, diyas, laddoos and bangles to decorate the courtyard. Today we will all help to bring the things from the market.",
+  "opening_question_hi": "What things do we need to decorate the wedding house? Look at the board and tell me.",
+  "closing_question_hi": "What is in our basket now? All of us helped so well together. We did very good work today.",
+  "materials_hi": [
+   "Chalk or markers (two colours)",
+   "A duster to change the prices or counts on the board"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "66989bfd89a7",
+  "cost_usd": 0.0083
+ }
+}

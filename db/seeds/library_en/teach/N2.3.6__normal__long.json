@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.6__normal__long",
+ "skill_id": "N2.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "9e9078546ff0",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Recall yesterday's lesson in one sentence: 'We made equal heaps and counted them.' Put 3 heaps of 2 sticks each on the table and say: 'Look, 2 in each heap, and 3 such heaps.' Write on the board: 2 + 2 + 2 = 6, then below it 3 × 2 = 6, and explain that '3 × 2' means '3 times 2'.",
+   "we_do_hi": "Make 2 heaps of 5 sticks each with the children and ask: 'How many times 5?' Write together on the board: 5 + 5 = 10, so 2 × 5 = 10. Then write 4 + 4 + 4 + 4 on the board, have the children count how many times 4 comes, and write together: 4 × 4 = 16.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet; those who finish early can do the rest.' Go round the class and check that the children add the number only as many times as the first number in the multiplication."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: 7 + 7 + 7. Write it as a multiplication on your slate.",
+    "expected_hi": "3 × 7",
+    "listen_for": [],
+    "shows_hi": "The child can change repeated addition into multiplication.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: 2 × 6 = 6 + 6 = 12. Right or wrong? Write on your slate.",
+    "expected_hi": "Right",
+    "listen_for": [],
+    "shows_hi": "The child can check a multiplication by matching it with repeated addition.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "At least 16 loose sticks for making heaps",
+   "Space on one side of the board for the example: 2 + 2 + 2 = 3 × 2"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each problem as both addition and multiplication, and find the answer.",
+   "instructions_en": "Write each problem as both addition and multiplication, and find the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "3 × 4 = 4 + 4 + 4 = ___",
+    "answer": "12",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 × 3 = 3 + 3 + 3 = ___",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "5 + 5 + 5 + 5 = ___ × 5 = ___",
+     "answer": "4 × 5 = 20",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write 6 × 4 as an addition and find the answer = ___",
+     "answer": "4 + 4 + 4 + 4 + 4 + 4 = 24",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "2 × 7 = 7 + 7 = ___",
+     "answer": "14",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "3 + 3 + 3 + 3 + 3 = ___ × 3 = ___",
+     "answer": "5 × 3 = 15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write 4 × 7 as an addition and find the answer = ___",
+     "answer": "7 + 7 + 7 + 7 = 28",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3e6fc18f0bb0",
+  "cost_usd": 0.0109
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.1__2",
+ "skill_id": "N0.1.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:17:10Z",
+ "content": {
+  "title_hi": "Colour and size baskets: a sorting game with stones and leaves",
+  "source": "kit",
+  "materials_hi": [
+   "One bag (kit) for every 4 children: 12 things, like 4 red bottle caps, 4 blue bottle caps, 4 yellow pieces of paper",
+   "6 pebbles (3 big, 3 small) and 6 leaves (3 big, 3 small) in each kit",
+   "9 cut pieces of cardboard in each kit: 3 round, 3 square, 3 triangle",
+   "3 paper plates or 3 bowls for each kit (sorting baskets)",
+   "3 picture cards in each kit: one with a circle, one with a square, one with a triangle"
+  ],
+  "board_hi": "",
+  "core_hi": "Give every 4 children one kit and 3 plates. Tell the children: 'Take all the caps and paper pieces out of the bag. Put things of the same colour on one plate.' The children put the red, blue and yellow things on separate plates. Then say: 'Put everything back in the bag and sort by colour once again.' The second time, each child takes a turn to pick up one thing and put it on the right plate.",
+  "extras_hi": [
+   "Tell the children: 'Now take out the cardboard pieces. Put the three picture cards next to the three plates. Put each piece on the plate with its shape: circle, square, triangle.' The children take turns to pick up a piece and put it on the right plate.",
+   "Tell the children: 'Now take out the pebbles and leaves. Put all the big things on one plate and all the small things on another plate.' The children put the big pebbles and big leaves on one side and the small pebbles and small leaves on the other side.",
+   "The 'hidden thing' game: one child takes one thing from a plate and puts it on another plate, while the other children keep their eyes closed. Then everyone opens their eyes, says which thing is on the wrong plate and puts it back on the right plate. Every child hides a thing once. Tell the children: 'If something looks different, put it on its own plate.'"
+  ],
+  "check_hi": "After each sorting, the children look at each plate and ask: 'Are all the things on this plate the same?' If something has a different colour, shape or size, they put it on the right plate. In the shape sorting, check each piece by matching it with the picture card."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "502ffac9c389",
+  "cost_usd": 0.0133
+ }
+}

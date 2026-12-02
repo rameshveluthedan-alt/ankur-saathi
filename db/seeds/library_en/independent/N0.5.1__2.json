@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.5.1__2",
+ "skill_id": "N0.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Shape card sorting game",
+  "source": "kit",
+  "materials_hi": [
+   "1 envelope for every 4 children: 16 shape cards (4 circles, 4 squares, 4 triangles, 4 rectangles), of different sizes and colours, cut out of cardboard",
+   "4 name cards with each envelope: each card has a big picture of one shape and its name (circle, square, triangle, rectangle)",
+   "1 pile of dice cards with each envelope: 8 small cards, 2 of each shape",
+   "1 slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one envelope to each group of 4 children. Tell the children: 'Put the four name cards on the floor in a line. Now take turns. Pick up one shape card, say its name and put it below the right name card.' The game goes on until all 16 cards are placed. Big and small cards, and cards of different colours, also go below the same name.",
+  "extras_hi": [
+   "Hidden shape: Tell the children: 'Mix all the cards and put them face down. One child picks up a card and, without showing the others, draws that shape in the air with a finger. The other children say the name, then turn the card over and check.' Each child gets 3 turns.",
+   "Find with dice cards: Tell the children: 'Spread out the shape cards face up. Pick a card from the pile of dice cards, look at the shape on it and quickly pick up all the cards of that shape from the spread cards.' Take turns until all 8 dice cards are used.",
+   "Draw on the slate: Tell the children: 'One child picks up a name card, holds it face down and says the name of the shape: circle, square, triangle or rectangle. The other children draw that shape on their slates and match it with the name card.' All four shapes are called out in turn."
+  ],
+  "check_hi": "After the game, the children count the cards below each name card: each line should have 4 cards. If a line has fewer or more than 4, the children match each card in that line with the picture on the name card and put any wrong card in the right line. For the slate part, the children match their shape with the picture on the name card."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e33ef80748d8",
+  "cost_usd": 0.0134
+ }
+}

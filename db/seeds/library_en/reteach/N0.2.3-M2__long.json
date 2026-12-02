@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.3-M2__long",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "N0.2.3-M2",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "160f4e585b9f",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we recognised the numbers from 1 to 9; today we will look carefully at 2 and 5. Write a big 5 on the board and say: 'Look, someone may read this as two, but it is not two.' Then trace the same 5 with your finger and show: 'Five starts at the top with a straight standing line and a cap, and has a round tummy at the bottom; two curves round at the top and sits on a straight lying line at the bottom.' Rub out the talk about the wrong reading, leave 2 and 5 side by side on the board and draw that many dots next to each.",
+   "we_do_hi": "Write on the board: five dots below 2 and two dots below 5, then ask: 'Which pair is wrong?' The children tell you, and you fix the dots together. After this, the children draw 2 and then 5 in the air with a finger, saying: 'Two sits on a straight line at the bottom, five wears a cap at the top.' At the end, write 3 on the board and recognise it together.",
+   "you_do_hi": "Give each pair number cards 1 to 9; if there are no cards, write the numbers on paper slips, and give some pebbles or seeds. One child picks a number card, the other says its name and puts down that many pebbles, then they swap turns. First go quietly to the children who were confused between 2 and 5. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 2   2) 5. Which one is five? Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 2. Which number is this? Show that many fingers.",
+    "expected_hi": "Two fingers",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "Five fingers"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Number cards from 1 to 9 for each pair (or numbers written on paper slips)",
+   "9 pebbles or seeds for each pair",
+   "A slate or notebook, and space on the board to write 2 and 5 in big writing",
+   "Make flash cards: cut thick paper to the size of a playing card. Write the number on one side, and on the other side draw that many dots or tens and ones pictures. These cards will be shown in the lesson: 1 for the Progressors. 1 card altogether."
+  ],
+  "worksheet": {
+   "instructions_hi": "Next to each numeral, draw that many dots.",
+   "instructions_en": "Next to each numeral, draw that many dots.",
+   "required_count": 3,
+   "practice": true,
+   "sheet_kind": "observed",
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child picks a numeral card, names the numeral and places that many pebbles.",
+    "task_en": "The child picks a numeral card, names the numeral and places that many pebbles.",
+    "kit_materials_hi": [
+     "Number cards"
+    ],
+    "local_materials_hi": [
+     "Pebbles",
+     "Seeds",
+     "Bottle caps",
+     "Paper slips with numbers written on them"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 9 numerals correctly, including 2 and 5",
+     "partial_hi": "Names most numerals but mixes up 2/5 or 6/9",
+     "not_yet_hi": "Names fewer than 6 numerals",
+     "achieved_en": "Names all 9 numerals correctly, including 2 and 5",
+     "partial_en": "Names most numerals but mixes up 2/5 or 6/9",
+     "not_yet_en": "Names fewer than 6 numerals"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw that many dots next to 3.",
+     "answer": "3 dots",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw that many dots next to 5.",
+     "answer": "5 dots",
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw that many dots next to 2.",
+     "answer": "2 dots",
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw that many dots next to 7.",
+     "answer": "7 dots",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw that many dots next to 4.",
+     "answer": "4 dots",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "192dd8d2c76c",
+  "cost_usd": 0.0144
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.2.2__1",
+ "skill_id": "N3.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "3b04d11b8d39",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "title_hi": "Place value up to thousands: expand the number and add",
+  "source": "board",
+  "materials_hi": [
+   "A notebook or slate for each child",
+   "Practice written on the board (before the class)",
+   "One answer slip, kept with the monitor (the teacher makes it)"
+  ],
+  "board_hi": "Independent practice: Place value up to thousands\nExample: 4527 = 4 thousands + 5 hundreds + 2 tens + 7 ones = 4000 + 500 + 20 + 7\nPart 1: Expand these numbers and write them like the example above:\n• 3684\n• 7052\n• 9310\n• 6008\nPart 2: Write the place value of the underlined digit:\n• 5_8_21 (of 8)\n• 2_7_09 (of 7)\n• 84_6_3 (of 6)",
+  "core_hi": "Write the example, Part 1 and Part 2 on the board before the class. Say to the children: 'Look at the example carefully. Then expand each number in Part 1 into thousands, hundreds, tens and ones, and write it in your notebook. After that, in Part 2, write the place value of the underlined digit.' Answers: 3684 = 3000 + 600 + 80 + 4; 7052 = 7000 + 0 + 50 + 2; 9310 = 9000 + 300 + 10 + 0; 6008 = 6000 + 0 + 0 + 8; Part 2: 800, 700, 60.",
+  "extras_hi": [
+   "Write on the board: 'Make the number from its expanded form: 2000 + 400 + 30 + 5 = ___ ; 8000 + 70 + 1 = ___ ; 5000 + 600 + 9 = ___ ; 9000 + 900 + 90 = ___'. The children write the full number in their notebooks. Answers: 2435, 8071, 5609, 9990.",
+   "Write on the board: 'Make the number from thousands, hundreds, tens and ones: 6 thousands 2 hundreds 4 tens 3 ones ; 1 thousand 0 hundreds 5 tens 7 ones ; 4 thousands 8 hundreds 0 tens 0 ones ; 7 thousands 3 hundreds 6 tens 2 ones'. Answers: 6243, 1057, 4800, 7362.",
+   "Write on the board: 'In the number 5374: the place value of 7 is ___ ; in the number 1946: the place value of 9 is ___ ; in the number 8215: the place value of 8 is ___ ; in the number 3561: the place value of 1 is ___'. Answers: 70, 900, 8000, 1."
+  ],
+  "check_hi": "When the work is done, the children swap notebooks in pairs and check. They add all the parts of the expanded form and see if they get the same number (for example, 3000 + 600 + 80 + 4 = 3684). Then the monitor checks the answers with the answer slip; where an answer is different, the children do that sum again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b5791742bfaf",
+  "cost_usd": 0.011
+ }
+}

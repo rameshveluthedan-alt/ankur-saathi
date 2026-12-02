@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.3-M2__medium",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "N0.2.3-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6d6a264438ee",
+ "created": "2026-11-21T05:57:58Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we recognised the numbers from 1 to 9. Write a big 2 on the board, put your finger on it and say: 'Some children read this as five; that is wrong.' Then show the curve at the top and the straight line at the bottom and say: 'This is two, with a straight line at the bottom, like a duck sitting on the water.' Write 5 next to it, show the straight cap at the top and the tummy at the bottom and say: 'This is five, a cap at the top and a round tummy at the bottom.' Then rub out the talk about the wrong reading and leave only the correctly written 2 and 5 on the board.",
+   "we_do_hi": "Write 5 on the board and ask: 'If we call this two, is it right or wrong?' The children spot the cap and correct it. Then write 2 and ask: 'And if we call this five?' The children look at the straight line and correct it. At the end, write 7 and 2 on the board, point to 2, say its name with the children and draw it in the air with a finger.",
+   "you_do_hi": "Give each pair number cards (or have them make 2 and 5 on the floor with pebbles and leaves). The teacher says a number and the children pick up that card. First go quietly to the children who made this mistake yesterday, during the usual round of the class. The children finish the rest of the work at their seats later. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 1) 2 2) 5. Now ask: 'Which one is five? Show 1 or 2 on your fingers.'",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write in big writing on the board: 2. Ask: 'Which number is this? Show that many fingers.'",
+    "expected_hi": "Two fingers",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "Five fingers"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Number cards from 1 to 9, one set for each pair (write big numbers on paper slips)",
+   "If there are no cards, a handful of pebbles or leaves for each pair"
+  ],
+  "worksheet": {
+   "instructions_hi": "Recognise the numerals and do the task.",
+   "instructions_en": "Recognise the numerals and do the task.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Lay numeral cards 1-9 in random order; the teacher names a numeral and the child picks it, then the child names the 2 and 5 cards.",
+    "task_en": "Lay numeral cards 1-9 in random order; the teacher names a numeral and the child picks it, then the child names the 2 and 5 cards.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Number cards written on paper slips",
+     "Pebbles",
+     "Leaves"
+    ],
+    "look_for": {
+     "achieved_hi": "Picks all 9 numerals, names 2 and 5 correctly",
+     "partial_hi": "6-8 correct, mixes 2/5 or 6/9",
+     "not_yet_hi": "Fewer than 6 correct",
+     "achieved_en": "Picks all 9 numerals, names 2 and 5 correctly",
+     "partial_en": "6-8 correct, mixes 2/5 or 6/9",
+     "not_yet_en": "Fewer than 6 correct"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write on the board: 3 7 4. Draw a circle around three.",
+     "answer": "3",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write on the board: 5 2 8. Draw a circle around two.",
+     "answer": "2",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write on the board: 2 5 1. Draw a circle around five.",
+     "answer": "5",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write on the board: 9 6 1. Draw a circle around six.",
+     "answer": "6",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write on the board: 8 3 1. Draw a circle around eight.",
+     "answer": "8",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1de966434a0c",
+  "cost_usd": 0.0144
+ }
+}

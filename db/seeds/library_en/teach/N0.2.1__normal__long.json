@@ -1,0 +1,111 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.1__normal__long",
+ "skill_id": "N0.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T05:59:04Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we counted from 1 to 10.' Now put 20 pebbles in a line. Touch each pebble and count slowly from 1 to 20. Stop after 10 and tell the children: 'Look, after 10 come 11, 12, 13. We do not stop.'",
+   "we_do_hi": "Count from 1 to 20 with the children while clapping, one number for each clap. Then say a number, like 13, and the children count on from it up to 20. Repeat the part from 10 to 20 two times.",
+   "you_do_hi": "Give each pair 20 pebbles or 20 seeds. One child touches the pebbles and counts from 1 to 20, the other child listens. Then they swap turns. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Listen: 7, 8, 9, ... . Which number comes after 9? Show it on your fingers.",
+    "expected_hi": "10",
+    "listen_for": [],
+    "shows_hi": "The child knows the order of numbers up to 10.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Listen: 14, 15, ... . Which number comes next? 1) 16 2) 13. Show one or two fingers.",
+    "expected_hi": "1) 16",
+    "listen_for": [],
+    "shows_hi": "The child can continue the order of numbers after 10.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect 20 pebbles or 20 seeds for each pair.",
+   "20 pebbles for the teacher to put in a line."
+  ],
+  "worksheet": {
+   "instructions_hi": "Touch each circle while saying the numbers aloud and complete the counting.",
+   "instructions_en": "Touch each circle while saying the numbers aloud and complete the counting.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child touches 20 pebbles one by one while saying the numbers 1 to 20.",
+    "task_en": "The child touches 20 pebbles one by one while saying the numbers 1 to 20.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Seeds",
+     "Bottle caps",
+     "Sticks"
+    ],
+    "look_for": {
+     "achieved_hi": "Says 1 to 20 smoothly with no skips",
+     "partial_hi": "Reaches 20 with one or two skips or pauses, self-corrects",
+     "not_yet_hi": "Cannot go beyond 10",
+     "achieved_en": "Says 1 to 20 smoothly with no skips",
+     "partial_en": "Reaches 20 with one or two skips or pauses, self-corrects",
+     "not_yet_en": "Cannot go beyond 10"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw 10 circles on the board. Touch each circle and count aloud.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw 15 circles on the board. Touch each circle and count aloud.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw 20 circles on the board. Touch each circle and count aloud.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Start from 12 and count up to 20. Clap once for each number.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3c16aa1a7023",
+  "cost_usd": 0.0089
+ }
+}

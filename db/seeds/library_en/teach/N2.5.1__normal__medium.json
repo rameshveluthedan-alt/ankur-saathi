@@ -1,0 +1,108 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.5.1__normal__medium",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a8a09cffdbe7",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a rectangle on the board and say: 'Look, if we fold this in the middle, both parts are the same.' Fold a paper rectangle in the middle and show that both parts match fully. Then draw a standing dotted line down the middle of the rectangle on the board. Say: 'This is a line of symmetry. It divides the shape into two same parts.'",
+   "we_do_hi": "Draw a square on the board and ask the children: 'Where should we fold so that both parts are the same?' The children fold a paper square and check. Then the teacher draws a dotted line across the middle, as the children say. After this, show a rectangle with a slanting line and ask: 'Are both parts the same here?' Fold it and check.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. Those who finish early, do the rest of the questions.' The children draw a line of symmetry in each shape with a pencil, or choose the right option. Go around and check that the line goes exactly through the middle of the shape. The children finish the rest of the work in the next block at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a circle on the board and draw a standing line exactly through its middle. Is this a line of symmetry? Write right or wrong.",
+    "expected_hi": "Right",
+    "listen_for": [],
+    "shows_hi": "The child understands that a line through the middle divides the circle into two same parts.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two rectangles on the board: the first with a standing line through the middle, the second with a slanting line from one corner to the other corner. Which rectangle has a line of symmetry? Show 1 or 2 with your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child knows that a slanting line in a rectangle is not a line of symmetry.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Paper rectangles and squares, cut out, one of each for every child (to fold and check).",
+   "Chalk to draw rectangles and squares on the board."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at each shape carefully. Draw the line of symmetry with a pencil or choose the correct option.",
+   "instructions_en": "Look at each shape carefully. Draw the line of symmetry with a pencil or choose the correct option.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Here is a square. Draw a standing line of symmetry through its middle.",
+     "answer": "A standing line exactly through the middle of the square",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Here is a rectangle. Draw a sleeping line of symmetry through its middle.",
+     "answer": "A sleeping line exactly through the middle of the rectangle",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "A rectangle has a slanting line from corner to corner. Is this a line of symmetry? Write right or wrong.",
+     "answer": "Wrong",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Here is a circle. Draw a line of symmetry through its centre.",
+     "answer": "Any line through the centre",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "A square has a slanting line from corner to corner. Is this a line of symmetry? Write right or wrong.",
+     "answer": "Right",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A rectangle has a line dividing it into two parts, but the line is near one edge, not in the middle. Is this a line of symmetry? Write right or wrong.",
+     "answer": "Wrong",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:05:25Z",
+  "attempt": "retry",
+  "source_sha": "d299c2974b56",
+  "cost_usd": 0.0522
+ }
+}

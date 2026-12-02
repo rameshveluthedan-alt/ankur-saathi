@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M2__long",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M2",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "f26e3d82c771",
+ "created": "2026-11-21T06:07:42Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to choose the right sign in a word problem. Today we will see how the answer can still be wrong even when the sign is right. Write on the board: 'There were 52 pens in a shop. 17 were sold. How many are left?' Then write 52 - 17 = 45 and explain that in the ones, 7 cannot be taken from 2, so 7 - 2 was done instead. This is wrong. Now solve the same sum with sticks in the tens-ones box: open one ten, 12 - 7 = 5, then 4 - 1 = 3, the answer is 35. After this, rub out the wrong working, so that only the right way stays on the board.",
+   "we_do_hi": "Write two wrong answers on the board and find the mistake with the children: '38 + 46 = 74' (the carry was missed, the right answer is 84) and '81 - 47 = 46' (the bigger number was taken from the smaller one, the right answer is 34). For each one, ask the children: 'Is the sign right? Which digit has the mistake?' Then solve a new sum together: 'Mohan had 29 marbles. He got 35 more. How many in all?' The answer is 64.",
+   "you_do_hi": "First solve sums 1 to 3 on the worksheet. Those who finish early can do the other sums. In each sum, first write the sign, then show the carry or the borrow in the tens-ones box. During the usual round of the class, first go quietly to the children who made mistakes in working out the answer last time."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 'There were 54 people on a bus. 18 got off.' Write on the board: 54 - 18. Write the answer on your slate.",
+    "expected_hi": "36",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "44"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 57 + 26 = 73. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 83",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Bundles of tens and loose sticks (enough to show up to 52)",
+   "Write on the board beforehand: the word problem about pens and the two wrong answers 38 + 46 = 74 and 81 - 47 = 46",
+   "A slate or a notebook page for every child"
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First write the + or - sign, then solve. Show the carry or borrow.",
+   "instructions_en": "Read each problem carefully. First write the + or - sign, then solve. Show the carry or borrow.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Reena had 36 beads. She got 27 more. How many beads does she have altogether? 36 + 27 = ___",
+    "answer": "63",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "3",
+    "row1_o": "6",
+    "row2_t": "2",
+    "row2_o": "7",
+    "answer_t": "6",
+    "answer_o": "3"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There were 24 birds on a tree. 15 more came. How many birds are there altogether?",
+     "answer": "39",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There were 83 notebooks in the class. 27 were given out. How many notebooks are left?",
+     "answer": "56",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There are 39 cows and 48 goats in a field. How many animals are there altogether?",
+     "answer": "87",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 56 balloons at the fair. 19 burst. How many balloons are left?",
+     "answer": "37",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 45 mangoes in a basket. 25 more were put in. How many mangoes are there altogether?",
+     "answer": "70",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 91 books in the library. Children took 46. How many books are left?",
+     "answer": "45",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f39a026c72cc",
+  "cost_usd": 0.0153
+ }
+}

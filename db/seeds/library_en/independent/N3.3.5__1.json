@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.5__1",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "31b210f27e54",
+ "created": "2026-11-21T06:00:58Z",
+ "content": {
+  "title_hi": "Share equally, make equal groups",
+  "source": "board",
+  "materials_hi": [
+   "Each child's slate or notebook",
+   "30 pebbles or 30 sticks for every two children (count them and keep them in a small cloth bag)"
+  ],
+  "board_hi": "Independent practice: equal sharing and groups\nPart 1:\n• Share 12 laddoos equally among 3 children. How many does each child get?\n• Make groups of 4 from 20 pebbles. How many groups?\n• 18 ÷ 2 = ___\n• 24 ÷ 6 = ___\nPart 2:\n• 28 ÷ 4 = ___\n• 30 ÷ 5 = ___\n• 27 ÷ 3 = ___\nPart 3:\n• Put 35 pencils equally into 7 boxes. How many in each box?\n• 40 mangoes, 8 mangoes in one bag. How many bags?\nPart 4:\n• 50 ÷ 10 = ___\n• 63 ÷ 9 = ___\n• 48 ÷ 8 = ___\nPart 5:\n• 72 ÷ 8 = ___\n• 90 ÷ 10 = ___\n• 100 ÷ 10 = ___",
+  "core_hi": "Write Part 1 on the board and give one bag to every two children. Tell the children: 'First share equally or make groups with the pebbles, then write the answer in your notebook.' Next to each sum, the children also draw small circles to show the sharing.",
+  "extras_hi": [
+   "Solve Part 2. Tell the children: 'For each sum, make groups with the pebbles, then write the answer.'",
+   "Solve both word problems in Part 3. Tell the children: 'First think: is this a sharing problem or a grouping problem? Then draw a picture and write the answer.'",
+   "Solve Part 4 and Part 5. Tell the children: 'Now, without pebbles, think of the tables and write the answer.'"
+  ],
+  "check_hi": "Tell the children: 'Check each answer by multiplying: multiply the answer by the number you divided by, and you should get the first number. For example, 18 ÷ 2 = 9, so 9 × 2 = 18.' Partners look at each other's notebooks. If an answer does not match, they share it again with pebbles to check."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "dbf3ef3e2e63",
+  "cost_usd": 0.0101
+ }
+}

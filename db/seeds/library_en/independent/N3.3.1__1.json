@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.1__1",
+ "skill_id": "N3.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5466c3c1d6cb",
+ "created": "2026-11-21T05:20:39Z",
+ "content": {
+  "title_hi": "Addition with carry from the board: checking in pairs",
+  "source": "board",
+  "materials_hi": [
+   "Each child's notebook and pencil",
+   "Board and chalk"
+  ],
+  "board_hi": "Independent practice: addition with carry\nMain sums:\n1) 247 + 135 = ___\n2) 368 + 254 = ___\n3) 459 + 276 = ___\n4) 186 + 507 = ___\nExtra 1:\n5) 324 + 158 = ___\n6) 573 + 219 = ___\nExtra 2:\n7) 465 + 388 = ___\n8) 297 + 436 = ___\nExtra 3 (word problems):\n9) A school has 345 boys and 278 girls. How many children are there altogether?\n10) A shop sold 168 bananas on Monday and 274 bananas on Tuesday. How many bananas did it sell altogether?",
+  "core_hi": "Write the sums on the board before class. Say to the children: 'Write each sum in your notebook with the numbers one below the other. Keep the hundreds, tens and ones in a straight line. First add the ones. If you get 10 or more, write the carry small above the next column. Then add the tens, then the hundreds.' The children do sums 1 to 4.",
+  "extras_hi": [
+   "Children who finish early do sums 5 and 6. Say to the children: 'Do not forget to write the carry small at the top.'",
+   "After that, they do sums 7 and 8. Say to the children: 'In these, there is a carry in both the ones and the tens. Look carefully.'",
+   "After that, they do the word problems in sums 9 and 10: they write the numbers one below the other in the notebook, solve them, and write the answer with its unit, like '... children'."
+  ],
+  "check_hi": "After every two sums, the children swap notebooks with the partner sitting next to them. Say to the children: 'In your partner's sum, check that the carry is written at the top and has been added. If your answers are different, add again together, starting from the ones.' The children put a tick on right answers themselves."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6a10cb0a2609",
+  "cost_usd": 0.0105
+ }
+}

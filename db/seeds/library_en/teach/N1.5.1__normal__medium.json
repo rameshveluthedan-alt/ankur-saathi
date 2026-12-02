@@ -1,0 +1,165 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.1__normal__medium",
+ "skill_id": "N1.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a big triangle on the board. Show the children as you run your finger along each side and count: 'One, two, three sides', then put a dot on each corner and count: 'Three corners'. Draw a square in the same way, count four sides and four corners, and say: 'All four sides of a square are equal.'",
+   "we_do_hi": "Draw a rectangle on the board and tell the children: 'Count the sides with me.' Then count the corners. Show a square and a rectangle side by side and ask: 'Which one has two long sides and two short sides?' At the end, draw a circle and ask: 'How many corners does it have?'",
+   "you_do_hi": "Give eight sticks to each pair. Each pair makes a triangle with the sticks, counts the sides and corners and says the numbers; the children make the other shapes in the next block at their seats. If there are no sticks, the children draw the shape in their notebooks and put dots on the corners. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a triangle on the board. How many corners does it have? Show on your fingers.",
+    "expected_hi": "3",
+    "listen_for": [],
+    "shows_hi": "The child can count the corners of a shape one by one.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two shapes on the board: 1) a square with all sides equal 2) a rectangle with two long sides and two short sides. Which one is the square? Show 1 or 2 fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can tell the difference between a square and a rectangle.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect 8 sticks (or broom sticks) for each pair.",
+   "Keep space free on the board to draw a triangle, a square, a rectangle and a circle."
+  ],
+  "worksheet": {
+   "instructions_hi": "Draw each shape in your notebook and put a dot on each corner.",
+   "instructions_en": "Draw each shape in your notebook and put a dot on each corner.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "The child makes a triangle, a square and a rectangle with sticks and says how many sides and corners each has.",
+    "task_en": "The child makes a triangle, a square and a rectangle with sticks and says how many sides and corners each has.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "sticks",
+     "broom sticks",
+     "leaf stalks"
+    ],
+    "look_for": {
+     "achieved_hi": "Makes all three shapes, states sides and corners correctly, tells square from rectangle.",
+     "partial_hi": "Correct for triangle and square but confuses the rectangle.",
+     "not_yet_hi": "Cannot count sides or corners.",
+     "achieved_en": "Makes all three shapes, states sides and corners correctly, tells square from rectangle.",
+     "partial_en": "Correct for triangle and square but confuses the rectangle.",
+     "not_yet_en": "Cannot count sides or corners."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a triangle and put a dot on each corner.",
+     "answer": "3 corners",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a square and put a small line on each side.",
+     "answer": "4 sides",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a rectangle and colour both long sides.",
+     "answer": "2 long sides",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "item_type": "symbol_grid",
+     "grid": [
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "small",
+       "colour": null
+      },
+      {
+       "s": "○",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "△",
+       "size": "big",
+       "colour": null
+      },
+      {
+       "s": "□",
+       "size": "big",
+       "colour": null
+      }
+     ],
+     "target": {
+      "s": "△"
+     },
+     "problem_hi": "Draw a circle around all the shapes with three corners.",
+     "answer": "3 (boxes 1, 4, 7)",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "matches": [
+      1,
+      4,
+      7
+     ],
+     "board_hi": "big △  big □  small ○  small △  small □  big ○  big △  big □"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "4fb13b7d5637",
+  "cost_usd": 0.0122
+ }
+}

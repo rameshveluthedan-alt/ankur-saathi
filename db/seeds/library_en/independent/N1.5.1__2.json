@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.5.1__2",
+ "skill_id": "N1.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "title_hi": "Shape cards: count the sides and corners",
+  "source": "kit",
+  "materials_hi": [
+   "One set of shape cards for every 4 children: 8 cards, each with one shape drawn on it (2 triangles, 2 squares, 2 rectangles, 1 circle, 1 pentagon); on the back of each card, the number of sides and corners is written small in pencil",
+   "A slate or notebook for each child",
+   "15 small sticks for each group"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one set of shape cards to every 4 children. Have them make a pile with the cards face down. Tell the children: 'Take turns to pick up one card. Everyone counts the sides and corners of that shape and writes two numbers on the slate: first the sides, then the corners. Then turn the card over and check with the numbers written on the back.' Have them finish all 8 cards in the same way. For the circle card, the children write 0 sides, 0 corners.",
+  "extras_hi": [
+   "Shape pairs: Have the children spread out all the cards face up. Tell the children: 'Make pairs of shapes that have the same number of sides.' The children make pairs like triangle-triangle and square-rectangle, and write the number of sides for each pair on their slates.",
+   "Shapes with sticks: Tell the children: 'Make a triangle with sticks, then make a square.' After each shape, the children count how many sticks they used and write the number on the slate: triangle 3, square 4.",
+   "Which card is it?: One child secretly picks a card and says: 'It has 4 corners' or 'It has 3 sides'. The other children find that shape's card and pick it up. Play until everyone has had a turn."
+  ],
+  "check_hi": "After each card, the children turn the card over and check their slates against the numbers on the back. If the numbers are different, they put a finger on the shape, touch each corner and count again, and correct the slate. In the sticks part, the children work in pairs, count the sides of each other's shapes and check."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ca7518372272",
+  "cost_usd": 0.0122
+ }
+}

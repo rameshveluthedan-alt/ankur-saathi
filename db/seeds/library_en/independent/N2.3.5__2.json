@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.5__2",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Word problem cards: read, solve, match",
+  "source": "kit",
+  "materials_hi": [
+   "Word problem cards: 12 (on thick paper, one problem on each card and its number in the corner at the back)",
+   "Answer cards: 12 (one number on each card; these are the answers to the problems)",
+   "A slate or a notebook for each child",
+   "An envelope or a box to keep the cards in"
+  ],
+  "board_hi": "",
+  "core_hi": "Place cards 1 to 6 in the middle of the group. Keep the answer cards face down in a separate pile. Tell the children: 'Pick up one card at a time, read the problem, and solve it in the tens-ones box on your slate. Then find your answer among the answer cards and place it next to the problem.'\nCard 1: Ram has 34 marbles. He got 25 more marbles. How many marbles does he have now? (Answer 59)\nCard 2: A basket had 68 mangoes. 23 mangoes were sold. How many mangoes are left now? (Answer 45)\nCard 3: A class has 27 boys and 36 girls. How many children are there altogether? (Answer 63)\nCard 4: Seema had 52 rupees. She bought a notebook for 17 rupees. How many rupees are left with her now? (Answer 35)\nCard 5: There were 45 birds in a tree. 38 more came. How many birds are there now? (Answer 83)\nCard 6: There were 71 people on a bus. 26 people got off. How many people are on the bus now? (Answer not 45, 71 - 26 = 45; keep answer card 45 twice)",
+  "extras_hi": [
+   "Give cards 7 and 8. 'Read it and first say: do we add or subtract? Then solve it.'\nCard 7: A shop had 46 pens. 29 more pens came. How many pens are there now? (Answer 75)\nCard 8: 90 plants had to be planted in a field. 54 have been planted. How many more plants have to be planted? (Answer 36)",
+   "Give cards 9 and 10. 'Solve it in pairs, then look at each other's slates.'\nCard 9: Meena read 38 pages on Monday and 44 pages on Tuesday. How many pages did she read altogether? (Answer 82)\nCard 10: A bag had 63 balls. 48 balls were given away. How many balls are left? (Answer 15)\nCard 9 and Card 10 answers are for the teacher.",
+   "Give cards 11 and 12.\nCard 11: At the village fair, 57 people came in the morning and 39 people came in the evening. How many people came altogether? (Answer 96)\nCard 12: Ravi had 85 stamps. He gave 47 stamps to a friend. How many stamps are left now? (Answer 38)"
+  ],
+  "check_hi": "Each answer card matches only one problem. The children turn the problem card over and look at the answer written on the back. If the answer is different, they solve it again on the slate: check the carry in addition and the borrow in subtraction. At the end, put all the cards in the envelope."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c1d05539a5a6",
+  "cost_usd": 0.0144
+ }
+}

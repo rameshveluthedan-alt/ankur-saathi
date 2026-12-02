@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__train_station",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "train station",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "eea18568072c",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Our Village Railway Station",
+  "title_en": "Our Village Railway Station",
+  "theme": "train station",
+  "board_hi": "Draw a small station in the middle of the board: a platform, a bench on it and a board above it that says 'Rampur Station'. Next to the platform, draw a train with four coaches. On each coach, draw an empty circle where the number of passengers can be written. In one corner of the platform, draw a tea and snacks shop. Next to it, write four things, and leave an empty space after each thing for its price:\n• Tea ₹___\n• Samosa ₹___\n• Banana ₹___\n• Water bottle ₹___\nAlso draw a ticket window, and next to it leave space to write 'Ticket ₹___'. These numbers and prices can be changed to match the day's work.",
+  "narration_hi": "Look, this is Rampur Station in our village. A train has just come and stopped here. People are sitting in the coaches, and there is a big crowd at the tea and snacks shop on the platform. Today we will help everyone at this station work out numbers and prices.",
+  "opening_question_hi": "Have any of you ever been on a train or gone to a station? What did you see there?",
+  "closing_question_hi": "What things did we work out at the station today? The next time you go to a station, what would you like to count?",
+  "materials_hi": [
+   "Chalk or a marker to write on the board",
+   "A duster, to change the numbers on the coaches and the prices at the shop"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0c9bc0c7362e",
+  "cost_usd": 0.009
+ }
+}

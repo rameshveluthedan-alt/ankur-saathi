@@ -1,0 +1,123 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.4__normal__medium",
+ "skill_id": "N2.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T05:59:53Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write 10, 20, 30 on the board and count while putting down bundles of ten sticks one at a time: 'Look, each time ten more are added.' Then write 5, 10, 15, 20 and count while showing the five fingers of your hand. In the same way, count 2, 4, 6, 8 while putting down pebbles in pairs.",
+   "we_do_hi": "Count in 2s with the children from 2 to 20; each time one child says the next number on the board, then everyone repeats. After this, count in 5s from 5 to 50 and in 10s from 10 to 100. Stop in between and ask: 'What is the next number?'",
+   "you_do_hi": "Give each pair bundles of ten sticks; where there are no bundles, give a mix of pebbles, seeds and bottle caps. In each pair, one child makes heaps of 2, 5 or 10 and says the count aloud, the other listens, then they change turns; if there are no things, they do the worksheet sums in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 35, 40, 45, ___. Which number goes in the blank?",
+    "expected_hi": "50",
+    "listen_for": [],
+    "shows_hi": "The child finds the next number when counting in 5s.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 14, 16, 18, ___. Which number goes in the blank?",
+    "expected_hi": "20",
+    "listen_for": [],
+    "shows_hi": "The child can count on in 2s.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 10 bundles of ten sticks (TLM-001); if you do not have them, collect about 30 pebbles, seeds or bottle caps for each pair.",
+   "Write on the board before the class: 10, 20, 30 and 5, 10, 15, 20 and 2, 4, 6, 8."
+  ],
+  "worksheet": {
+   "instructions_hi": "Continue the skip-counting pattern in each row and fill the blanks.",
+   "instructions_en": "Continue the skip-counting pattern in each row and fill the blanks.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child makes groups of objects or stick bundles and skip counts aloud by 2s, 5s and 10s.",
+    "task_en": "The child makes groups of objects or stick bundles and skip counts aloud by 2s, 5s and 10s.",
+    "kit_materials_hi": [
+     "Bundles of ten sticks"
+    ],
+    "local_materials_hi": [
+     "Pebbles",
+     "Seeds",
+     "Bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "Skip counts by 2s, 5s and 10s to 100 without help.",
+     "partial_hi": "Correct with 2s and 10s but errors with 5s, or stops after 50.",
+     "not_yet_hi": "Cannot continue beyond the first five terms.",
+     "achieved_en": "Skip counts by 2s, 5s and 10s to 100 without help.",
+     "partial_en": "Correct with 2s and 10s but errors with 5s, or stops after 50.",
+     "not_yet_en": "Cannot continue beyond the first five terms."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "10, 20, 30, ___, ___",
+     "answer": "40, 50",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "2, 4, 6, ___, ___",
+     "answer": "8, 10",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "55, 60, 65, ___, ___",
+     "answer": "70, 75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "30, 32, 34, ___, ___",
+     "answer": "36, 38",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "50, 60, ___, ___, 90",
+     "answer": "70, 80",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "756f16dce28a",
+  "cost_usd": 0.0107
+ }
+}

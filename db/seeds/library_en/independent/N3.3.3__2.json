@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.3__2",
+ "skill_id": "N3.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Times-table card matching game",
+  "source": "kit",
+  "materials_hi": [
+   "For every two children, a set of 20 cards: 10 question cards and 10 answer cards (make them from old cardboard or thick paper)",
+   "A slate or notebook for each child",
+   "An envelope for each pair, with an answer slip inside"
+  ],
+  "board_hi": "",
+  "core_hi": "Before the class, make question cards for each pair: 3 × 4, 6 × 7, 8 × 5, 9 × 3, 7 × 7, 4 × 6, 10 × 8, 2 × 9, 5 × 6, 8 × 9. Make their answer cards separately: 12, 42, 40, 27, 49, 24, 80, 18, 30, 72. Tell the children: 'Spread all the cards face down on the desk. Take turns to turn over two cards. If a question and its right answer match, keep the pair. If they do not match, turn both cards face down again.' When all the pairs are made, each child writes their pairs in the notebook, like 6 × 7 = 42.",
+  "extras_hi": [
+   "Give another set. Question cards: 7 × 8, 9 × 6, 4 × 9, 3 × 7, 6 × 8, 5 × 9, 2 × 7, 10 × 6, 8 × 3, 9 × 9. Answer cards: 56, 54, 36, 21, 48, 45, 14, 60, 24, 81. Tell the children: 'Play the matching game like before, then write your pairs in your notebook.'",
+   "Give only answer cards: 63, 32, 35, 16, 90. Tell the children: 'One partner turns over an answer card. The other partner writes a multiplication on the slate that has this answer, like 7 × 9 for 63. Then change turns.' On the answer slip, write the right multiplications for each card: 63 = 7 × 9; 32 = 4 × 8; 35 = 5 × 7; 16 = 2 × 8 or 4 × 4; 90 = 9 × 10.",
+   "From the question cards, keep the table of 8 separate: 8 × 2 to 8 × 10, 9 cards. Tell the children: 'Mix the cards and keep them face down. Turn over one card at a time and say its answer to your partner. Your partner writes the answer on the slate. Then put all the cards in order and write the full table in your notebook.'"
+  ],
+  "check_hi": "Put an answer slip in each pair's envelope, with the right multiplication and answer for each set written on it. Tell the children: 'After the game, check each line in your notebook with the slip. Put a ✓ on each right line. Count each wrong line again with your partner and correct it.'"
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e424baf8a119",
+  "cost_usd": 0.0092
+ }
+}

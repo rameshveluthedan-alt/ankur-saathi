@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.5__2",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:02:08Z",
+ "content": {
+  "title_hi": "Division cards: share and make groups",
+  "source": "kit",
+  "materials_hi": [
+   "1 card set for every 4 children: 12 question cards (on thick paper), with the answer written on the back of each card",
+   "100 pebbles or 100 sticks for every 4 children (in one bag)",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "",
+  "core_hi": "Make the card sets beforehand. Write the question on the front of each card and the answer on the back:\n• Share 12 pebbles equally among 3 children. How many does each child get? (Back: 4)\n• Share 20 pebbles equally among 4 children. How many does each child get? (Back: 5)\n• Make groups of 2 from 18 pebbles. How many groups? (Back: 9)\n• Make groups of 6 from 24 pebbles. How many groups? (Back: 4)\n• Share 30 pebbles equally among 5 children. How many does each child get? (Back: 6)\n• Make groups of 7 from 28 pebbles. How many groups? (Back: 4)\nGive one set and a bag of pebbles to every 4 children. Tell the children: 'One child picks up a card from the top and reads it aloud. Everyone shares or makes groups with the pebbles, then writes the division sentence on the slate, like 12 ÷ 3 = 4. Then turn the card over and check the answer. Next time, the next child picks up the card.' Do these 6 cards first.",
+  "extras_hi": [
+   "Do the next 3 cards in the set, still counting with pebbles: 'Each time, write the division sentence on your slate.'\n• Share 36 pebbles equally among 4 children (Back: 9)\n• Make groups of 8 from 40 pebbles (Back: 5)\n• Share 45 pebbles equally among 9 children (Back: 5)",
+   "The last 3 cards in the set, with bigger numbers: 'Make heaps of 10 pebbles and count, then share.'\n• Share 60 pebbles equally among 10 children (Back: 6)\n• Make groups of 8 from 72 pebbles (Back: 9)\n• Share 56 pebbles equally among 7 children (Back: 8)",
+   "Game without pebbles: 'Put all the cards face down. Take turns to pick up a card, write the answer on your slate without pebbles, then turn the card over and check. If your answer is right, keep the card. If it is wrong, share again with pebbles and put the card back in the middle.' Then solve these three in the notebook: 48 ÷ 6, 81 ÷ 9, 100 ÷ 10."
+  ],
+  "check_hi": "The answer is written on the back of each card: the children check their answer against it. If the answer is different, the children share again with pebbles and see that each share has the same number of pebbles and no pebble is left over. The children check the answers to the notebook sums (8, 9, 10) by multiplying, for example 6 × 8 = 48."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1bf87487c319",
+  "cost_usd": 0.0101
+ }
+}

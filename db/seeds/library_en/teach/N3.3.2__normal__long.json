@@ -1,0 +1,130 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.2__normal__long",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a95506153733",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Last time we saw that when the top digit is smaller, we borrow one from the next place.' Draw a hundreds-tens-ones box on the board, write 352 − 127 and say: 'Look, we cannot take 7 from 2. So we borrow one ten from the 5 tens: cut 5 and write 4, and 2 becomes 12.' Then do 12 − 7 = 5, 4 − 2 = 2, 3 − 1 = 2 and write the answer 225. Ask the children: 'After borrowing, how many were left in the tens column?'",
+   "we_do_hi": "Write 541 − 263 on the board and ask the children at each step: 'In the ones, can we take 3 from 1? From where will we borrow?' When the children answer, cut the 4 tens and write 3, make 1 into 11, 11 − 3 = 8. Then in the tens, we cannot take 6 from 3, so borrow from the hundreds: 13 − 6 = 7. At the end, write 4 − 2 = 2 and have the children say the answer 278. Clearly show the cut digit at each borrow.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. Those who finish early, do the other sums.' Tell them to cut the top digit and write the new digit when they borrow. Walk around and see how the children handle the 0 in the tens in sum 3, which borrows two times."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 263 − 145",
+    "expected_hi": "118",
+    "listen_for": [],
+    "shows_hi": "The child can borrow for the ones and make the tens digit one less.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Which is the answer to 433 − 175? 1) 258  2) 342. Show 1 or 2 on your fingers.",
+    "expected_hi": "1) 258",
+    "listen_for": [],
+    "shows_hi": "The child borrows in two places and does not swap the top and bottom digits to subtract.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds-tens-ones box on the board beforehand.",
+   "Each child should have a slate or a blank notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract each problem. If the top digit is smaller, borrow from the next place: cross out that digit and write the new one.",
+   "instructions_en": "Subtract each problem. If the top digit is smaller, borrow from the next place: cross out that digit and write the new one.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "463 − 128 = ___",
+    "answer": "335",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "4",
+    "row1_t": "6",
+    "row1_o": "3",
+    "row2_h": "1",
+    "row2_t": "2",
+    "row2_o": "8",
+    "answer_h": "3",
+    "answer_t": "3",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "375 − 148",
+     "answer": "227",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "624 − 381",
+     "answer": "243",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "812 − 456 = ___",
+     "answer": "356",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "530 − 274 = ___",
+     "answer": "256",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "946 − 579 = ___",
+     "answer": "367",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "The school library had 425 books. 168 books were given to the children to read. How many books are left in the library?",
+     "answer": "257",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "53ab4b5ca805",
+  "cost_usd": 0.0101
+ }
+}

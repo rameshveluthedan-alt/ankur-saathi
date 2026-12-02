@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.4-M1__short",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "N2.3.4-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2371a13d7b0a",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt to subtract with borrowing.' Write 53 - 26 in the tens-ones box on the board and first show the wrong way: in the ones column 6 - 3 = 3, in the tens column 5 - 2 = 3, answer 33, then say: 'Look, 3 is on top and 6 is below; we must subtract from the top number, not the other way round.' Now do the same sum the right way: borrow one from the tens, 5 becomes 4, ones 13 - 6 = 7, tens 4 - 2 = 2, answer 27; rub out the wrong working so only the right way stays on the board, and ask: 'If the ones column has 3 on top and 6 below, what will we do first?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet; those who finish early can do the rest of the sums.' In this short time, get sum 1 started; the groups finish the rest of the sums at their seats. In the usual round of the class, first calmly check the notebooks of the children who subtracted the wrong way round in the ones column, without naming anyone; if more than a quarter of the children are wrong in show-me, show the same step again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 61 - 24",
+    "expected_hi": "37",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M1",
+      "misconception_name_hi": "Smaller-from-larger reversal in ones column",
+      "misconception_name_en": "Smaller-from-larger reversal in ones column",
+      "detect_en": "In ones column, child always subtracts the smaller digit from the larger regardless of position. Tens column is unchanged (no borrowing attempted). Very common and persistent.",
+      "wrong_answer_hi": "43"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "What is the answer to 85 - 49: 1) 36  2) 44? Show 1 or 2 on your fingers.",
+    "expected_hi": "1) 36",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M1",
+      "misconception_name_hi": "Smaller-from-larger reversal in ones column",
+      "misconception_name_en": "Smaller-from-larger reversal in ones column",
+      "detect_en": "In ones column, child always subtracts the smaller digit from the larger regardless of position. Tens column is unchanged (no borrowing attempted). Very common and persistent.",
+      "wrong_answer_hi": "2) 44"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a tens-ones box on the board and write 53 - 26 in it beforehand.",
+   "Keep 5 bundles of ten sticks and 10 loose sticks nearby, to show borrowing again if needed."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract. If the top ones digit is smaller, borrow one ten and reduce the tens digit by one.",
+   "instructions_en": "Subtract. If the top ones digit is smaller, borrow one ten and reduce the tens digit by one.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "64 - 29 = ___",
+    "answer": "35",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "6",
+    "row1_o": "4",
+    "row2_t": "2",
+    "row2_o": "9",
+    "answer_t": "3",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "43 - 15",
+     "answer": "28",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "81 - 37",
+     "answer": "44",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "63 - 47 = ___",
+     "answer": "16",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "75 - 38 = ___",
+     "answer": "37",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "50 - 24 = ___",
+     "answer": "26",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A notebook has 84 pages. 46 pages are filled. How many pages are empty?",
+     "answer": "38",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "581d60e28c15",
+  "cost_usd": 0.0101
+ }
+}

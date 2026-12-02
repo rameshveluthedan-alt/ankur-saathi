@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.5.1__normal__long",
+ "skill_id": "N3.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ada21d1ba8c4",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'When two lines meet at a point, they make an angle.' Show the corner of a notebook and say: 'This is a right angle, a perfectly straight corner.' Draw a clock on the board and show the hands at 3 o'clock (right angle), then at 1 o'clock (smaller than the notebook corner: acute angle) and at 4 o'clock (bigger than the notebook corner: obtuse angle). Each time, put the notebook corner between the hands and compare.",
+   "we_do_hi": "Draw the clock hands on the board at 9 o'clock, 2 o'clock and 5 o'clock, one at a time. Each time, the children hold up their notebook corner in the air and compare. Then ask them: 'Is the corner the same, smaller or bigger?' After that, decide the name together with the class: right angle, acute angle or obtuse angle. Teach the finger signs: 1 finger for a right angle, 2 for an acute angle, 3 for an obtuse angle.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' The children compare with their notebook corner and write the name of each angle. Walk around and see who is guessing without checking with the corner."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "The clock shows 8 o'clock. What is the angle between the hands? 1) right angle 2) acute angle 3) obtuse angle. Show with your fingers.",
+    "expected_hi": "3 (obtuse angle)",
+    "listen_for": [],
+    "shows_hi": "The child knows an angle bigger than a right angle.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "The clock shows 11 o'clock. What is the angle between the hands? 1) right angle 2) acute angle 3) obtuse angle.",
+    "expected_hi": "2 (acute angle)",
+    "listen_for": [],
+    "shows_hi": "The child knows an angle smaller than a right angle.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep space on the board to draw a big clock with hands.",
+   "Make sure each child has a notebook, so that its corner can be used to check angles."
+  ],
+  "worksheet": {
+   "instructions_hi": "Compare each angle with the corner of your notebook and write its name: right, acute or obtuse.",
+   "instructions_en": "Compare each angle with the corner of your notebook and write its name: right, acute or obtuse.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "What angle is the corner of a book? ___",
+     "answer": "right angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The clock shows 7 o'clock. The angle between the hands: ___",
+     "answer": "obtuse angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "The clock shows 10 o'clock. The angle between the hands: ___",
+     "answer": "acute angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write the name of an angle that is smaller than a right angle: ___",
+     "answer": "acute angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write the name of an angle that is bigger than a right angle: ___",
+     "answer": "obtuse angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "What angle is the corner of a square tile? ___",
+     "answer": "right angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c2f9c3adf2d9",
+  "cost_usd": 0.0492
+ }
+}

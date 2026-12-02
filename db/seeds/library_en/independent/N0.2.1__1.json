@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.1__1",
+ "skill_id": "N0.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "c470c4c7ba98",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "title_hi": "Counting Chain: Say and Count from 1 to 20",
+  "source": "board",
+  "materials_hi": [
+   "20 pebbles (or 20 sticks) for every two children",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "Draw 20 circles in one long row on the board, from left to right.\nWrite 1 below the first circle and 20 below the last circle.\nDraw a picture of clapping hands in the corner of the board (a sign to clap while counting).",
+  "core_hi": "The children sit in pairs. Give each pair 20 pebbles.\n• The first child puts the pebbles in a line, one by one, and says a number softly for each pebble: 'One, two, three...', up to twenty.\n• The second child listens carefully and keeps putting a finger on each pebble.\n• Then they swap roles: the second child picks up the pebbles and counts from 1 to 20.\nTell the children: 'Say only one number for each pebble. Do not skip any number.'",
+  "extras_hi": [
+   "Clap counting: The two children in a pair take turns to say one number each and clap once for each number. The first child says 'one', the second says 'two', the first says 'three'... like this up to twenty. Then the second child starts from 'one'.",
+   "Counting from the middle: One child points (from a distance) to any circle on the board. The other child starts counting from there and goes up to twenty. For example, from 6 to 20, from 11 to 20, from 14 to 20. Do this three times, starting from a new place each time.",
+   "Pebble ladder: Each child draws small standing lines on their slate from 1 to 10 and says the numbers while drawing. Then they draw more lines from 11 to 20. At the end, they count all the lines once more from 1 to 20."
+  ],
+  "check_hi": "After each count, the pair checks: did the last pebble get the number 'twenty'? If pebbles are left over or there are too few, both children count again together from one. They can also check by moving a finger along the circles on the board: 20 is written below the last circle."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "af5af30cbbb8",
+  "cost_usd": 0.0089
+ }
+}

@@ -1,0 +1,5790 @@
+{
+ "batches": [
+  {
+   "collected": "2026-12-02T07:34:31Z",
+   "created": "2026-12-02T07:29:55Z",
+   "estimate_usd": 0.25,
+   "id": "msgbatch_01DBmB3hRV5LQXtpf53YgQUi",
+   "map": {
+    "t221c4022bd5115e8685c98bc": [
+     "N2.3.2-M1__long",
+     "N2.3.2-M1__medium",
+     "N2.3.2-M1__short",
+     "N2.3.2-M2__long",
+     "N2.3.2-M2__medium",
+     "N2.3.2-M2__short"
+    ],
+    "t5fdd1b255d32b6718d22a800": [
+     "N2.3.2-M3__long",
+     "N2.3.2-M3__medium",
+     "N2.3.2-M3__short",
+     "N2.3.2-M4__long",
+     "N2.3.2-M4__medium",
+     "N2.3.2-M4__short"
+    ],
+    "t825b9f4256405836de3fee90": [
+     "N2.3.2__1",
+     "N2.3.2__2",
+     "N2.3.2__normal__long",
+     "N2.3.2__normal__medium",
+     "N2.3.2__normal__short",
+     "numeracy__N2.3.2"
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "requests": 3,
+   "status": "collected"
+  },
+  {
+   "collected": "2026-12-02T08:09:00Z",
+   "created": "2026-12-02T08:01:39Z",
+   "estimate_usd": 6.47,
+   "id": "msgbatch_01GTmiLu9ekPvFqmh7PVX8QC",
+   "map": {
+    "t014f27995db924950df11f2d": [
+     "numeracy__N1.4.2"
+    ],
+    "t01d5d8a28d28198e58fb2f93": [
+     "N2.3.4-M1__long",
+     "N2.3.4-M1__medium",
+     "N2.3.4-M1__short",
+     "N2.3.4-M2__long",
+     "N2.3.4-M2__medium",
+     "N2.3.4-M2__short"
+    ],
+    "t0878a0b9a541917affc458ad": [
+     "numeracy__water_from_the_well"
+    ],
+    "t089b07f3422a9344e7e3ad12": [
+     "N2.2.3__1",
+     "N2.2.3__2",
+     "N2.2.3__normal__long",
+     "N2.2.3__normal__medium",
+     "N2.2.3__normal__short",
+     "numeracy__N2.2.3"
+    ],
+    "t0a5d5231d7a45a895e419ae2": [
+     "numeracy__N0.5.1"
+    ],
+    "t0b1e8bd6f772cb79c29a11e6": [
+     "N2.3.5__normal__long",
+     "N2.3.5__normal__medium",
+     "N2.3.5__normal__short",
+     "numeracy__N2.3.5"
+    ],
+    "t0b67b8a2f684a935fad5b2d6": [
+     "N3.3.1__normal__long",
+     "N3.3.1__normal__medium",
+     "N3.3.1__normal__short",
+     "numeracy__N3.3.1"
+    ],
+    "t10328bd08247c990260ac819": [
+     "N0.2.2-M2__medium",
+     "N0.2.2-M2__short",
+     "N0.2.2-M3__long",
+     "N0.2.2-M3__medium",
+     "N0.2.2-M3__short"
+    ],
+    "t13fc71d3676a670ba85874a2": [
+     "N1.4.2__1",
+     "N1.4.2__2",
+     "N1.4.2__normal__long",
+     "N1.4.2__normal__medium",
+     "N1.4.2__normal__short"
+    ],
+    "t1677a5a4ab2b6c6a63959282": [
+     "numeracy__N0.1.3"
+    ],
+    "t1d0b9519462e63f87a099d9b": [
+     "numeracy__tailor_s_shop"
+    ],
+    "t1f8fa9be8a0b5e96466327d6": [
+     "numeracy__N1.3.3"
+    ],
+    "t2049f3bc5c9e8545efba79bd": [
+     "N3.6.1__1",
+     "N3.6.1__2",
+     "N3.6.1__normal__long",
+     "N3.6.1__normal__medium"
+    ],
+    "t221c4022bd5115e8685c98bc": [
+     "N2.3.2-M1__long",
+     "N2.3.2-M1__medium",
+     "N2.3.2-M1__short",
+     "N2.3.2-M2__long",
+     "N2.3.2-M2__medium",
+     "N2.3.2-M2__short"
+    ],
+    "t25228f7b3c932bc93282b568": [
+     "N3.2.3__1",
+     "N3.2.3__2",
+     "N3.2.3__normal__long",
+     "N3.2.3__normal__medium",
+     "N3.2.3__normal__short",
+     "numeracy__N3.2.3"
+    ],
+    "t290b1698884a702d7d2f2024": [
+     "numeracy__festival_sweets"
+    ],
+    "t293cc3c7c045e58d8cf59339": [
+     "N3.2.1__1",
+     "N3.2.1__2",
+     "N3.2.1__normal__long",
+     "N3.2.1__normal__medium",
+     "N3.2.1__normal__short",
+     "numeracy__N3.2.1"
+    ],
+    "t2a52effb4f9b0012e3000206": [
+     "N1.4.1__1",
+     "N1.4.1__2",
+     "N1.4.1__normal__long",
+     "N1.4.1__normal__medium"
+    ],
+    "t2c8d72084de000e622468587": [
+     "N1.3.1__normal__medium",
+     "N1.3.1__normal__short",
+     "numeracy__N1.3.1",
+     "numeracy__N1.3.1__extra"
+    ],
+    "t2dbe3df0437d3e37931b890d": [
+     "N2.3.4-M3__long",
+     "N2.3.4-M3__medium",
+     "N2.3.4-M3__short",
+     "N2.3.4__1",
+     "N2.3.4__2",
+     "N2.3.4__normal__long"
+    ],
+    "t3105f28a8601a95ef7940089": [
+     "numeracy__kitchen_and_cooking"
+    ],
+    "t3130c1675d0b17f82fee5662": [
+     "N2.4.2__1",
+     "N2.4.2__2",
+     "N2.4.2__normal__long",
+     "N2.4.2__normal__medium",
+     "N2.4.2__normal__short"
+    ],
+    "t31d79048a58829139543a2ca": [
+     "numeracy__N0.1.1"
+    ],
+    "t34ed45129eeb3a289f6f1237": [
+     "N0.1.3__1",
+     "N0.1.3__2",
+     "N0.1.3__normal__long",
+     "N0.1.3__normal__medium",
+     "N0.1.3__normal__short"
+    ],
+    "t363965b3edfc25c6d0f70ec4": [
+     "N2.2.4__1",
+     "N2.2.4__2",
+     "N2.2.4__normal__long",
+     "N2.2.4__normal__medium",
+     "N2.2.4__normal__short",
+     "numeracy__N2.2.4"
+    ],
+    "t3b60fbd03add6af1f52628bf": [
+     "N3.5.2-M1__long",
+     "N3.5.2-M1__medium",
+     "N3.5.2-M1__short",
+     "N3.5.2__1"
+    ],
+    "t3b6c45334d99d1901b717d82": [
+     "N1.3.1-M1__long",
+     "N1.3.1-M1__medium",
+     "N1.3.1-M1__short",
+     "N1.3.1-M2__long",
+     "N1.3.1-M2__medium",
+     "N1.3.1-M2__short"
+    ],
+    "t3c52b81ce4e2b50c7de1f726": [
+     "numeracy__village_fair"
+    ],
+    "t3cbf36f704a1a3360a28da7e": [
+     "N0.1.2__1",
+     "N0.1.2__2",
+     "N0.1.2__normal__long",
+     "N0.1.2__normal__medium",
+     "N0.1.2__normal__short",
+     "numeracy__N0.1.2"
+    ],
+    "t3de11a6a3beb208e35599fa2": [
+     "numeracy__building_a_hut"
+    ],
+    "t40e049835d764dda009b4dfa": [
+     "N2.2.1__1",
+     "N2.2.1__2",
+     "N2.2.1__normal__long",
+     "N2.2.1__normal__medium",
+     "N2.2.1__normal__short",
+     "numeracy__N2.2.1",
+     "numeracy__N2.2.1__extra"
+    ],
+    "t4379d7c98e8641d3b4d664c8": [
+     "N3.4.3__1",
+     "N3.4.3__2",
+     "N3.4.3__normal__long",
+     "N3.4.3__normal__medium"
+    ],
+    "t43b5d69664fd4c8b98198b86": [
+     "N1.2.4__1",
+     "N1.2.4__2",
+     "N1.2.4__normal__long",
+     "N1.2.4__normal__medium",
+     "N1.2.4__normal__short",
+     "numeracy__N1.2.4"
+    ],
+    "t4a82a052d366c8f21937e0f6": [
+     "N2.4.1__1",
+     "N2.4.1__2",
+     "N2.4.1__normal__long",
+     "N2.4.1__normal__medium",
+     "N2.4.1__normal__short"
+    ],
+    "t4b446af6ccfa7c7388c2752a": [
+     "N1.3.2__normal__medium",
+     "N1.3.2__normal__short",
+     "numeracy__N1.3.2"
+    ],
+    "t53695a7897c6d2c68cd39a7f": [
+     "N3.3.2__1",
+     "N3.3.2__2",
+     "N3.3.2__normal__long",
+     "N3.3.2__normal__medium",
+     "N3.3.2__normal__short",
+     "numeracy__N3.3.2"
+    ],
+    "t547cb2aff8d547285e5c9b3a": [
+     "N1.5.2__1",
+     "N1.5.2__2",
+     "N1.5.2__normal__long",
+     "N1.5.2__normal__medium",
+     "N1.5.2__normal__short"
+    ],
+    "t54ec3b259e2cd96333b2ad5f": [
+     "N1.2.3-M1__long",
+     "N1.2.3-M1__medium",
+     "N1.2.3-M1__short",
+     "N1.2.3-M2__long",
+     "N1.2.3-M2__medium",
+     "N1.2.3-M2__short"
+    ],
+    "t55a827f3bb4fdaffd0ccfc58": [
+     "N1.2.6__1",
+     "N1.2.6__2",
+     "N1.2.6__normal__long",
+     "N1.2.6__normal__medium",
+     "N1.2.6__normal__short",
+     "numeracy__N1.2.6"
+    ],
+    "t5642e4313b48a4e782d3648c": [
+     "N1.2.2__1",
+     "N1.2.2__2",
+     "N1.2.2__normal__long",
+     "N1.2.2__normal__medium",
+     "N1.2.2__normal__short",
+     "numeracy__N1.2.2"
+    ],
+    "t56684203085eedc1259a6377": [
+     "N1.1.1__1",
+     "N1.1.1__2",
+     "N1.1.1__normal__long",
+     "N1.1.1__normal__medium",
+     "N1.1.1__normal__short",
+     "numeracy__N1.1.1"
+    ],
+    "t5a7a7322729cbe4f62815805": [
+     "N0.2.3-M2__short",
+     "N0.2.3__1",
+     "N0.2.3__2",
+     "N0.2.3__normal__long",
+     "N0.2.3__normal__medium",
+     "N0.2.3__normal__short",
+     "numeracy__N0.2.3"
+    ],
+    "t5b41f4c2a7204cc50fc014c0": [
+     "N2.5.1__1",
+     "N2.5.1__2",
+     "N2.5.1__normal__long",
+     "N2.5.1__normal__medium"
+    ],
+    "t5c0f72c562dda086fd83d4e0": [
+     "N2.3.1-M1__long",
+     "N2.3.1-M1__medium",
+     "N2.3.1-M1__short",
+     "N2.3.1__1",
+     "N2.3.1__2",
+     "N2.3.1__normal__long",
+     "N2.3.1__normal__medium"
+    ],
+    "t5d56890484097ce993bad21d": [
+     "N2.4.3__1",
+     "N2.4.3__2",
+     "N2.4.3__normal__long",
+     "N2.4.3__normal__medium",
+     "N2.4.3__normal__short"
+    ],
+    "t5e2afaf5b1ba48b2d3853ad4": [
+     "numeracy__N3.3.6__extra"
+    ],
+    "t5fdd1b255d32b6718d22a800": [
+     "N2.3.2-M3__long",
+     "N2.3.2-M3__medium",
+     "N2.3.2-M3__short",
+     "N2.3.2-M4__long",
+     "N2.3.2-M4__medium",
+     "N2.3.2-M4__short"
+    ],
+    "t60783a6721ec6809e38ab41b": [
+     "N3.3.4__1",
+     "N3.3.4__2",
+     "N3.3.4__normal__long",
+     "N3.3.4__normal__medium",
+     "N3.3.4__normal__short",
+     "numeracy__N3.3.4"
+    ],
+    "t60c2ba0f62797612f3273323": [
+     "numeracy__bird_watching"
+    ],
+    "t61099be8ad317cfdf37c66d0": [
+     "N1.2.3__1",
+     "N1.2.3__2",
+     "N1.2.3__normal__long",
+     "N1.2.3__normal__medium",
+     "N1.2.3__normal__short",
+     "numeracy__N1.2.3"
+    ],
+    "t617e33643be843e1b80779e2": [
+     "numeracy__N1.5.1"
+    ],
+    "t61bd974a7c1b3196593b8b69": [
+     "N3.5.2__2",
+     "N3.5.2__normal__long",
+     "N3.5.2__normal__medium",
+     "N3.5.2__normal__short",
+     "numeracy__N3.5.2"
+    ],
+    "t61e2edd93440fdbfb129a1da": [
+     "numeracy__train_station"
+    ],
+    "t6515f3bb7cbba536574783ea": [
+     "N0.5.1__1",
+     "N0.5.1__2",
+     "N0.5.1__normal__long",
+     "N0.5.1__normal__medium",
+     "N0.5.1__normal__short"
+    ],
+    "t651d3048c9633add60be2b70": [
+     "N2.3.6__1",
+     "N2.3.6__2",
+     "N2.3.6__normal__long",
+     "N2.3.6__normal__medium",
+     "N2.3.6__normal__short",
+     "numeracy__N2.3.6"
+    ],
+    "t67dc027e869b6979e0be975d": [
+     "numeracy__wedding_preparations"
+    ],
+    "t6c79e453aa91ea2a51cccd56": [
+     "N2.5.1__normal__short",
+     "numeracy__N2.5.1"
+    ],
+    "t73021da68451c40600782a5f": [
+     "numeracy__rain_and_puddles"
+    ],
+    "t7330ebf7aa0302750f4e3f0b": [
+     "N0.2.2-M1__long",
+     "N0.2.2-M1__medium",
+     "N0.2.2-M1__short",
+     "N0.2.2-M2__long"
+    ],
+    "t750b5ac941b044a7416e5aee": [
+     "N1.3.1-M3__long",
+     "N1.3.1-M3__medium",
+     "N1.3.1-M3__short",
+     "N1.3.1__1",
+     "N1.3.1__2",
+     "N1.3.1__normal__long"
+    ],
+    "t7929deb8642cef9f78a37d9a": [
+     "N1.5.1__1",
+     "N1.5.1__2",
+     "N1.5.1__normal__long",
+     "N1.5.1__normal__medium",
+     "N1.5.1__normal__short"
+    ],
+    "t816f12516c26a5614d9f1743": [
+     "numeracy__milk_collection"
+    ],
+    "t825b9f4256405836de3fee90": [
+     "N2.3.2__1",
+     "N2.3.2__2",
+     "N2.3.2__normal__long",
+     "N2.3.2__normal__medium",
+     "N2.3.2__normal__short",
+     "numeracy__N2.3.2"
+    ],
+    "t8333bd57450bd1470bf5a115": [
+     "N2.3.4__normal__medium",
+     "N2.3.4__normal__short",
+     "numeracy__N2.3.4",
+     "numeracy__N2.3.4__extra"
+    ],
+    "t8594b9494bfd2d575639302b": [
+     "N0.1.1__1",
+     "N0.1.1__2",
+     "N0.1.1__normal__long",
+     "N0.1.1__normal__medium",
+     "N0.1.1__normal__short"
+    ],
+    "t85c7404a11f84e076f95243a": [
+     "N1.2.4-M1__long",
+     "N1.2.4-M1__medium",
+     "N1.2.4-M1__short",
+     "N1.2.4-M2__long",
+     "N1.2.4-M2__medium",
+     "N1.2.4-M2__short"
+    ],
+    "t87ed2a3d4719d468b663464a": [
+     "numeracy__bangle_stall"
+    ],
+    "t8807643693363dab142a763a": [
+     "numeracy__village_market"
+    ],
+    "t8a125fdd8d6c0e15708c29a5": [
+     "numeracy__kite_making"
+    ],
+    "t8d916479a7c62b5e92c28455": [
+     "N3.4.2__1",
+     "N3.4.2__2",
+     "N3.4.2__normal__long",
+     "N3.4.2__normal__medium",
+     "N3.4.2__normal__short"
+    ],
+    "t913feef5d4cd14c2139a9f2d": [
+     "numeracy__N2.4.3"
+    ],
+    "t933e47dc79eed1abc6bbdaaa": [
+     "numeracy__tree_planting"
+    ],
+    "t9a2361b4d262b6c75ce680f6": [
+     "N2.2.2-M1__long",
+     "N2.2.2-M1__medium",
+     "N2.2.2-M1__short",
+     "N2.2.2-M2__long",
+     "N2.2.2-M2__medium",
+     "N2.2.2-M2__short"
+    ],
+    "t9a67b88962087f0e0e88de38": [
+     "numeracy__N2.4.1"
+    ],
+    "t9d6b56355f2fe83d6eac0a51": [
+     "N2.3.3__1",
+     "N2.3.3__2",
+     "N2.3.3__normal__long",
+     "N2.3.3__normal__medium",
+     "N2.3.3__normal__short",
+     "numeracy__N2.3.3"
+    ],
+    "t9dd763d690c1b42de6aef3e9": [
+     "numeracy__N3.4.2"
+    ],
+    "t9ec99ef7299b00e248662027": [
+     "N2.3.1__normal__short",
+     "numeracy__N2.3.1"
+    ],
+    "ta7122da38f61f36a563fc2c9": [
+     "N3.3.4-M1__long",
+     "N3.3.4-M1__medium",
+     "N3.3.4-M1__short",
+     "N3.3.4-M2__long",
+     "N3.3.4-M2__medium",
+     "N3.3.4-M2__short"
+    ],
+    "ta7a2c521d8a6597ff6a351c4": [
+     "numeracy__N2.4.2",
+     "numeracy__N2.4.2__extra"
+    ],
+    "ta7bca38e1b6efa6a5f441783": [
+     "N0.2.4__1",
+     "N0.2.4__2",
+     "N0.2.4__normal__long",
+     "N0.2.4__normal__medium",
+     "N0.2.4__normal__short",
+     "numeracy__N0.2.4",
+     "numeracy__N0.2.4__extra"
+    ],
+    "tab3470c34d72a96ccd2e83b2": [
+     "numeracy__N3.4.1"
+    ],
+    "tae84b5d68b0c3f32b29016ea": [
+     "N3.3.6-M1__long",
+     "N3.3.6-M1__medium",
+     "N3.3.6-M1__short",
+     "N3.3.6__1"
+    ],
+    "tb12898ffe6cb8f434d7a2211": [
+     "N3.2.2__1",
+     "N3.2.2__2",
+     "N3.2.2__normal__long",
+     "N3.2.2__normal__medium",
+     "N3.2.2__normal__short",
+     "numeracy__N3.2.2"
+    ],
+    "tb2a7483e29a3ad5fa33ffb8e": [
+     "N2.3.5-M2__medium",
+     "N2.3.5-M2__short",
+     "N2.3.5__1",
+     "N2.3.5__2"
+    ],
+    "tb365459e85c562f13366e278": [
+     "numeracy__farm_harvest"
+    ],
+    "tb4bfa16d9b258ecaf7ba7c0e": [
+     "numeracy__bus_journey"
+    ],
+    "tb4dc7ebe53d233db074245cd": [
+     "numeracy__fishing_pond"
+    ],
+    "tbb014db30ee2c0638bfb49c5": [
+     "N3.3.6__2",
+     "N3.3.6__normal__long",
+     "N3.3.6__normal__medium",
+     "N3.3.6__normal__short",
+     "numeracy__N3.3.6"
+    ],
+    "tbd969016551facf1e6af42f4": [
+     "numeracy__cricket_match"
+    ],
+    "tbead67c7b850edcb6478f995": [
+     "N3.5.1__1",
+     "N3.5.1__2",
+     "N3.5.1__normal__long",
+     "N3.5.1__normal__medium",
+     "N3.5.1__normal__short"
+    ],
+    "tc00ed720bef1fb8ed49a959e": [
+     "numeracy__post_office"
+    ],
+    "tc18e68416244ef3bf621cf77": [
+     "N1.3.2-M1__long",
+     "N1.3.2-M1__medium",
+     "N1.3.2-M1__short",
+     "N1.3.2__1",
+     "N1.3.2__2",
+     "N1.3.2__normal__long"
+    ],
+    "tc19d40dc76f24a01ce682b61": [
+     "N3.6.2__normal__short",
+     "numeracy__N3.6.2"
+    ],
+    "tc2751809ba52850629ca9172": [
+     "N3.3.3__1",
+     "N3.3.3__2",
+     "N3.3.3__normal__long",
+     "N3.3.3__normal__medium",
+     "N3.3.3__normal__short",
+     "numeracy__N3.3.3"
+    ],
+    "tc2aad127713ee395315995f9": [
+     "numeracy__N1.5.2",
+     "numeracy__N1.5.2__extra"
+    ],
+    "tc368e73a8a5ba60aefc28b5a": [
+     "N1.2.5__1",
+     "N1.2.5__2",
+     "N1.2.5__normal__long",
+     "N1.2.5__normal__medium",
+     "N1.2.5__normal__short",
+     "numeracy__N1.2.5"
+    ],
+    "tc43eb94ab8d5b0d0698495c9": [
+     "N3.4.3__normal__short",
+     "numeracy__N3.4.3"
+    ],
+    "tc46da4aa41db5dc2d999f9d6": [
+     "N3.3.5-M1__long",
+     "N3.3.5-M1__medium",
+     "N3.3.5-M1__short",
+     "N3.3.5-M2__long",
+     "N3.3.5-M2__medium",
+     "N3.3.5-M2__short"
+    ],
+    "tc9ad1d3d9e707d694d8d3902": [
+     "N3.4.1__1",
+     "N3.4.1__2",
+     "N3.4.1__normal__long",
+     "N3.4.1__normal__medium",
+     "N3.4.1__normal__short"
+    ],
+    "tc9f1614a7b2b2b2e66bc1060": [
+     "numeracy__N3.5.1"
+    ],
+    "tcb6547bb2e1b1f2dc2882d23": [
+     "N3.3.3-M1__long",
+     "N3.3.3-M1__medium",
+     "N3.3.3-M1__short",
+     "N3.3.3-M2__long",
+     "N3.3.3-M2__medium",
+     "N3.3.3-M2__short"
+    ],
+    "tcc570462177cc349c7e460b7": [
+     "N1.2.1__1",
+     "N1.2.1__2",
+     "N1.2.1__normal__long",
+     "N1.2.1__normal__medium",
+     "N1.2.1__normal__short",
+     "numeracy__N1.2.1",
+     "numeracy__N1.2.1__extra"
+    ],
+    "tcd36b11db691c4f701b938db": [
+     "N2.2.2__1",
+     "N2.2.2__2",
+     "N2.2.2__normal__long",
+     "N2.2.2__normal__medium",
+     "N2.2.2__normal__short",
+     "numeracy__N2.2.2",
+     "numeracy__N2.2.2__extra"
+    ],
+    "tcddfcc12d2efe0d53304235a": [
+     "N3.3.5__1",
+     "N3.3.5__2",
+     "N3.3.5__normal__long",
+     "N3.3.5__normal__medium",
+     "N3.3.5__normal__short",
+     "numeracy__N3.3.5"
+    ],
+    "td0d77bb4bc973f2ff4c2088d": [
+     "N0.2.2__1",
+     "N0.2.2__2",
+     "N0.2.2__normal__long",
+     "N0.2.2__normal__medium",
+     "N0.2.2__normal__short",
+     "numeracy__N0.2.2"
+    ],
+    "td7276ea283ce899aa7db53ed": [
+     "N3.6.1__normal__short",
+     "numeracy__N3.6.1"
+    ],
+    "td8287c88d84a5d58479c2479": [
+     "numeracy__school_garden"
+    ],
+    "tda16c9a1b2c95333762a45c7": [
+     "N3.6.2__1",
+     "N3.6.2__2",
+     "N3.6.2__normal__long",
+     "N3.6.2__normal__medium"
+    ],
+    "tdbca86fff40d2435a4cbc554": [
+     "numeracy__classroom_library"
+    ],
+    "tdbd4ae1b655512234ec7ffbd": [
+     "N0.2.1__1",
+     "N0.2.1__2",
+     "N0.2.1__normal__long",
+     "N0.2.1__normal__medium",
+     "N0.2.1__normal__short",
+     "numeracy__N0.2.1",
+     "numeracy__N0.2.1__extra"
+    ],
+    "te5a75ab57209695df3c6749c": [
+     "numeracy__school_sports_day"
+    ],
+    "ted40983d00752443056e2615": [
+     "N1.4.1__normal__short",
+     "numeracy__N1.4.1"
+    ],
+    "tf3fa26ae2ad755c6ec6f3d8d": [
+     "N0.2.3-M1__long",
+     "N0.2.3-M1__medium",
+     "N0.2.3-M1__short",
+     "N0.2.3-M2__long",
+     "N0.2.3-M2__medium"
+    ],
+    "tf69cc088787d6726d38cf545": [
+     "N2.3.5-M1__long",
+     "N2.3.5-M1__medium",
+     "N2.3.5-M1__short",
+     "N2.3.5-M2__long"
+    ],
+    "tf724c123dbb9a0b1126dd293": [
+     "N1.3.3__1",
+     "N1.3.3__2",
+     "N1.3.3__normal__long",
+     "N1.3.3__normal__medium",
+     "N1.3.3__normal__short"
+    ],
+    "tf9e0b8364045c06942b10dcf": [
+     "numeracy__shop_counting_stock"
+    ],
+    "tfb2b9019e72412cb62ee5268": [
+     "numeracy__school_canteen"
+    ],
+    "tfd46d42c46516424e6bd7c95": [
+     "N2.6.1__1",
+     "N2.6.1__2",
+     "N2.6.1__normal__long",
+     "N2.6.1__normal__medium",
+     "N2.6.1__normal__short",
+     "numeracy__N2.6.1"
+    ],
+    "tfed5c16d7548d600c8111370": [
+     "N3.3.1-M1__long",
+     "N3.3.1-M1__medium",
+     "N3.3.1-M1__short",
+     "N3.3.1__1",
+     "N3.3.1__2"
+    ]
+   },
+   "model": "claude-opus-5-5",
+   "requests": 119,
+   "status": "collected"
+  }
+ ],
+ "format": 1,
+ "medium": "en",
+ "pieces": {
+  "N0.1.1__1": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): the chalk rings on the floor (घेरे) are 'rings', so they are not confused with the circle shape cards (गोले).",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "0a2099e47d01",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.1__2": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "502ffac9c389",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.1__normal__long": {
+   "cost_usd": 0.0133,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "e7d0ffbd0b18",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.1__normal__medium": {
+   "cost_usd": 0.0133,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "abb6f445f07d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.1__normal__short": {
+   "cost_usd": 0.0133,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "db6d91f9d408",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.2__1": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "da3d5d1e965b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.2__2": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "3dc5f494a497",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.2__normal__long": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "870fc457d96b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.2__normal__medium": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "f1be15fc11c8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.2__normal__short": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "246b5bae9955",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.1.3__1": {
+   "cost_usd": 0.0143,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "e44ef4e2dc10",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.1.3__2": {
+   "cost_usd": 0.0143,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "7d15c4104993",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.1.3__normal__long": {
+   "cost_usd": 0.0143,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "1774960e95c4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.1.3__normal__medium": {
+   "cost_usd": 0.0143,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "f0ab1220cf62",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.1.3__normal__short": {
+   "cost_usd": 0.0143,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "8c5111232776",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.1__1": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "af5af30cbbb8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.1__2": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "6f118d1b07c0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.1__normal__long": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "3c16aa1a7023",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.1__normal__medium": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "018a341691ef",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.1__normal__short": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "7fe831093c72",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M1__long": {
+   "cost_usd": 0.0151,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "8301402cd147",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M1__medium": {
+   "cost_usd": 0.0151,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "e6617e36a15d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M1__short": {
+   "cost_usd": 0.0151,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "fe166f9066e3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M2__long": {
+   "cost_usd": 0.0151,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "bce97e70f0f7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M2__medium": {
+   "cost_usd": 0.0479,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "b56eaf311fa9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M2__short": {
+   "cost_usd": 0.043,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "18d5e1263063",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M3__long": {
+   "cost_usd": 0.0481,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "9aa498021772",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M3__medium": {
+   "cost_usd": 0.0501,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "274ea2a713d3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2-M3__short": {
+   "cost_usd": 0.0484,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "5b1cbb57741d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.2__1": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "9c66ee79fa94",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.2__2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "fd2857712e58",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.2__normal__long": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "a1420d38021d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.2__normal__medium": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "d7ba33584d71",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.2__normal__short": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "0f500b9b3ab8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M1__long": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "e6f38f6a12d5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M1__medium": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "cf1d1619e907",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M1__short": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "d22770a78c26",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M2__long": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "192dd8d2c76c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M2__medium": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "1de966434a0c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.3-M2__short": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "c10b2d590fc0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.3__1": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "e76fbd962662",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.3__2": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "8b47ccdb605f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.3__normal__long": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "6dc10d50a18c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.3__normal__medium": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "edd5ff14242e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.3__normal__short": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "dd8a6a0ea900",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.2.4__1": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "9fae437f4bf9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.4__2": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "81e7c57af695",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.4__normal__long": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "d1d652986ef8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.4__normal__medium": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "199cfed023b1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.2.4__normal__short": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "1d31f375bcd4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N0.5.1__1": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "7d536c2bea5f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.5.1__2": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "e33ef80748d8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.5.1__normal__long": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "e8448bf4e349",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.5.1__normal__medium": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "422f185f6aea",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N0.5.1__normal__short": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "d7c531ddc4bd",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.1.1__1": {
+   "cost_usd": 0.0385,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "8790922899da",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.1.1__2": {
+   "cost_usd": 0.0403,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "5ca30072489a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.1.1__normal__long": {
+   "cost_usd": 0.031,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "809d370e0c43",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.1.1__normal__medium": {
+   "cost_usd": 0.0352,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "3b386e3957a8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.1.1__normal__short": {
+   "cost_usd": 0.0308,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "564ec68fb1bb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.1__1": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "01ddbc53eaa4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.1__2": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "efb3082866d1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.1__normal__long": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "654cb711899f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.1__normal__medium": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "3f871055c30b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.1__normal__short": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "7e893f553da2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.2.2__1": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "cbb002f47f92",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.2__2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "6fc36954d904",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.2__normal__long": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "22a04878f298",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.2__normal__medium": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "780c51e2c1de",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.2__normal__short": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "71f5efa4e767",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M1__long": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "4d67bcf41f17",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M1__medium": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "91e37142898b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M1__short": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "3796859b796d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M2__long": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "57f947f569fe",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M2__medium": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "0009b5ccafe8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3-M2__short": {
+   "cost_usd": 0.0114,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "d06dd55d4588",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.3__1": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "51e92678e26d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.3__2": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "8341f5b71de0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.3__normal__long": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "1dd862cf63aa",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.3__normal__medium": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "2137c601d876",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.3__normal__short": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "dd4ed1b882cf",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M1__long": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "86fdf6b5719e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M1__medium": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "d21947bfdea5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M1__short": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "460a32fd5698",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M2__long": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "520a80e6a5f2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M2__medium": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "fbccc0cd1959",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4-M2__short": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "f200724ad67c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.4__1": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "fed342ed9e61",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.4__2": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "f8f9d0b8e471",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.4__normal__long": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "f9f97ebd8087",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.4__normal__medium": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "8b96369f60b9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.4__normal__short": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "132a10662fff",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.5__1": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "5aa9d05213ee",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.5__2": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "d81302e71e16",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.5__normal__long": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "f47a85d68a0e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.5__normal__medium": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "546d181481bf",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.5__normal__short": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "5a9d86b0d9a3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.2.6__1": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "9269aac5f4f8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.6__2": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "9b022ae18107",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.6__normal__long": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "270d80e7cd1b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.6__normal__medium": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "7c6f25bf68a1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.2.6__normal__short": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "70d8dcabacbd",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.1-M1__long": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "41dcb7f823d2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M1__medium": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "0d148c6892b6",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M1__short": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "dcb358fccc93",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M2__long": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "26d76386a5e5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M2__medium": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "810041122061",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M2__short": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "56977c8f47e1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M3__long": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "1164096b13b9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M3__medium": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "412020eba745",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1-M3__short": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "c9a071a4f8d3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1__1": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "60496fba046e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1__2": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "ffd425dfae9e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1__normal__long": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "8947af3897a2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.1__normal__medium": {
+   "cost_usd": 0.006,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "3db358619f4a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.3.1__normal__short": {
+   "cost_usd": 0.006,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "1f71daf5c875",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.3.2-M1__long": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "4516f4062452",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2-M1__medium": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "178d1f3c9bb7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2-M1__short": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "0e10c707ddb1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2__1": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "137648de03b8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2__2": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "59f813f899c3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2__normal__long": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "9126b4232fd9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.3.2__normal__medium": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "450a895ec86f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.2__normal__short": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "f8b141e8c2ce",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.3__1": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "ce0368cdae81",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.3__2": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "6f97b748b105",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.3__normal__long": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "2764382f1265",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.3__normal__medium": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "ecf3c5920c93",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.3.3__normal__short": {
+   "cost_usd": 0.0133,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "5237330767b4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.4.1__1": {
+   "cost_usd": 0.0149,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "aea2c4b2d44d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.4.1__2": {
+   "cost_usd": 0.0149,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "974acebc480f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.4.1__normal__long": {
+   "cost_usd": 0.0149,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "217008bb08e3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.4.1__normal__medium": {
+   "cost_usd": 0.0149,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "7d50adb08ba4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.4.1__normal__short": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "973243e9d4f0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.4.2__1": {
+   "cost_usd": 0.0124,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "e96f422ab597",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.4.2__2": {
+   "cost_usd": 0.0124,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "e9314f08f1b3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.4.2__normal__long": {
+   "cost_usd": 0.0124,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "505351d65a33",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.4.2__normal__medium": {
+   "cost_usd": 0.0124,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "deafbcf10d9c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.4.2__normal__short": {
+   "cost_usd": 0.0124,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "a996657da315",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N1.5.1__1": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "c99f658f0031",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.5.1__2": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "ca7518372272",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.5.1__normal__long": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "432c1deab427",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.5.1__normal__medium": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "4fb13b7d5637",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.5.1__normal__short": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "d101198fb771",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N1.5.2__1": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "01d73ff8c782",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.5.2__2": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "e0f03370c2c1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.5.2__normal__long": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "e5ca75fdce47",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.5.2__normal__medium": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "edcd03621f2c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N1.5.2__normal__short": {
+   "cost_usd": 0.0134,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "b26af9929d52",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.2.1__1": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "b683339357ce",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.1__2": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "945183b3aa61",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.1__normal__long": {
+   "cost_usd": 0.0089,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "f5e9253f4f92",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.1__normal__medium": {
+   "cost_usd": 0.0089,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "5d5b36fbc7a3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.1__normal__short": {
+   "cost_usd": 0.0089,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "d659ee3bbbe5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M1__long": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "52a0bac4590b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M1__medium": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "e1840be1d24c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M1__short": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "67c328dc8578",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M2__long": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "472d3f45f6ce",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M2__medium": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "cd8d436e86db",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2-M2__short": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "b795b15234e7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.2__1": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "0ee1c9a51ff0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.2__2": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "ecde13d80ab9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.2__normal__long": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "04e868b80995",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.2__normal__medium": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "0f43f150a556",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.2__normal__short": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "d780aed9070f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.3__1": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "3e5cd083f471",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.3__2": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "c5b17f00e299",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.3__normal__long": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "f9d58e2378df",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.3__normal__medium": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "67c7b66450d6",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.3__normal__short": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "214f9fc45ecf",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.2.4__1": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "b9b90f74e093",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.4__2": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "b2c59a5f7c09",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.4__normal__long": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "c495a5627092",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.4__normal__medium": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "756f16dce28a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.2.4__normal__short": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "b34fd75cfc6f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.1-M1__long": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "ba410529678a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1-M1__medium": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "e61ced52a28f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1-M1__short": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "9072a14c6bad",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1__1": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "82383bc51bf0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1__2": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "bac9199ba309",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1__normal__long": {
+   "cost_usd": 0.0087,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "2ff85b26fa99",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1__normal__medium": {
+   "cost_usd": 0.0087,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "8aca16d29773",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.1__normal__short": {
+   "cost_usd": 0.0072,
+   "domain_id": null,
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "8f874aec79b8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M1__long": {
+   "cost_usd": 0.021,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "f619d15691bb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.2-M1__medium": {
+   "cost_usd": 0.021,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "55d247f2db78",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.2-M1__short": {
+   "cost_usd": 0.021,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "1752841196d4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.2-M2__long": {
+   "cost_usd": 0.0513,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "03b7f8f88aba",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.2-M2__medium": {
+   "cost_usd": 0.021,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "7271b1ee0034",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.2-M2__short": {
+   "cost_usd": 0.021,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "c66f88480cfe",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.2-M3__long": {
+   "cost_usd": 0.049,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "3d8cae531e9f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M3__medium": {
+   "cost_usd": 0.0198,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "d0222e402dce",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M3__short": {
+   "cost_usd": 0.0198,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "ff5e35ecd671",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M4__long": {
+   "cost_usd": 0.0198,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "2a925548224b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M4__medium": {
+   "cost_usd": 0.0448,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "a9f63367346f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2-M4__short": {
+   "cost_usd": 0.0198,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "63f219a262ec",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.2__1": {
+   "cost_usd": 0.0178,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "f3be6a6f1bcb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.2__2": {
+   "cost_usd": 0.0178,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "0776eae7f725",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.2__normal__long": {
+   "cost_usd": 0.0178,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "28861151ead0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.2__normal__medium": {
+   "cost_usd": 0.0178,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "125106399472",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.2__normal__short": {
+   "cost_usd": 0.0178,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "d0c3f2fed947",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.3__1": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "57dd0319767e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.3__2": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "a155184c8750",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.3__normal__long": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "92cd5fe6867f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.3__normal__medium": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "9eafeefc9567",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.3__normal__short": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "04224b66c8e9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.4-M1__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "b5aabc25eb53",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M1__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "2ff1e3bf430d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M1__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "581d60e28c15",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M2__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "942de977bacb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M2__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "ef17d3b0a454",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M2__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "0ddc8b893baa",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M3__long": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "70f75568e531",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M3__medium": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "102006676eff",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4-M3__short": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "33a022bcc2f2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4__1": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "b6e77356ee61",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4__2": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "74a2686bee9f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4__normal__long": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "7aa861b06ba1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.4__normal__medium": {
+   "cost_usd": 0.0071,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "1a4f4078482b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.4__normal__short": {
+   "cost_usd": 0.0071,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "e138597da17d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.5-M1__long": {
+   "cost_usd": 0.0153,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "203d692ed3d4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.5-M1__medium": {
+   "cost_usd": 0.0153,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "b6d558ddca46",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.5-M1__short": {
+   "cost_usd": 0.0153,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "e30a6552f851",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.5-M2__long": {
+   "cost_usd": 0.0153,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "f39a026c72cc",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N2.3.5-M2__medium": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "47a5661d3495",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.5-M2__short": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "afea1537eff7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.5__1": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "1ab7cba115b0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.5__2": {
+   "cost_usd": 0.0144,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "c1d05539a5a6",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.3.5__normal__long": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "6c2930a94aa8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.5__normal__medium": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "9ea02f44e082",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.5__normal__short": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "70ff1e488394",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.6__1": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "ba5990217ea0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.6__2": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "e5821dd70e8c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.6__normal__long": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "3e6fc18f0bb0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.6__normal__medium": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "8165dad4e954",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.3.6__normal__short": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "0be56d2fd5fa",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.1__1": {
+   "cost_usd": 0.0129,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "67d90367b48a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.1__2": {
+   "cost_usd": 0.0129,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "42ab102b8837",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.1__normal__long": {
+   "cost_usd": 0.0129,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "0dbd79ec5571",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.1__normal__medium": {
+   "cost_usd": 0.0129,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "7fcee48d83c3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.1__normal__short": {
+   "cost_usd": 0.0129,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "650e0fa50cd9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.2__1": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "7f6fbb17b731",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.2__2": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "5f3cad878cc9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.2__normal__long": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "00ee03a18a65",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.2__normal__medium": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "ebd634ab4865",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.2__normal__short": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "10346dfb2b5d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N2.4.3__1": {
+   "cost_usd": 0.0131,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "1ed8679dcc21",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.3__2": {
+   "cost_usd": 0.0131,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "07626910aff4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.3__normal__long": {
+   "cost_usd": 0.0131,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "e360980ba847",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.3__normal__medium": {
+   "cost_usd": 0.0131,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "c460f91be233",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.4.3__normal__short": {
+   "cost_usd": 0.0131,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "3dcbe9681879",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.5.1__1": {
+   "cost_usd": 0.0459,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "8b15761c2dd6",
+   "status": "ok",
+   "updated": "2026-12-02T08:05:01Z"
+  },
+  "N2.5.1__2": {
+   "cost_usd": 0.0408,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "5ae5c5ef43e2",
+   "status": "ok",
+   "updated": "2026-12-02T08:05:07Z"
+  },
+  "N2.5.1__normal__long": {
+   "cost_usd": 0.05,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "919642db61e5",
+   "status": "ok",
+   "updated": "2026-12-02T08:05:15Z"
+  },
+  "N2.5.1__normal__medium": {
+   "cost_usd": 0.0522,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "d299c2974b56",
+   "status": "ok",
+   "updated": "2026-12-02T08:05:25Z"
+  },
+  "N2.5.1__normal__short": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "10944dca58f3",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.6.1__1": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "0c13b4980420",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.6.1__2": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "91e033812191",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.6.1__normal__long": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "ae30e0187a60",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.6.1__normal__medium": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "f5e995183368",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N2.6.1__normal__short": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "31d6a69d8068",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.1__1": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "cf167d2f0429",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.1__2": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "65f9a91884da",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.1__normal__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "25f3f1119c6d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.1__normal__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "d00fe5b75746",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.1__normal__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "ed2fa99e2b3d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.2__1": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "b5791742bfaf",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.2.2__2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "55fdd2e7f240",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.2.2__normal__long": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "619f45d31ef9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.2.2__normal__medium": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "d398c7b9f481",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.2.2__normal__short": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "a7a89fef8dff",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.2.3__1": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "fb3adf3dc948",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.3__2": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "d44fb0f1b674",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.3__normal__long": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "e0c9b861642f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.3__normal__medium": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "bce2a9baeaac",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.2.3__normal__short": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "8d19829f694d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.1-M1__long": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "a58b86c4d0ff",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.1-M1__medium": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "5f6193e03966",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.1-M1__short": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "6b462a2b2eb9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.1__1": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "6a10cb0a2609",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.1__2": {
+   "cost_usd": 0.0105,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): the 0-9 cards are 'digit cards', as in the other skills; the pairs add ones first, then tens, then hundreds (the Hindi said hundreds, tens, ones: fixed there too).",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "deeeaf408a7f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.1__normal__long": {
+   "cost_usd": 0.0088,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "4d3aa4262f1d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.1__normal__medium": {
+   "cost_usd": 0.0088,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "fe225f0a33b5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.1__normal__short": {
+   "cost_usd": 0.0088,
+   "domain_id": null,
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "a8fcd8a59482",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.2__1": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "5ad8ba780136",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.2__2": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "a13dea3fad18",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.2__normal__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "53ab4b5ca805",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.2__normal__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "ee791670fcb8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.2__normal__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "3321f4c2ca96",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.3-M1__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "044e3f35c8a4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3-M1__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "581820d60ab5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3-M1__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "aadd1e6d5b2c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3-M2__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "4bdfb2f098bd",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3-M2__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "e39171eb1e3e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3-M2__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "194bf6ecd089",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.3__1": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "ccdf66ffe095",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.3.3__2": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "e424baf8a119",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.3.3__normal__long": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "19cb8d67aa37",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.3.3__normal__medium": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "f09cbe0f3c5a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.3.3__normal__short": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "1da9fc9874fa",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.3.4-M1__long": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "2f3174210797",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4-M1__medium": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "60121c342995",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4-M1__short": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "35a708c51b71",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4-M2__long": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "254c422c8669",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4-M2__medium": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "bd3af691a3e6",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4-M2__short": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "5117ef516f8c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.4__1": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "697c2574f064",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.4__2": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "2d4d95bd7e30",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.4__normal__long": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "400157cfc92b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.4__normal__medium": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "0c709af930ef",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.4__normal__short": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "15c70d4c512d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.5-M1__long": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "0c7ec0ff6100",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5-M1__medium": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "c20ae71431b0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5-M1__short": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "813fb4b50db7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5-M2__long": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "51c1b378643c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5-M2__medium": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "907dd48c627b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5-M2__short": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "667dc0fedb85",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.5__1": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "dbf3ef3e2e63",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.5__2": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "1bf87487c319",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.5__normal__long": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "d6f84b993b0b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.5__normal__medium": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "b58940260238",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.5__normal__short": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "b552b89f6411",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.6-M1__long": {
+   "cost_usd": 0.0141,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "00c2dd6e80d9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.6-M1__medium": {
+   "cost_usd": 0.0141,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "2bd74161c5f5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.6-M1__short": {
+   "cost_usd": 0.0141,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "5d72c0b27465",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.6__1": {
+   "cost_usd": 0.0141,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "b0ea0f6fd66c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.3.6__2": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "66e8373af702",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.6__normal__long": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "49943977b2ff",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.6__normal__medium": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "1ae545703600",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.3.6__normal__short": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "5b829c988083",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.1__1": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "3dde6941bff7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.4.1__2": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "51e140739581",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.4.1__normal__long": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "2ea064fd4b60",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.4.1__normal__medium": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "5d88e9a416de",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.4.1__normal__short": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "25c865545693",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.4.2__1": {
+   "cost_usd": 0.0505,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "e2610b756cdf",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.2__2": {
+   "cost_usd": 0.0398,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "70a6e266b4b7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.2__normal__long": {
+   "cost_usd": 0.0471,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "2b1c362894f6",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.2__normal__medium": {
+   "cost_usd": 0.0478,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "da26cf8128d9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.2__normal__short": {
+   "cost_usd": 0.0515,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "7a2cc2262b38",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.4.3__1": {
+   "cost_usd": 0.0148,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "059a43a2dfb8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.4.3__2": {
+   "cost_usd": 0.0148,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "bb8bd278a7a5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.4.3__normal__long": {
+   "cost_usd": 0.0148,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "cfa6c6839fe1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.4.3__normal__medium": {
+   "cost_usd": 0.0148,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "d1f637029f3c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.4.3__normal__short": {
+   "cost_usd": 0.0098,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "1904bd60da4e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.5.1__1": {
+   "cost_usd": 0.0549,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "fb11f9ce7180",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.1__2": {
+   "cost_usd": 0.0423,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "f5d59673528e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.1__normal__long": {
+   "cost_usd": 0.0492,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "c2f9c3adf2d9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.1__normal__medium": {
+   "cost_usd": 0.0489,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "a437d2240917",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.1__normal__short": {
+   "cost_usd": 0.046,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "56d2dae8784a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.2-M1__long": {
+   "cost_usd": 0.0154,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "2f0898d6f54e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.5.2-M1__medium": {
+   "cost_usd": 0.0154,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "d691d1c6e777",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.5.2-M1__short": {
+   "cost_usd": 0.0154,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "reteach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "ae1fbf64b775",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.5.2__1": {
+   "cost_usd": 0.0154,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "c8b651b813eb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "N3.5.2__2": {
+   "cost_usd": 0.0125,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "1b404e707b74",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.2__normal__long": {
+   "cost_usd": 0.0125,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "5f565071a6ee",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.2__normal__medium": {
+   "cost_usd": 0.0125,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "4f5c00383e02",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.5.2__normal__short": {
+   "cost_usd": 0.0125,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "2ea82bfbd31b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.6.1__1": {
+   "cost_usd": 0.0162,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "c30cd6e01a7a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.6.1__2": {
+   "cost_usd": 0.0162,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "97c7cd09a7cd",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.6.1__normal__long": {
+   "cost_usd": 0.0162,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "4efc9ba67a93",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.6.1__normal__medium": {
+   "cost_usd": 0.0162,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "94ecbc19ff69",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.6.1__normal__short": {
+   "cost_usd": 0.0112,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "aaeaf9f48a8f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "N3.6.2__1": {
+   "cost_usd": 0.0505,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "88c8ce5c99f0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.6.2__2": {
+   "cost_usd": 0.0493,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "independent",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "d9b05fefa73e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.6.2__normal__long": {
+   "cost_usd": 0.0526,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "8ea0dc59e137",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.6.2__normal__medium": {
+   "cost_usd": 0.0478,
+   "domain_id": "numeracy",
+   "edited": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "76dceee2ef30",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "N3.6.2__normal__short": {
+   "cost_usd": 0.0099,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "teach",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "5197e5044f56",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N0.1.1": {
+   "cost_usd": 0.0088,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.1",
+   "source_sha": "8ff6165211c9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N0.1.2": {
+   "cost_usd": 0.0111,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.2",
+   "source_sha": "d6eede560435",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N0.1.3": {
+   "cost_usd": 0.0083,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.1.3",
+   "source_sha": "8ff7ad14f959",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N0.2.1": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "329673e5d007",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N0.2.1__extra": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.1",
+   "source_sha": "08cff1c70b42",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N0.2.2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.2",
+   "source_sha": "db66120daf7e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N0.2.3": {
+   "cost_usd": 0.0103,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.3",
+   "source_sha": "6a3d08582b9e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N0.2.4": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "655efa2ba99c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N0.2.4__extra": {
+   "cost_usd": 0.0082,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.2.4",
+   "source_sha": "37789b5e80ed",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N0.5.1": {
+   "cost_usd": 0.0079,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N0.5.1",
+   "source_sha": "fe75666cd780",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.1.1": {
+   "cost_usd": 0.0281,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.1.1",
+   "source_sha": "ddc8d33949dd",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.2.1": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "8b502ce81893",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.2.1__extra": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.1",
+   "source_sha": "fdd0c8f55e2d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.2.2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.2",
+   "source_sha": "55093734aa17",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.2.3": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.3",
+   "source_sha": "ec576e071066",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N1.2.4": {
+   "cost_usd": 0.0095,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.4",
+   "source_sha": "9d1ac1eb6184",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.2.5": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.5",
+   "source_sha": "c93c0d15d90c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N1.2.6": {
+   "cost_usd": 0.0093,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.2.6",
+   "source_sha": "32ada063cd3d",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.3.1": {
+   "cost_usd": 0.006,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "61922a610c0b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.3.1__extra": {
+   "cost_usd": 0.006,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.1",
+   "source_sha": "397c5c0f51da",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.3.2": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.2",
+   "source_sha": "d9391847ccbc",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.3.3": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.3.3",
+   "source_sha": "53acfd91449b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.4.1": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.1",
+   "source_sha": "03ca1d7c9c37",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N1.4.2": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.4.2",
+   "source_sha": "e219549a8c86",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.5.1": {
+   "cost_usd": 0.0091,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.1",
+   "source_sha": "46fe8e6c1832",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N1.5.2": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "44f64ebcb799",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N1.5.2__extra": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N1.5.2",
+   "source_sha": "27c5818ca968",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.2.1": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "c2c6de41de9f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.2.1__extra": {
+   "cost_usd": 0.0089,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.1",
+   "source_sha": "2ecb197481e9",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.2.2": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "414047f22a23",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N2.2.2__extra": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.2",
+   "source_sha": "f61dee0c32ad",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N2.2.3": {
+   "cost_usd": 0.0084,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.3",
+   "source_sha": "ac7454da186f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N2.2.4": {
+   "cost_usd": 0.0107,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.2.4",
+   "source_sha": "1ebe0f6cab46",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.3.1": {
+   "cost_usd": 0.0072,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.1",
+   "source_sha": "743a7d0c2c5f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.3.2": {
+   "cost_usd": 0.0178,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.2",
+   "source_sha": "919025d48928",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N2.3.3": {
+   "cost_usd": 0.0094,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.3",
+   "source_sha": "cca18783c2c5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.3.4": {
+   "cost_usd": 0.0071,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "1ed45f1f5fb0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.3.4__extra": {
+   "cost_usd": 0.0071,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.4",
+   "source_sha": "c386e1b21016",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.3.5": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.5",
+   "source_sha": "dfa674d5eed8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.3.6": {
+   "cost_usd": 0.0109,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.3.6",
+   "source_sha": "aebd163219ad",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.4.1": {
+   "cost_usd": 0.0085,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.1",
+   "source_sha": "5d00c03412bb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.4.2": {
+   "cost_usd": 0.0055,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "c27b8148325a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.4.2__extra": {
+   "cost_usd": 0.0055,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.2",
+   "source_sha": "16c7b3ed0850",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N2.4.3": {
+   "cost_usd": 0.0127,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.4.3",
+   "source_sha": "0ac4640e53da",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N2.5.1": {
+   "cost_usd": 0.0116,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.5.1",
+   "source_sha": "a9f7fbc267df",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N2.6.1": {
+   "cost_usd": 0.0118,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N2.6.1",
+   "source_sha": "a4bc88b779fe",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.2.1": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.1",
+   "source_sha": "00acbc05ea87",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.2.2": {
+   "cost_usd": 0.011,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.2",
+   "source_sha": "4928d4e23167",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.2.3": {
+   "cost_usd": 0.0106,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.2.3",
+   "source_sha": "7d981247d24a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.3.1": {
+   "cost_usd": 0.0088,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.1",
+   "source_sha": "d3c1b3463b7e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.3.2": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.2",
+   "source_sha": "be07b8c13f13",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.3.3": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.3",
+   "source_sha": "dfa590096197",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N3.3.4": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.4",
+   "source_sha": "3c4524c3ded1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.3.5": {
+   "cost_usd": 0.0101,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.5",
+   "source_sha": "688340bc8942",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.3.6": {
+   "cost_usd": 0.0122,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "6a02c2431b09",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.3.6__extra": {
+   "cost_usd": 0.0075,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks_extra",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.3.6",
+   "source_sha": "d71fcece1fd0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.4.1": {
+   "cost_usd": 0.0088,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.1",
+   "source_sha": "6292f026f04c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.4.2": {
+   "cost_usd": 0.0096,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.2",
+   "source_sha": "93ad70478c66",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.4.3": {
+   "cost_usd": 0.0098,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.4.3",
+   "source_sha": "ee15023db851",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__N3.5.1": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.1",
+   "source_sha": "925c6efd1cfa",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.5.2": {
+   "cost_usd": 0.0125,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.5.2",
+   "source_sha": "219c28f3bbba",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__N3.6.1": {
+   "cost_usd": 0.0112,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.1",
+   "source_sha": "6ced743ce7b1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__N3.6.2": {
+   "cost_usd": 0.0099,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "tasks",
+   "model": "claude-opus-5-5",
+   "skill_id": "N3.6.2",
+   "source_sha": "56c2827e315b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__bangle_stall": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "5582f8e3a2d4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__bird_watching": {
+   "cost_usd": 0.0088,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "1a2b838c7f52",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__building_a_hut": {
+   "cost_usd": 0.008,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "566eecf16243",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__bus_journey": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "32a32e0f2c3a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__classroom_library": {
+   "cost_usd": 0.0083,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "6805bcb69e7b",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__cricket_match": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "038267bfb408",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__farm_harvest": {
+   "cost_usd": 0.0088,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "ff682edf4de1",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__festival_sweets": {
+   "cost_usd": 0.0079,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "ff6eda578d9c",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__fishing_pond": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "2d8aad0164e4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__kitchen_and_cooking": {
+   "cost_usd": 0.0073,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "ce5744dae024",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__kite_making": {
+   "cost_usd": 0.0083,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "c8112c4715ca",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:54Z"
+  },
+  "numeracy__milk_collection": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "0198ff386eb8",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__post_office": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "395d1ae632b0",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__rain_and_puddles": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "3e60f13d559f",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__school_canteen": {
+   "cost_usd": 0.0087,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "1e96839ff6eb",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__school_garden": {
+   "cost_usd": 0.0083,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "a0e5590e7de2",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__school_sports_day": {
+   "cost_usd": 0.0086,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "44fd6c1fe60a",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__shop_counting_stock": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "80fd4156ff53",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__tailor_s_shop": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "affb0556fbf4",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__train_station": {
+   "cost_usd": 0.009,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "0c9bc0c7362e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__tree_planting": {
+   "cost_usd": 0.0081,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "e5f75af2a1a5",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__village_fair": {
+   "cost_usd": 0.0092,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "07f9ead61130",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__village_market": {
+   "cost_usd": 0.0077,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "53e6b07e024e",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  },
+  "numeracy__water_from_the_well": {
+   "cost_usd": 0.0075,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "070d25df2a37",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:55Z"
+  },
+  "numeracy__wedding_preparations": {
+   "cost_usd": 0.0083,
+   "domain_id": "numeracy",
+   "fatal": [],
+   "kind": "setting",
+   "model": "claude-opus-5-5",
+   "skill_id": null,
+   "source_sha": "66989bfd89a7",
+   "status": "ok",
+   "updated": "2026-12-02T08:10:56Z"
+  }
+ },
+ "source": "db/seeds/library"
+}

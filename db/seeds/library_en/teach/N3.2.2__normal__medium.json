@@ -1,0 +1,113 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.2__normal__medium",
+ "skill_id": "N3.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "75768fa8fa2f",
+ "created": "2026-11-21T06:01:23Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a thousands-hundreds-tens-ones box on the board and write 2647 in it. Put a finger on each digit and say: 'Look, 2 is in the thousands place, so its value is 2000; the value of 6 is 600, the value of 4 is 40, the value of 7 is 7.' Then write below: 2647 = 2000 + 600 + 40 + 7.",
+   "we_do_hi": "Write 5314 on the board and ask the children the place of each digit, one by one: 'Which digit is in the thousands place? What is its value?' With the children's answers, write the expanded form together: 5000 + 300 + 10 + 4. Then ask: 'If we add all the parts, which number do we get?'",
+   "you_do_hi": "The children do sum 1 of the worksheet in their notebooks; they finish the rest, sums 2 and 3 and then the extra sums, later at their seats. First do sums 1 to 3 of the worksheet; those who finish early do the rest of the sums. Go round the class and check that the places with zero are written correctly."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: 8263. What is the place value of 2 in it?",
+    "expected_hi": "200",
+    "listen_for": [],
+    "shows_hi": "The child finds the value of a digit from its place.",
+    "grounded": false
+   },
+   {
+    "kind": "compute",
+    "question_hi": "Look at the board: 6000 + 400 + 9. Which number is this? Write it on your slate.",
+    "expected_hi": "6409",
+    "listen_for": [],
+    "shows_hi": "The child makes the number from its expanded form and writes zero for the empty tens.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw the thousands-hundreds-tens-ones box on the board before the class.",
+   "Each child has a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at each number carefully. Write the place value of the digit or the expanded form.",
+   "instructions_en": "Look at each number carefully. Write the place value of the digit or the expanded form.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write the expanded form of 4725",
+    "answer": "4000 + 700 + 20 + 5",
+    "show_pv_grid": false,
+    "pv_columns": 3
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write the expanded form of 3846 = ___",
+     "answer": "3000 + 800 + 40 + 6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write the place value of 5 in 6519 = ___",
+     "answer": "500",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write the expanded form of 7040 = ___",
+     "answer": "7000 + 40",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write the place value of 9 in 9152 = ___",
+     "answer": "9000",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "4000 + 600 + 7 = ___",
+     "answer": "4607",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Which digit is in the tens place in 2385? ___",
+     "answer": "8",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d398c7b9f481",
+  "cost_usd": 0.011
+ }
+}

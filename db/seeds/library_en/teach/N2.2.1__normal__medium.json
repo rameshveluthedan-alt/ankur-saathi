@@ -1,0 +1,139 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.1__normal__medium",
+ "skill_id": "N2.2.1",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:37:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a hundreds-tens-ones box on the board and write 346 in it. Put your finger on each digit and say: 'Three hundred forty-six: 3 hundreds, 4 tens, 6 ones.' Then write 405 and say: 'There is nothing in the tens box, so we write 0 there: four hundred five.'",
+   "we_do_hi": "Say: 'Two hundred seventy.' The children say how many hundreds, how many tens and how many ones there are. Then everyone fills 270 in the box together. Next, write 512 on the board and read it with the children, asking the place of each digit.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' Go first to the children who get stuck on the questions with zero. The children finish the rest of the questions at their seats in the next part of the lesson."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: two hundred seven. The children write it in digits on their slates.",
+    "expected_hi": "207",
+    "listen_for": [],
+    "shows_hi": "The child can correctly write a number with a zero in the middle.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 380  2) 308. Which one is 'three hundred eight'? Show 1 or 2 with your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child can tell the difference between the tens place and the ones place.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a big hundreds-tens-ones box on the board beforehand.",
+   "Each child should have a slate or a page in the notebook."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number given in words as a numeral. Keep hundreds, tens and ones in their places.",
+   "instructions_en": "Write each number given in words as a numeral. Keep hundreds, tens and ones in their places.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write two hundred fourteen",
+    "answer": "214",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "2",
+    "row1_t": "1",
+    "row1_o": "4",
+    "row2_h": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_h": "2",
+    "answer_t": "1",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write four hundred thirty-two",
+     "answer": "432",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write six hundred eight",
+     "answer": "608",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write seven hundred fifty = ___",
+     "answer": "750",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write five hundred nineteen = ___",
+     "answer": "519",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write nine hundred three = ___",
+     "answer": "903",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write eight hundred seventy = ___",
+     "answer": "870",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5d5b36fbc7a3",
+  "cost_usd": 0.0089
+ }
+}

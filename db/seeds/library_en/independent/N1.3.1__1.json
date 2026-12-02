@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.1__1",
+ "skill_id": "N1.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1c23605471c6",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Adding with pebbles and writing the answer on the slate",
+  "source": "kit",
+  "materials_hi": [
+   "A small bag of 18 pebbles for every two children (number of bags: the number of children in the group divided by 2, rounded up)",
+   "A slate and chalk for every child",
+   "Addition sums written on the board"
+  ],
+  "board_hi": "Part 1:\n• 4 + 3\n• 6 + 2\n• 5 + 5\n• 7 + 4\n• 8 + 6\n• 9 + 3\nPart 2:\n• 2 + 7\n• 6 + 6\n• 8 + 5\nPart 3:\n• 3 + ___ = 9\n• 7 + ___ = 12\n• ___ + 8 = 15\nPart 4:\n• 6 + 9\n• 8 + 8\n• 7 + 9\n• 9 + 9",
+  "core_hi": "Give each pair a bag of pebbles. Tell the children: 'Look at the Part 1 sums on the board. Put as many pebbles as the first number in one pile. Put as many pebbles as the second number in another pile. Then put both piles together, count them and write the answer on your slate.' One child puts the pebbles, the other counts and writes. After each sum, the two children swap jobs. Do the 6 sums of Part 1.",
+  "extras_hi": [
+   "Part 2: 'Now keep the bigger number in your head and count on the smaller number of pebbles one by one.' The children do 2 + 7, 6 + 6 and 8 + 5 in the same way and write the answers on their slates.",
+   "Part 3: 'Which number goes in the blank? Put as many pebbles as the first number, then keep adding more pebbles until you reach the total. The number of pebbles you added is the answer.' Sums: 3 + ___ = 9, 7 + ___ = 12, ___ + 8 = 15.",
+   "Part 4: 'These are big sums. First make 10 with the pebbles, then count the pebbles that are left.' The children do 6 + 9, 8 + 8, 7 + 9 and 9 + 9 and write the answers on their slates."
+  ],
+  "check_hi": "After each sum, both children in the pair compare their slates. If the answers are different, they count the pebbles again together. Then they check by adding the other way round: if 4 + 3 gave 7, they put pebbles for 3 + 4 and see if the answer is 7 again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "60496fba046e",
+  "cost_usd": 0.0094
+ }
+}

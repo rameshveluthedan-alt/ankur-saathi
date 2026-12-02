@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.2__2",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:59:03Z",
+ "content": {
+  "title_hi": "Counting bag: count and place the card",
+  "source": "kit",
+  "materials_hi": [
+   "A cloth bag or box with 10 pebbles for each pair (3 bags for a group of 5 children)",
+   "A set of number cards 1 to 10 for each pair (big numbers on thick paper, with the same number of dots drawn next to each number)",
+   "An old newspaper or cloth for each pair, to put the pebbles on in a row"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each pair a bag, number cards and a newspaper. Tell the children: 'One child takes some pebbles out of the bag and puts them in a row on the newspaper. The other child touches each pebble, counts them one by one and moves each one to the side. Then put the card for that number next to the pebbles.' Then they swap turns. Count these: 3, 5, 2, 7, 4, 6 pebbles. Each time, put the pebbles back in the bag.",
+  "extras_hi": [
+   "Card to pebbles: Tell the children: 'Put the cards face down. Turn over one card, count out as many pebbles as the number and put them in a row.' Turn over these cards: 8, 1, 9, 5, 10.",
+   "Spread-out pebbles: Tell the children: 'Spread the pebbles on the newspaper, not in a row. Move each pebble to the side after you count it, so that no pebble is counted twice.' Count like this: 6, 9, 4, 8 pebbles. Then put the card for that number.",
+   "Two heaps: Tell the children: 'Make two heaps of pebbles, 4 in one and 7 in the other. Count each heap and put its card next to it.' Then make new heaps: 3 and 9, then 10 and 6. Do not add; count each heap on its own."
+  ],
+  "check_hi": "Tell the children: 'After you put the card, ask your partner to touch and count the pebbles again, one by one. If their count is the same as the number on the card, it is right. If it is different, both of you move each pebble one by one and count again slowly.' They can also check by putting one pebble on each dot on the card."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fd2857712e58",
+  "cost_usd": 0.011
+ }
+}

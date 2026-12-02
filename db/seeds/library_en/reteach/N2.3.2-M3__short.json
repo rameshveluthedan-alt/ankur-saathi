@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.2-M3__short",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "N2.3.2-M3",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5a11562b9787",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt addition with carry.' Write 25 + 38 on the board and show the wrong way: '5 + 8 = 13. 3 was written in the ones and 3 was also put in the carry, so tens 2 + 3 + 3 = 8, answer 83.' Then say: 'Look, 13 has 1 ten and 3 ones. We write 3 in the ones, and 1 ten goes in the carry. So tens 2 + 3 + 1 = 6, answer 63.' Rub out the wrong working, so that only the right working stays on the board. At the end, ask the group: 'In 13, what is the carry?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'Now do sum 1 on the worksheet. Do sums 2 and 3 at your seats. If you finish early, do the other sums.' First go to the children who put the wrong digit in the carry yesterday. It should look like the usual round of the class, and do not name anyone. Check every child's carry box: is 1 written there or not?"
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Add 47 + 26. Write only the answer.",
+    "expected_hi": "73",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M3",
+      "misconception_name_hi": "Carries wrong digit",
+      "misconception_name_en": "Carries wrong digit",
+      "detect_en": "Tens column is consistently 1 more than expected (double-carry effect)",
+      "wrong_answer_hi": "93"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "39 + 15: 54 or 84? Show with your fingers: 1 for 54, 2 for 84.",
+    "expected_hi": "1 (54)",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M3",
+      "misconception_name_hi": "Carries wrong digit",
+      "misconception_name_en": "Carries wrong digit",
+      "detect_en": "Tens column is consistently 1 more than expected (double-carry effect)",
+      "wrong_answer_hi": "2 (84)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep space on the board to write 25 + 38 in the tens-ones box.",
+   "Every child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add the ones first. If the ones add up to 10 or more, write only the ones digit and write 1 in the carry cell. Then add the tens, including the carry.",
+   "instructions_en": "Add the ones first. If the ones add up to 10 or more, write only the ones digit and write 1 in the carry cell. Then add the tens, including the carry.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "34 + 27",
+     "answer": "61",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "46 + 28",
+     "answer": "74",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M3"
+    },
+    {
+     "number": 3,
+     "problem_hi": "37 + 45 = ___",
+     "answer": "82",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M3"
+    },
+    {
+     "number": 4,
+     "problem_hi": "23 + 47 = ___",
+     "answer": "70",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "58 + 17 = ___",
+     "answer": "75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket has 29 mangoes. Another basket has 36 mangoes. How many mangoes are there in both baskets altogether?",
+     "answer": "65",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ff5e35ecd671",
+  "cost_usd": 0.0198
+ }
+}

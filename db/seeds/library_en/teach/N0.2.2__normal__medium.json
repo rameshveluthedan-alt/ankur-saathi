@@ -1,0 +1,145 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.2__normal__medium",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:05:33Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Put 7 pebbles in a line on the table. Touch each pebble, move it to the side and count slowly: 'One, two, three... seven'. Then say: 'Look, the last number is seven, so there are seven pebbles in all.'",
+   "we_do_hi": "Put 9 bottle caps in front of the children. One child at a time touches a cap and moves it, and everyone says its number together, so that no cap is missed and none is counted twice. At the end, ask: 'How many caps are there in all?' The children answer without counting again.",
+   "you_do_hi": "Give each pair up to 10 things, a mix of pebbles, buttons and bottle caps. One child puts out some things, the other moves each thing and counts and says 'how many there are in all', then they swap turns. The children finish the rest of the work in the next block at their seats. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw 6 circles on the board: ○ ○ ○ ○ ○ ○. Look at each circle, point with your finger and count. How many circles are there? Show on your fingers.",
+    "expected_hi": "6",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M1",
+      "misconception_name_hi": "Double-counting (touches object twice)",
+      "misconception_name_en": "Double-counting (touches object twice)",
+      "detect_en": "Reported total is consistently higher than actual count; observed tagging shows repeated touches on same object",
+      "wrong_answer_hi": "8"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw 8 stars on the board, not in two rows but in one long line: ★ ★ ★ ★ ★ ★ ★ ★. How many stars are there? Show on your fingers.",
+    "expected_hi": "8",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.2-M2",
+      "misconception_name_hi": "Skipping objects while counting",
+      "misconception_name_en": "Skipping objects while counting",
+      "detect_en": "Reported total is consistently lower; observed counting shows objects not tagged",
+      "wrong_answer_hi": "6"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep 7 pebbles and 9 bottle caps aside for I Do and We Do.",
+   "A heap of 10 things for each pair, a mix of pebbles, buttons and bottle caps.",
+   "Keep space empty on the board to draw circles, stars and boxes."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count each object one by one, touching it. Put a small mark on each object you have counted.",
+   "instructions_en": "Count each object one by one, touching it. Put a small mark on each object you have counted.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Place up to 10 objects before the child. The child counts each one by touching and moving it aside, then says how many there are in all without recounting.",
+    "task_en": "Place up to 10 objects before the child. The child counts each one by touching and moving it aside, then says how many there are in all without recounting.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Buttons",
+     "Bottle caps",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Counts 10 objects touching each once and states the total",
+     "partial_hi": "Counts to 10 but skips or double-counts, or loses track after 7",
+     "not_yet_hi": "Cannot count beyond 5 one by one",
+     "achieved_en": "Counts 10 objects touching each once and states the total",
+     "partial_en": "Counts to 10 but skips or double-counts, or loses track after 7",
+     "not_yet_en": "Cannot count beyond 5 one by one"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Copy the 5 circles from the board into your notebook. Count them, putting a mark on each circle.",
+     "answer": "",
+     "item_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The teacher draws some stars on the board. Put a mark on each star, no star twice.",
+     "answer": "",
+     "item_type": null,
+     "diagnostic_for_misconception": "N0.2.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "The teacher draws some boxes in a line on the board. Put a mark on each box, do not miss any box.",
+     "answer": "",
+     "item_type": null,
+     "diagnostic_for_misconception": "N0.2.2-M2"
+    },
+    {
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "★",
+      "count": 7
+     },
+     "b": {
+      "s": "★",
+      "count": 4
+     },
+     "ask": "more",
+     "problem_hi": "Put a ✓ on the box that has more.",
+     "answer": "A",
+     "number": 4,
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ★★★★★★★   |   B: ★★★★"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d7ba33584d71",
+  "cost_usd": 0.011
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.5.1__2",
+ "skill_id": "N3.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "title_hi": "Angle card sorting game",
+  "source": "kit",
+  "materials_hi": [
+   "12 angle cards for every 4 children (draw two straight lines on old cardboard: 4 right angles, 4 acute angles, 4 obtuse angles; write the answer small in pencil on the back: R, A or O)",
+   "A paper corner for every 4 children (the straight corner of any paper, to check for a right angle)",
+   "3 slips for every 4 children: 'Right angle', 'Acute angle', 'Obtuse angle'",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "",
+  "core_hi": "• Give each group of 4 children 12 angle cards, a paper corner and 3 slips.\n• Tell the children: 'Put the three slips in a line on the table. Take turns. Each child picks up one card, puts the paper corner on the angle to check, and places the card under the right slip.'\n• 'An angle that is open as much as the paper corner is a right angle. Less open is an acute angle. More open is an obtuse angle.'\n• When all 12 cards are sorted, the group counts together how many cards are under each slip.",
+  "extras_hi": [
+   "Pairs game: Turn the cards face down and mix them. One child turns over two cards. If both are the same kind of angle (for example, both obtuse angles), that child keeps the pair. If not, turn the cards face down again and the next child plays. Play until all the cards are finished.",
+   "Tell the children: 'Draw a right angle, an acute angle and an obtuse angle on your slate, and write R, A or O below each one.' Then the children swap slates in the group and check each other's work with the paper corner.",
+   "Find in the classroom: 'From your seat, look at the corners of three things in the classroom (like the corner of a book, an open door, the open mouth of scissors). Write the name of each thing in your notebook and write R, A or O next to it.' Keep the paper corner close and check."
+  ],
+  "check_hi": "After sorting, turn over each card and look at the letter on the back: R is a right angle, A is an acute angle, O is an obtuse angle. If a card is under the wrong slip, the group puts the paper corner on it again together and moves the card to the right place."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f5d59673528e",
+  "cost_usd": 0.0423
+ }
+}

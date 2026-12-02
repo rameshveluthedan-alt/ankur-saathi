@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.1__normal__long",
+ "skill_id": "N1.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we counted from 1 to 50.' Show the tens numbers written on the board: 10, 20, 30 ... 100. Then count slowly from 55 to 62. Stop after 59 and say: 'Look, after 9 comes the next ten: after 59 comes 60.' Do the same from 85 to 92, and say 90 strongly after 89.",
+   "we_do_hi": "Count from 1 to 100 together with the children. Each time a ten is complete (for example 80 after 79), everyone claps once. Then ask the children one by one, in turn, to say the next number, especially after numbers that end in 9.",
+   "you_do_hi": "Seat the children in pairs and give each pair 10 pebbles or bottle caps. One child counts from 1 to 100 and puts one pebble forward each time a ten is complete. The other child listens carefully. Then the two children change turns. If there are no materials, the children do the worksheet sums in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: 39. Which number comes after it? Write it on your slate.",
+    "expected_hi": "40",
+    "listen_for": [],
+    "shows_hi": "The child correctly reaches the next ten after a number that ends in 9.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 47, 48, 49, ___ . Which number goes in the blank?",
+    "expected_hi": "50",
+    "listen_for": [],
+    "shows_hi": "The child follows the counting order and crosses into the next ten.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write in one row on the board: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100",
+   "Collect 10 pebbles or bottle caps for each pair"
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Copy the numbers into your notebook and fill in the missing number. Then say the whole row aloud softly.",
+   "instructions_en": "Copy the numbers into your notebook and fill in the missing number. Then say the whole row aloud softly.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child recites 1 to 100 to a partner, placing one pebble forward each time a ten is completed.",
+    "task_en": "The child recites 1 to 100 to a partner, placing one pebble forward each time a ten is completed.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Bottle caps",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Recites to 100 without stopping, no error at boundaries like 29 to 30 or 79 to 80",
+     "partial_hi": "Reaches 100 but stumbles at decade changes and self-corrects",
+     "not_yet_hi": "Cannot go beyond 50 or makes frequent errors at decade changes",
+     "achieved_en": "Recites to 100 without stopping, no error at boundaries like 29 to 30 or 79 to 80",
+     "partial_en": "Reaches 100 but stumbles at decade changes and self-corrects",
+     "not_yet_en": "Cannot go beyond 50 or makes frequent errors at decade changes"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Fill in the blank: 18, 19, ___, 21",
+     "answer": "20",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Fill in the blank: 28, 29, ___, 31",
+     "answer": "30",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Fill in the blank: 68, 69, ___, 71",
+     "answer": "70",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Fill in the blank: 97, 98, 99, ___",
+     "answer": "100",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Fill in the blank: 64, 65, ___, 67",
+     "answer": "66",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "654cb711899f",
+  "cost_usd": 0.0086
+ }
+}

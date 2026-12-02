@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__water_from_the_well",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "water from the well",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "663cda336666",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Water from the Well",
+  "title_en": "Water from the Well",
+  "theme": "water from the well",
+  "board_hi": "In the middle of the board, draw a round well, with a rope and a bucket above it. Near the well, draw three houses: 'Rani's house', 'Mohan's house', 'Grandmother's house'. Under each house, draw an empty box with these words in it: 'Buckets: ___'. On the other side of the well, draw three pots: a matka, a lota and a bucket. Leave an empty space under each one to write a count or a number. At the bottom of the board, leave a long empty strip to write today's sums.",
+  "narration_hi": "Look, this is the well in our village. Early every morning, everyone fills buckets of water here and carries them home. Today we will count how much water reached each house.",
+  "opening_question_hi": "Where does the water in your home come from, and what pot do you keep it in?",
+  "closing_question_hi": "Which house got the most buckets today, and how did we find out?",
+  "materials_hi": [
+   "Board and chalk (white and coloured)",
+   "Duster, to change the numbers in the empty boxes of the picture"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "070d25df2a37",
+  "cost_usd": 0.0075
+ }
+}

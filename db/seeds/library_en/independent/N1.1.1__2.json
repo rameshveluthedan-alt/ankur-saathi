@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.1.1__2",
+ "skill_id": "N1.1.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "Pebble-leaf pattern game (with the kit)",
+  "source": "kit",
+  "materials_hi": [
+   "One kit for every two children: a small bag with 10 pebbles, 10 leaves and 10 small sticks (30 things in all)",
+   "4 pattern cards for each pair (how to make the cards is written below)",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Make 4 cards before the class. On each card, draw a picture pattern and three empty circles at the end:\n• Card 1: pebble leaf pebble leaf pebble leaf ○ ○ ○\n• Card 2: pebble leaf stick pebble leaf stick ○ ○ ○\n• Card 3: pebble leaf leaf pebble leaf leaf ○ ○ ○\n• Card 4: leaf leaf stick leaf leaf stick ○ ○ ○\nGive each pair one kit and 4 cards. Tell the children: 'Take card 1. Make the same pattern on the floor with your things, just like the card. Then think what comes next, and put down three more things. After that, do the same with cards 2, 3 and 4.' The two children in the pair take turns to put down one thing at a time.",
+  "extras_hi": [
+   "Tell the children: 'Now make your own pattern from the kit that goes like pebble pebble leaf pebble pebble leaf. Repeat it two full times, then put down the next three things.' After this, do the same with stick stick pebble.",
+   "The missing thing game. One child makes the pattern from any one of the four cards with the kit, and hides one thing from it. Tell the children: 'The other partner says which thing is missing, and puts it back in the right place.' Then they change turns. Each child finds the missing thing at least three times.",
+   "Patterns on the slate: Tell the children: 'Make a shape pattern on your slate and draw the next three shapes.' The children make these four patterns:\n• ○ □ ○ □\n• ○ □ △ ○ □ △\n• □ □ ○ □ □ ○\n• △ ○ ○ △ ○ ○\nThen each child makes a new pattern of their own, and the partner continues it."
+  ],
+  "check_hi": "Partners check. Tell the children: 'Put your finger on your partner's pattern and move along, saying the names, like pebble, leaf, pebble, leaf. Where the rhythm breaks, change the thing and correct it.' Answers for the cards: card 1 is pebble leaf pebble, card 2 is pebble leaf stick, card 3 is pebble leaf leaf, card 4 is leaf leaf stick."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5ca30072489a",
+  "cost_usd": 0.0403
+ }
+}

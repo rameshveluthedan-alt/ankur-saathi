@@ -1,0 +1,145 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.3__normal__medium",
+ "skill_id": "N3.3.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:00:58Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board, side by side: 6 × 7 = ? and 6 × 8 = ?. Show the children: 'Look, 6 × 7 = 42 and 6 × 8 = 48, the difference between them is 6.' Show how to get the next fact from a fact we know well: 'We know 5 × 7 = 35; add one more 7 and we get 6 × 7 = 42.'",
+   "we_do_hi": "Say facts, not in order: 'Seven fours?', 'Nine threes?', 'Eight sixes?'. The children think along with the teacher and say which known fact to start from. Each time, ask: 'Which fact is this? Is it not the next one?'",
+   "you_do_hi": "Give each pair 10 small slips, or leaves, pebbles and bottle caps, to keep count as they say facts. One child asks facts, not in order, and the other answers at once, then they change turns; the children finish this at their seats in the next section. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "7 × 8",
+    "expected_hi": "56",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M1",
+      "misconception_name_hi": "Confuses adjacent table facts",
+      "misconception_name_en": "Confuses adjacent table facts",
+      "detect_en": "Errors are within ±1 of the correct product when interpreted as an adjacent fact in the same table",
+      "wrong_answer_hi": "63"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "9 × 4: 36 or 32?",
+    "expected_hi": "36",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M2",
+      "misconception_name_hi": "Tables known sequentially but not randomly",
+      "misconception_name_en": "Tables known sequentially but not randomly",
+      "detect_en": "Fast when asked in sequence, very slow or incorrect when asked out of order",
+      "wrong_answer_hi": "32"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Collect 10 paper slips, or leaves, pebbles and bottle caps, for each pair.",
+   "Write on the board: 6 × 7 = ? and 6 × 8 = ?"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the product for each fact. Try to recall quickly.",
+   "instructions_en": "Write the product for each fact. Try to recall quickly.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "In pairs, one child asks multiplication facts out of order; the other answers at once without counting.",
+    "task_en": "In pairs, one child asks multiplication facts out of order; the other answers at once without counting.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips",
+     "Leaves",
+     "Pebbles",
+     "Bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "Recalls out-of-order facts correctly within 3 seconds",
+     "partial_hi": "Fast on 2, 5, 10; slow or wrong on others",
+     "not_yet_hi": "Counts up from the start for every fact",
+     "achieved_en": "Recalls out-of-order facts correctly within 3 seconds",
+     "partial_en": "Fast on 2, 5, 10; slow or wrong on others",
+     "not_yet_en": "Counts up from the start for every fact"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "5 × 6 = ___",
+     "answer": "30",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "7 × 9 = ___",
+     "answer": "63",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "8 × 3 = ___",
+     "answer": "24",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "4 × 7 = ___",
+     "answer": "28",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "9 × 6 = ___",
+     "answer": "54",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "3 × 9 = ___",
+     "answer": "27",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f09cbe0f3c5a",
+  "cost_usd": 0.0092
+ }
+}

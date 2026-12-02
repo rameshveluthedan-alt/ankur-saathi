@@ -1,0 +1,134 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.3-M1__short",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "N0.2.3-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "853f8f0fae7e",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to recognise the numbers 1 to 9. Write a big 6 on the board and write 'nine' below it, then say: 'Look, this reading is wrong: the circle of 6 sits at the bottom, so it is six.' Now rub out 'nine' and write 'six'. Write 9 next to it and say: 'The circle of 9 hangs at the top, so it is nine.' Rub out the whole wrong line and leave only 6 six and 9 nine on the board. Then ask: 'If the circle is at the bottom, which number is it?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair number cards 1 to 9; if there are no cards, write the numbers on paper slips and give those. One child picks a card, the other says the name of the number, then they swap turns; mix in the 6 and 9 cards again and again. On your round, first go quietly to the children who were confused between 6 and 9. Those who finish early put the cards in order from 1 to 9. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write in big writing on the board: 9. Which number is this? 1) six 2) nine. Show on your fingers.",
+    "expected_hi": "2) nine",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M1",
+      "misconception_name_hi": "Mirror confusion: 6 and 9",
+      "misconception_name_en": "Mirror confusion: 6 and 9",
+      "detect_en": "Consistently reads 6 as 9 or vice versa; other numerals are correct",
+      "wrong_answer_hi": "1) six"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 3   6   8. Which one is six? Show as many fingers as its place: first, second or third.",
+    "expected_hi": "Second (2 fingers)",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M1",
+      "misconception_name_hi": "Mirror confusion: 6 and 9",
+      "misconception_name_en": "Mirror confusion: 6 and 9",
+      "detect_en": "Consistently reads 6 as 9 or vice versa; other numerals are correct",
+      "wrong_answer_hi": "None / choosing the wrong number"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Number cards 1 to 9 (one set for each pair), or the numbers 1 to 9 written on paper slips",
+   "Keep space empty on the board to write big numbers 6 and 9",
+   "Make flash cards: cut thick paper to the size of a playing card. Write the number on one side, and on the other side draw that many dots or tens and ones pictures. These cards will be shown in the lesson: 1 for the Progressors. 1 card altogether."
+  ],
+  "worksheet": {
+   "instructions_hi": "The teacher says a numeral name; children circle the right numeral.",
+   "instructions_en": "The teacher says a numeral name; children circle the right numeral.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Mix numeral cards 1 to 9; the child picks each card and says the numeral's name.",
+    "task_en": "Mix numeral cards 1 to 9; the child picks each card and says the numeral's name.",
+    "kit_materials_hi": [
+     "Number cards"
+    ],
+    "local_materials_hi": [
+     "Numbers written on paper slips",
+     "Numbers written on the slate"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 9 numerals correctly without help, including 6 and 9",
+     "partial_hi": "Names 6-8 correctly, mixes 6/9 or 2/5",
+     "not_yet_hi": "Names fewer than 6 numerals correctly",
+     "achieved_en": "Names all 9 numerals correctly without help, including 6 and 9",
+     "partial_en": "Names 6-8 correctly, mixes 6/9 or 2/5",
+     "not_yet_en": "Names fewer than 6 numerals correctly"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "The teacher says 'three'. Draw a circle around the correct number: 3   7   1",
+     "answer": "3",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The teacher says 'six'. Draw a circle around the correct number: 9   6   8",
+     "answer": "6",
+     "diagnostic_for_misconception": "N0.2.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "The teacher says 'nine'. Draw a circle around the correct number: 6   4   9",
+     "answer": "9",
+     "diagnostic_for_misconception": "N0.2.3-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "The teacher says 'five'. Draw a circle around the correct number: 2   5   7",
+     "answer": "5",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "The teacher says 'eight'. Draw a circle around the correct number: 1   8   4",
+     "answer": "8",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d22770a78c26",
+  "cost_usd": 0.0144
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__village_fair",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "village fair",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2daf962c6c92",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "The Village Fair",
+  "title_en": "The Village Fair",
+  "theme": "village fair",
+  "board_hi": "Draw a village fair on the board: at the top, draw a big flag and write 'Village Fair'. Below it, draw four shops. Under each shop, draw an empty price slip box where a price or a count can be written:\n• Balloon seller: a bunch of balloons, price on the slip ₹___\n• Bangle shop: boxes of bangles, price on the slip ₹___\n• Clay toys: an elephant and a horse, price on the slip ₹___\n• Jalebi cart: a plate of jalebis, price on the slip ₹___\nIn one corner, draw a swing. Next to it, write 'Children on the swing: ___'. Fill in the price and count slips with chalk, so that they can be wiped off and changed.",
+  "narration_hi": "Today there is a fair in our village. Look how many shops there are! Balloons, bangles, clay toys and hot jalebis. The prices of all of them are written on the slips. Today we will go around the fair and finish our work by counting.",
+  "opening_question_hi": "Look at the shops of the fair on the board. Which shop would you like to go to first at the fair?",
+  "closing_question_hi": "At the fair today, which thing did you work with, its price or its count? Write the price or the count of that thing in your notebook and raise your hand. We did very good work today!",
+  "materials_hi": [
+   "Board and coloured chalk",
+   "Duster (to change the prices and counts on the slips)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "07f9ead61130",
+  "cost_usd": 0.0092
+ }
+}

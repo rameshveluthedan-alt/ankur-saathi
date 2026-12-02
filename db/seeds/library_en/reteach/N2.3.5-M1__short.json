@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M1__short",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "27d386d5d31d",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we solved word problems.' Write on the board: 'Reena had 52 toffees. She gave 17 toffees to her friends. How many toffees are left?' First write the wrong way: 52 + 17 = 69 and say: 'She gave the toffees away, so they will be fewer. 69 is even more than 52, so this is wrong.' Then correct the same sum: 52 − 17 = 35. Say: 'Gave away, ate, lost, flew away mean subtract.' Rub out the wrong line and let only the right way stay on the board. At the end, ask the group one question: 'When we hear lost, will we add or subtract?'",
+   "we_do_hi": "",
+   "you_do_hi": "First solve sums 1 to 3 on the worksheet. Those who finish early can do the other sums. Start sums 1 and 2 now, and finish the rest of the work in the next block at your seats. During the usual round of the class, the teacher first goes quietly to the children who added instead of subtracting last time, and checks which sign they used in sum 2."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 'Meena had 63 pencils. She lost 25 pencils. How many are left?' Which is the answer: 1) 38 2) 88? Show 1 or 2 on your fingers.",
+    "expected_hi": "1) 38",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "2) 88"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 'There were 46 birds on a tree. 14 birds flew away. How many are left?' Which sign will we use here: + or −? Write the sign on your slate.",
+    "expected_hi": "−",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "+"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: 'Reena had 52 toffees. She gave 17 toffees to her friends. How many toffees are left?'",
+   "Keep space in one corner of the board to write the three word problems that will be asked in the show-me questions.",
+   "One worksheet and a slate for every child in the group."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Think: did things increase or decrease? Then use + or − and solve. Write any carry in the carry cell.",
+   "instructions_en": "Read each problem carefully. Think: did things increase or decrease? Then use + or − and solve. Write any carry in the carry cell.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "There are 27 apples in one bag and 15 apples in another bag. How many apples are there altogether? 27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There are 34 boys and 25 girls in the class. How many children are there altogether?",
+     "answer": "59",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Raju had 58 marbles. He gave 24 marbles to his brother. How many marbles are left?",
+     "answer": "34",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There were 81 people on a bus. 37 people got off. How many people are left on the bus? = ___",
+     "answer": "44",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 47 bananas in a shop. 28 more bananas came. How many bananas are there now? = ___",
+     "answer": "75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Seema had 90 rupees. She bought a book for 48 rupees. How many rupees are left? = ___",
+     "answer": "42",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 65 cows and 26 buffaloes in a field. How many animals are there in the field altogether?",
+     "answer": "91",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e30a6552f851",
+  "cost_usd": 0.0153
+ }
+}

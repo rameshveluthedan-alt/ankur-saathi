@@ -1,0 +1,115 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.1__normal__long",
+ "skill_id": "N3.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "89ffa956b349",
+ "created": "2026-11-21T06:10:44Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we read numbers up to hundred. Today we will read numbers with thousands.' Draw a thousands-hundreds-tens-ones box on the board and write 2345 in it. Point to each digit and say: 'Look, 2 thousands, 3 hundreds, 4 tens, 5 ones. We read it as: two thousand three hundred forty-five.' Then say: 'seven thousand eighty', write 7080 in the box and show that we write 0 in the empty hundreds and ones places.",
+   "we_do_hi": "Write 4072 on the board. Ask the children the digit in each place, one by one. The children write the whole number in words in their notebook. Then say: 'six thousand three hundred.' The children fill the digits in the box. Check together that 0 is written in the tens and the ones.",
+   "you_do_hi": "First solve questions 1 to 3 on the worksheet. Those who finish early do the remaining questions. Walk around and check that 0 is written in the empty places."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 3816. Which digit is in the hundreds place?",
+    "expected_hi": "8",
+    "listen_for": [],
+    "shows_hi": "The child knows the place of each digit in a 4-digit number.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Say: six thousand forty. Which is the right number? 1) 6400 2) 6040",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child understands that 0 is written in the empty hundreds place.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a big thousands-hundreds-tens-ones box on the board beforehand.",
+   "Each child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each number carefully. Write number words in digits, and digits in words. Remember to write 0 in an empty place.",
+   "instructions_en": "Read each number carefully. Write number words in digits, and digits in words. Remember to write 0 in an empty place.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write three thousand four hundred twenty-five in numbers = ___",
+     "answer": "3425",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write five thousand six hundred seven in numbers = ___",
+     "answer": "5607",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write seven thousand nine in numbers = ___",
+     "answer": "7009",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write eight thousand two hundred thirty-one in numbers = ___",
+     "answer": "8231",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write the number made of 6 thousands, 0 hundreds, 5 tens and 4 ones = ___",
+     "answer": "6054",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write 1962 in words.",
+     "answer": "one thousand nine hundred sixty-two",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "25f3f1119c6d",
+  "cost_usd": 0.0101
+ }
+}

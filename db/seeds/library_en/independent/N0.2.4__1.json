@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.4__1",
+ "skill_id": "N0.2.4",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e55a39470fa0",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "title_hi": "Practice writing numbers: from dots to numbers",
+  "source": "board",
+  "materials_hi": [
+   "A slate and chalk for each child (or a notebook and pencil)",
+   "10 pebbles for every two children (for extra Part 2)",
+   "Numbers 1 to 9 written on the board"
+  ],
+  "board_hi": "Write in one row on the board, big and clear: 1 2 3 4 5 6 7 8 9\nBelow it, draw the same number of circles next to each number: one circle next to 1, two circles next to 2, and so on up to nine circles next to 9.\nBelow that, write a row of numbers made of dots: 2 5 7 4 9",
+  "core_hi": "Tell the children: 'The numbers 1 to 9 are written on the board. Look at each number, draw it in the air with your finger, then write it three times on your slate.'\n• Write each number from 1 to 9 three times on the slate.\n• Look at the dot numbers 2, 5, 7, 4, 9 on the board and write each number neatly two times on the slate.\n• Children who finish wipe their slate and write 1 to 9 in order once more.",
+  "extras_hi": [
+   "Count the circles and write the number: Draw 3 circles, 6 circles, 8 circles and 5 circles on the board. Tell the children: 'Count the circles in each group and write that number on your slate.' Right answers: 3, 6, 8, 5.",
+   "Pebble game in pairs: Give 10 pebbles to two children. The first child puts down some pebbles, between 1 and 9. The second child counts them and writes the number on the slate. Then they swap places. Each child writes a number at least four times.",
+   "Write the missing number: Write on the board: 1 2 _ 4 5, then 5 6 _ 8 9, then 2 _ 4 5 6, then 6 7 8 _. Tell the children: 'Write the missing number in each row on your slate.' Right answers: 3, 7, 3, 9."
+  ],
+  "check_hi": "The children check their slates against the numbers on the board: each number must have the same shape and direction as on the board (for example, 6 and 9 must not be upside down, and 3 and 7 must face the right way). Partners look at each other's slates. They wipe off a wrong number, look at the board and write it again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "9fae437f4bf9",
+  "cost_usd": 0.0082
+ }
+}

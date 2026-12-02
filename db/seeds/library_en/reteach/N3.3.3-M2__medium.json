@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.3-M2__medium",
+ "skill_id": "N3.3.3",
+ "domain_id": "numeracy",
+ "mode": "N3.3.3-M2",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "157531f71f7a",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Last time we learnt our tables; today we will learn to say a fact directly from the middle. Write on the board: 7 × 6 = ? First show the way where counting starts from the beginning: say '7, 14, 21, 28, 35, 42' slowly, and say, 'Look, counting from the start took a long time.' Now do the same sum the right way: 'We remember 7 × 5 = 35. Add one more 7, so 7 × 6 = 42.' Then rub out the counting line and leave only 7 × 5 = 35 and 7 × 6 = 42 on the board.",
+   "we_do_hi": "Write on the board: 8 × 4 = ? and below it write '8, 16, 24, 32'. Ask the children, 'Do we need such long counting?' Fix it together: 8 × 2 = 16, double it to get 32, then rub out the counting line. Then do a new sum together: 9 × 6 = ? Say '9 × 5 = 45, and one more 9' to reach 54.",
+   "you_do_hi": "Give each pair four paper slips with facts written in any order, like 6 × 8, 9 × 3, 7 × 7, 4 × 9. One child shows a slip, the other says the answer without counting from the start, then they change turns. If there are no slips, the children do worksheet questions 1 to 3 in their notebooks; they finish the rest of the work at their seats in the next block. First go quietly to the children who were counting from the start last time. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "4 × 7",
+    "expected_hi": "28",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M2",
+      "misconception_name_hi": "Tables known sequentially but not randomly",
+      "misconception_name_en": "Tables known sequentially but not randomly",
+      "detect_en": "Fast when asked in sequence, very slow or incorrect when asked out of order",
+      "wrong_answer_hi": "32"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "8 × 7: 56 or 64?",
+    "expected_hi": "56",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M1",
+      "misconception_name_hi": "Confuses adjacent table facts",
+      "misconception_name_en": "Confuses adjacent table facts",
+      "detect_en": "Errors are within ±1 of the correct product when interpreted as an adjacent fact in the same table",
+      "wrong_answer_hi": "64"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "For each pair, four paper slips with multiplication facts written in any order (like 6 × 8, 9 × 3, 7 × 7, 4 × 9).",
+   "Keep ready to write on the board: 7 × 6 = ?, 8 × 4 = ?, 9 × 6 = ?"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each answer directly without reciting the table from the start. Begin from a fact you already know.",
+   "instructions_en": "Write each answer directly without reciting the table from the start. Begin from a fact you already know.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "A partner shows an out-of-order multiplication fact card; the child says the answer at once without reciting from the start.",
+    "task_en": "A partner shows an out-of-order multiplication fact card; the child says the answer at once without reciting from the start.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips with facts written on them",
+     "Bottle caps (to count right answers)"
+    ],
+    "look_for": {
+     "achieved_hi": "Answers out-of-order facts in about three seconds without reciting from the start.",
+     "partial_hi": "Quick on tables 2, 5, 10; recites from the start or pauses on others.",
+     "not_yet_hi": "Adds on fingers for most facts or cannot answer.",
+     "achieved_en": "Answers out-of-order facts in about three seconds without reciting from the start.",
+     "partial_en": "Quick on tables 2, 5, 10; recites from the start or pauses on others.",
+     "not_yet_en": "Adds on fingers for most facts or cannot answer."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "9 × 4 = ___",
+     "answer": "36",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "7 × 8 = ___",
+     "answer": "56",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "9 × 7 = ___",
+     "answer": "63",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "8 × 6 = ___",
+     "answer": "48",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "3 × 9 = ___",
+     "answer": "27",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e39171eb1e3e",
+  "cost_usd": 0.0101
+ }
+}

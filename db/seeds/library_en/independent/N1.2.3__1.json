@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.3__1",
+ "skill_id": "N1.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "4209f8da7645",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Read the number, write the number",
+  "source": "board",
+  "materials_hi": [
+   "One slate or notebook for each child",
+   "Board and chalk"
+  ],
+  "board_hi": "On the left side of the board, under 'Read', write: 17, 40, 63, 29, 85, 51, 98, 36\nOn the right side of the board, under 'Write', write in words: fourteen, thirty-two, fifty-seven, seventy-one, eighty-nine, forty-five",
+  "core_hi": "Tell the children: 'Softly read each number written under 'Read' on the board to your partner. Then your partner reads.'\nAfter this, say: 'For each word written under 'Write' on the board, write the number in digits on your slate or in your notebook.'",
+  "extras_hi": [
+   "Tell the children: 'Work in pairs. One partner says any number from 1 to 99, and the other writes it in digits on the slate. Do this five times, then change turns.'",
+   "Write on the board: 23, 24, ___, 26, ___ and 67, 68, ___, ___, 71 and 88, ___, 90, ___, 92\nTell the children: 'Write the missing numbers in your notebook, then softly read the whole row.'",
+   "Write on the board: 19, 20, 30, 39, 50, 61, 70, 99\nTell the children: 'Read each number and write the number that comes just after it in your notebook.'"
+  ],
+  "check_hi": "Keep the answers written small at the bottom of the board, in reverse order: 89, 71, 57, 45, 32, 14. The children check their notebooks against these and, in pairs, look at each other's work. If a number is different, they read it again and write it correctly."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "51e92678e26d",
+  "cost_usd": 0.0087
+ }
+}

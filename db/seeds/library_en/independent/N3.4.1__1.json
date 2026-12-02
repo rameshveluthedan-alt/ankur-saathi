@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.4.1__1",
+ "skill_id": "N3.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "67bc3241cf6c",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "title_hi": "Measure and change: cm and metres",
+  "source": "kit",
+  "materials_hi": [
+   "One 15 cm scale for every two children (half as many scales as children)",
+   "One 1 metre rope for the group, with a knot or mark every 10 cm (the teacher makes it beforehand)",
+   "A notebook and pencil for each child",
+   "Answer card: one card with the right answers for all parts written on it (kept face down with the monitor)"
+  ],
+  "board_hi": "Remember: 1 metre = 100 cm\nPart 1: Measure and write in your notebook\n• My pencil = ___ cm\n• Length of my notebook = ___ cm\n• My eraser = ___ cm\nPart 2: Change\n• 2 metres = ___ cm\n• 5 metres = ___ cm\n• 300 cm = ___ metres\n• 700 cm = ___ metres",
+  "core_hi": "Tell the children: 'Make pairs. Put the 0 mark of the scale at one end of the thing. Then read the number on the scale at the other end.'\n• First measure the three things in Part 1 on the board and write them in your notebook, like 'pencil = 12 cm'. Both children in the pair measure separately and check their answers with each other.\n• Then solve the four sums in Part 2 in your notebook. 'Remember: 1 metre has 100 cm.'",
+  "extras_hi": [
+   "Measure with the metre rope and write in your notebook: the width of the classroom door, the length of the table and the width of the board. Write each length like this: '1 metre 20 cm' or '80 cm'. Each knot on the rope is 10 cm.",
+   "Change in your notebook: 1 metre 30 cm = ___ cm, 2 metres 45 cm = ___ cm, 3 metres 5 cm = ___ cm, 4 metres 60 cm = ___ cm.",
+   "Change in your notebook: 150 cm = ___ metre ___ cm, 208 cm = ___ metres ___ cm, 390 cm = ___ metres ___ cm, 405 cm = ___ metres ___ cm."
+  ],
+  "check_hi": "For the measuring sums, both children in the pair check their answers with each other. If their answers differ by more than 1 cm, they check whether the scale was placed at 0, and measure again. For the changing sums, the monitor turns over the answer card. Each child checks their answers, puts a ✓ on the right ones, and solves each wrong sum once more. Write these answers on the answer card: Part 2: 200, 500, 3, 7. Extra 2: 130, 245, 305, 460. Extra 3: 1 metre 50 cm, 2 metres 8 cm, 3 metres 90 cm, 4 metres 5 cm."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3dde6941bff7",
+  "cost_usd": 0.0127
+ }
+}

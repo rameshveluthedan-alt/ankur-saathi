@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__school_canteen",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "school canteen",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "299e13967588",
+ "created": "2026-11-21T06:09:37Z",
+ "content": {
+  "title_hi": "Our School Canteen",
+  "title_en": "Our School Canteen",
+  "theme": "school canteen",
+  "board_hi": "Draw a small shop in the middle of the board. At the top, on a strip, write 'School Canteen'. Below it, draw a counter. On the counter, draw simple pictures of four or five things: a samosa, a banana, a laddoo, a water bottle, a pencil. Under each picture, draw an empty price strip, like '___ rupees', so that the price can be written with chalk, rubbed out and changed. Leave an empty space near the counter and write above it 'How many were sold today?', so that the counting or working can be written there. On the right side, draw a small bag and write on it 'Our money'. Leave an empty space under it too.",
+  "narration_hi": "Look, this is our school canteen. Children come here at the short break to eat something. Today the canteen uncle has asked us for help. He has to keep count of his things. Today we will all run uncle's canteen together.",
+  "opening_question_hi": "Look at the board: what things are there in the canteen? Which of these things do you like the most?",
+  "closing_question_hi": "How did we help uncle in the canteen today? Where do you see this kind of counting at home or in the market? We did very good work today.",
+  "materials_hi": [
+   "Chalk and duster (to change the prices and the counts)",
+   "Coloured chalk (for the pictures of the things)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1e96839ff6eb",
+  "cost_usd": 0.0087
+ }
+}

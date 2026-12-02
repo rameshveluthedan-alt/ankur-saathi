@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.1__1",
+ "skill_id": "N0.1.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2e431fb76122",
+ "created": "2026-11-21T05:16:58Z",
+ "content": {
+  "title_hi": "Sorting by colour and size: stones, leaves and cards",
+  "source": "kit",
+  "materials_hi": [
+   "One bag for every 4 children: 20 things (5 red, 5 yellow, 5 green, 5 blue pieces of coloured paper or painted pebbles)",
+   "12 cards in each bag: 4 circles, 4 triangles, 4 squares (cut from thick paper, all the same colour)",
+   "10 leaves or 10 sticks in each bag: 5 big, 5 small",
+   "4 small bowls in each bag, or 4 chalk rings drawn on the floor"
+  ],
+  "board_hi": "Draw four rings on the board. Under each ring, make a small mark with coloured chalk (red, yellow, green, blue). Under them, draw three shapes: a circle, a triangle, a square. At the very bottom, draw a big stick and a small stick.",
+  "core_hi": "Give each group of 4 children one bag and get 4 chalk rings drawn on the floor. Tell the children: 'Take the 20 coloured things out of the bag. One by one, put each thing in the ring of its colour: red things in the red ring, yellow in yellow, green in green, blue in blue.' Each child takes a turn to pick up one thing and put it in. When all the things are in, the children point to each ring with a finger and say the colour.",
+  "extras_hi": [
+   "Put all the things back in the bag. Now take out the 12 shape cards. Tell the children: 'Put the circles in one ring, the triangles in another ring, the squares in a third ring.' Match them with the shapes drawn on the board.",
+   "Take out the 10 leaves or sticks. Tell the children: 'Put the big leaves on one side and the small leaves on the other side.' Match them with the picture of the big and small stick on the board. Then each child picks up one big leaf and one small leaf and shows their partner.",
+   "Mix all the things into one heap. One child first says how to sort: 'by colour', 'by size' or 'by shape'. The other three children sort that way. Then the next child says a new way. Every child gets one turn."
+  ],
+  "check_hi": "After each sorting, the children work in pairs and look at each other's rings. If something looks different in a ring, like a yellow thing in the red ring, a triangle among the circles or a small leaf among the big leaves, they pick it up and put it in the right ring. At the end, check once more against the marks on the board."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): the chalk rings on the floor (घेरे) are 'rings', so they are not confused with the circle shape cards (गोले).",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0a2099e47d01",
+  "cost_usd": 0.0133
+ }
+}

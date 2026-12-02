@@ -1,0 +1,116 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.3__normal__short",
+ "skill_id": "N3.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2563540108e0",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 5372 ___ 5328. Show the children: 'First we look at the thousands, both have 5. Then the hundreds, both have 3. Then the tens, 7 is bigger than 2, so 5372 is bigger.' Write > in the blank. At the end, ask the group one question: 'In both numbers, which digit will we look at first?'",
+   "we_do_hi": "",
+   "you_do_hi": "Do sum 1 of the worksheet in the notebook. The children finish sums 2 and 3 at their seats in the next block. Those who finish early do the other sums."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 4809  2) 4890. Which is the bigger number? Show 1 or 2 fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "When the thousands and hundreds are the same, the child compares by matching the tens digit.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 7016 ___ 7061. Write > or < for the blank on your slate.",
+    "expected_hi": "<",
+    "listen_for": [],
+    "shows_hi": "The child matches the digits from the left and picks the right sign.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before class: 5372 ___ 5328"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write > or < between the two numbers. In ordering questions, write the numbers in the order asked.",
+   "instructions_en": "Write > or < between the two numbers. In ordering questions, write the numbers in the order asked.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3456 ___ 6345",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "8217 ___ 8172",
+     "answer": ">",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write in order from smallest to biggest: 4073, 4307, 4037",
+     "answer": "4037, 4073, 4307",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "9504 ___ 9540",
+     "answer": "<",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write in order from biggest to smallest: 1628, 1862, 1268",
+     "answer": "1862, 1628, 1268",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "2745 people live in one village and 2754 people live in another village. Which village has more people? Write first or second.",
+     "answer": "Second",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8d19829f694d",
+  "cost_usd": 0.0106
+ }
+}

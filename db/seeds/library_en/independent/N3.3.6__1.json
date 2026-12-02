@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.6__1",
+ "skill_id": "N3.3.6",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "84656172ffdf",
+ "created": "2026-11-21T06:10:44Z",
+ "content": {
+  "title_hi": "Two-step word problems at the market",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "Each child's notebook and pencil",
+   "An answer slip (the teacher makes it before class and gives it to the group monitor)"
+  ],
+  "board_hi": "Independent practice: Word problems\nEach question has two steps. Do the first step first, then the second.\n\nMain questions:\n1. One box has 6 pencils. Reena has 4 boxes. She gave 9 pencils to her friends. How many pencils are left now?\n2. In the morning, a shop had 245 bananas. In the afternoon, 130 more bananas came. By evening, 160 bananas were sold. How many bananas are there now?\n\nExtra 1:\n3. One notebook costs 15 rupees. Sonu bought 3 notebooks and one eraser for 8 rupees. How many rupees did he pay altogether?\n\nExtra 2:\n4. There were 52 people on a bus. At the first stop, 17 people got off and 25 people got on. How many people are on the bus now?\n\nExtra 3:\n5. One bag has 8 mangoes. The mangoes from 5 bags were put in a basket. The basket already had 12 mangoes. How many mangoes are in the basket now?",
+  "core_hi": "Tell the children: 'Solve questions 1 and 2 from the board in your notebook. In each question, first write the first step, then the second step. At the end, do not write a full sentence for the answer; just write the number with its unit, like 15 pencils.' The children write each step on a separate line: Step 1, Step 2, Answer.",
+  "extras_hi": [
+   "Children who finish questions 1 and 2 solve question 3: first find the cost of 3 notebooks, then add the cost of the eraser.",
+   "Next, solve question 4: first subtract the people who got off, then add the people who got on. Write both steps on separate lines.",
+   "Next, solve question 5: first find the mangoes in 5 bags, then add the mangoes already in the basket."
+  ],
+  "check_hi": "After each question, the children check their answer with the answer slip kept with the monitor: Question 1: 15 pencils, Question 2: 215 bananas, Question 3: 53 rupees, Question 4: 60 people, Question 5: 52 mangoes. If the answer does not match, the children first check the answer to Step 1 again, then Step 2, and draw a circle next to the wrong step so that the teacher can see it later."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b0ea0f6fd66c",
+  "cost_usd": 0.0141
+ }
+}

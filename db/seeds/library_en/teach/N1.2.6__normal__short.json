@@ -1,0 +1,131 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.6__normal__short",
+ "skill_id": "N1.2.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1e061770a88b",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 34, 72, 19, 56. Tell the children: 'Look, first we look at the tens. The number with the smallest tens comes first. In increasing order: 19, 34, 56, 72.' Then read it backwards and show: 'In decreasing order, the biggest comes first: 72, 56, 34, 19.'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' Walk around and check whether the children compare the tens first. Where the tens are the same, ask: 'Now look at the ones. Which is smaller?' The children finish the rest of the work at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Which number is bigger: 47 or 74?",
+    "expected_hi": "74",
+    "listen_for": [],
+    "shows_hi": "The child compares the tens first, not just how the digits look.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 63, 36, 60. In increasing order, which number comes first? Write it on your slate.",
+    "expected_hi": "36",
+    "listen_for": [],
+    "shows_hi": "The child finds the smallest number for increasing order.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: 34, 72, 19, 56",
+   "A slate or a notebook page for each child"
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the numbers in the order asked. Compare the tens first; if the tens are the same, compare the ones.",
+   "instructions_en": "Write the numbers in the order asked. Compare the tens first; if the tens are the same, compare the ones.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write in increasing order: 52, 18, 37, 90",
+    "answer": "18, 37, 52, 90",
+    "show_pv_grid": false,
+    "pv_columns": 2
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write in increasing order: 64, 21, 89, 47 = ___",
+     "answer": "21, 47, 64, 89",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write in decreasing order: 33, 81, 15, 58, 72 = ___",
+     "answer": "81, 72, 58, 33, 15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write in increasing order: 42, 24, 49, 40, 44 = ___",
+     "answer": "24, 40, 42, 44, 49",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write in increasing order: 76, 9, 53, 28, 61 = ___",
+     "answer": "9, 28, 53, 61, 76",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write in decreasing order: 67, 76, 70, 61, 66 = ___",
+     "answer": "76, 70, 67, 66, 61",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write in decreasing order: 13, 95, 38, 50, 84 = ___",
+     "answer": "95, 84, 50, 38, 13",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "70d8dcabacbd",
+  "cost_usd": 0.0093
+ }
+}

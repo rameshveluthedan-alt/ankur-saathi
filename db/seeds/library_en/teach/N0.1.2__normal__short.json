@@ -1,0 +1,105 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.2__normal__short",
+ "skill_id": "N0.1.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:08:11Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw on the board: ○ △ ○ △ ○ △ and, pointing with your finger, say to the children: 'Look, circle, triangle, then circle, triangle. The same pair comes again and again. Now a circle comes next.' After this, draw: ★ ● ● ★ ● ● and say: 'Here it is one star, two circles, then the same again.' Both times, draw a ring around the repeating part.",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair some pebbles and leaves mixed together and say: 'Continue a pattern like this: pebble, leaf, pebble, leaf.' A pair that finishes makes the pebble, leaf, leaf pattern three times. If there are no things, the children draw the worksheet patterns in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: □ ○ □ ○ □ ___ . What comes in the empty space? Draw that shape on your slate.",
+    "expected_hi": "○",
+    "listen_for": [],
+    "shows_hi": "The child sees the repeating pair in an AB pattern.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw on the board: ▲ ■ ■ ▲ ■ ■ ▲ ___ . What comes next? 1) ▲ 2) ■ . Show on your fingers.",
+    "expected_hi": "2) ■",
+    "listen_for": [],
+    "shows_hi": "The child sees the shape that comes twice in an ABB pattern.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect pebbles and leaves, 6 of each for each pair",
+   "Draw on the board beforehand: ○ △ ○ △ ○ △ and ★ ● ● ★ ● ●"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pattern and continue it. Draw it in your notebook.",
+   "instructions_en": "Look at the pattern and continue it. Draw it in your notebook.",
+   "required_count": 3,
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child continues a pebble-leaf pattern with pebbles and leaves, then builds a pebble-leaf-leaf pattern three times.",
+    "task_en": "The child continues a pebble-leaf pattern with pebbles and leaves, then builds a pebble-leaf-leaf pattern three times.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "pebbles",
+     "leaves",
+     "bottle lids",
+     "buttons"
+    ],
+    "look_for": {
+     "achieved_hi": "Builds both patterns correctly three times without help",
+     "partial_hi": "Continues the AB pattern but needs help with ABB",
+     "not_yet_hi": "Cannot find the repeating unit; places objects in no order",
+     "achieved_en": "Builds both patterns correctly three times without help",
+     "partial_en": "Continues the AB pattern but needs help with ABB",
+     "not_yet_en": "Cannot find the repeating unit; places objects in no order"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "○ △ ○ △ ___ ___ Draw the next two shapes.",
+     "answer": "○ △",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "□ ● □ ● □ ___ ___ Draw the next two shapes.",
+     "answer": "● □",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "★ ■ ■ ★ ■ ■ ___ ___ ___ Draw the next three shapes.",
+     "answer": "★ ■ ■",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "246b5bae9955",
+  "cost_usd": 0.0111
+ }
+}

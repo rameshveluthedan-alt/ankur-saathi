@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.4__2",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:59:03Z",
+ "content": {
+  "title_hi": "Tens and ones card pair game",
+  "source": "kit",
+  "materials_hi": [
+   "For every two children, an envelope with 18 cards: 9 tens cards (10, 20, 30, 40, 50, 60, 70, 80, 90) and 9 ones cards (1 to 9)",
+   "Each child's notebook and pencil",
+   "For every two children, 9 bundles (of ten sticks each) and 9 loose sticks"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one envelope to every two children. Tell the children: 'Put the tens cards in one pile and the ones cards in another pile, face down. One child picks one card from each pile. Together, make the number and write it in your notebook, like 47 from 40 and 7. Then write: 4 tens 7 ones. Take turns.' Each pair makes and writes five numbers.",
+  "extras_hi": [
+   "Tell the children: 'Now do it the other way. One child writes a number in the notebook. The other child finds its tens card and ones card and puts them down.' Use these numbers: 63, 28, 91, 56, 17.",
+   "Tell the children: 'Pick cards and make a number, then put down that many bundles and loose sticks. Write in your notebook: how many tens and how many ones.' Each pair makes four numbers.",
+   "Tell the children: 'Make two numbers, with two cards each. Write in your notebook which one has more tens. If the tens are the same, write which one has more ones.' Each pair does this three times."
+  ],
+  "check_hi": "Tell the children: 'For each number, count the bundles and loose sticks. The number of bundles is the tens; the number of loose sticks is the ones. If the count matches your notebook, put a tick. If it does not match, write it again.'"
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f8f9d0b8e471",
+  "cost_usd": 0.0095
+ }
+}

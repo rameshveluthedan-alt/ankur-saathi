@@ -1,0 +1,145 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.1__normal__short",
+ "skill_id": "N3.3.1",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:44:00Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a hundreds-tens-ones box on the board and write 158 + 274. Say: 'In the ones column, 8 + 4 = 12. We write 2 and write the carry 1 above the tens column. In the tens column, 5 + 7 + 1 = 13. We write 3 and write the carry 1 above the hundreds column. In the hundreds column, 1 + 2 + 1 = 4. The answer is 432.' At the end, ask the children: 'Where did we write the carry from the tens column?' Put your finger on both carries and show them.",
+   "we_do_hi": "",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet. If you finish early, do the other questions. In questions 2 and 3, check that the children write the second carry above the hundreds column. The children finish any work not done here later at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "276 + 148",
+    "expected_hi": "424",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "324"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 359 + 263 = 522. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 622",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds-tens-ones box on the board and write 158 + 274 in it before the class.",
+   "Every child should have a slate or a page in the notebook."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add each sum. Write each carry in the carry cell; the carry from the tens goes above the hundreds.",
+   "instructions_en": "Add each sum. Write each carry in the carry cell; the carry from the tens goes above the hundreds.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "147 + 286 = ___",
+    "answer": "433",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "1",
+    "row1_t": "4",
+    "row1_o": "7",
+    "row2_h": "2",
+    "row2_t": "8",
+    "row2_o": "6",
+    "answer_h": "4",
+    "answer_t": "3",
+    "answer_o": "3"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "236 + 145",
+     "answer": "381",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "368 + 457",
+     "answer": "825",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "274 + 196 = ___",
+     "answer": "470",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "529 + 184 = ___",
+     "answer": "713",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "345 + 278 = ___",
+     "answer": "623",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A school had 386 notebooks. 257 more notebooks came. How many notebooks are there now altogether?",
+     "answer": "643",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a8fcd8a59482",
+  "cost_usd": 0.0088
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.4__2",
+ "skill_id": "N3.3.4",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "title_hi": "Multiplication card game: solve in pairs, check in pairs",
+  "source": "kit",
+  "materials_hi": [
+   "Multiplication cards: 12 cards for each pair (thick paper, the sum on one side, the answer on the back)",
+   "One slate or notebook for each child",
+   "One envelope for each pair, to keep the cards in"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each pair one envelope of cards. Write these sums on the cards: 23 × 3, 14 × 5, 32 × 4, 26 × 3, 41 × 6, 18 × 4, 25 × 3, 37 × 2. Say to the children: 'Keep the cards face down. Take turns to pick up one card. Both partners solve the sum on the slate: first multiply the ones, then the tens, and add the carry. Then turn the card over and match the answer. Keep the card if your answer is right.' Solve the first 8 cards.",
+  "extras_hi": [
+   "Solve the next 4 cards in the envelope: 47 × 3, 56 × 4, 29 × 5, 63 × 7. After each sum, the two partners swap slates and look at each other's work.",
+   "Say to the children: 'Solve these sums in your notebook and write next to the answer how much the carry was: 34 × 6, 72 × 4, 48 × 2, 15 × 9.' Then match answers with your partner.",
+   "Say to the children: 'Solve these word problems in your notebook. 1) A box has 24 pencils. How many pencils are there in 4 such boxes? 2) A row has 16 plants. How many plants are there in 5 rows? 3) A bag has 38 marbles. How many marbles are there in 3 bags?'"
+  ],
+  "check_hi": "The answer is written on the back of each card: 23 × 3 = 69, 14 × 5 = 70, 32 × 4 = 128, 26 × 3 = 78, 41 × 6 = 246, 18 × 4 = 72, 25 × 3 = 75, 37 × 2 = 74, 47 × 3 = 141, 56 × 4 = 224, 29 × 5 = 145, 63 × 7 = 441. Answers for Extra Part 2: 34 × 6 = 204, 72 × 4 = 288, 48 × 2 = 96, 15 × 9 = 135. Answers for Extra Part 3: 96 pencils, 80 plants, 114 marbles. Write these answers on a paper and keep it in the envelope. Where the answers do not match, both partners multiply the ones and the tens again together and see if the carry was added or not."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2d4d95bd7e30",
+  "cost_usd": 0.009
+ }
+}

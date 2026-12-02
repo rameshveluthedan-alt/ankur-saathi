@@ -1,0 +1,119 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.2__normal__medium",
+ "skill_id": "N2.4.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write the seven days of the week in order on the board, from Monday to Sunday, and touch each day with a finger as you say it slowly. Then write the twelve months in order from January to December and say them. Find today's date on the class calendar and show it: 'Look, first we see the month, then the number of the date, then the day at the top of that box.'",
+   "we_do_hi": "Ask the children: 'Which day comes after Monday?', 'Which month comes after March?' and let the children speak one by one in turns. Say one date on the calendar, like 15, and read its day together with the children. Rub out one day on the board and ask which day is missing.",
+   "you_do_hi": "Give each pair a calendar page, or show the calendar drawn on the board and give slips with the names of the days and months. First one child says all seven days in order and puts the slips in order, then the partner shows today's date and its day on the calendar; the children finish the order of the months at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Which day comes after Wednesday? Write the first letter of that day on your slate.",
+    "expected_hi": "T (Thursday)",
+    "listen_for": [],
+    "shows_hi": "The child knows the order of the days of the week.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Which month comes after June? 1) July 2) May. Show 1 or 2 on your fingers.",
+    "expected_hi": "1 (July)",
+    "listen_for": [],
+    "shows_hi": "The child knows the order of the months.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep a class wall calendar, or draw this month's calendar on the board.",
+   "Write the names of the seven days and the twelve months on paper slips, one set for each pair.",
+   "If there are old pages of a printed calendar, keep one page for each pair."
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Copy from the board into your notebook and complete.",
+   "instructions_en": "Copy from the board into your notebook and complete.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child names the 7 days and 12 months in order and shows today's date and its day on the calendar.",
+    "task_en": "The child names the 7 days and 12 months in order and shows today's date and its day on the calendar.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Wall calendar or old calendar pages",
+     "Slips with the names of the days",
+     "Slips with the names of the months"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all days and months in order without help and finds today's date.",
+     "partial_hi": "Names days in order but stumbles on months or needs help finding the date.",
+     "not_yet_hi": "Cannot yet name the days in order.",
+     "achieved_en": "Names all days and months in order without help and finds today's date.",
+     "partial_en": "Names days in order but stumbles on months or needs help finding the date.",
+     "not_yet_en": "Cannot yet name the days in order."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write the name of the day in the blank: Monday, Tuesday, ___, Thursday",
+     "answer": "Wednesday",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write the name of the month in the blank: August, ___, October",
+     "answer": "September",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a circle around today's date on the class calendar and write the name of its day.",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write the name of the day that comes after Saturday.",
+     "answer": "Sunday",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ebd634ab4865",
+  "cost_usd": 0.0118
+ }
+}

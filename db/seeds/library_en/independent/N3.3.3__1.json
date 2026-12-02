@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.3__1",
+ "skill_id": "N3.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "9a367c8e63fd",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "title_hi": "Times-table ladder: fill in the blanks",
+  "source": "board",
+  "materials_hi": [
+   "A slate or notebook for each child",
+   "The sums written on the board (nothing else is needed)"
+  ],
+  "board_hi": "Times-table ladder\nPart 1:\n• 3 × 4 = ___\n• 5 × 6 = ___\n• 2 × 9 = ___\n• 4 × 7 = ___\n• 6 × 3 = ___\n• 8 × 5 = ___\n• 7 × 2 = ___\n• 9 × 4 = ___\nPart 2: 6, 12, ___, 24, ___, 36\nPart 3: 7 × ___ = 56,  ___ × 9 = 27,  8 × ___ = 48\nPart 4: 10 × 7 = ___,  9 × 8 = ___,  6 × 9 = ___,  8 × 8 = ___",
+  "core_hi": "Tell the children: 'Copy the eight sums of Part 1 from the board into your notebook and write the answer in each blank. First say the table in your mind, then write.'\n• 3 × 4 = 12\n• 5 × 6 = 30\n• 2 × 9 = 18\n• 4 × 7 = 28\n• 6 × 3 = 18\n• 8 × 5 = 40\n• 7 × 2 = 14\n• 9 × 4 = 36",
+  "extras_hi": [
+   "Part 2: Tell the children: 'Complete the table of 6: 6, 12, ___, 24, ___, 36. Then write the table of 7 from 7 × 1 to 7 × 10 in your notebook.' (Answers: 18, 30; 7, 14, 21, 28, 35, 42, 49, 56, 63, 70)",
+   "Part 3: Tell the children: 'In the blank, write the number that makes the answer right: 7 × ___ = 56, ___ × 9 = 27, 8 × ___ = 48.' Then write the table of 9 from 9 × 1 to 9 × 10. (Answers: 8, 3, 6; 9, 18, 27, 36, 45, 54, 63, 72, 81, 90)",
+   "Part 4: Tell the children: 'Solve these four sums: 10 × 7, 9 × 8, 6 × 9, 8 × 8.' Then write both 4 × 6 and 6 × 4 and see if the answer is the same. (Answers: 70, 72, 54, 64; 24 and 24, the same)"
+  ],
+  "check_hi": "The children check their answer by adding up the same table from the start: for 4 × 7, count 7, 14, 21, 28. Then they swap notebooks with the child sitting next to them and compare; where the answers are different, both say the table again together and write the right answer."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ccdf66ffe095",
+  "cost_usd": 0.0092
+ }
+}

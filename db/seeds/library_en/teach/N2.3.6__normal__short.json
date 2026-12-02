@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.6__normal__short",
+ "skill_id": "N2.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "fd2513f63765",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw 3 circles of 4 dots each on the board and, counting each circle, write: 4 + 4 + 4 = 12. Then explain: 'Look, 4 comes three times, so we write it in short as 3 × 4, that is three times four.' At the end, ask the group one question: 'How will we write 5 + 5 as a multiplication?' (2 × 5)",
+   "we_do_hi": "",
+   "you_do_hi": "The children first solve sums 1 to 3 on the worksheet; those who finish early do the rest. They look at the solved example at the top first. Go round the class and check that the children add the same number the right number of times."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Look at the board: 3 × 2. What is it equal to? 1) 3 + 2  2) 2 + 2 + 2. Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child understands that 3 × 2 means adding 2 three times.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 6 + 6 + 6. Write it as a multiplication.",
+    "expected_hi": "3 × 6",
+    "listen_for": [],
+    "shows_hi": "The child can write repeated addition as a multiplication.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep space on the board to draw 3 circles of 4 dots each.",
+   "Each child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Change multiplication into repeated addition and repeated addition into multiplication. Fill in the blanks.",
+   "instructions_en": "Change multiplication into repeated addition and repeated addition into multiplication. Fill in the blanks.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "3 × 3 = 3 + 3 + 3 = ___",
+    "answer": "9",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "2 × 7 = 7 + 7 = ___",
+     "answer": "14",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "4 + 4 + 4 + 4 + 4 = ___ × 4",
+     "answer": "5",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write 4 × 6 as an addition and solve it: ___ + ___ + ___ + ___ = ___",
+     "answer": "6 + 6 + 6 + 6 = 24",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "3 × 7 = 7 + 7 + 7 = ___",
+     "answer": "21",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "2 + 2 + 2 + 2 + 2 + 2 = 6 × ___",
+     "answer": "2",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 5 laddoos on a plate. There are 4 such plates. How many laddoos are there in all? Write it as both an addition and a multiplication.",
+     "answer": "20",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0be56d2fd5fa",
+  "cost_usd": 0.0109
+ }
+}

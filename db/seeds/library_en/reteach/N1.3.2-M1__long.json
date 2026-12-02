@@ -1,0 +1,155 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.3.2-M1__long",
+ "skill_id": "N1.3.2",
+ "domain_id": "numeracy",
+ "mode": "N1.3.2-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e8d18ae02cf9",
+ "created": "2026-11-21T06:00:58Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to subtract a 1-digit number from a number up to 18. Write 15 - 7 on the board. Then show the wrong way: 'Look, someone does it like this: 7 cannot be taken from 5, so they turn it around, do 7 - 5 = 2 and write 12.' Then ask the children: 'If we take 7 away from 15, will 12 be left?' Now do 15 - 7 again with sticks: show 1 bundle and 5 loose sticks, open the bundle, take away 7 sticks and count. The right answer is 8. Explain on the board: 'We always subtract from the first number, never the other way round.' At the end, rub out the wrong answer 12, so that only the right answer 15 - 7 = 8 stays on the board.",
+   "we_do_hi": "Write two wrong answers on the board: 13 - 8 = 15 and 16 - 9 = 13. Ask the children: 'Has someone subtracted the other way round here?' Then, with the children, correct both using sticks: 13 - 8 = 5 and 16 - 9 = 7. Then solve a new sum together: 17 - 8. The children count back on their fingers or with sticks and find the answer 9.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the rest of the sums.' As you go round the class, first go to the children who subtracted the other way round last time, and gently help them count sticks for sums 2 and 3. Do not name anyone."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "11 - 7",
+    "expected_hi": "4",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.2-M1",
+      "misconception_name_hi": "Subtracts smaller from larger regardless of order",
+      "misconception_name_en": "Subtracts smaller from larger regardless of order",
+      "detect_en": "When given impossible single-digit subtractions or mixed problems, child always does larger minus smaller",
+      "wrong_answer_hi": "16"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 13 - 7 = 14 is written. Right or wrong?",
+    "expected_hi": "Wrong, 6",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.2-M1",
+      "misconception_name_hi": "Subtracts smaller from larger regardless of order",
+      "misconception_name_en": "Subtracts smaller from larger regardless of order",
+      "detect_en": "When given impossible single-digit subtractions or mixed problems, child always does larger minus smaller",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "1 bundle of sticks (10 sticks) and 7 loose sticks, 17 sticks in all",
+   "Write on the board beforehand: 15 - 7, 13 - 8 = 15, 16 - 9 = 13, 17 - 8"
+  ],
+  "worksheet": {
+   "instructions_hi": "In each problem, subtract the second number from the first. Do not reverse the order. Use sticks or fingers if needed.",
+   "instructions_en": "In each problem, subtract the second number from the first. Do not reverse the order. Use sticks or fingers if needed.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "14 - 5 = ___",
+    "answer": "9",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "1",
+    "row1_o": "4",
+    "row2_t": "",
+    "row2_o": "5",
+    "answer_t": "0",
+    "answer_o": "9"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "9 - 4",
+     "answer": "5",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "12 - 5",
+     "answer": "7",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N1.3.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "16 - 8 = ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.3.2-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "15 - 6 = ___",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "11 - 9 = ___",
+     "answer": "2",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 13 mangoes in a basket. 9 mangoes were sold. How many mangoes are left in the basket now?",
+     "answer": "4",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null,
+     "word_problem_text": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "4516f4062452",
+  "cost_usd": 0.0106
+ }
+}

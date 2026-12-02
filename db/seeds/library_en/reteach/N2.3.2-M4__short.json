@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.2-M4__short",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "N2.3.2-M4",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "75293e294e79",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt addition with carry. Write 46 + 38 on the board and first show the wrong way: write the tens first, 4 + 3 = 7, then the ones, 6 + 8 = 14, so the answer becomes 714. Tell the children: 'The tens were written first, so where do we put the carry 1? There is no place left.' After this, do the same sum the right way: ones first, 6 + 8 = 14, write 4 in the ones, put the carry 1 on top of the tens, then tens 4 + 3 + 1 = 8, answer 84. Rub out the wrong working, and let only the right working stay on the board. At the end, ask the children: 'Which do we add first, the ones or the tens?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the other sums.' In this time, sums 1 and 2 should be started. The children finish the rest in the next time at their seats. On the usual round of the class, first go to the children who added the tens first last time, and gently ask: 'Which digits did you add first?'"
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on the slate: 36 + 47",
+    "expected_hi": "83",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M4",
+      "misconception_name_hi": "Adds left-to-right (tens first, then ones)",
+      "misconception_name_en": "Adds left-to-right (tens first, then ones)",
+      "detect_en": "Tens digit is correct for no-carry scenario but wrong when carry is needed; child may cross out and rewrite",
+      "wrong_answer_hi": "713"
+     },
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "73"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 25 + 69 = 814. Right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 94",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M4",
+      "misconception_name_hi": "Adds left-to-right (tens first, then ones)",
+      "misconception_name_en": "Adds left-to-right (tens first, then ones)",
+      "detect_en": "Tens digit is correct for no-carry scenario but wrong when carry is needed; child may cross out and rewrite",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write 46 + 38 twice on the board beforehand: one for the wrong way, one for the right way.",
+   "Keep a slate or a notebook page ready for every child."
+  ],
+  "worksheet": {
+   "instructions_hi": "In every sum add the ones first, then the tens. Write the carry in the carry box.",
+   "instructions_en": "In every sum add the ones first, then the tens. Write the carry in the carry box.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "38 + 24",
+     "answer": "62",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "56 + 29",
+     "answer": "85",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M4"
+    },
+    {
+     "number": 3,
+     "problem_hi": "63 + 27 = ___",
+     "answer": "90",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N2.3.2-M4"
+    },
+    {
+     "number": 4,
+     "problem_hi": "19 + 46 = ___",
+     "answer": "65",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "34 + 58 = ___",
+     "answer": "92",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 28 parrots on a tree. 17 more parrots came. How many parrots are on the tree now altogether?",
+     "answer": "45",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "63f219a262ec",
+  "cost_usd": 0.0198
+ }
+}

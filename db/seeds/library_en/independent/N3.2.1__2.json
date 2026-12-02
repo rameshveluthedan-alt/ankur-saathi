@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.2.1__2",
+ "skill_id": "N3.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Number card game: read, write, match",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards: 12 cards, each with a 4-digit number written in numbers (1 set for every 4 children)",
+   "Word cards: the names of the same 12 numbers in words, on separate cards (with each set)",
+   "Digit cards: cards from 0 to 9, 2 cards for each digit (with each set)",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one set to each group of 4 children. Tell the children: 'Put the number cards and the word cards face down in two separate piles. Take turns to pick up a number card, read it aloud, then find its matching card among the word cards.' Write on the number cards: 3456, 7208, 1090, 5603, 9999, 2017, 4380, 6004, 8125, 1506, 7770, 3049. Write the names of the same numbers on the word cards. When all 12 pairs are made, the children write each pair in their notebook in numbers.",
+  "extras_hi": [
+   "Tell the children: 'Keep the word cards face down. One child reads a word card aloud. The other three children write that number in numbers on their slates and show them together.' All 12 word cards are read, one by one.",
+   "Tell the children: 'Each child picks four digit cards and makes a 4-digit number with them. The first digit must not be 0. Read your number to the group, then write it in numbers in your notebook.' Each child makes three numbers.",
+   "Tell the children: 'Take the digit cards 2, 0, 7, 5. Make as many 4-digit numbers as you can with them, read them and write them in your notebook. The first digit must not be 0.' For example, 2075, 5702. Then do the same with the digit cards 1, 4, 0, 9."
+  ],
+  "check_hi": "On the back of each word card, write its number in small digits. After making a pair or writing on the slate, the children turn the card over and check their answer against the number on the back. In the digit card activity, two children in the group read and check each other's numbers."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "65f9a91884da",
+  "cost_usd": 0.0101
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.3-M1__long",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "N0.2.3-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2e08fbac8569",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to recognise the numbers 1 to 9; today we will look carefully at 6 and 9. Write a big 6 on the board and read it the way the mistake happens: 'This is nine.' Then explain that the circle of 6 sits at the bottom, so it is six. Write 9 and show that its circle hangs at the top, so it is nine. Rub out the wrong reading and leave only the correct 6 and 9 on the board: 'Six has its circle at the bottom, nine has its circle at the top.'",
+   "we_do_hi": "Write 9 on the board and write 'six' below it. Look at the circle with the children, correct it together, rub out 'six' and write 'nine'. Then write 'nine' below 6 and correct it together in the same way. At the end, write 3 6 9 on the board, put your finger on each number and ask the children which number it is.",
+   "you_do_hi": "Give each pair number cards from 1 to 9; if there are no cards, write the numbers on paper slips and give those. One child mixes the cards and picks one, the other says the name of the number, then they swap turns. First go quietly to the children who made mistakes with 6 and 9. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 6. Which number is this? Show 1 finger if it is six, 2 fingers if it is nine.",
+    "expected_hi": "1 finger (six)",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M1",
+      "misconception_name_hi": "Mirror confusion: 6 and 9",
+      "misconception_name_en": "Mirror confusion: 6 and 9",
+      "detect_en": "Consistently reads 6 as 9 or vice versa; other numerals are correct",
+      "wrong_answer_hi": "2 fingers (nine)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 9. Show as many fingers as this number.",
+    "expected_hi": "9 fingers",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M1",
+      "misconception_name_hi": "Mirror confusion: 6 and 9",
+      "misconception_name_en": "Mirror confusion: 6 and 9",
+      "detect_en": "Consistently reads 6 as 9 or vice versa; other numerals are correct",
+      "wrong_answer_hi": "6 fingers"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Number cards from 1 to 9 for each pair, or 9 paper slips with the numbers written on them",
+   "Keep space on the board to write a big 6 and a big 9"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the numeral and draw that many circles.",
+   "instructions_en": "Look at the numeral and draw that many circles.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "The child picks numeral cards 1 to 9 in mixed order, one at a time, and names each numeral.",
+    "task_en": "The child picks numeral cards 1 to 9 in mixed order, one at a time, and names each numeral.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Numbers written on paper slips",
+     "Numbers written on the board"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 9 numerals correctly without help, including 6 and 9",
+     "partial_hi": "Names 6 to 8 numerals, or hesitates between 6 and 9",
+     "not_yet_hi": "Names fewer than 6 numerals",
+     "achieved_en": "Names all 9 numerals correctly without help, including 6 and 9",
+     "partial_en": "Names 6 to 8 numerals, or hesitates between 6 and 9",
+     "not_yet_en": "Names fewer than 6 numerals"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 — draw this many circles.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "6 — draw this many circles.",
+     "answer": "",
+     "diagnostic_for_misconception": "N0.2.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "9 — draw this many circles.",
+     "answer": "",
+     "diagnostic_for_misconception": "N0.2.3-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "5 — draw this many circles.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "2 — draw this many circles.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e6f38f6a12d5",
+  "cost_usd": 0.0144
+ }
+}

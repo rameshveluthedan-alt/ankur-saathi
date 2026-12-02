@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.4-M1__short",
+ "skill_id": "N3.3.4",
+ "domain_id": "numeracy",
+ "mode": "N3.3.4-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6fcc8836d9a6",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to multiply a 2-digit number by a 1-digit number. Write 26 × 3 on the board and first show the wrong way: 6 × 3 = 18 and 2 × 3 = 6, written together as 618. Tell the children: 'Look, here the 1 of 18 did not go to the tens, so the answer is wrong.' Then do the same sum correctly: 6 × 3 = 18, write 8 in the ones column, write the carry 1 on top; 2 × 3 = 6, 6 + 1 = 7, the answer is 78. Rub out the wrong working and let only the right working stay on the board. At the end, ask the group a short question: 'In 16 × 4, how much will the carry be?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'Now do sum 1 of the worksheet in your notebook.' Go first, quietly, to the children who last time multiplied the digits separately and wrote them together, during the usual round of the class. The children finish sums 2 and 3 at their seats in the next block. If they finish early, they do the rest of the sums."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "37 × 2",
+    "expected_hi": "74",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.4-M1",
+      "misconception_name_hi": "Multiplies each digit independently without carrying",
+      "misconception_name_en": "Multiplies each digit independently without carrying",
+      "detect_en": "Answer structure looks like concatenation of two separate products rather than proper column multiplication",
+      "wrong_answer_hi": "614"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 18 × 5 = 540. Right or wrong?",
+    "expected_hi": "Wrong, 90",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.4-M1",
+      "misconception_name_hi": "Multiplies each digit independently without carrying",
+      "misconception_name_en": "Multiplies each digit independently without carrying",
+      "detect_en": "Answer structure looks like concatenation of two separate products rather than proper column multiplication",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write 26 × 3 on the board beforehand, and leave space below it for the wrong and the right working."
+  ],
+  "worksheet": {
+   "instructions_hi": "Multiply. Multiply the ones first, write the carry above the tens and add it to the tens product.",
+   "instructions_en": "Multiply. Multiply the ones first, write the carry above the tens and add it to the tens product.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 × 3 = ___",
+    "answer": "81",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "",
+    "row2_o": "3",
+    "answer_t": "8",
+    "answer_o": "1"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "25 × 3",
+     "answer": "75",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "47 × 2",
+     "answer": "94",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "38 × 3 = ___",
+     "answer": "114",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "19 × 4 = ___",
+     "answer": "76",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "29 × 3 = ___",
+     "answer": "87",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A box has 15 pencils. How many pencils are there in 6 boxes altogether?",
+     "answer": "90",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "35a708c51b71",
+  "cost_usd": 0.0094
+ }
+}

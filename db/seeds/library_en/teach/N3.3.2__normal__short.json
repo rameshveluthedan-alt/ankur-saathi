@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.2__normal__short",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "966d24c26556",
+ "created": "2026-11-21T05:59:54Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "On the board, draw the tens-ones box with a hundreds box next to it, and write 543 - 218. Say: 'Look, we cannot take 8 from 3. So we borrow 1 from the tens: 4 tens become 3 tens, and the ones become 13. 13 - 8 = 5, 3 - 1 = 2, 5 - 2 = 3.' Write the answer 325. Show how the changed number is cut and written on top after borrowing.",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. Those who finish early, do the other sums.' In this time the children start sum 1 and finish the rest at their seats in the next period. Walk around and see if the children cut and change the top number after borrowing."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 462 - 135",
+    "expected_hi": "327",
+    "listen_for": [],
+    "shows_hi": "The child can borrow for the ones and subtract correctly.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "731 - 248: 483 or 523? Write your answer on your slate.",
+    "expected_hi": "483",
+    "listen_for": [],
+    "shows_hi": "The child can borrow in both the ones and the tens.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw the hundreds, tens and ones boxes on the board and write 543 - 218 beforehand.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract in each problem. Where the top digit is smaller, borrow from the next place.",
+   "instructions_en": "Subtract in each problem. Where the top digit is smaller, borrow from the next place.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "352 - 127 = ___",
+    "answer": "225",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "3",
+    "row1_t": "5",
+    "row1_o": "2",
+    "row2_h": "1",
+    "row2_t": "2",
+    "row2_o": "7",
+    "answer_h": "2",
+    "answer_t": "2",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "474 - 236",
+     "answer": "238",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "528 - 173",
+     "answer": "355",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "653 - 287 = ___",
+     "answer": "366",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "381 - 145 = ___",
+     "answer": "236",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "715 - 362 = ___",
+     "answer": "353",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A school had 432 books. 158 books were given out to the children. How many books are left now?",
+     "answer": "274",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3321f4c2ca96",
+  "cost_usd": 0.0101
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.1__2",
+ "skill_id": "N3.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:21:04Z",
+ "content": {
+  "title_hi": "Addition game with digit cards",
+  "source": "kit",
+  "materials_hi": [
+   "One set of digit cards from 0 to 9 for each pair (written on cards or thick paper), half as many sets as there are children in the class",
+   "One slate or notebook for each child",
+   "One envelope for each pair with 6 addition slips in it (given below)"
+  ],
+  "board_hi": "",
+  "core_hi": "Seat the children in pairs and give each pair an envelope. Before class, write on the first 4 slips in the envelope:\n• 248 + 135\n• 367 + 254\n• 189 + 426\n• 475 + 368\nSay to the children: 'One child takes out a slip and lays out both numbers one below the other with the digit cards. Both children add on their own slates ones first, then tens, then hundreds, and write the carry small at the top. Then compare slates. The other child takes out the next slip.'",
+  "extras_hi": [
+   "Solve slips 5 and 6 from the envelope: 296 + 587 and 158 + 643. Say to the children: 'Each time, say which column the carry came from.'",
+   "Digit card game: 'One child picks three cards and makes a 3-digit number. The other child also picks three cards and makes another number. Keep the first digit as 1, 2, 3 or 4 only. Add the two numbers.' Do 3 such sums.",
+   "Find the answer with cards: Say to the children: 'Make the number 615 with the cards. Now think of two numbers that have a carry from the ones when you add them, and add up to 615.' To check, first solve these: 327 + 288 and 459 + 156."
+  ],
+  "check_hi": "Both children compare the answers on their slates. If the answers are different, they add again together starting from the ones, and check whether the carry was written. Right answers: 248 + 135 = 383, 367 + 254 = 621, 189 + 426 = 615, 475 + 368 = 843, 296 + 587 = 883, 158 + 643 = 801, 327 + 288 = 615, 459 + 156 = 615. Write these answers on a separate folded slip inside the envelope, which the children open only after finishing the sums."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): the 0-9 cards are 'digit cards', as in the other skills; the pairs add ones first, then tens, then hundreds (the Hindi said hundreds, tens, ones: fixed there too).",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "deeeaf408a7f",
+  "cost_usd": 0.0105
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.6.1__2",
+ "skill_id": "N3.6.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "title_hi": "Bar graph card game: Read the graph, find the answer",
+  "source": "kit",
+  "materials_hi": [
+   "4 graph cards (bar graphs drawn on thick paper), one set for each group of 4 children",
+   "6 question cards for each graph card",
+   "A slate or notebook for each child",
+   "One answer card for each set (kept face down)"
+  ],
+  "board_hi": "",
+  "core_hi": "Before class, make graph card 1: title 'Favourite fruits of our class'. Four bars: mango 8, banana 5, guava 3, apple 6. Write the numbers 0 to 10 on the line at the bottom, 1 in each tens-ones box.\nThe children in the group take turns to pick up a question card and read it aloud, and all the children write the answer on their slates. Question cards:\n• 'Which fruit do the most children like?' (Mango)\n• 'Which fruit do the fewest children like?' (Guava)\n• 'How many children like bananas?' (5)\n• 'How many more children like apples than bananas?' (1)\n• 'How many children like mangoes and guavas altogether?' (11)\n• 'Which fruit has a bar that goes up to 6?' (Apple)\nTell the children: 'Before you write each answer, move your finger from the top of the bar to the number below.'",
+  "extras_hi": [
+   "Graph card 2: title 'Rainy days in a week'. Bars: June 4, July 9, August 7, September 2. Question cards: 'In which month did it rain the most?' (July); 'On how many days did it rain in August?' (7); 'How many more days did it rain in July than in June?' (5); 'Which two months together make 11 days?' (July and September); 'In which month did it rain the least?' (September).",
+   "Graph card 3: title 'Animals of our village'. 2 animals in each tens-ones box; write 0, 2, 4, 6, 8, 10, 12 on the line. Bars: cows 10, goats 12, buffaloes 6, hens 8. Question cards: 'How many goats are there?' (12); 'How many buffaloes are there?' (6); 'What is the difference between cows and buffaloes?' (4); 'Which animals are the fewest?' (Buffaloes); 'How many hens and buffaloes are there altogether?' (14). Tell the children: 'First, see how much one box stands for.'",
+   "Graph card 4: title 'Books taken from the library'. Bars: Monday 7, Tuesday 4, Wednesday 9, Thursday 4, Friday 6. Question cards: 'On which day were the most books taken?' (Wednesday); 'On which two days were the same number of books taken?' (Tuesday and Thursday); 'How many books were taken on Friday?' (6); 'How many more books were taken on Wednesday than on Monday?' (2); 'On which day were 7 books taken?' (Monday)."
+  ],
+  "check_hi": "After all the questions for a graph card are done, one child in the group turns over the answer card. All the children check the answers on their slates. Where an answer is different, they put a finger on that bar again, move down to the number below and count together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "97c7cd09a7cd",
+  "cost_usd": 0.0162
+ }
+}

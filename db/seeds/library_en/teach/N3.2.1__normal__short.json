@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.1__normal__short",
+ "skill_id": "N3.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "98fb708a49b5",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw four boxes on the board for thousands, hundreds, tens and ones, and write 2, 7, 4, 6 in them. Read from the left: 'First the thousands, then the hundreds, then the rest of the number: two thousand seven hundred forty-six.' Now write 5, 0, 8, 3 and say: 'There is a zero in the hundreds, so we do not say hundred: five thousand eighty-three.'",
+   "we_do_hi": "",
+   "you_do_hi": "The children first copy questions 1 to 3 from the worksheet into their notebook and solve them. Those who finish early do the remaining questions. The teacher first looks at the children who are writing the numbers with zeros. The children finish any questions left at their seats later."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: four thousand six hundred twenty. Write it in numbers on your slate.",
+    "expected_hi": "4620",
+    "listen_for": [],
+    "shows_hi": "The child can write a 4-digit number they hear in numbers, in the right places.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 3,050  2) 3,500. Which one is 'three thousand fifty'? Show 1 or 2 fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child understands that when there is a zero in the hundreds, we do not say hundred.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw four boxes for thousands, hundreds, tens and ones on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in digits or in words, as the problem asks.",
+   "instructions_en": "Write each number in digits or in words, as the problem asks.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write three thousand four hundred twenty-five in numbers: ___",
+     "answer": "3425",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write five thousand seven hundred nine in numbers: ___",
+     "answer": "5709",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write seven thousand fourteen in numbers: ___",
+     "answer": "7014",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write 6,238 in words: ___",
+     "answer": "six thousand two hundred thirty-eight",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write nine thousand nine hundred ninety in numbers: ___",
+     "answer": "9990",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write 4,821 in words: ___",
+     "answer": "four thousand eight hundred twenty-one",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ed2fa99e2b3d",
+  "cost_usd": 0.0101
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.4.3__1",
+ "skill_id": "N3.4.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "779cbbccce72",
+ "created": "2026-11-21T06:07:42Z",
+ "content": {
+  "title_hi": "Grams and kilograms: read and compare weights",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil for each child"
+  ],
+  "board_hi": "Units of weight:\n• 1 kilogram = 1000 grams\n• Light things in grams, heavy things in kilograms.\n\nPart 1: Choose the right unit (grams or kilograms)\n1) A pencil weighs 5 ___\n2) A sack of rice weighs 25 ___\n3) A banana 120 ___\n4) A child weighs 28 ___\n5) An eraser 10 ___\n6) A watermelon 3 ___\n\nPart 2: Which is heavier? Write the heavier one.\n7) 1 kilogram or 800 grams\n8) 500 grams or 2 kilograms\n9) 1000 grams or 1 kilogram (or 'equal')",
+  "core_hi": "The children do Part 1 and Part 2 from the board in their notebooks. When the work begins, say: 'Read each sentence and think: is this thing light or heavy? Then write the right unit: grams or kilograms.' For Part 2, say: 'Look at both weights and write the heavier one. Remember, 1 kilogram has 1000 grams.'",
+  "extras_hi": [
+   "Write on the board. The children change these to grams in their notebooks:\n• 2 kilograms = ___ grams\n• 3 kilograms = ___ grams\n• 5 kilograms = ___ grams\n• 4 kilograms = ___ grams",
+   "Write on the board. The children write each row in order from lightest to heaviest in their notebooks:\n• 700 grams, 1 kilogram, 300 grams\n• 2 kilograms, 1500 grams, 900 grams\n• 1 kilogram, 600 grams, 1200 grams",
+   "Write on the board. The children fill in the blanks:\n• 500 grams + 500 grams = ___ kilogram\n• 250 grams + 250 grams + 250 grams + 250 grams = ___ kilogram\n• How many 500 gram packets make 1 kilogram? ___"
+  ],
+  "check_hi": "The children swap notebooks with a neighbour and check. Right answers: 1) grams 2) kilograms 3) grams 4) kilograms 5) grams 6) kilograms 7) 1 kilogram 8) 2 kilograms 9) equal.\nExtra Part 1: 2000, 3000, 5000, 4000.\nExtra Part 2: first row 300 grams, 700 grams, 1 kilogram; second row 900 grams, 1500 grams, 2 kilograms; third row 600 grams, 1 kilogram, 1200 grams.\nExtra Part 3: 1, 1, 2.\nIf the answers are different, both children read the rule on the board again together: 1 kilogram = 1000 grams."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "059a43a2dfb8",
+  "cost_usd": 0.0148
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__bangle_stall",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "bangle stall",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "446206131ebf",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "The Bangle Stall at the Village Fair",
+  "title_en": "The Bangle Stall at the Village Fair",
+  "theme": "bangle stall",
+  "board_hi": "Draw a bangle stall on the board: a table with four sticks on it, and round bangles on each stick.\n• Under each stick, write the colour: red bangles, green bangles, yellow bangles, blue bangles.\n• Next to each stick, draw an empty circle. The number of bangles will be written in it.\n• Next to each stick, draw an empty price strip. The price of one box (in rupees) will be written in it.\nKeep the circles and price strips empty for now, so that the numbers can be changed for each group's work. Above the stall, write: 'The Fair Bangle Stall'.",
+  "narration_hi": "Look, today there is a fair in the village, and at the fair there is a colourful bangle stall. The stall has red, green, yellow and blue bangles on display, and each box has its price written on it. Today we will count the bangles at this stall and work out their prices.",
+  "opening_question_hi": "What colours of bangles have you seen at a bangle stall at a fair?",
+  "closing_question_hi": "Today, which colour of bangles did we work out best at the stall? Next time at the fair, which colour of bangles would you like to count?",
+  "materials_hi": [
+   "Board and chalk (white, and if possible red, green, yellow and blue coloured chalk)",
+   "Some real bangles brought from home to show (if they are easy to get)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5582f8e3a2d4",
+  "cost_usd": 0.009
+ }
+}

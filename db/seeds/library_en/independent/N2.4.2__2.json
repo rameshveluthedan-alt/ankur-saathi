@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.2__2",
+ "skill_id": "N2.4.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "title_hi": "Calendar card game",
+  "source": "kit",
+  "materials_hi": [
+   "One card set for every 4 children: 7 cards for the 7 days of the week (Monday to Sunday) and 12 cards for the 12 months (January to December), written on thick paper",
+   "One big calendar page of a month for every 4 children, where the 1st of the month is on a Monday and the month has 30 days",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one card set to every 4 children. Tell the children: 'Mix the 7 day cards, then put them in one line in the right order from Monday to Sunday.' When the line is ready, say: 'Now mix the 12 month cards and put them in order from January to December.' After both lines are ready, the children take turns to pick up one card and tell the group which card comes before it and which comes after it. Then they put the card back in its place.",
+  "extras_hi": [
+   "Put the calendar page in the middle of the group. One child says a date, like 8, 15 or 23. The other children find that date on the page and write the name of that day on their slates. Each child says a date once.",
+   "On the calendar page, the children find all the Tuesdays and write their dates on their slates. Then they write the dates of all the Saturdays. At the end, the children count how many Sundays there are in this month.",
+   "Turn the day cards face down and mix them. One child picks up a card and reads it, like 'Wednesday'. The other children write on their slates which day it was yesterday and which day it will be the day after tomorrow. Then the card goes to the next child. Play the same game with the month cards: write the next month and the month before."
+  ],
+  "check_hi": "The group reads the order of the day and month cards again together and checks that each card is in the right place. The children check the answers about dates and days by putting a finger on the calendar page. If the group does not agree on an answer, they write it in the corner of a slate and show it to the teacher when the teacher comes."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5f3cad878cc9",
+  "cost_usd": 0.0118
+ }
+}

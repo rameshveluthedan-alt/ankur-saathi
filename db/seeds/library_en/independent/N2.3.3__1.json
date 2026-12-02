@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.3__1",
+ "skill_id": "N2.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dee5a2684c36",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Subtraction from the board: the tens-ones box",
+  "source": "board",
+  "materials_hi": [
+   "A notebook and pencil for each child",
+   "Board and chalk"
+  ],
+  "board_hi": "Part 1:\n• 58 - 23\n• 76 - 41\n• 94 - 52\n• 67 - 35\n• 89 - 64\nPart 2:\n• 47 - 15\n• 63 - 22\n• 85 - 34\n• 99 - 77\nPart 3:\n• 74 - 30\n• 56 - 16\n• 88 - 48\n• 69 - 9\nPart 4:\n• 48 - ___ = 23\n• 77 - ___ = 51\n• 96 - ___ = 64\n• ___ - 21 = 45\nCheck:\n• 35, 35, 42, 32, 25\n• 32, 41, 51, 22\n• 44, 40, 40, 60\n• 25, 26, 32, 66",
+  "core_hi": "Tell the children: 'Draw a tens-ones box in your notebook. Write all five sums of Part 1 from the board in it. First subtract the ones, then the tens. Write the answer below the box.'",
+  "extras_hi": [
+   "Tell the children: 'Write all four sums of Part 2 in your notebook and solve them. You may draw a tens-ones box if you like.'",
+   "Tell the children: 'Solve the sums of Part 3. Be careful: where there is 0 in the ones, nothing is taken away from the ones. Write the ones digit in the answer carefully.'",
+   "Tell the children: 'In Part 4, find the number for the blank. Think about the ones and the tens separately. Then write the full sentence in your notebook.'"
+  ],
+  "check_hi": "When each part is done, the children check their answers against the answer row on the board. They put a tick on each right answer. They solve each sum with a wrong answer again: first subtract the ones, then the tens. After this, they swap notebooks with the child sitting next to them and look at each other's work."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "57dd0319767e",
+  "cost_usd": 0.0094
+ }
+}

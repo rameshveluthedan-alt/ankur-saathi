@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.3__2",
+ "skill_id": "N1.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Number card game: read and write",
+  "source": "kit",
+  "materials_hi": [
+   "20 number cards (made of thick paper) for every four children: the number in digits on the front, no small pencil mark on the back",
+   "Each child's slate or notebook",
+   "One answer card for every four children (made by the teacher beforehand, with all 20 numbers written in order)"
+  ],
+  "board_hi": "",
+  "core_hi": "Write these numbers on the cards beforehand: 7, 12, 19, 23, 30, 36, 41, 48, 54, 59, 63, 67, 70, 75, 81, 86, 90, 94, 97, 99.\nGive one pack to each group of four children and tell the children: 'Keep the cards face down. Take turns to pick up one card and read the number aloud. The other three children write the same number on their slates and hold up their slates to show.'\nEach child picks up a card at least three times.",
+  "extras_hi": [
+   "Tell the children: 'One child reads a card aloud without showing it. The other children write the number on their slates. Then turn the card over and check.' Each child takes four turns to speak.",
+   "Tell the children: 'Each child picks up two cards, reads both numbers, and writes the one that looks bigger first in the notebook, then the other.' All the children read their two cards aloud to the group. Play three times.",
+   "Tell the children: 'Spread all the cards face up. One child says a number, like sixty-seven. The other children try to be the first to find that card and put a finger on it, then write it in the notebook.' Each child says two numbers."
+  ],
+  "check_hi": "After each round, the group checks the numbers on their slates or in their notebooks against the answer card. If a number does not match, the child rubs it out, writes it correctly and reads it aloud once. At the end, the teacher looks at two slates from any group."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8341f5b71de0",
+  "cost_usd": 0.0087
+ }
+}

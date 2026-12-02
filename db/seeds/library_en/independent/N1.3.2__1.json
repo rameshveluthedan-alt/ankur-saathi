@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.2__1",
+ "skill_id": "N1.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "912474cf60cb",
+ "created": "2026-11-21T06:09:37Z",
+ "content": {
+  "title_hi": "Subtract by taking away pebbles and write on the slate",
+  "source": "board",
+  "materials_hi": [
+   "18 pebbles (or small sticks) for each child",
+   "A slate or notebook for each child",
+   "Board and chalk"
+  ],
+  "board_hi": "Write on the board:\nPart 1:\n• 9 - 4 = ___\n• 12 - 5 = ___\n• 15 - 7 = ___\n• 11 - 3 = ___\n• 16 - 8 = ___\n• 13 - 6 = ___\nPart 2:\n• 14 - 9 = ___\n• 17 - 8 = ___\n• 10 - 6 = ___\n• 18 - 9 = ___\nPart 3:\n• 12 - ___ = 7\n• 15 - ___ = 9\n• 11 - ___ = 2\n• 16 - ___ = 9\nPart 4:\n• Rani had 13 mangoes. She ate 5 mangoes. How many mangoes are left now?\n• There were 17 birds on a tree. 9 birds flew away. How many birds are left now?\n• There were 14 balls in a bag. 6 balls were taken out. How many balls are in the bag now?",
+  "core_hi": "Give each child 18 pebbles and a slate. Tell the children: 'Count out as many pebbles as the first number. Take away as many pebbles as the second number. Count the pebbles that are left and write the answer on your slate.' The children solve the six sums of Part 1 in this way: 9 - 4, 12 - 5, 15 - 7, 11 - 3, 16 - 8, 13 - 6.",
+  "extras_hi": [
+   "Solve the sums of Part 2: 14 - 9, 17 - 8, 10 - 6, 18 - 9. Tell the children: 'First think of the answer without pebbles and write it, then check with pebbles.'",
+   "Fill in the blanks in Part 3: 12 - ___ = 7, 15 - ___ = 9, 11 - ___ = 2, 16 - ___ = 9. Tell the children: 'Put down as many pebbles as the first number. Take away one pebble at a time until the number of pebbles left is the answer. Write the number of pebbles you took away in the blank.'",
+   "Solve all three word problems in Part 4. Tell the children: 'Read each problem slowly, show it with pebbles, then write the subtraction and the answer on your slate.' Problems: 5 of 13 mangoes were eaten; 9 of 17 birds flew away; 6 of 14 balls were taken out."
+  ],
+  "check_hi": "The children check their answer with addition. Tell the children: 'Add the answer and the number you took away. If the sum is the same as the first number, the answer is right.' Example: if 12 - 5 = 7, then 7 + 5 should be 12. If the sum does not match, the children do that sum again with pebbles."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "137648de03b8",
+  "cost_usd": 0.0106
+ }
+}

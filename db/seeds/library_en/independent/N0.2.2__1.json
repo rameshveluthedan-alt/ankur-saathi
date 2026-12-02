@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.2__1",
+ "skill_id": "N0.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "c464fc67d446",
+ "created": "2026-11-21T06:10:44Z",
+ "content": {
+  "title_hi": "Count pebbles, draw circles",
+  "source": "kit",
+  "materials_hi": [
+   "10 pebbles (or seeds) in a bag for every two children",
+   "A slate and chalk for each child",
+   "Picture groups drawn on the board (see below)"
+  ],
+  "board_hi": "Draw five boxes on the board. Draw circles in each box: 3 circles in box 1, 5 circles in box 2, 4 circles in box 3, 7 circles in box 4, 6 circles in box 5. Write the box number (1 to 5) above each box, and below them write the numbers 1 to 10 in one row.",
+  "core_hi": "Seat the children in pairs and give each pair a bag of pebbles. Tell the children: 'Look at box 1 on the board. Put one pebble in front of you for each circle in it. Touch each pebble and count: one, two, three.' In the same way, the children put pebbles and count for boxes 2, 3, 4 and 5. After each box, the other child in the pair touches the same pebbles and counts again, then puts the pebbles back in the bag.",
+  "extras_hi": [
+   "Tell the children: 'Take 8 pebbles out of the bag and put them in a line. Touch each pebble and count.' Then: 'Now put 2 pebbles back in the bag and touch and count the pebbles that are left.' Repeat this starting with 10 pebbles, then with 9 pebbles.",
+   "Tell the children: 'Draw 4 circles on your slate. Say the count as you draw each circle.' Then wipe the slate and do the same with 6 circles, 9 circles and 10 circles. The partner touches each circle and counts.",
+   "In each pair, one child puts a finger on a number in the 1 to 10 row on the board, for example 7. The other child counts out that many pebbles and touches each pebble to count. Then they swap roles. Use these numbers: 7, 3, 10, 5, 8, 2."
+  ],
+  "check_hi": "After each count, the other child in the pair touches each pebble and counts again slowly. If their counts are different, they put the pebbles in a line, put a finger on each pebble and count again together. For the boxes on the board, the children match circles and pebbles one by one: one pebble for each circle, none left over and none short."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "9c66ee79fa94",
+  "cost_usd": 0.011
+ }
+}

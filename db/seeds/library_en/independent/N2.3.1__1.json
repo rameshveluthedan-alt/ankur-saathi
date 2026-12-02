@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.1__1",
+ "skill_id": "N2.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "c74de3e4b08c",
+ "created": "2026-11-21T05:20:13Z",
+ "content": {
+  "title_hi": "Addition from the board: the tens-ones box",
+  "source": "board",
+  "materials_hi": [
+   "Each child's notebook and pencil",
+   "Each child's slate and chalk",
+   "Sums written on the board (before the class starts)"
+  ],
+  "board_hi": "Independent practice: Add\n• Part 1: 23 + 14, 32 + 45, 51 + 26, 40 + 37, 62 + 15, 18 + 31\n• Part 2: 44 + 23, 70 + 19, 35 + 52, 21 + 68\n• Part 3: 13 + 22 + 41 (add the first two, then the third number)\n• Part 4: Fill in the blanks: 30 + __ = 54, __ + 12 = 47\nCheck: First add the ones, then the tens.",
+  "core_hi": "Tell the children: 'Copy the six sums of Part 1 from the board into your notebook. Draw a tens-ones box for each. In each sum, first add the ones, then add the tens, and write the answer in the box.' Sums: 23 + 14, 32 + 45, 51 + 26, 40 + 37, 62 + 15, 18 + 31.",
+  "extras_hi": [
+   "Part 2: The children solve these four sums straight in the notebook, without a box: 44 + 23, 70 + 19, 35 + 52, 21 + 68. Tell them: 'In your mind, first add the ones, then the tens.'",
+   "Part 3: The children add three numbers: 13 + 22 + 41. Tell them: 'First add 13 and 22, then add 41 to that answer.' After this, use the same way for these: 21 + 34 + 12, 40 + 15 + 23.",
+   "Part 4: The children find the missing number: 30 + __ = 54, __ + 12 = 47, 25 + __ = 69. Tell them: 'Think how much to add in the ones to make the ones of the answer. Then think the same way for the tens.'"
+  ],
+  "check_hi": "Tell the children: 'Check each answer by adding the other way round: do 23 + 14 as 14 + 23. The answer should be the same.' Children sitting in pairs look at each other's notebooks. Where the answers are different, they add again: first the ones, then the tens. Answers for the teacher (do not show the children): 37, 77, 77, 77, 77, 49; 67, 89, 87, 89; 76, 67, 78; 24, 35, 44."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "82383bc51bf0",
+  "cost_usd": 0.0087
+ }
+}

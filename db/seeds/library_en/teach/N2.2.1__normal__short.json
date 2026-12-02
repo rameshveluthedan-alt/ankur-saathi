@@ -1,0 +1,127 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.1__normal__short",
+ "skill_id": "N2.2.1",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:37:10Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a hundreds-tens-ones box on the board and write 345 in it. Put your finger on the digits and show the children: 'Look, 3 hundreds, 4 tens, 5 ones: three hundred forty-five.' Next, write 407 in the box and say: 'Here there is 0 in the tens place, so we read four hundred seven. The 0 fills the place. We must not leave it out.'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' At the questions that have 0, go and check if the children write the 0 in the right place. The children finish any work left at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: five hundred six. The children write it in digits on their slates.",
+    "expected_hi": "506",
+    "listen_for": [],
+    "shows_hi": "The child understands that if the tens place is empty, we write 0 there.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 270 2) 207. Which one is 'two hundred seven'? Show 1 or 2 with your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child hears the number name and picks the number with 0 in the right place.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds-tens-ones box on the board beforehand.",
+   "Each child should have a slate or a page in the notebook."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read the number name and write it in digits. In the first two problems, write the digits in the hundreds-tens-ones boxes.",
+   "instructions_en": "Read the number name and write it in digits. In the first two problems, write the digits in the hundreds-tens-ones boxes.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write two hundred sixty-one",
+    "answer": "261",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "2",
+    "row1_t": "6",
+    "row1_o": "1",
+    "row2_h": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_h": "2",
+    "answer_t": "6",
+    "answer_o": "1"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write four hundred seventy-two",
+     "answer": "472",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write six hundred eight",
+     "answer": "608",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write nine hundred thirty = ___",
+     "answer": "930",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write eight hundred fifteen = ___",
+     "answer": "815",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write three hundred = ___",
+     "answer": "300",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write seven hundred fifty-nine = ___",
+     "answer": "759",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d659ee3bbbe5",
+  "cost_usd": 0.0089
+ }
+}

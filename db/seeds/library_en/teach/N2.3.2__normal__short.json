@@ -1,0 +1,147 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.2__normal__short",
+ "skill_id": "N2.3.2",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:38:10Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 36 + 47. First add the ones: 6 + 7 = 13. Write 3 in the ones and write the carry 1 above the tens. Then the tens: 3 + 4 + 1 = 8, the answer is 83. Ask the children: 'Which column did we add first?'",
+   "we_do_hi": "",
+   "you_do_hi": "First solve sums 1 to 3 on the worksheet; those who finish early do the rest of the sums. Time is short, so start sum 1 here; the children finish the rest at their seats in the next block. First check the notebooks of the children whose carry 1 is not seen in the tens."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 45 + 29",
+    "expected_hi": "74",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "64"
+     },
+     {
+      "misconception_id": "N2.3.2-M2",
+      "misconception_name_hi": "Writes full ones sum without carrying",
+      "misconception_name_en": "Writes full ones sum without carrying",
+      "detect_en": "Answer has 3 digits where 2 expected, or ones column shows 2 digits (e.g., 34+28 → 512 where ones shows 12)",
+      "wrong_answer_hi": "614"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "27 + 65: 82 or 92? Show 1 or 2 on your fingers.",
+    "expected_hi": "2 (92)",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "1 (82)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw the tens-ones box on the board and write 36 + 47."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add the ones first, write the carry above the tens, then add the tens.",
+   "instructions_en": "Add the ones first, write the carry above the tens, then add the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "38 + 24",
+     "answer": "62",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "46 + 37",
+     "answer": "83",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "19 + 56 = ___",
+     "answer": "75",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "53 + 39 = ___",
+     "answer": "92",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "64 + 26 = ___",
+     "answer": "90",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Rani has 28 beads. She gets 25 more beads. How many beads does she have now?",
+     "answer": "53",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d0c3f2fed947",
+  "cost_usd": 0.0178
+ }
+}

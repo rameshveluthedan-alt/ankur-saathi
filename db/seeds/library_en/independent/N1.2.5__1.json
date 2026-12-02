@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.5__1",
+ "skill_id": "N1.2.5",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc329b694277",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "Comparing numbers: bigger, smaller or equal",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A slate or notebook for each child",
+   "10 cards for the group: each card has one number between 10 and 99 (for example 23, 32, 47, 74, 56, 65, 81, 18, 90, 39)"
+  ],
+  "board_hi": "Compare. Write >, < or = in the middle:\n• 34 ___ 43\n• 56 ___ 52\n• 70 ___ 70\n• 29 ___ 31\n• 88 ___ 80\n• 15 ___ 51\n• 63 ___ 36\n• 47 ___ 74",
+  "core_hi": "Tell the children: 'Copy all eight sums from the board into your notebook. In each pair, first look at the tens. If the tens are the same, look at the ones. Then write >, < or = in the middle.' Remind them: 'The open mouth of the sign faces the bigger number.'",
+  "extras_hi": [
+   "Tell the children: 'Keep the cards face down. Work in pairs. Each of you turns over one card. Write both numbers in your notebook and put >, < or = in the middle. Do this five times.'",
+   "Write on the board and say: 'Write these numbers in your notebook from smallest to biggest: 45, 54, 40, 59, 49.' Then say: 'Write these from biggest to smallest: 72, 27, 77, 70, 79.'",
+   "Write on the board and say: 'Write a number in each blank so that the sign is right: 38 > ___ , 61 < ___ , 25 = ___ , ___ > 90 , ___ < 12.' The children look at their partner's notebook and check the signs."
+  ],
+  "check_hi": "Before the class, write the answer row in a corner of the board, in reverse order: 47 < 74, 63 > 36, 15 < 51, 88 > 80, 29 < 31, 70 = 70, 56 > 52, 34 < 43. After finishing the sums, the children check each answer against the answer row and draw a circle next to any wrong answer. Then they tell their partner: 'First look at the tens, then the ones', and correct that answer together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "5aa9d05213ee",
+  "cost_usd": 0.0084
+ }
+}

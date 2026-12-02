@@ -1,0 +1,140 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.3__normal__medium",
+ "skill_id": "N2.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "7f4c2879b121",
+ "created": "2026-11-21T06:09:37Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 452 ___ 437. Show the children: 'Look, first we compare the hundreds: 4 in both, the same. Now the tens: 5 and 3, so 452 is bigger.' Write > in the middle and say: 'The open mouth of the sign faces the bigger number.'",
+   "we_do_hi": "Write on the board: 618 ___ 681. Ask the children: 'Which digit do we look at first?' Together, compare the hundreds, then the tens, and write <. Then do 703 ___ 730 together. Ask the child who answers which digit told them.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. Those who finish early, do the other sums.' In this short time, start sums 1 to 3. The children finish the rest of the work in the next block at their seats. Walk around and see that the children compare the hundreds digit first."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 562 ___ 526. Which sign goes in the middle? Write it on your slate.",
+    "expected_hi": ">",
+    "listen_for": [],
+    "shows_hi": "When the hundreds are the same, the child compares the tens digit.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Which number is bigger? 1) 349 2) 394. Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child understands place value in numbers that have the same digits.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: 452 ___ 437, 618 ___ 681, 703 ___ 730.",
+   "A slate or a notebook page for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the correct sign between the two numbers: >, < or =. Compare hundreds first, then tens, then ones.",
+   "instructions_en": "Write the correct sign between the two numbers: >, < or =. Compare hundreds first, then tens, then ones.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "264 ___ 241",
+    "answer": "264 > 241",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "2",
+    "row1_t": "6",
+    "row1_o": "4",
+    "row2_h": "2",
+    "row2_t": "4",
+    "row2_o": "1",
+    "answer_h": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "315 ___ 289",
+     "answer": "315 > 289",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "538 ___ 583",
+     "answer": "538 < 583",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "476 ___ 479",
+     "answer": "476 < 479",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "640 ___ 640",
+     "answer": "640 = 640",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "721 ___ 712",
+     "answer": "721 > 712",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "905 ___ 950",
+     "answer": "905 < 950",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "67c7b66450d6",
+  "cost_usd": 0.0084
+ }
+}

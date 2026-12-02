@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.1__2",
+ "skill_id": "N1.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "A counting train with number cards",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards from 1 to 100: one set for every four children (the teacher writes them beforehand on thick paper or old cardboard)",
+   "One rubber band or piece of thread for every four children, to tie the cards into bundles of ten",
+   "One slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Mix the cards from 1 to 30 and give them to each group of four children. Tell the children: 'Put the cards face down on the desk. Take turns to pick up one card and say its number softly. Then, together, put the cards in a line from 1 to 30, like a train.' When the train is ready, the children take turns to put a finger on each card and count from 1 to 30.",
+  "extras_hi": [
+   "Give the cards from 31 to 60. Tell the children: 'Make a train with these cards too, and count from 31 to 60. Each child says ten numbers: the first child 31 to 40, the second child 41 to 50, the third child 51 to 60.'",
+   "Give the cards from 61 to 100. Tell the children: 'Make the train and tie the cards into bundles of ten. One child counts each bundle aloud, and the others listen.'",
+   "Lay out the whole train from 1 to 100. Then turn five cards from the middle face down, for example 17, 39, 52, 76, 94. Tell the children: 'Count as you move along the train. When you reach a card that is face down, say its number and write it on your slate. Then turn the card over and check.'"
+  ],
+  "check_hi": "When the train is complete, the children check that each card is one more than the card before it. Check that the last card in each line of ten cards is like 10, 20, 30. If a card is in the wrong place, the group puts it in the right place together and counts that ten again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "efb3082866d1",
+  "cost_usd": 0.0086
+ }
+}

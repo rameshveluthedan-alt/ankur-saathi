@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.2.4-M1__medium",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "N1.2.4-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "cefd37a7841b",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to break a number into tens and ones. Write on the board: 34 = 3 and 4. Then show 3 bundles and 4 loose sticks and say: 'Look, 3 bundles have 30 sticks, not 3, so this is wrong.' Now write the same number correctly: 34 = 3 tens 4 ones = 30 + 4. After this, rub out the wrong line, so only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 'In 52, the value of 5 is 5' and '71 = 7 + 1'. Count the bundles with the children, find both mistakes and correct them: 50 and 70 + 1. Then together show the new number 63 with 6 bundles and 3 loose sticks, and write: 63 = 60 + 3.",
+   "you_do_hi": "Tell the children: 'First solve questions 1 to 3 on the worksheet. Those who finish early, do the rest of the questions.' In this short time, the children start questions 1 to 3 and finish the rest of the work at their seats in the next block. In the usual round of the class, the teacher first goes to the children who made this mistake last time, without saying their names. If more than one quarter of the children give wrong answers in the show-me, teach the same step again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 46. What is the value of 4 in it? Write it on your slate.",
+    "expected_hi": "40",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M1",
+      "misconception_name_hi": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "misconception_name_en": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "detect_en": "When asked \"what does the 2 in 23 mean?\" child says \"2\" not \"20\" or \"2 tens\"",
+      "wrong_answer_hi": "4"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "What is the value of 2 in 29? 1) 2  2) 20. Show on your fingers.",
+    "expected_hi": "2 fingers (20)",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M1",
+      "misconception_name_hi": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "misconception_name_en": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "detect_en": "When asked \"what does the 2 in 23 mean?\" child says \"2\" not \"20\" or \"2 tens\"",
+      "wrong_answer_hi": "1 finger (2)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 7 bundles of ten sticks each and 9 loose sticks (TLM-001).",
+   "Draw the tens-ones box on the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Break each number into tens and ones. Fill in the blanks.",
+   "instructions_en": "Break each number into tens and ones. Fill in the blanks.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "25 = 2 tens 5 ones = 20 + 5",
+    "answer": "20 + 5",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "5",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "2",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "47 = ___ tens ___ ones",
+     "answer": "4 tens 7 ones",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Value of 5 in 58 = ___",
+     "answer": "50",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "36 = ___ + ___",
+     "answer": "30 + 6",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "64 = ___ tens ___ ones",
+     "answer": "6 tens 4 ones",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Value of 8 in 82 = ___",
+     "answer": "80",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "93 = ___ + ___",
+     "answer": "90 + 3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d21947bfdea5",
+  "cost_usd": 0.0116
+ }
+}

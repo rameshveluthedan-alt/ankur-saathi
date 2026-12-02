@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.6.1__normal__long",
+ "skill_id": "N2.6.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "7caf084766fd",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we counted things and compared them.' Draw a picture graph on the board: Cat ★★★, Dog ★★★★★, Parrot ★★, and write below 'each ★ = 1 child'. Put a finger on each row, count the stars and say: 'Look, the dog row is the longest, so the most children like dogs; the parrot row is the shortest.'",
+   "we_do_hi": "Draw another picture graph on the board: Red ▲▲▲▲, Blue ▲▲▲▲▲▲, Green ▲ (each ▲ = 1 child). Ask the children one by one: how many children like each colour, which is the most and which is the least. After each answer, everyone counts together with a finger to check.",
+   "you_do_hi": "'Now work in your notebooks.' First do questions 1 to 3 on the worksheet; those who finish early do the rest of the questions. Go around and check that the children count each mark only once."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: Bus ■■■■■■■ (each ■ = 1 child). How many children come by bus?",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child can read the value from one row of a picture graph.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: Rose ●●●●, Marigold ●●●●●●●●, Lotus ●●●. Which flowers are the most? 1) Rose 2) Marigold. Show with your fingers.",
+    "expected_hi": "2 (marigold)",
+    "listen_for": [],
+    "shows_hi": "The child can compare rows and find the most.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep two picture graphs ready on the board: Pets (★) and Favourite colours (▲), with 'each mark = 1 child' below each one."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count the symbols in each pictograph and write the answer. Each symbol = 1.",
+   "instructions_en": "Count the symbols in each pictograph and write the answer. Each symbol = 1.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Mango ●●●●●●●●, Banana ●●●●. How many mangoes are there? ___",
+     "answer": "8",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Ball ■■■■■, Doll ■■■■■■■, Kite ■■. Which toy is the most? ___",
+     "answer": "Doll",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Sparrow ▲▲▲▲▲▲▲▲▲▲, Crow ▲▲▲▲▲▲▲. How many more sparrows are there than crows? ___",
+     "answer": "3",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Cycle ★★★★★, Bus ★★★★. How many children are there altogether? ___",
+     "answer": "9",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Milk ○○○○, Tea ○, Water ○○○○○○. Which is liked the least? ___",
+     "answer": "Tea",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Pencil ◆◆◆◆◆◆, Eraser ◆◆◆◆◆◆◆◆◆◆◆. How many pencils are there? ___",
+     "answer": "6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ae30e0187a60",
+  "cost_usd": 0.0118
+ }
+}

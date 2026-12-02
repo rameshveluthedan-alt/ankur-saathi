@@ -201,6 +201,7 @@ async def offline_prepare(req: OfflinePrepareRequest, teacher_id: str):
         raise HTTPException(400, "domain_id must be 'numeracy' or 'r1_literacy'")
     plans = []
     async with get_db() as db:
+        medium = await plan_service.plan_medium(db, teacher_id, req.domain_id)       # an English-medium class's maths: the English library, and ITS version (the phone prepares again when the class's medium changes)
         for it in req.items:
             try:
                 with contextlib.redirect_stdout(io.StringIO()):          # ninety plans' logs would drown the server's own
@@ -210,7 +211,7 @@ async def offline_prepare(req: OfflinePrepareRequest, teacher_id: str):
                 plans.append({"key": it.key, "ok": True, "result": result})
             except Exception as e:                          # one choice that cannot be built (an unknown skill, a missing piece) never sinks the others
                 plans.append({"key": it.key, "ok": False, "error": type(e).__name__})
-    return {"library_version": library_assembler.version(), "plans": plans}
+    return {"library_version": library_assembler.version(library_assembler.root_for(medium)), "plans": plans}
 
 
 @router.post("/plan/offline", tags=["Offline"])

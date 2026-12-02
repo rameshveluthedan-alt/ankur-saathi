@@ -1,0 +1,118 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.1__normal__short",
+ "skill_id": "N1.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 28, 29, 30 and 58, 59, 60. Put your finger on each number and say it slowly: 'Look, after twenty-nine a new ten begins: thirty.' Then ask the group one question: 'Which number comes after fifty-nine?'",
+   "we_do_hi": "",
+   "you_do_hi": "Put the children in pairs and give each pair bundles of ten sticks. If there are no sticks, give pebbles or seeds. One child counts from 1 and puts one bundle aside each time a ten is complete. The other child listens. Then the two children change turns. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: thirty-nine. Which number comes after it? Write it on your slate.",
+    "expected_hi": "40",
+    "listen_for": [],
+    "shows_hi": "The child crosses into the next ten and says it correctly.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 67, 68, ___, 70. Write the missing number on your slate.",
+    "expected_hi": "69",
+    "listen_for": [],
+    "shows_hi": "The child knows the number just before a ten.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: 28, 29, 30 and 58, 59, 60",
+   "10 bundles of sticks for each pair (10 sticks in each bundle), or pebbles or seeds"
+  ],
+  "worksheet": {
+   "instructions_hi": "Say the numbers aloud and write the missing number in each blank.",
+   "instructions_en": "Say the numbers aloud and write the missing number in each blank.",
+   "required_count": 3,
+   "sheet_kind": "observed",
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child recites numbers from 1 to 100 aloud, setting aside one bundle of ten sticks each time a ten is completed.",
+    "task_en": "The child recites numbers from 1 to 100 aloud, setting aside one bundle of ten sticks each time a ten is completed.",
+    "kit_materials_hi": [
+     "Bundles of sticks"
+    ],
+    "local_materials_hi": [
+     "Sticks",
+     "Pebbles",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Recites 1-100 without stopping; crosses 29 to 30 and 39 to 40 correctly",
+     "partial_hi": "Reaches 100 but stumbles at decade changes and self-corrects",
+     "not_yet_hi": "Cannot go past 50, or makes frequent errors at decade changes",
+     "achieved_en": "Recites 1-100 without stopping; crosses 29 to 30 and 39 to 40 correctly",
+     "partial_en": "Reaches 100 but stumbles at decade changes and self-corrects",
+     "not_yet_en": "Cannot go past 50, or makes frequent errors at decade changes"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "18, 19, ___, 21",
+     "answer": "20",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "48, 49, ___, 51",
+     "answer": "50",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "78, ___, 80, 81",
+     "answer": "79",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "88, 89, ___, 91",
+     "answer": "90",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "97, 98, 99, ___",
+     "answer": "100",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7e893f553da2",
+  "cost_usd": 0.0086
+ }
+}

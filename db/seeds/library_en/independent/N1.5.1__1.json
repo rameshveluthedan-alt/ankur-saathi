@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.5.1__1",
+ "skill_id": "N1.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "4a317ff4c4a4",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "Count the sides and corners of shapes",
+  "source": "board",
+  "materials_hi": [
+   "A slate or notebook for each child",
+   "A pencil or chalk for each child"
+  ],
+  "board_hi": "Draw these four shapes big on the board and write its number under each one:\n• 1: a triangle\n• 2: a square\n• 3: a rectangle\n• 4: a circle\nNext to each shape, leave two blanks: 'Sides ___' and 'Corners ___'.",
+  "core_hi": "Tell the children: 'There are four shapes on the board. Draw each shape on your slate. Run your finger along each side, count the sides and write the number. Then put a small mark on each corner, count the corners and write the number.'\n• Shape 1: sides 3, corners 3\n• Shape 2: sides 4, corners 4\n• Shape 3: sides 4, corners 4\n• Shape 4: sides 0, corners 0\n(The answers are only for the teacher. Do not write them on the board.)",
+  "extras_hi": [
+   "Tell the children: 'On your slate, draw a shape with 3 sides. Now draw a shape with 4 sides. Count the corners of each shape and write the number next to it.' (Answer: the first shape has 3 corners, the second has 4 corners)",
+   "Tell the children: 'Look at these things in the classroom: the door, the blackboard, your slate, a clock or a bangle. Write the first letter of each thing's name, count its corners and write the number next to it.' (Answer: door 4, blackboard 4, slate 4, clock or bangle 0)",
+   "Tell the children: 'From the shapes on the board, choose the shape with the fewest corners, but it must have corners. Write its number. Then choose the shape that has no corners. Write its number.' (Answer: first 1, then 4)"
+  ],
+  "check_hi": "The children swap slates in pairs. Each child runs a finger along the partner's shape and counts the sides again, and marks the corners and counts them. Where the numbers are different, the two children count once more together and write the right number."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c99f658f0031",
+  "cost_usd": 0.0122
+ }
+}

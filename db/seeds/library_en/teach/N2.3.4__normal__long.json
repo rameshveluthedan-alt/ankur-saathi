@@ -1,0 +1,150 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.4__normal__long",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8df70b7012d8",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children of one thing from yesterday: 'Yesterday we did two-digit subtraction when the top digit in the ones was bigger.' Write 53 - 28 in the tens-ones box on the board and show 5 bundles and 3 loose sticks: 'Look, we cannot take 8 away from 3, so we open one bundle. Now there are 4 tens and 13 ones.' Write 13 - 8 = 5 and 4 - 2 = 2, answer 25; clearly show crossing out 5 and writing 4 on top.",
+   "we_do_hi": "Write 64 - 37 on the board and ask the children: 'Can we take 7 away from 4? After borrowing one ten, how many tens and how many ones are there?' The children say each step and the teacher writes: 14 - 7 = 7, 5 - 3 = 2, answer 27. After this, the children do 81 - 46 together in their notebooks, and the teacher asks again about the step of making the tens one less: answer 35.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet; if you finish early, do the rest of the sums.' The teacher goes around and checks that the children cross out the tens digit and write one less. Sit with sticks beside the children who find borrowing difficult."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Do this on your slate: 72 - 38",
+    "expected_hi": "34",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M1",
+      "misconception_name_hi": "Smaller-from-larger reversal in ones column",
+      "misconception_name_en": "Smaller-from-larger reversal in ones column",
+      "detect_en": "In ones column, child always subtracts the smaller digit from the larger regardless of position. Tens column is unchanged (no borrowing attempted). Very common and persistent.",
+      "wrong_answer_hi": "46"
+     },
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "44"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Write on the board: 56 - 19 = 47. Is this right or wrong? If it is wrong, write the right answer.",
+    "expected_hi": "Wrong, 37",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M2",
+      "misconception_name_hi": "Borrows but does not reduce tens digit",
+      "misconception_name_en": "Borrows but does not reduce tens digit",
+      "detect_en": "Answer is exactly 10 more than correct. Ones column is right, tens column is 1 too high.",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "8 bundles of ten sticks each and 10 loose sticks (for the teacher to show).",
+   "Draw the tens-ones box on the board and keep it ready."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract. If the top ones digit is smaller, borrow one ten and reduce the tens digit by one.",
+   "instructions_en": "Subtract. If the top ones digit is smaller, borrow one ten and reduce the tens digit by one.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "45 - 18 = ___",
+    "answer": "27",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "4",
+    "row1_o": "5",
+    "row2_t": "1",
+    "row2_o": "8",
+    "answer_t": "2",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "74 - 26",
+     "answer": "48",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "61 - 24",
+     "answer": "37",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "83 - 47 = ___",
+     "answer": "36",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "90 - 52 = ___",
+     "answer": "38",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "71 - 39 = ___",
+     "answer": "32",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 56 mangoes in a basket. 28 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "28",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7aa861b06ba1",
+  "cost_usd": 0.0105
+ }
+}

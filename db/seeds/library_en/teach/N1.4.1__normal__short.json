@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.4.1__normal__short",
+ "skill_id": "N1.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Take two pencils, one long and one short. Keep them side by side on the table, with one end of each at the same place. Show the children and say: 'Look, both ends are kept level. Now this pencil goes further, so this one is long and this one is short.' Then stand two bottles up and say: 'Both are level at the bottom. This bottle is tall.'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair two sticks, two pencils and two leaves. Tell the children: 'Keep each pair level at one end and tell which one is long and which one is short.' If there are no objects, draw the worksheet strips on the board and the children put a ✓ in their notebooks; they finish the rest at their seats. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw two lines across on the board, both starting from the same place on the left: line A is short, line B is long. Ask: 'Which line is long? Write A or B.'",
+    "expected_hi": "B",
+    "listen_for": [],
+    "shows_hi": "Finds the long line between two lines that start level.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw two lines across on the board, both starting from the same place on the left: line A is short, line B is long. Ask: 'Which line is short? Write A or B.'",
+    "expected_hi": "A",
+    "listen_for": [],
+    "shows_hi": "Understands the right meaning of the word 'short'.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Two pencils (one long, one short) and two bottles (one tall, one short) to show",
+   "For each pair, two sticks, two pencils and two leaves of different lengths"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the bars and tick the correct one.",
+   "instructions_en": "Look at the bars and tick the correct one.",
+   "required_count": 3,
+   "sheet_kind": "observed",
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Place two objects side by side with ends aligned and say which is longer and which is shorter.",
+    "task_en": "Place two objects side by side with ends aligned and say which is longer and which is shorter.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "sticks",
+     "pencils",
+     "leaves"
+    ],
+    "look_for": {
+     "achieved_hi": "Aligns ends and names longer/shorter correctly for three pairs",
+     "partial_hi": "Correct but does not align ends, or mixes up words",
+     "not_yet_hi": "Cannot tell longer/shorter even side by side",
+     "achieved_en": "Aligns ends and names longer/shorter correctly for three pairs",
+     "partial_en": "Correct but does not align ends, or mixes up words",
+     "not_yet_en": "Cannot tell longer/shorter even side by side"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "compare_bars",
+     "a": 7,
+     "b": 4,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬   |   B: ▬▬▬▬"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_bars",
+     "a": 3,
+     "b": 9,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬   |   B: ▬▬▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 3,
+     "item_type": "compare_bars",
+     "a": 6,
+     "b": 5,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬   |   B: ▬▬▬▬▬"
+    },
+    {
+     "number": 4,
+     "item_type": "compare_bars",
+     "a": 12,
+     "b": 8,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "B",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 5,
+     "item_type": "compare_bars",
+     "a": 2,
+     "b": 10,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "B",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬   |   B: ▬▬▬▬▬▬▬▬▬▬"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "973243e9d4f0",
+  "cost_usd": 0.0122
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.2-M4__long",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "N2.3.2-M4",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21baddf04caf",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt addition with carry.' Write 46 + 37 on the board and first show adding the tens: write 4 + 3 = 7, then the ones 6 + 7 = 13, so the answer became 713. Tell the children: 'Look, there is no place left to put the 1 of 13. That is why we always start with the ones.' Now do the same sum again: 6 + 7 = 13, write 3 in the ones and put the carry 1 on top of the tens, then 4 + 3 + 1 = 8, answer 83. After this, rub out the wrong working, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 25 + 38 = 513 and ask the children: 'Which column did we start from?' Solve it again with the children, starting from the ones: 5 + 8 = 13, write 3, carry 1; 2 + 3 + 1 = 6, answer 63. Then solve a new sum, 29 + 44, together. At each step ask: 'Which column first?' The answer will be 73.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the other sums.' While going around, first go quietly to the children who started with the tens last time, and check that they have added the ones first. If more than a quarter of the children show a wrong answer in the show-me, explain this step again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on the slate: 56 + 28",
+    "expected_hi": "84",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M4",
+      "misconception_name_hi": "Adds left-to-right (tens first, then ones)",
+      "misconception_name_en": "Adds left-to-right (tens first, then ones)",
+      "detect_en": "Tens digit is correct for no-carry scenario but wrong when carry is needed; child may cross out and rewrite",
+      "wrong_answer_hi": "714"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 38 + 47 = 715. Right or wrong? Also write the right answer.",
+    "expected_hi": "Wrong, 85",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M4",
+      "misconception_name_hi": "Adds left-to-right (tens first, then ones)",
+      "misconception_name_en": "Adds left-to-right (tens first, then ones)",
+      "detect_en": "Tens digit is correct for no-carry scenario but wrong when carry is needed; child may cross out and rewrite",
+      "wrong_answer_hi": "Right, 715"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a tens-ones box on the board beforehand, with a place to write the carry.",
+   "Keep 9 bundles of ten and 10 loose sticks (TLM-001) nearby, to explain again if needed."
+  ],
+  "worksheet": {
+   "instructions_hi": "Always add the ones first. Write the carry in its box, then add the tens.",
+   "instructions_en": "Always add the ones first. Write the carry in its box, then add the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "35 + 26",
+     "answer": "61",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "58 + 37",
+     "answer": "95",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M4"
+    },
+    {
+     "number": 3,
+     "problem_hi": "64 + 26 = ___",
+     "answer": "90",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M4"
+    },
+    {
+     "number": 4,
+     "problem_hi": "17 + 45 = ___",
+     "answer": "62",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "39 + 33 = ___",
+     "answer": "72",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A garden has 28 roses and 47 marigolds. How many flowers are there altogether?",
+     "answer": "75",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2a925548224b",
+  "cost_usd": 0.0198
+ }
+}

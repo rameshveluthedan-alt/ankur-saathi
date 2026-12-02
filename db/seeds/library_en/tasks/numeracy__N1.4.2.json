@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N1.4.2",
+ "skill_id": "N1.4.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:06Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__farm_harvest",
+    "task_hi": "On the board, draw three pictures near the sun: 1) Kaka cuts the crop in the field, 2) Kaka puts the sacks on the bullock cart, 3) Kaka sleeps at home at night. Mix up the pictures and write them on the board in this order: 3, 1, 2. Ask the children: 'What happened first? What happened after that? What happened last? Write the numbers in the right order on your slate.'",
+    "answer_hi": "1, 2, 3 (cutting the crop, putting the sacks, sleeping at night)"
+   },
+   {
+    "setting": "numeracy__water_from_the_well",
+    "task_hi": "Near the well, draw three small pictures: the sun rising, the sun above the head, the moon and stars. Say to the children: 'Grandmother goes to fetch water in the morning. Show on your fingers: is the morning picture 1, 2 or 3?' Then ask: 'Nobody goes to the well at night. Which is the night picture?'",
+    "answer_hi": "Morning: 1 (the sun rising); night: 3 (the moon and stars)"
+   },
+   {
+    "setting": "numeracy__bus_journey",
+    "task_hi": "Show three stops on the road: 'village', 'fair', 'town'. Say to the children: 'The bus starts from the village first, then comes the fair, then the town.' Ask: 'Where was the bus before the fair?' and 'Where will the bus go after the fair?' The children raise their hands and answer one by one.",
+    "answer_hi": "Before the fair: village; after the fair: town"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e219549a8c86",
+  "cost_usd": 0.0094
+ }
+}

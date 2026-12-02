@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.3__2",
+ "skill_id": "N1.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "title_hi": "Story-card game: add or subtract",
+  "source": "kit",
+  "materials_hi": [
+   "1 set of story cards for each pair (8 cards, written beforehand on thick paper), 4 sets for 4 pairs",
+   "9 pebbles or 9 sticks for each child",
+   "A slate and chalk, or a notebook and pencil, for each child",
+   "One answer card with each set (all answers written, kept face down)"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each pair one set of story cards, 9 pebbles and a slate. Tell the children: 'One child reads a card aloud, both make the sum with pebbles and write the answer on the slate. Then the other child reads the next card.'\nCore cards (about 7 minutes):\n• Card 1: Rani has 3 mangoes. Mother gave her 2 more mangoes. How many mangoes are there now?\n• Card 2: 7 birds were sitting on the tree. 3 birds flew away. How many are left now?\n• Card 3: There are 4 red balls and 5 blue balls in the bag. How many balls are there altogether?\n• Card 4: Mohan had 8 pencils. He gave away 6 pencils. How many are left now?",
+  "extras_hi": [
+   "Extra cards 5 and 6: 'There were 2 ducks in the pond. 4 more ducks came. How many ducks are there now?' and 'There were 9 bananas in the basket. 4 bananas were eaten. How many are left now?' Make them with pebbles and write the answer on the slate.",
+   "Extra cards 7 and 8: '6 children were sitting in the class. 1 more child came. How many children are there now?' and 'There were 5 laddoos on the plate. 3 laddoos were eaten. How many are left now?' This time, also write the + or - sign on the slate with each answer.",
+   "The children in the pair take turns: put all 8 cards face down and mix them. One child picks any card and reads it. The other child finds the answer on their fingers, without pebbles, and writes it on the slate. Finish 4 cards, then swap roles."
+  ],
+  "check_hi": "After each card, the pair checks both their answers. If the answers are different, count the pebbles and make it again. When all the cards are done, turn the answer card over and check: Card 1 = 5, Card 2 = 4, Card 3 = 9, Card 4 = 2, Card 5 = 6, Card 6 = 5, Card 7 = 7, Card 8 = 2. If an answer does not match, do that card again with pebbles."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6f97b748b105",
+  "cost_usd": 0.0133
+ }
+}

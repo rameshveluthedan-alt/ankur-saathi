@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.6.1__1",
+ "skill_id": "N2.6.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "26a302ae30b9",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "title_hi": "Picture graph of a fruit shop",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "Draw this picture graph on the board (each circle = 1 fruit):\nMango: ○ ○ ○ ○ ○\nBanana: ○ ○ ○\nApple: ○ ○ ○ ○ ○ ○ ○\nGuava: ○ ○\nWrite below: 'One circle = one fruit'",
+  "core_hi": "Tell the children: 'Look at the fruit picture graph on the board. Each circle is one fruit. Count the circles and write the answers in your notebook.'\n• How many mangoes are there?\n• How many bananas are there?\n• Which fruit is the most?\n• Which fruit is the least?\n• Which is more, apples or guavas?",
+  "extras_hi": [
+   "Tell the children: 'Count and write.'\n• How many more apples are there than mangoes?\n• How many more bananas are there than guavas?\n• How many mangoes and bananas are there altogether?",
+   "Tell the children: 'Think and write the answer.'\n• Which fruit has 3 circles?\n• Which fruit has 5 circles?\n• How many circles must we add to the guavas to make them equal to the bananas?",
+   "Draw a new graph on the board (each circle = 1 bird):\nParrot: ○ ○ ○ ○\nMyna: ○ ○ ○ ○ ○ ○\nPigeon: ○ ○\nTell the children: 'Write in your notebook.'\n• How many mynas are there?\n• Which bird is the least?\n• How many parrots and pigeons are there altogether?"
+  ],
+  "check_hi": "When the work is done, the children swap notebooks in pairs. They count the circles on the board again with a finger and check each other's answers. The right answers are: mango 5, banana 3, most is apple, least is guava, apples are more; Extra 1: 2, 1, 8; Extra 2: banana, mango, 1; Extra 3: 6, pigeon, 6. If an answer is different, both children count again together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0c13b4980420",
+  "cost_usd": 0.0118
+ }
+}

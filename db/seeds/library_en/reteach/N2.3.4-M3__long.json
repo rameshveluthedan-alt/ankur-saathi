@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.4-M3__long",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "N2.3.4-M3",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6aacfaf31bb0",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt that we borrow from the tens only when the top digit in the ones is smaller. Write 57 - 24 on the board and first show the wrong way: 'Look, here I did 17 - 4 = 13, wrote 3, then made 5 into 4, and 4 - 2 = 2, answer 23.' Then ask: 'Could we not take 4 away from 7? Yes, we could, so we did not need to borrow.' Rub out the wrong working and do the same sum the right way: 7 - 4 = 3, 5 - 2 = 3, answer 33. After this, only the right working stays on the board.",
+   "we_do_hi": "Write on the board: 79 - 26 = 43. Ask the children: 'In the ones, 9 is on top and 6 is below. Do we need to borrow or not?' Correct it together: 9 - 6 = 3, 7 - 2 = 5, the right answer is 53. Then do a new sum together: 52 - 27. First ask whether we can take 7 away from 2 in the ones, then borrow: 12 - 7 = 5, 4 - 2 = 2, answer 25.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet; if you finish early, do the rest of the sums. Before each sum, look at both digits in the ones.' While going around, first go quietly to the children who borrowed when they did not need to last time, and check sums 2 and 3 carefully. At the end, say: 'We did very good work today.'"
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "86 - 42: 34 or 44?",
+    "expected_hi": "44",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M3",
+      "misconception_name_hi": "Borrows when not needed",
+      "misconception_name_en": "Borrows when not needed",
+      "detect_en": "Errors on problems that do NOT require borrowing but are presented mixed with borrowing problems; no-borrow problems now get wrong answers",
+      "wrong_answer_hi": "34"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 89 - 34 = 45. Right or wrong? Write the right answer.",
+    "expected_hi": "Wrong, 55",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.4-M3",
+      "misconception_name_hi": "Borrows when not needed",
+      "misconception_name_en": "Borrows when not needed",
+      "detect_en": "Errors on problems that do NOT require borrowing but are presented mixed with borrowing problems; no-borrow problems now get wrong answers",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw the tens-ones box on the board and keep it ready.",
+   "For We Do, write on the board beforehand: 79 - 26 = 43"
+  ],
+  "worksheet": {
+   "instructions_hi": "In each sum, first look at the two ones digits. Borrow from the tens only if the top digit is smaller, and write the changed tens in the carry cell. Then subtract.",
+   "instructions_en": "In each sum, first look at the two ones digits. Borrow from the tens only if the top digit is smaller, and write the changed tens in the carry cell. Then subtract.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "53 - 26 = ___",
+    "answer": "27",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "5",
+    "row1_o": "3",
+    "row2_t": "2",
+    "row2_o": "6",
+    "answer_t": "2",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "74 - 38",
+     "answer": "36",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "87 - 45",
+     "answer": "42",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.4-M3"
+    },
+    {
+     "number": 3,
+     "problem_hi": "96 - 52 = ___",
+     "answer": "44",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.4-M3"
+    },
+    {
+     "number": 4,
+     "problem_hi": "81 - 47 = ___",
+     "answer": "34",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "60 - 23 = ___",
+     "answer": "37",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 72 mangoes in a basket. 46 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "26",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "70f75568e531",
+  "cost_usd": 0.0105
+ }
+}

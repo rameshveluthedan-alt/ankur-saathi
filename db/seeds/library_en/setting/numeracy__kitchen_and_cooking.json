@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__kitchen_and_cooking",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "kitchen and cooking",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "df60e1e9a0a0",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Grandmother's Kitchen",
+  "title_en": "Grandmother's Kitchen",
+  "theme": "kitchen and cooking",
+  "board_hi": "Draw a kitchen shelf on the board. Do not draw four boxes; instead put four different things in one line: a basket of potatoes, a basket of tomatoes, a plate of rotis and a box of laddoos. Below each thing, draw an empty circle. The teacher can write and rub out a count or a price in it. Leave an empty space in one corner of the board and write at the top: 'Today's Kitchen'.",
+  "narration_hi": "Look, this is Grandmother's kitchen. Today guests are coming home. Grandmother has to count and keep potatoes, tomatoes, rotis and laddoos ready for cooking. Today we will help Grandmother.",
+  "opening_question_hi": "What things are kept in the kitchen at your home for cooking?",
+  "closing_question_hi": "How much did we help in Grandmother's kitchen today? Is the food ready for the guests or not?",
+  "materials_hi": [
+   "Chalk or marker",
+   "Duster (to change the numbers in the circles)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ce5744dae024",
+  "cost_usd": 0.0073
+ }
+}

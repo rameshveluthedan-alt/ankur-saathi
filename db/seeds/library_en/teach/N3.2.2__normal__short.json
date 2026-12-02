@@ -1,0 +1,107 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.2__normal__short",
+ "skill_id": "N3.2.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "51c13913269b",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 4625, and write Th, H, T, O above the digits. Show the children: 'Look, 4 is in the thousands place, so its value is 4000; 6 is 600, 2 is 20, 5 is 5.' Then write on the board: 4625 = 4000 + 600 + 20 + 5, and ask a short question: 'What is the place value of 2 in it?'",
+   "we_do_hi": "",
+   "you_do_hi": "'In your notebook, first do sums 1 to 3 of the worksheet; those who finish early, do the rest of the sums.' Go round the class and check that the children put the zero places correctly. The children finish what is left at their seats in the next block."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 5382. What is the place value of 3 in it?",
+    "expected_hi": "300",
+    "listen_for": [],
+    "shows_hi": "The child finds the value of a digit from its place.",
+    "grounded": false
+   },
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 7000 + 400 + 90 + 1. Which number is this?",
+    "expected_hi": "7491",
+    "listen_for": [],
+    "shows_hi": "The child makes the number from its expanded form.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write the four headings Th | H | T | O on the board before the class."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each number carefully. Write the place value or the expanded form.",
+   "instructions_en": "Read each number carefully. Write the place value or the expanded form.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write the expanded form of 2736 = ___",
+     "answer": "2000 + 700 + 30 + 6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The place value of 5 in 8514 = ___",
+     "answer": "500",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "9000 + 60 + 3 = ___",
+     "answer": "9063",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "The place value of 9 in 4972 = ___",
+     "answer": "900",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write the expanded form of 3208 = ___",
+     "answer": "3000 + 200 + 8",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "1000 + 500 + 40 + 7 = ___",
+     "answer": "1547",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a7a89fef8dff",
+  "cost_usd": 0.011
+ }
+}

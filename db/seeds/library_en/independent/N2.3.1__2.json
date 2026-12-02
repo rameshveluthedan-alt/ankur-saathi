@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.1__2",
+ "skill_id": "N2.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:20:24Z",
+ "content": {
+  "title_hi": "Addition cards: the matching pairs game",
+  "source": "kit",
+  "materials_hi": [
+   "One envelope for every four children, with 12 sum cards and 12 answer cards (made from thick paper or old cardboard)",
+   "A slate or notebook for each child",
+   "An answer slip in each envelope (a list of sums and answers), kept folded with the monitor"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one envelope to each group of four children. Sum cards: 23 + 14, 31 + 26, 42 + 35, 15 + 32, 51 + 17, 64 + 23. Answer cards: 37, 57, 77, 47, 68, 87. Tell the children: 'Keep the sum cards face down. Spread the answer cards face up. Take turns to pick up a sum card. On your slate, first add the ones, then the tens, and make a pair with the right answer card.' The game goes on until all the pairs are made.",
+  "extras_hi": [
+   "Second round, sum cards: 36 + 42, 27 + 61, 44 + 44. Answer cards: 78, 88. Tell the children: 'Solve each sum on your slate and find its answer card. One sum has no answer card: write its answer on your slate and make it on a blank card.'",
+   "Find the sum from the answer: put the answer cards 59, 76, 98 in front. Sum cards: 34 + 25, 53 + 23, 71 + 27, 12 + 45, 60 + 31. Tell the children: 'For each answer, find the sum card that adds up to it. Solve the two sums left over on your slate too.'",
+   "Fast round: keep the sum cards 16 + 52, 43 + 46, 22 + 33, 70 + 19 face down. Tell the children: 'Each child turns over one card and tries to solve it first. Then everyone shows their slates together. The child with the right answer keeps the card.'"
+  ],
+  "check_hi": "After each round, the monitor opens the answer slip and checks every pair. If an answer is different, that child solves the sum again on the slate: first add the ones, then the tens."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "bac9199ba309",
+  "cost_usd": 0.0087
+ }
+}

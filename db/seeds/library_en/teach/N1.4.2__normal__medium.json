@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.4.2__normal__medium",
+ "skill_id": "N1.4.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T05:59:04Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw three pictures on the board: a rising sun, a bright sun overhead, the moon and stars. Point to each picture and say: 'This is morning, this is afternoon, this is night.' Then say: 'In the morning we wake up and brush our teeth, in the afternoon we eat lunch, at night we sleep. Eating comes before sleeping, sleeping comes after eating.'",
+   "we_do_hi": "Say three events: 'going to school, bathing, coming back home'. Ask the children what happens first and what happens after that, then write 1, 2, 3 on the board in the same order. Ask two children to say the whole order using the words 'first' and 'later'.",
+   "you_do_hi": "Give each pair four paper slips on which the teacher has drawn simple pictures: waking up, eating breakfast, lunch, sleeping. The pair puts the slips in the order of the day and says which activity comes first and which comes later; if there are no slips, the children do question 1 of the backup worksheet in their notebook and finish the rest at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "When do we eat lunch? 1) As soon as we wake up in the morning 2) In the middle of school, in the daytime. Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child links lunch with the right time of day.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "What comes first? 1) Sleeping 2) Dinner. Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child understands 'first' for two events that happen close together.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw three simple pictures on the board: a rising sun, a bright afternoon sun, and the moon and stars.",
+   "Make a set of four paper slips for each pair, with simple pictures of waking up, eating breakfast, lunch and sleeping."
+  ],
+  "worksheet": {
+   "sheet_kind": "observed",
+   "practice": true,
+   "instructions_hi": "Put the day's activities in the right order in each question.",
+   "instructions_en": "Put the day's activities in the right order in each question.",
+   "required_count": 3,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Arrange four slips (waking up, breakfast, lunch, sleeping) in daily order and describe the order using 'before' and 'after'.",
+    "task_en": "Arrange four slips (waking up, breakfast, lunch, sleeping) in daily order and describe the order using 'before' and 'after'.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips with pictures drawn by the teacher",
+     "Pictures from old calendars or newspapers"
+    ],
+    "look_for": {
+     "achieved_hi": "Orders all four slips without help and uses before/after",
+     "partial_hi": "Orders 2-3 slips correctly or confuses afternoon and evening",
+     "not_yet_hi": "Cannot order even morning, afternoon and night",
+     "achieved_en": "Orders all four slips without help and uses before/after",
+     "partial_en": "Orders 2-3 slips correctly or confuses afternoon and evening",
+     "not_yet_en": "Cannot order even morning, afternoon and night"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "In your notebook, draw the three pictures from the board (a rising sun, a bright sun, the moon) in order from morning to night.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write 1, 2, 3 next to these activities to put them in order: sleeping, waking up, lunch.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write 1, 2, 3, 4 next to these four activities to put them in order: going to school, dinner, bathing, coming back home.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "In your notebook, draw one thing you do in the morning and one thing you do at night.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "deafbcf10d9c",
+  "cost_usd": 0.0124
+ }
+}

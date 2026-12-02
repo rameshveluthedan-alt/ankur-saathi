@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.4.1__1",
+ "skill_id": "N1.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "3ad9067f3b10",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Long-Short Pair Game",
+  "source": "kit",
+  "materials_hi": [
+   "One bag for every two children, as many bags as there are pairs",
+   "6 sticks or twigs of different lengths in each bag (the shortest about 5 cm, the longest about 25 cm, no two the same)",
+   "Two cards in each bag: one with 'long' written on it, one with 'short'",
+   "Each child's slate or notebook"
+  ],
+  "board_hi": "Write on the board and draw a picture next to it:\n• Take two sticks. Keep one end of both sticks level on the table.\n• The one that goes further is 'long'. The one that stays behind is 'short'.\n(Picture: two lines, both starting level on the left; the top one long, the bottom one short)",
+  "core_hi": "Seat the children in pairs and give each pair a bag. Point to the board and say: 'Take any two sticks out of the bag. Keep the ends of both sticks level at the edge of the table. Put the long card next to the long stick and the short card next to the short stick.' Then say: 'Put the sticks back in the bag and take out two new sticks. Do this five times. Take turns with your partner to place the cards.'",
+  "extras_hi": [
+   "Say: 'Now take out three sticks. Keep the ends level. Put the long card on the longest stick and the short card on the shortest stick. Do this three times.'",
+   "Say: 'Take out all 6 sticks. Keep the ends level and put them in a row from the shortest to the longest, like steps.' Then say: 'Mix up the row and let your partner make it again.'",
+   "Say: 'Take your pencil. Take the sticks out of the bag one by one and keep each one next to the pencil with the ends level. If the stick is longer than the pencil, draw a standing line on your slate. If it is shorter, draw a circle.' Then say: 'Count how many lines and how many circles you made. Check with your partner.'"
+  ],
+  "check_hi": "Each time a card is placed, the partner checks that the ends of both sticks are kept level. Then the partner puts a finger on the other end and checks that the long card is next to the stick that goes further. In the row, the partner looks at every two sticks next to each other and checks that the next stick goes further than the one before it. In the slate work, both partners count their lines and circles and check them. If the counts are different, they keep that stick next to the pencil again and look."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "aea2c4b2d44d",
+  "cost_usd": 0.0149
+ }
+}

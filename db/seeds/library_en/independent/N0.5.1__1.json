@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.5.1__1",
+ "skill_id": "N0.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "d12da8965221",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Find and count the shapes",
+  "source": "board",
+  "materials_hi": [
+   "A slate and chalk for each child",
+   "4 cards of thick paper, with one shape drawn on each card: circle, square, triangle, rectangle (hang these cards near the board)"
+  ],
+  "board_hi": "On the board, draw big shapes in one row from left to right and write its number below each shape:\n1 circle, 2 triangle, 3 square, 4 rectangle, 5 circle, 6 triangle, 7 rectangle, 8 circle, 9 square, 10 triangle\nIn one corner of the board, draw four sample shapes and write the name next to each one: circle, square, triangle, rectangle.",
+  "core_hi": "Seat the children in front of the board and say: 'Look at all the shapes on the board. The name of each shape is written in the corner.'\nThen say: 'On your slate, draw as many rings as there are circles on the board.' (Right: 3)\nAfter that, say: 'Now rub out your slate. Draw as many standing lines as there are triangles on the board.' (Right: 3)\nThen say: 'Now draw as many lines as there are squares on the board.' (Right: 2)",
+  "extras_hi": [
+   "Say: 'Find the rectangles on the board. Draw a rectangle on your slate.' Then say: 'Now draw a circle on your slate.'",
+   "Say: 'Look all around your classroom. Find a thing that looks like a circle, like a clock or a plate, and draw it on your slate.' Then say: 'Now draw a thing that looks like a rectangle, like a door or a book.'",
+   "Say: 'On your slate, draw this pattern from top to bottom: circle, triangle, circle, triangle.' Then say: 'Which shape comes next? Draw it too.' (Right: circle)"
+  ],
+  "check_hi": "Children sitting in pairs look at each other's slates and match them with the sample shapes in the corner of the board. For the counting tasks, both children together put a finger on each shape on the board and count again: circle 3, triangle 3, square 2, rectangle 2."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7d536c2bea5f",
+  "cost_usd": 0.0134
+ }
+}

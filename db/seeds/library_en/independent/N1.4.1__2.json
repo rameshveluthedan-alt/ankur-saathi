@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.4.1__2",
+ "skill_id": "N1.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "title_hi": "Long-Short Pair Game (with strips and sticks)",
+  "source": "kit",
+  "materials_hi": [
+   "One bag for every four children: 6 strips of paper or cardboard of different lengths (about 5, 8, 11, 14, 17 and 20 centimetres), each strip with one colour mark: red, blue, green, yellow, black, brown",
+   "5 sticks or matchsticks of different lengths in each bag",
+   "Each child has their own notebook and pencil",
+   "Number of bags: children in the group ÷ 4, rounded up"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one bag to every four children and say to the children: 'Take the strips out of the bag. Sit in pairs.'\n• One child picks up any two strips. Keep one end of both strips level at the edge of the table.\n• The other child puts a finger on the long strip and says: 'This is long.' Then puts a finger on the short strip and says: 'This is short.'\n• Both children write the first letter of the colour of the long strip in their notebooks, like 'R' for red.\n• Then change turns. Do 5 such pairs.",
+  "extras_hi": [
+   "Put the strips in a line from short to long, with one end of each strip level at the edge of the table. Put a finger on the shortest strip, then on the longest. Write the first letter of the colour of the longest strip in your notebook.",
+   "Take the sticks out of the bag. Each child chooses a stick and finds one thing longer than the stick and one thing shorter: a pencil, an eraser, a notebook, a school bag. Keep the stick next to the thing with one end level. In your notebook, write 'L' next to the longer thing and 'S' next to the shorter thing.",
+   "Height game: at their seats, two children stand back to back with their feet level. A third child looks and says who is taller, then they change turns. After that, each pair stands their two notebooks up and sees which one is taller."
+  ],
+  "check_hi": "The other child in the pair checks again: is one end of both strips level at the edge of the table? If the ends were not level, put the strips down again and look again. The strip that goes further at the other end is the long one. At the end, all four children put the strips back in the bag together and say to each other: 'We did very good work today.'"
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "974acebc480f",
+  "cost_usd": 0.0149
+ }
+}

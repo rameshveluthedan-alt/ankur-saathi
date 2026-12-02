@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.4__1",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "12d4904537b8",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "title_hi": "The tens-ones box: break and make numbers",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook or slate for each child",
+   "For every two children, 9 bundles (of 10 sticks each) and 9 loose sticks (where sticks are available)"
+  ],
+  "board_hi": "Part 1 (break the number):\n• 34\n• 57\n• 80\n• 19\n• 66\nPart 2 (make the number):\n• 4 tens 2 ones\n• 7 tens 0 ones\n• 2 tens 9 ones\nWrite like this in the notebook: 34 = 3 tens 4 ones",
+  "core_hi": "Tell the children: 'Look at Part 1 on the board. For each number, draw a tens-ones box in your notebook and write how many tens and how many ones it has, like 34 = 3 tens 4 ones.' Then say: 'In Part 2, make the number from the tens and ones and write it.' Children who have sticks first make each number with bundles and loose sticks, then write it.",
+  "extras_hi": [
+   "Extra Part 1: Write on the board: 45, 54, 18, 81. Tell the children: 'Write the tens and ones of each number. Then see what is different in 45 and 54.' The children write all four in the notebook, like 45 = 4 tens 5 ones.",
+   "Extra Part 2: Write on the board: 6 tens 3 ones, 3 tens 6 ones, 9 tens 1 one, 5 tens 0 ones. Tell the children: 'Make a number from each one and write it in the tens-ones box.'",
+   "Extra Part 3: Write on the board: 72 = 7 tens ___ ones, 38 = ___ tens 8 ones, 90 = ___ tens ___ ones, ___ = 2 tens 5 ones. Tell the children: 'Fill in the blanks.'"
+  ],
+  "check_hi": "The children work in pairs and swap notebooks. They check each answer by making it with bundles and loose sticks: count the bundles for tens, count the loose sticks, and match with the number. Where an answer is different, both children count again together and correct it."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fed342ed9e61",
+  "cost_usd": 0.0095
+ }
+}

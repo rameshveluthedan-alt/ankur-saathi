@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__cricket_match",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "cricket match",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "36e081341c12",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "The Village Cricket Match",
+  "title_en": "The Village Cricket Match",
+  "theme": "cricket match",
+  "board_hi": "Draw a ground in the middle of the board: two wickets, a bat and a ball. On the left side, draw a box for the scoreboard: 'Red Team: ___ runs' and 'Blue Team: ___ runs'. On the right side, draw a shop at the match fair with four things, and leave a blank space next to each thing for its price: ball ₹___, cap ₹___, water bottle ₹___, whistle ₹___. At the bottom, leave a line: 'Overs: ___ , Fours: ___ , Sixes: ___' so that the numbers can be changed.",
+  "narration_hi": "Today there is a cricket match on our village ground between the Red Team and the Blue Team. There is also a small shop near the ground. It sells balls, caps and bottles. Let us see how many runs are made in today's match!",
+  "opening_question_hi": "Ask the children: 'Have you ever played or watched cricket? How do the players make runs in a match?'",
+  "closing_question_hi": "Ask the children: 'Which numbers did we see in today's match? Which team was ahead?' Then say: 'You did very good work today.'",
+  "materials_hi": [
+   "Board and chalk (two colours are good: one for the Red Team and one for the Blue Team)",
+   "If you like, an old ball or a paper bat to show the story"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "038267bfb408",
+  "cost_usd": 0.0087
+ }
+}

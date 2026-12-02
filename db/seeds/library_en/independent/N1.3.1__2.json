@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.1__2",
+ "skill_id": "N1.3.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:02:08Z",
+ "content": {
+  "title_hi": "Addition card game",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards 1 to 9: one set for every 4 children (2 cards of each number, 18 cards in all)",
+   "A slate or notebook for every child",
+   "18 pebbles or sticks for every 4 children (to check by counting)"
+  ],
+  "board_hi": "",
+  "core_hi": "Before the class, put one set of cards and 18 pebbles in a bag for every 4 children. Tell the children: 'Put the cards face down in the middle. Take turns: each child picks two cards. Everyone writes the sum of the two numbers on their slate, like 6 + 7 = ___.' Then the children show their slates at the same time. The child with the biggest sum keeps both cards. The game goes on for 7 minutes.",
+  "extras_hi": [
+   "Tell the children: 'One child picks a card. Everyone finds another number that makes 10 with it. Write it on your slate, like 3 + ___ = 10.' The children do this with the cards 1, 4, 6, 8 and 9.",
+   "Tell the children: 'Take out 9 and 8 from the cards. Now find two cards that add up to 12.' The children write on their slates as many pairs as they can, like 3 + 9, 4 + 8, 5 + 7, 6 + 6. Then they do the same for the sum 15.",
+   "The children play in pairs. Tell the children: 'One child picks two cards and says the sum. The other child checks by counting pebbles.' Then they swap turns. Do these pairs first: 9 + 9, 8 + 5, 7 + 4, 2 + 9, 6 + 8."
+  ],
+  "check_hi": "When two children get different answers for a sum, they put as many pebbles as the first number, then as many pebbles as the second number. Then they count all the pebbles one by one. They match the answer on their slate with this number and correct it if needed."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ffd425dfae9e",
+  "cost_usd": 0.0094
+ }
+}

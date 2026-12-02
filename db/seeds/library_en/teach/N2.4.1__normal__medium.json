@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.1__normal__medium",
+ "skill_id": "N2.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Measure a bench or desk with hand spans from one end, each hand span right after the last one, with no gap in between. Say the count at each hand span: 'One, two, three...'. At the end, say: 'Look, this desk is six hand spans long.' Say the unit name 'hand spans' loudly.",
+   "we_do_hi": "Choose the distance from the classroom door to the window. One child walks heel to toe, and the other children watch and count together. Ask the children: 'Did we leave a gap anywhere?' Then the children say the answer with the unit, like 'nine steps'.",
+   "you_do_hi": "Give each pair a pencil, a notebook and a stick. The pair measures the length of their notebook with the stick and the length of their bench with hand spans, and says each measure with the name of the unit; those who do not finish in time do the rest of the measuring at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw on the board: a long strip, with hand span marks below it and gaps between the marks. Show a finger: 1) This measure is right 2) This measure is not right.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child understands that no gap should be left between units.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw a strip on the board and below it draw five sticks touching each other. How many sticks long is the strip? Write the number on your slate.",
+    "expected_hi": "5",
+    "listen_for": [],
+    "shows_hi": "The child counts units placed with no gap and tells the length.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "One stick for each pair (as many sticks as there are pairs).",
+   "Keep a bench or desk free for measuring, and keep the way from the door to the window clear."
+  ],
+  "worksheet": {
+   "instructions_hi": "Measure each object with the given unit. Leave no gaps between units. Write the measurement with the unit name in your notebook.",
+   "instructions_en": "Measure each object with the given unit. Leave no gaps between units. Write the measurement with the unit name in your notebook.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child measures the bench length with handspans, without gaps, and states the measurement with the unit name.",
+    "task_en": "The child measures the bench length with handspans, without gaps, and states the measurement with the unit name.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Sticks",
+     "Pencil",
+     "Notebook"
+    ],
+    "look_for": {
+     "achieved_hi": "Places handspans end to end, counts correctly and says 'so many handspans'.",
+     "partial_hi": "Measures but leaves gaps or does not say the unit.",
+     "not_yet_hi": "Places handspans randomly; does not understand measuring.",
+     "achieved_en": "Places handspans end to end, counts correctly and says 'so many handspans'.",
+     "partial_en": "Measures but leaves gaps or does not say the unit.",
+     "not_yet_en": "Places handspans randomly; does not understand measuring."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Measure the length of your notebook with hand spans and write it.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Measure the length of your bench with a pencil and write it.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Measure from the classroom door to your seat with steps and write it.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "item_type": "compare_bars",
+     "number": 4,
+     "a": 9,
+     "b": 5,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the longer strip.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7fcee48d83c3",
+  "cost_usd": 0.0129
+ }
+}

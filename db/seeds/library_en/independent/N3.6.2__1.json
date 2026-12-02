@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.6.2__1",
+ "skill_id": "N3.6.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e75c5d33bd4a",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Make a table with tally marks: counting fruits",
+  "source": "board",
+  "materials_hi": [
+   "Each child's notebook and pencil",
+   "Lists written on the board before the class (given below)"
+  ],
+  "board_hi": "List 1: Children's favourite fruits\nmango, banana, mango, apple, banana, mango, guava, mango, banana, apple, mango, guava\n\nList 2: How the children in the class come to school\nwalking, cycle, walking, bus, walking, cycle, walking, bus, walking, cycle, walking, walking, bus, cycle\n\nList 3: Birds sitting on the tree\nparrot, crow, crow, myna, parrot, crow, sparrow, crow, parrot, myna, crow, sparrow, crow\n\nList 4: Flowers in the garden\nmarigold, rose, marigold, lotus, marigold, rose, marigold, rose, lotus, marigold, sunflower, marigold, rose, marigold, lotus, marigold\n\nRemember: ||||  four standing lines, the fifth line cuts across these four lines.",
+  "core_hi": "Tell the children: 'Look at List 1 on the board. In your notebook, make a table with three columns: Fruit, Tally marks, Number. In the first column, write mango, banana, apple, guava. Read each name in the list one by one and draw one line next to that fruit. Put a light pencil dot under each name you have read, so that no name is missed. At the end, count the lines for each fruit and write the number.'\nCorrect numbers: mango 5, banana 3, apple 2, guava 2.",
+  "extras_hi": [
+   "Make a table for List 2: How we come, Tally marks, Number (walking, cycle, bus). Draw the fifth line across to make a bunch of five. Then write in your notebook: 'How do most children come to school?'\nCorrect numbers: walking 7, cycle 4, bus 3. Most: walking.",
+   "Make a table for List 3: Bird, Tally marks, Number (parrot, crow, myna, sparrow). Then write in your notebook: 'Which bird is the fewest?' (If two birds have the same number, write both names.)\nCorrect numbers: crow 6, parrot 3, myna 2, sparrow 2. Fewest: myna and sparrow.",
+   "Make a table for List 4: Flower, Tally marks, Number (marigold, rose, lotus, sunflower). Then add all the numbers and write: 'How many flowers are there altogether?' Check this number against the count of names in the list.\nCorrect numbers: marigold 8, rose 4, lotus 3, sunflower 1. Altogether 16."
+  ],
+  "check_hi": "Tell the children: 'Add all the numbers in each table. This sum should be the same as the number of names in the list on the board: List 1 has 12 names, List 2 has 14, List 3 has 13 and List 4 has 16. If the sum does not match, read the list again one name at a time and check your tally marks. Then check your table with the friend sitting next to you.'"
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "88c8ce5c99f0",
+  "cost_usd": 0.0505
+ }
+}

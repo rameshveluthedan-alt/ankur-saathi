@@ -1,0 +1,112 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.2__normal__short",
+ "skill_id": "N1.5.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:07:42Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Pick up and show a ball, a box, a cylinder-shaped tin, and a cone-shaped cap or paper cone, one by one. Say the name of each thing: 'This is a sphere, this is a cube, this is a cylinder, this is a cone.' Put the cylinder and the cone together and show: 'Look, both ends of the cylinder are round and flat. The cone is pointed at the top.' After this, ask the group a quick question: 'Which shape is this pointed thing?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair a ball, a matchbox, a cylinder-shaped tin like a bottle cap or pencil box, and a paper cone. The children pick up each thing and tell their partner the name of its shape. Then they put all four in piles for sphere, cube, cylinder and cone. If there are no things, the children do the worksheet from the board in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw two pictures on the board: 1) an ice cream cone, 2) a water pipe. Which one is a cone? Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can tell a cone apart from a cylinder.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "What shape is a laddu? 1) sphere 2) cube. Show on your fingers.",
+    "expected_hi": "1 (sphere)",
+    "listen_for": [],
+    "shows_hi": "The child finds a sphere in an everyday thing.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep a ball, a box or dice, a cylinder-shaped tin and a paper cone to show.",
+   "For each pair, collect one thing like a sphere, a cube, a cylinder and a cone (a ball, a matchbox, a cap or tin, a paper cone).",
+   "Keep space on the board to draw an ice cream cone and a water pipe."
+  ],
+  "worksheet": {
+   "instructions_hi": "Match each object to its shape name and draw it.",
+   "instructions_en": "Match each object to its shape name and draw it.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child picks up four objects (ball, box, cylindrical tin, cone), names each shape, and places them in sphere, cube, cylinder and cone piles.",
+    "task_en": "The child picks up four objects (ball, box, cylindrical tin, cone), names each shape, and places them in sphere, cube, cylinder and cone piles.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "ball",
+     "matchbox",
+     "cylinder-shaped tin or cap",
+     "paper cone"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all four shapes and places every object in the right pile.",
+     "partial_hi": "Names two or three shapes; mixes up cylinder and cone.",
+     "not_yet_hi": "Names one or no shape.",
+     "achieved_en": "Names all four shapes and places every object in the right pile.",
+     "partial_en": "Names two or three shapes; mixes up cylinder and cone.",
+     "not_yet_en": "Names one or no shape."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a ball and write the name of its shape below it: sphere, cube, cylinder or cone.",
+     "answer": "sphere",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw an ice cream cone and draw a circle around the name of its shape: cylinder / cone.",
+     "answer": "cone",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a candle and draw a circle around the name of its shape: cylinder / cone.",
+     "answer": "cylinder",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw a dice and draw a circle around the name of its shape: cube / sphere.",
+     "answer": "cube",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b26af9929d52",
+  "cost_usd": 0.0134
+ }
+}

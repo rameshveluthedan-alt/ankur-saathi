@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N3.2.3",
+ "skill_id": "N3.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:15Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__farm_harvest",
+    "task_hi": "Write in the blanks under the sacks: wheat 4523 kg, rice 4532 kg, maize 3987 kg, bajra 4508 kg. Ask the children: 'Which sack has the most grain? Write its name on your slate.' Then say: 'Now write all four numbers in order from smallest to biggest.'",
+    "answer_hi": "Most: rice; order: 3987, 4508, 4523, 4532"
+   },
+   {
+    "setting": "numeracy__cricket_match",
+    "task_hi": "Write on the score board: 'Red team: 1209 runs' and 'Blue team: 1290 runs' (runs for the whole season). Ask the children: 'Which team has more runs? Write the bigger number on your slate.' Then ask: 'Which sign goes between the two numbers: 1) > 2) <?'",
+    "answer_hi": "Blue team, 1290; 1209 < 1290"
+   },
+   {
+    "setting": "numeracy__train_station",
+    "task_hi": "Write the number of passengers on four coaches of a train: first coach 2075, second 2705, third 2057, fourth 2750. Tell the children: 'Which coach has the fewest passengers? Show the coach number on your fingers.' Then say: 'Now write all four numbers on your slate in order from biggest to smallest.'",
+    "answer_hi": "Third coach (2057); order: 2750, 2705, 2075, 2057"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7d981247d24a",
+  "cost_usd": 0.0106
+ }
+}

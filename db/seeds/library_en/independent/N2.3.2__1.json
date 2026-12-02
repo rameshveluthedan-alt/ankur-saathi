@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.2__1",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e913e9bd1a06",
+ "created": "2026-11-21T05:17:57Z",
+ "content": {
+  "title_hi": "Step by step: addition with carry",
+  "source": "board",
+  "materials_hi": [
+   "A notebook and pencil for each child",
+   "Board and chalk"
+  ],
+  "board_hi": "Write on the board:\nPart 1: 36 + 27, 48 + 15, 29 + 34, 57 + 26\nPart 2: 45 + 38, 19 + 64, 66 + 17\nPart 3: 28 + 55, 37 + 46, 59 + 33\nPart 4: 44 + 29, 18 + 75, 53 + 38\nPart 5 (word problem): One basket has 47 mangoes. Another basket has 36 mangoes. How many mangoes are there altogether?\nAnswer row: 63, 63, 63, 83, 83, 83, 83, 83, 83, 92, 73, 93, 91, 83",
+  "core_hi": "Tell the children: 'Copy the four sums of Part 1 from the board into your notebook. Write the numbers one below the other, tens under tens and ones under ones. First add the ones. If the ones add up to 10 or more, write the ones digit below and write the carry 1 above the tens. Then add the tens, and add the carry too.' The carry 1 must be clearly seen next to every sum.",
+  "extras_hi": [
+   "'Solve the three sums of Part 2 in the same way. Write the numbers one below the other. In every sum, always write the carry 1 above the tens.'",
+   "'Solve the sums of Part 3 and Part 4. After each sum, check: is there only one digit in the ones?'",
+   "'Read the word problem in Part 5. Write the numbers one below the other and solve it. Write the answer with its unit: mangoes.'"
+  ],
+  "check_hi": "Tell the children: 'When you finish all the sums, check your answers with the answer row on the board. If an answer is not there, look at that sum again: Did you add the carry 1 to the tens? Did you write only one digit in the ones column?' The children also swap notebooks with the child sitting next to them and check the carry in one sum."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f3be6a6f1bcb",
+  "cost_usd": 0.0178
+ }
+}

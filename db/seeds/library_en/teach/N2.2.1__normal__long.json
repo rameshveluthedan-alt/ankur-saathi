@@ -1,0 +1,127 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.2.1__normal__long",
+ "skill_id": "N2.2.1",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:38:00Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we found the tens and ones in 2-digit numbers.' Draw a hundreds-tens-ones box on the board. Write 3, 4, 6 in it and read 346 aloud from left to right: first the hundreds, then the rest of the number. Next, write 4, 0, 2 in the box and say: 'There is 0 in the tens, so after the hundreds we say the ones straight away.'",
+   "we_do_hi": "Write 573 on the board. The children say how many hundreds, how many tens and how many ones there are. Then everyone reads the number together. Next, say: 'Eight hundred ten.' The children draw the box in their notebooks and write the digits. Then write 810 on the board and let them check. Ask: 'What did you write in the ones box?'",
+   "you_do_hi": "'Now work on your worksheet.' The children first do questions 1 to 3 on the worksheet. Those who finish early do the other questions. Walk around and check that in numbers with 0, the children write the 0 in the right box."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: four hundred twenty-seven. The children write it in digits.",
+    "expected_hi": "427",
+    "listen_for": [],
+    "shows_hi": "The child can write a 3-digit number they hear in the order hundreds, tens, ones.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 750 2) 705. Which number is 'seven hundred five'? Show 1 or 2 on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child knows that if there are no tens in the middle, we write 0 there.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds-tens-ones box on the board and keep it ready.",
+   "A worksheet and a slate or notebook for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each number in digits in the hundreds-tens-ones boxes. Where digits are given, write the number in words.",
+   "instructions_en": "Write each number in digits in the hundreds-tens-ones boxes. Where digits are given, write the number in words.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write one hundred sixty-four",
+    "answer": "164",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "1",
+    "row1_t": "6",
+    "row1_o": "4",
+    "row2_h": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_h": "1",
+    "answer_t": "6",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write two hundred forty-seven",
+     "answer": "247",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write five hundred nine",
+     "answer": "509",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write 830 in words",
+     "answer": "eight hundred thirty",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write three hundred fifty-six",
+     "answer": "356",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write nine hundred four",
+     "answer": "904",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write 612 in words",
+     "answer": "six hundred twelve",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "f5e9253f4f92",
+  "cost_usd": 0.0089
+ }
+}

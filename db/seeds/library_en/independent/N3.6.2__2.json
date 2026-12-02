@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.6.2__2",
+ "skill_id": "N3.6.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Counting leaves and pebbles: tally marks and a table from cards",
+  "source": "kit",
+  "materials_hi": [
+   "Picture cards: 30 small cards in an envelope (one picture on each card: mango on 12, banana on 8, apple on 10)",
+   "Another envelope: 24 cards (cow on 9, goat on 6, hen on 5, cat on 4)",
+   "Third envelope: 20 cards (a red circle on 7, a blue circle on 5, a green circle on 8)",
+   "A notebook and pencil for each child",
+   "One slate for the group"
+  ],
+  "board_hi": "",
+  "core_hi": "Give the group the first envelope (mango, banana, apple). Tell the children: 'Spread the cards on the table. Each child, make three columns in your notebook: Fruit, Tally marks, Number. Pick up one card at a time, draw one standing line next to its fruit and put the card aside. After four lines, draw the fifth line across them. When all the cards are done, write the number next to each fruit.' After this, the children write the answers to these questions in their notebooks: 'Which fruit is the most?', 'Which fruit is the fewest?', 'How many cards are there altogether?'",
+  "extras_hi": [
+   "Give the second envelope (cow, goat, hen, cat). The children make a table like before: Animal, Tally marks, Number. Then they write: 'Which animal has the most cards?' and 'How many more goats are there than cats?'",
+   "Give the third envelope (coloured circles). One child picks up the cards one by one and says the colour. The other children do not look at the cards and put tally marks in their notebooks. Then everyone checks their numbers with each other and completes the table. Write: 'Which colour is the fewest?'",
+   "Copy this tally table into your notebook and write the number for each row:\n• Pencil: 卌 ||\n• Eraser: |||\n• Pen: 卌 卌 |\nThen write: 'How many things are there altogether?' and 'Which thing has the biggest number?'"
+  ],
+  "check_hi": "The correct numbers are written on the back of each envelope, like 'mango 12, banana 8, apple 10, altogether 30' on the first envelope; 'cow 9, goat 6, hen 5, cat 4, altogether 24' on the second; 'red 7, blue 5, green 8, altogether 20' on the third. When the table is complete, the children turn the envelope over and check their numbers. If a number does not match, they count the cards of that fruit, animal or colour again and correct the tally marks. Answers for Extra 3: pencil 7, eraser 3, pen 11, altogether 21, most: pen."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "d9b05fefa73e",
+  "cost_usd": 0.0493
+ }
+}

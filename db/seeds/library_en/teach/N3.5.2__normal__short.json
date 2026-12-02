@@ -1,0 +1,153 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.5.2__normal__short",
+ "skill_id": "N3.5.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "90ce5966642f",
+ "created": "2026-11-21T05:59:53Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a rectangle on the board and write on its four sides: 6 cm, 4 cm, 6 cm, 4 cm. Run your finger along each side and say: 'Perimeter means the full distance all around: 6 + 4 + 6 + 4 = 20 cm.' After this, write: 2 × (6 + 4) = 20 cm, and say: 'Look, a rectangle has two lengths and two breadths, so we add them and multiply by two.'",
+   "we_do_hi": "",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet. Those who finish early do the rest of the questions. In this short time, the children start question 1 and finish the rest at their seats in the next block. Go first to the children who are adding only two sides of the rectangle."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: rectangle, length 7 cm, breadth 2 cm. What is its perimeter?",
+    "expected_hi": "18 cm",
+    "listen_for": [
+     {
+      "misconception_id": "N3.5.2-M1",
+      "misconception_name_hi": "Adds only 2 sides for rectangle perimeter",
+      "misconception_name_en": "Adds only 2 sides for rectangle perimeter",
+      "detect_en": "Answer is exactly half the correct perimeter",
+      "wrong_answer_hi": "9 cm"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: rectangle, length 9 cm, breadth 4 cm. Is the perimeter 13 cm or 26 cm?",
+    "expected_hi": "26 cm",
+    "listen_for": [
+     {
+      "misconception_id": "N3.5.2-M1",
+      "misconception_name_hi": "Adds only 2 sides for rectangle perimeter",
+      "misconception_name_en": "Adds only 2 sides for rectangle perimeter",
+      "detect_en": "Answer is exactly half the correct perimeter",
+      "wrong_answer_hi": "13 cm"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a big rectangle on the board before class, leaving space on the sides to write the lengths."
+  ],
+  "worksheet": {
+   "instructions_hi": "Find the perimeter of each shape. Add all the sides and write the unit with the answer.",
+   "instructions_en": "Find the perimeter of each shape. Add all the sides and write the unit with the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Rectangle: length 3 cm, breadth 2 cm. Perimeter = 2 × (3 + 2) = 10 cm",
+    "answer": "10 cm",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Each side of a square is 4 cm. Perimeter = ___",
+     "answer": "16 cm",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Rectangle: length 5 cm, breadth 2 cm. Perimeter = ___",
+     "answer": "14 cm",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.5.2-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Rectangle: length 10 cm, breadth 6 cm. Perimeter = ___",
+     "answer": "32 cm",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.5.2-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "The sides of a triangle are 5 cm, 6 cm and 7 cm. Perimeter = ___",
+     "answer": "18 cm",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Each side of a square is 9 cm. Perimeter = ___",
+     "answer": "36 cm",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A rectangular garden has length 12 metres and breadth 8 metres. A fence has to go all around it. How many metres of fence are needed?",
+     "answer": "40 metres",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2ea82bfbd31b",
+  "cost_usd": 0.0125
+ }
+}

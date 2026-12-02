@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.1__2",
+ "skill_id": "N0.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "title_hi": "Card Chain for Counting",
+  "source": "kit",
+  "materials_hi": [
+   "Number cards from 1 to 20 (big numbers on thick paper), one set for every 4 children",
+   "A cloth bag or a box to keep the cards in, for every 4 children",
+   "20 pebbles for every 4 children"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of 4 children a set of cards, kept in order from 1 to 20.\n• Tell the children: 'Put the cards in a line on the floor, from 1 to 20. Now take turns. Touch one card each and say its number: the first child says 1, the second says 2, the third says 3, and so on up to 20.'\n• When you reach 20, start again from 1, but this time the second child says 1.\n• Do this three times, so that each child says different numbers.",
+  "extras_hi": [
+   "Turn over the cards from 1 to 10 in the card chain (face down). Tell the children: 'Touch each card and say its number. Then turn the card over and see if you said it right.' After this, turn over the cards from 11 to 20 and do the same.",
+   "One child takes away any one card from the chain while the other children keep their eyes closed. Then tell the children: 'Open your eyes. Touch the cards and count from 1. Which number comes where the card is missing?' Put the card back. Each child takes away a card once.",
+   "Starting from the beginning of the chain, each child puts one pebble on each card and says the number: 'One, two, three...' up to twenty. Then, while picking up the pebbles, do not count backwards. Just say 1 to 20 again. Each child takes a turn."
+  ],
+  "check_hi": "The group checks its work by looking at the cards: is the number they said the same as the number on the card? If a number is skipped or comes in the wrong order, the group stops at that card and counts again from 1, touching the cards."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6f118d1b07c0",
+  "cost_usd": 0.0089
+ }
+}

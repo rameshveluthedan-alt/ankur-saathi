@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.3__2",
+ "skill_id": "N2.3.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "title_hi": "Subtraction card game: solve, turn over, check",
+  "source": "kit",
+  "materials_hi": [
+   "One card kit for every four children: 30 cards of thick paper, with the sum on the front and the answer on the back (the cards for each part are given below)",
+   "An envelope or rubber band for each kit, with the name of the part written on it: Main, Extra 1, Extra 2, Extra 3",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "Subtraction card game\n• Pick up a card, write the sum in your notebook and solve it.\n• First subtract the ones, then the tens.\n• Then turn the card over and check your answer.",
+  "core_hi": "Before class, make 8 cards. Write the sum on the front and the answer on the back:\n• 68 − 25 (43)\n• 97 − 52 (45)\n• 49 − 16 (33)\n• 85 − 34 (51)\n• 76 − 41 (35)\n• 59 − 27 (32)\n• 88 − 15 (73)\n• 64 − 30 (34)\nSpread the cards face down in the middle. Tell the children: 'Take turns to pick up one card. Write the sum in a tens-ones box in your notebook. First subtract the ones, then the tens. Then turn the card over, check your answer and pass the card to the next friend.' Each child solves all 8 cards.",
+  "extras_hi": [
+   "Matching game. Make 6 sum cards: 39 − 14, 78 − 36, 96 − 73, 57 − 40, 65 − 22, 48 − 35. Then make 6 answer cards: 25, 42, 23, 17, 43, 13. Spread all the cards face up. Tell the children: 'Solve each sum in your notebook, then put the right answer card next to it.'",
+   "Missing number cards. Make 5 cards and write the answer on the back: 79 − ___ = 52 (27), 86 − ___ = 44 (42), ___ − 31 = 25 (56), 68 − ___ = 15 (53), ___ − 24 = 63 (87). Tell the children: 'Find the missing number and write it in your notebook. Then turn the card over and check.'",
+   "Right or wrong cards. Make 5 cards. On the back, write right or wrong, and on the wrong cards also write the right answer:\n• 74 − 32 = 42 (right)\n• 95 − 41 = 45 (wrong, right answer 54)\n• 67 − 24 = 43 (right)\n• 58 − 36 = 12 (wrong, right answer 22)\n• 89 − 45 = 44 (right)\nTell the children: 'Solve the sum on each card yourself. Write right or wrong in your notebook. If it is wrong, write the right answer too.'"
+  ],
+  "check_hi": "After solving each card, the child turns it over and looks at the answer on the back. If the answers match, the child puts a tick in the notebook. If they do not match, the child subtracts again with a friend, first the ones and then the tens. Only then does the child pick up the next card. In the matching game, the whole kit is checked at the end by turning the answer cards over."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a155184c8750",
+  "cost_usd": 0.0094
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N2.2.1",
+ "skill_id": "N2.2.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "3265b3ee6ff7",
+ "created": "2026-11-21T05:17:48Z",
+ "settings": [
+  "numeracy__bus_journey",
+  "numeracy__school_garden",
+  "numeracy__village_market"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__bus_journey",
+    "task_hi": "Next to each stop, write how many kilometres away it is: 125 next to the village, 340 next to the fair, 608 next to the town. Tell the children: 'Read the number at each stop.' Then say: 'Today four hundred seventeen passengers got on the bus. Write this number on your slate.'",
+    "answer_hi": "one hundred twenty-five, three hundred forty, six hundred eight; 417"
+   },
+   {
+    "setting": "numeracy__school_garden",
+    "task_hi": "Below each garden bed, write the number of flowers or vegetables: marigold 236, tomato 509, ladies' finger 172, spinach 860. Tell the children: 'Read the number for each bed, one by one.' Then say: 'Seven hundred three leaves fell in the garden. Write this number on your slate.'",
+    "answer_hi": "two hundred thirty-six, five hundred nine, one hundred seventy-two, eight hundred sixty; 703"
+   },
+   {
+    "setting": "numeracy__village_market",
+    "task_hi": "Below each thing, write its price in rupees: bunch of bananas 145, basket of mangoes 380, clay pot 250, kite 106. Tell the children: 'Read the price of each thing.' Then say: 'A new bedsheet costs nine hundred fourteen rupees. Write this number on your slate.'",
+    "answer_hi": "one hundred forty-five, three hundred eighty, two hundred fifty, one hundred six; 914"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c2c6de41de9f",
+  "cost_usd": 0.0089
+ }
+}

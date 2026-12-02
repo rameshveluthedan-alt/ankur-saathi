@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.5__normal__medium",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "4462d6ebedc8",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 'Reena had 34 pencils. She gave 12 pencils to a friend. How many are left now?' Show the children: 'Look, gave away, ate, lost, flew away mean it became less, so we will subtract. And got more, how many altogether mean it became more, so we will add.' Solve 34 − 12 = 22 on the board and say: 'First think, did it go up or go down? Then solve it.'",
+   "we_do_hi": "Write on the board: 'There are 28 mangoes in one bag and 25 mangoes in another bag. How many mangoes are there altogether?' Ask the children: 'Did it go up or go down?' Then solve 28 + 25 = 53 together in the tens-ones box. Remind them to write the carry. Next, write: 'Sonu had 61 marbles. He lost 27. How many are left?' First ask the children whether to add or subtract. Then solve 61 − 27 = 34 together.",
+   "you_do_hi": "Tell the children: 'Now solve question 1 on the worksheet. First write whether we add or subtract.' The children finish questions 2 and 3 at their seats next time. Those who finish early do the remaining questions. Walk around the class and check that every child chooses the right sign."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 'Geeta had 56 toffees. She ate 21 toffees. How many are left?' What will we do to solve this? Show with your fingers: 1) Add 2) Subtract",
+    "expected_hi": "2) Subtract",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "1) Add"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "compute",
+    "question_hi": "There were 73 balls in a box. 38 balls were taken out. How many are left? Solve it on your slate: 73 − 38",
+    "expected_hi": "35",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "45"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: Reena's word problem (34 pencils, she gave away 12).",
+   "In one corner of the board, write two lists: 'Subtract: gave away, ate, lost, flew away' and 'Add: got more, how many altogether'.",
+   "One worksheet for each child, and a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First write whether to add or subtract, then solve and write the answer.",
+   "instructions_en": "Read each problem carefully. First write whether to add or subtract, then solve and write the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Meena has 36 marbles. She got 23 more marbles. How many marbles does she have altogether now?",
+     "answer": "59",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Ravi had ₹68. He bought a book for ₹25. How much money is left with him now?",
+     "answer": "43",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There were 84 people on a bus. 47 people got off. How many people are on the bus now?",
+     "answer": "37",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "A shop has 45 red bangles and 38 green bangles. How many bangles are there altogether?",
+     "answer": "83",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 70 flowers in a garden. The gardener picked 26 flowers. How many flowers are left now?",
+     "answer": "44",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Mother made 57 laddoos. The children ate 19 laddoos. How many laddoos are left?",
+     "answer": "38",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "9ea02f44e082",
+  "cost_usd": 0.0122
+ }
+}

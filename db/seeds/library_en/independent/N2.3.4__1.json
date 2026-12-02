@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.4__1",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ddd6d8c9d03",
+ "created": "2026-11-21T06:02:36Z",
+ "content": {
+  "title_hi": "Subtraction with borrowing: do the sums from the board, check by adding",
+  "source": "board",
+  "materials_hi": [
+   "A notebook and pencil for each child",
+   "For every two children, 9 bundles of tens and 10 loose sticks (for those who need them)"
+  ],
+  "board_hi": "Part 1:\n• 52 - 27\n• 61 - 34\n• 80 - 46\n• 73 - 38\nPart 2:\n• 45 - 19\n• 92 - 57\n• 64 - 28\nPart 3:\n• 70 - 23\n• 83 - 45\n• 56 - 39\nPart 4:\n• 91 - 66\n• 42 - 17\n• 75 - 48",
+  "core_hi": "Tell the children: 'Do the four sums of Part 1 in your notebook by drawing tens-ones boxes. First look at the ones: if the top digit in the ones is smaller, borrow one ten, make the tens digit one less and add ten to the ones. Then subtract the ones, then the tens.' Anyone who finds it hard can open a bundle of sticks and see.",
+  "extras_hi": [
+   "Do the three sums of Part 2 in your notebook. This time draw the tens-ones box, but cross out the ten you borrowed and write the new digit small on top.",
+   "Do the three sums of Part 3 without the box, by writing the numbers one below the other. After each sum, check that the answer is smaller than the top number.",
+   "Do the three sums of Part 4. Then swap notebooks with your partner and check your partner's answers by adding; if an answer is different, do the sum again together."
+  ],
+  "check_hi": "After each sum, the children check: add your answer and the bottom number. If the total is the same as the top number, the answer is right. If it is not the same, look again at the borrowing in the ones and do the sum again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b6e77356ee61",
+  "cost_usd": 0.0105
+ }
+}

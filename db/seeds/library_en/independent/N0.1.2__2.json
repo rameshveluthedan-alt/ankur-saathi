@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.2__2",
+ "skill_id": "N0.1.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:00:21Z",
+ "content": {
+  "title_hi": "The stone-leaf pattern game",
+  "source": "kit",
+  "materials_hi": [
+   "A bag for every two children: 10 small stones and 10 leaves (or 10 red and 10 yellow paper pieces)",
+   "4 pattern cards in each bag (made on thick paper, as given below)",
+   "A slate and chalk for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give a bag to every two children and say: 'Look at card 1. It shows stone, leaf, stone, leaf. Make the same pattern on the floor with your things, then put the next three things.'\nCard 1: stone, leaf, stone, leaf, ___ (next: stone, leaf, stone)\nCard 2: leaf, stone, leaf, stone, ___ (next: leaf, stone, leaf)\nAfter this, the two children change turns: one child makes the pattern, the other puts the next three things.",
+  "extras_hi": [
+   "Give card 3: stone, leaf, leaf, stone, leaf, leaf, ___. Say: 'Make the same pattern and put the next three things.' (next: stone, leaf, leaf)",
+   "Give card 4: leaf, stone, stone, leaf, stone, stone, ___. Say: 'Make the same pattern and put the next three things.' (next: leaf, stone, stone)",
+   "Say: 'Now make the same pattern on the slate with circles and lines: a circle for a stone, a line for a leaf.' From card 1: ○ | ○ | ○ | (next two marks: ○ |). From card 3: ○ | | ○ | | (next three marks: ○ | |)."
+  ],
+  "check_hi": "The right next things are drawn on the back of each pattern card. The children make their pattern, turn the card over and match. If it does not match, they put a finger on the pattern and say it slowly from the start ('stone, leaf, leaf...') and put the things again. The partner also checks by saying it aloud."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3dc5f494a497",
+  "cost_usd": 0.0111
+ }
+}

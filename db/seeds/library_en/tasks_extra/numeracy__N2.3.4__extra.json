@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "tasks_extra",
+ "key": "numeracy__N2.3.4__extra",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "8f9d59227abf",
+ "created": "2026-11-21T07:22:18Z",
+ "settings": [
+  "numeracy__bus_journey",
+  "numeracy__farm_harvest"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__bus_journey",
+    "task_hi": "On the board, near the 'Village' bus stop, write: 52 people in the bus. Near the 'Fair' bus stop, write: 27 people got off. Ask the children: 'After the fair, how many people are left in the bus? Solve 52 − 27 on your slate. In the ones column, we cannot take 7 from 2, so borrow one ten.' Then, near the 'Town' bus stop, write: 18 of the 25 people got off. Ask: 'What is 25 − 18?'",
+    "answer_hi": "52 − 27 = 25; 25 − 18 = 7"
+   },
+   {
+    "setting": "numeracy__farm_harvest",
+    "task_hi": "Write on the sacks: wheat 63, rice 45, maize 81, dal 36. Ask the children: 'The wheat sack has 63 kg. 28 kg was sold. Solve 63 − 28 on your slate.' Then ask: 'The maize sack has 81 kg. 47 kg was sold. What is 81 − 47?' Remind the children: 'If the ones digit on top is smaller, borrow one ten from the tens column.'",
+    "answer_hi": "63 − 28 = 35; 81 − 47 = 34"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c386e1b21016",
+  "cost_usd": 0.0071
+ }
+}

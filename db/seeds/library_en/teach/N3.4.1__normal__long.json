@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.4.1__normal__long",
+ "skill_id": "N3.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "216650f0ea9a",
+ "created": "2026-11-21T06:08:39Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we measured the length of things.' Draw a scale on the board and show that measuring starts from the 0 mark, not from the edge. Measure a pencil placed at 0 and say: 'Look, the pencil ends at 12, so it is 12 cm long.' Then write on the board: 1 m = 100 cm, 2 m = 200 cm.",
+   "we_do_hi": "The children put their eraser at 0 on the scale and say its length; the teacher checks that everyone started from 0. Then write on the board: 4 m = ___ cm, and ask the children how many cm there are in each metre. After that, solve 500 cm = ___ m together.",
+   "you_do_hi": "First solve sums 1 to 3 on the worksheet; those who finish early do the rest of the sums. The teacher goes around and checks that the scale is placed at 0. The children finish any work left at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: a strip starts at 0 on the scale and ends at 9. How many cm long is the strip?",
+    "expected_hi": "9 cm",
+    "listen_for": [],
+    "shows_hi": "The child reads the scale from 0.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "How many cm are there in 3 m?",
+    "expected_hi": "300 cm",
+    "listen_for": [],
+    "shows_hi": "The child can change metres into cm.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A 15 cm scale and a pencil or eraser for each child.",
+   "Draw a big scale from 0 to 15 on the board."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read the ruler from 0. Fill in the blanks.",
+   "instructions_en": "Read the ruler from 0. Fill in the blanks.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "A string goes from 0 to 11 on the scale. Length of the string = ___ cm",
+     "answer": "11",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "A leaf goes from 3 to 10 on the scale. Length of the leaf = ___ cm",
+     "answer": "7",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "6 m = ___ cm",
+     "answer": "600",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "800 cm = ___ m",
+     "answer": "8",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "A chalk goes from 0 to 5 on the scale. Length of the chalk = ___ cm",
+     "answer": "5",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A rope is 2 m long. How many cm long is the rope?",
+     "answer": "200 cm",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2ea064fd4b60",
+  "cost_usd": 0.0127
+ }
+}

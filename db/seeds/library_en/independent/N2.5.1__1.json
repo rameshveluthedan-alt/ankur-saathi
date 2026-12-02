@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.5.1__1",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2e409ada2d93",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "Fold a shape, find the line of symmetry",
+  "source": "kit",
+  "materials_hi": [
+   "For each child, 4 pieces of paper from old newspapers or notebooks (about the size of a palm)",
+   "Each child's slate and chalk, or notebook and pencil",
+   "One pair of scissors for the group (the teacher can cut out the shapes beforehand)",
+   "3 thin sticks for each child"
+  ],
+  "board_hi": "Write on the board:\n• 'Line of symmetry: the line we fold on so that the two parts fit exactly on each other.'\nDraw these big on the board: a square, a rectangle, a triangle with equal sides, a heart shape, the English letter A and the English letter F. Write a number under each shape: 1, 2, 3, 4, 5, 6.",
+  "core_hi": "Give each child 4 paper cut-out shapes: a square, a rectangle, a heart and a circle. Tell the children: 'Fold each shape so that the two parts fit exactly on each other. Draw a line with your pencil on the fold.' Then: 'On your slate, write the name of each shape, and next to it write how many lines of symmetry you found.' The children try folding one shape in different ways: up and down, side to side, and corner to corner.",
+  "extras_hi": [
+   "Look at shapes 1 to 6 on the board. Tell the children: 'In your notebook, write the numbers 1 to 6. Put a right mark next to each shape that has a line of symmetry. Put a wrong mark next to each shape that does not have one.'",
+   "Tell the children: 'In your notebook, draw a square, a rectangle and a triangle. On each shape, place a stick so that it makes a line of symmetry. Then draw a line with your pencil in the same place.' Children who finish early also find a second and a third line of symmetry in the square.",
+   "Tell the children: 'In your notebook, draw a straight standing line. On the left side of the line, draw half a heart, half a leaf and half a house. Then on the right side, draw the other half so that the whole shape fits exactly when we fold it on the line.'"
+  ],
+  "check_hi": "In pairs, the children swap their paper shapes and fold them on the line their partner drew: if the two parts fit exactly, the line is right. Answers for the shapes on the board: the square has 4 lines, the rectangle 2, the triangle with equal sides 3, the heart 1, A 1, F none. The teacher writes these answers on a paper and keeps it upside down; when the children finish their work, they turn it over and check. If an answer is different, the children fold the shape again and check."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:05:01Z",
+  "attempt": "retry",
+  "source_sha": "8b15761c2dd6",
+  "cost_usd": 0.0459
+ }
+}

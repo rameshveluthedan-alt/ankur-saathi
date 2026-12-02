@@ -1,0 +1,53 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N2.3.1",
+ "skill_id": "N2.3.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "714ba93e1b65",
+ "created": "2026-11-21T05:20:30Z",
+ "settings": [
+  "numeracy__bus_journey",
+  "numeracy__school_garden",
+  "numeracy__village_market"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__bus_journey",
+    "task_hi": "Write on the board: 23 people got on the bus at the village. 14 more people got on at the fair. Ask the children: 'How many people are on the bus now altogether?' First add the ones, then the tens. The children write the answer on their slates. Then another question: '31 more people got on at the town. How many are there altogether now?'",
+    "answer_hi": "37; 37 + 31 = 68"
+   },
+   {
+    "setting": "numeracy__school_garden",
+    "task_hi": "On the board, write 42 below the marigold bed and 25 below the tomato bed. Ask the children: 'How many marigold and tomato plants are there in all?' Then write 12 below the ladies' finger and 34 below the spinach, and ask: 'How many ladies' finger and spinach plants in all?' The children write the answers on their slates.",
+    "answer_hi": "42 + 25 = 67; 12 + 34 = 46"
+   },
+   {
+    "setting": "numeracy__village_market",
+    "task_hi": "On the board, write 21 rupees below the banana and 15 rupees below the kite. Ask the children: 'How many rupees do we need to buy both the banana and the kite?' Then write 53 rupees below the basket of mangoes and 44 rupees below the pot, and ask: 'How much do the mangoes and the pot cost together?' The children write the answers on their slates.",
+    "answer_hi": "21 + 15 = 36 rupees; 53 + 44 = 97 rupees"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "743a7d0c2c5f",
+  "cost_usd": 0.0072
+ }
+}

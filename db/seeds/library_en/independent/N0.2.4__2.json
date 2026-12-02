@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.2.4__2",
+ "skill_id": "N0.2.4",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Look at dot cards and write the number (pair game)",
+  "source": "kit",
+  "materials_hi": [
+   "Dot cards: 9 cards with 1 to 9 dots, one set for every 2 children (draw round dots with a sketch pen on thick paper)",
+   "Answer cards: 9 cards with the numbers 1 to 9, one with each set (on the back, draw the same number of dots)",
+   "A slate and chalk for each child",
+   "A small box or envelope for each pair, with 9 pebbles in it"
+  ],
+  "board_hi": "",
+  "core_hi": "Give one set of dot cards to every two children and say: 'Keep the cards face down. One of you turns over a card. Both of you count the dots and write that number on your slate.'\n• Then compare both slates. When both agree on the number, keep that card aside.\n• Take turns. Finish all 9 cards like this.",
+  "extras_hi": [
+   "Say: 'One child takes some pebbles out of the box and puts them in front, not more than 9. The other child counts and writes the number on the slate.' Count the pebbles to check, then take turns. Each child writes 4 times.",
+   "Say: 'Put the dot cards in order: first the card with 1 dot, then 2, and so on up to 9. Write the number for each card on your slate below it.' The slate will have the numbers 1 to 9 in order. Then wipe the slate and write them in reverse order, from 9 to 1.",
+   "Say: 'One child shows a number on their fingers, between 1 and 9. The other child writes that number on the slate.' Each child writes 5 numbers, then they take turns. Note: write 6 and 9, and 3 and 8, straight and neat."
+  ],
+  "check_hi": "Each time, the pair checks with the answer cards: take out the answer card with the right number, put it next to the slate, and see that the number is written the same way and is not reversed. If a number does not match, look at the answer card, draw it in the air with a finger, and then write it again on the slate."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "81e7c57af695",
+  "cost_usd": 0.0082
+ }
+}

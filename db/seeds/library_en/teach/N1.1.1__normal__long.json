@@ -1,0 +1,131 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.1.1__normal__long",
+ "skill_id": "N1.1.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "f23ff9139fe9",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'In a pattern, things come again and again in the same order.' Put a leaf, pebble, leaf, pebble, leaf on the table and ask: 'Look, what will come now?' Then put down a pebble. In the same way, also show how to continue a leaf, pebble, pebble pattern.",
+   "we_do_hi": "With the children, do clap, clap, stamp (AAB), then clap, stamp, touch head (ABC), and stop and ask: 'What comes now?' Draw stick, circle, circle on the board and have the children draw the next mark in their notebooks. Then each child makes a small pattern of their own with two marks in their notebook.",
+   "you_do_hi": "'First do questions 1 to 3 on the worksheet. Those who finish early, do the other questions.' First go to the children who are getting stuck on the ABC and AAB patterns, and ask them: 'What is repeating again and again?'"
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw on the board: △ □ △ □ △ ___ . Draw the next shape on your slate.",
+    "expected_hi": "□",
+    "listen_for": [],
+    "shows_hi": "The child can continue a simple pattern with two things.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw on the board: □ ○ ○ □ ○ ○ □ ___ . Which comes next: 1) □ 2) ○ ? Show with your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child sees that one thing comes two times (ABB).",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "4 leaves and 4 pebbles for the table",
+   "Draw on the board beforehand: | ○ ○ | ○ ○ | ___"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pattern carefully. Draw the next shape in the blank.",
+   "instructions_en": "Look at the pattern carefully. Draw the next shape in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "○ △ ○ △ ○ ___",
+    "answer": "△",
+    "show_pv_grid": false,
+    "pv_columns": 2
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "☆ ○ ☆ ○ ☆ ___",
+     "answer": "○",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "□ ☆ ☆ □ ☆ ☆ □ ___",
+     "answer": "☆",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "○ ○ △ ○ ○ △ ○ ○ ___",
+     "answer": "△",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "◇ ○ □ ◇ ○ ___",
+     "answer": "□",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "♡ ◇ ♡ ◇ ♡ ___",
+     "answer": "◇",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "☆ ☆ ♡ ☆ ☆ ___",
+     "answer": "♡",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "809d370e0c43",
+  "cost_usd": 0.031
+ }
+}

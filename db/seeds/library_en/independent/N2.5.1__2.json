@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.5.1__2",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:10:43Z",
+ "content": {
+  "title_hi": "Fold and Match: The Line of Symmetry in Paper Shapes",
+  "source": "kit",
+  "materials_hi": [
+   "For each child, 6 shapes cut from old paper: a square, a rectangle, a circle, an equilateral triangle, a heart shape, the shape of the English letter A",
+   "8 picture cards in an envelope: a butterfly, a leaf, a house, a star, the letter F, the letter L, the letter H, the letter T",
+   "A pencil and a notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each child the 6 paper shapes.\nSay to the children: 'Fold each shape so that the two parts cover each other exactly. Draw a line with your pencil on the fold mark. This is the line of symmetry.'\nThe children fold each shape, draw the line, write the name of the shape in the notebook and say if the fold matched or not.\n• square\n• rectangle\n• circle\n• triangle\n• heart\n• letter A",
+  "extras_hi": [
+   "Say to the children: 'Open the square and the rectangle again. Now try folding them another way. Each time the two parts match exactly, draw a line. Count the lines and write the number in your notebook.' The square should have 4 lines and the rectangle should have 2 lines.",
+   "Give the 8 picture cards from the envelope. Say to the children: 'Put the cards that have a line of symmetry on one side. Put the cards that do not have one on the other side.' The children write the names in both piles in the notebook. The butterfly, leaf, house, star, H and T have a line. F and L do not.",
+   "Say to the children: 'Draw a straight standing line in your notebook. On its left side, draw half a house: half the roof and half the wall. Now draw the other half on the right side, exactly the same, to finish the house.' After this, do the same with half a leaf and half a butterfly."
+  ],
+  "check_hi": "The children fold their cut shape again on the line they drew. If the two parts cover each other exactly and no edge sticks out, the line is right. The children also check the sorted cards by folding them down the middle."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:05:07Z",
+  "attempt": "retry",
+  "source_sha": "5ae5c5ef43e2",
+  "cost_usd": 0.0408
+ }
+}

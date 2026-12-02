@@ -1,0 +1,108 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.2__normal__medium",
+ "skill_id": "N1.5.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Put four things on the table: a ball, a square box, a glass or cylinder-shaped tin, and a paper cap (cone). Pick up each thing and say its name: 'Look, this ball is like a sphere, round on all sides. This box is a cube, it is square on all sides.' In the same way, show the cylinder (round at the top and bottom, stands straight) and the cone (round at the bottom, a point at the top).",
+   "we_do_hi": "Pick up one thing at a time and ask the children: 'What is the top like, a point or flat?' Put the cylinder and the cone together and show the difference: the cone has a point, the cylinder does not. Then show other things in the class (a chalk box, a water bottle) and the children say which shape each is like.",
+   "you_do_hi": "Give each pair a ball or round fruit, a matchbox or chalk box, a bottle cap or glass, and a paper cap. The children put the things in four piles (sphere, cube, cylinder, cone) and say the name of each pile. They finish the rest of the work in the next block at their seats. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw an ice cream cone on the board. Which shape is it like? 1) cylinder 2) cone. Show on your fingers.",
+    "expected_hi": "2) cone",
+    "listen_for": [],
+    "shows_hi": "The child knows a shape with a point is a cone and tells it apart from a cylinder.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Which shape is a football like? 1) cube 2) sphere. Show on your fingers.",
+    "expected_hi": "2) sphere",
+    "listen_for": [],
+    "shows_hi": "The child finds the sphere shape in a real thing.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect four things for each pair: a ball or round fruit, a square box, a glass or cylinder-shaped tin, a cone-shaped paper cap.",
+   "Write four names on the board: sphere, cube, cylinder, cone."
+  ],
+  "worksheet": {
+   "instructions_hi": "Match each object to its shape name.",
+   "instructions_en": "Match each object to its shape name.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "sheet_kind": "observed",
+   "observe": {
+    "task_hi": "Sort a ball, a box, a glass and a cone cap into four piles and name each shape.",
+    "task_en": "Sort a ball, a box, a glass and a cone cap into four piles and name each shape.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "ball or round fruit",
+     "matchbox or chalk box",
+     "glass or bottle cap",
+     "paper cap"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all four shapes and sorts each object correctly.",
+     "partial_hi": "Names 2-3 shapes, confuses cylinder and cone.",
+     "not_yet_hi": "Names one or no shape.",
+     "achieved_en": "Names all four shapes and sorts each object correctly.",
+     "partial_en": "Names 2-3 shapes, confuses cylinder and cone.",
+     "not_yet_en": "Names one or no shape."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a ball and write the name of its shape below it.",
+     "answer": "sphere",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a square box and write the name of its shape.",
+     "answer": "cube",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a glass and an ice cream cone. Write the name of the shape below each picture.",
+     "answer": "glass: cylinder, cone: cone",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "edcd03621f2c",
+  "cost_usd": 0.0134
+ }
+}

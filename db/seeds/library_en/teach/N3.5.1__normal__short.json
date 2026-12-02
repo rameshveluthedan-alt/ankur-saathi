@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.5.1__normal__short",
+ "skill_id": "N3.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "c537a44e2ccc",
+ "created": "2026-11-21T06:05:33Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Fold a paper twice, show its corner and say: 'This corner is a right angle, like the corner of a book.' Draw three angles on the board. Put the folded paper on each angle and show: 'This corner is exactly the same, so it is a right angle. This corner is smaller than the paper corner, so it is an acute angle. This corner is bigger than the paper corner, so it is an obtuse angle.' Write the name next to each angle.",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' The children look at the clock on the board, find the angle between the hands for each time and write its name. If children get stuck, ask them to put their folded paper on the hands and check. The children finish any work not done in this time in the next part, at their seats."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw the hands at 3 o'clock on the clock on the board. What angle is between the two hands? 1) right angle 2) acute angle 3) obtuse angle. Show with your fingers.",
+    "expected_hi": "1) right angle",
+    "listen_for": [],
+    "shows_hi": "The child knows a right angle is like the corner of a book.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw the hands at 1 o'clock on the clock on the board. What angle is between the two hands? 1) right angle 2) acute angle 3) obtuse angle. Show with your fingers.",
+    "expected_hi": "2) acute angle",
+    "listen_for": [],
+    "shows_hi": "The child knows that an angle smaller than a right angle is an acute angle.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A piece of paper for each child, which can be folded twice to make a right angle",
+   "Draw a big clock with the numbers 1 to 12 on the board, where the hands can be drawn again and again in different places"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the angle between the two clock hands at the given time. Write its name: right, acute or obtuse.",
+   "instructions_en": "Look at the angle between the two clock hands at the given time. Write its name: right, acute or obtuse.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "The angle between the hands at 9 o'clock: ___",
+     "answer": "right angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The angle between the hands at 2 o'clock: ___",
+     "answer": "acute angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "The angle between the hands at 4 o'clock: ___",
+     "answer": "obtuse angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "The angle between the hands at 10 o'clock: ___",
+     "answer": "acute angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "The angle between the hands at 8 o'clock: ___",
+     "answer": "obtuse angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "The angle of the corner of a book: ___",
+     "answer": "right angle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "56d2dae8784a",
+  "cost_usd": 0.046
+ }
+}

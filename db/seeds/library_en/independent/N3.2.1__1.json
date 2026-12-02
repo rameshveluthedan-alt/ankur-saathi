@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.2.1__1",
+ "skill_id": "N3.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2baa0e71d5e3",
+ "created": "2026-11-21T06:01:34Z",
+ "content": {
+  "title_hi": "Number strip: read and write 4-digit numbers",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A notebook and pencil for each child",
+   "A slate for each pair"
+  ],
+  "board_hi": "Part 1: Write these numbers in words\n• 3485\n• 7062\n• 5900\n• 1007\n• 8314\n\nPart 2: Write these in numbers\n• two thousand four hundred fifty-six\n• six thousand eighty\n• nine thousand three\n• four thousand seven hundred\n• one thousand one hundred eleven",
+  "core_hi": "Tell the children: 'In your notebook, write Part 1 and Part 2 under today's date. First read each number in Part 1 softly to your partner, then write it in words. Write each number in Part 2 in numbers. Be careful with the numbers that have zeros.' This part takes about 7 minutes.",
+  "extras_hi": [
+   "Write on the board: 4, 0, 7, 2. Tell the children: 'Make four different numbers with these four digits and write them in your notebook. Do not start any number with zero. Then write each number in words and read it to your partner.'",
+   "Slate game in pairs: Tell the children: 'One partner softly says a 4-digit number, like five thousand two hundred fourteen. The other partner writes it in numbers on the slate. Do this five times, then swap roles.'",
+   "Write on the board: 6203, 6230, 6023, 6320. Tell the children: 'Write each number in words and read it. Then write them in your notebook in order, from the smallest to the biggest.'"
+  ],
+  "check_hi": "When the work is done, the children swap notebooks with their partner. The partner checks each answer against the number on the board and reads it softly, not loudly. If something does not match, both count the thousands, hundreds, tens and ones together, then correct it in pencil. In the next round, the teacher looks at the answers for Part 1 and Part 2."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "cf167d2f0429",
+  "cost_usd": 0.0101
+ }
+}

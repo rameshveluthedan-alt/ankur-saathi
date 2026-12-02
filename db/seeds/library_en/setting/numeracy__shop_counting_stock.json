@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__shop_counting_stock",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "shop counting stock",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ac56985c5b6b",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Ramu Kaka's Shop Stock Count",
+  "title_en": "Ramu Kaka's Shop Stock Count",
+  "theme": "shop counting stock",
+  "board_hi": "Draw a small village shop on the board. At the top, write 'Ramu Uncle's Shop'. Below it, draw pictures of four things in a row: bananas, pencils, soap bars, biscuit packets. Under each picture, leave two blanks: 'How many: ___' and 'Price: ₹___'. Write numbers in these blanks and change them to suit each group's work. Leave an empty space on the right side and write 'Today's Accounts' at the top of it.",
+  "narration_hi": "Look, this is Ramu Uncle's shop. This evening, Uncle will count how many of each thing are left in the shop and how many new things have come. Today we will all help Uncle with his accounts.",
+  "opening_question_hi": "What things can you buy at the shop near your home? Tell the name of one thing.",
+  "closing_question_hi": "How much did we help Uncle today? Which thing does the shop have the most of? Point to it on the board with your finger.",
+  "materials_hi": [
+   "Board and chalk",
+   "Coloured chalk (to write the numbers in a different colour)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "80fd4156ff53",
+  "cost_usd": 0.0077
+ }
+}

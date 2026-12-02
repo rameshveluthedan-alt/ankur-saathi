@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.1__1",
+ "skill_id": "N1.2.1",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "465b08dddb09",
+ "created": "2026-11-21T05:57:58Z",
+ "content": {
+  "title_hi": "Counting ladder: saying the numbers 1 to 100 in pairs",
+  "source": "board",
+  "materials_hi": [
+   "A number chart from 1 to 100 written on the board (10 rows, 10 numbers in each row)",
+   "One slate and chalk for each pair",
+   "10 pebbles for each pair"
+  ],
+  "board_hi": "Write a number chart from 1 to 100 on the board: the first row 1 to 10, the second row 11 to 20, and so on, up to the tenth row 91 to 100. Below the chart, write:\n• Task 1: 1 to 50\n• Task 2: 51 to 100\n• Counting from the middle: 27, 46, 68, 83",
+  "core_hi": "Seat the children in pairs and say: 'One partner says the numbers slowly from 1 to 50. The other partner points to each number on the chart on the board. Then change turns and say the numbers from 51 to 100.' Each time a ten is complete (10, 20, 30 ...), the listening partner puts one pebble in front of them. When they reach 100, the two partners count the pebbles together: there should be 10 pebbles.",
+  "extras_hi": [
+   "Counting from the middle: 'Start from 27, written on the board, and count up to 40. Then count from 46 to 60, from 68 to 80 and from 83 to 100.' One partner says the numbers, and the other listens with a finger on the chart. Change turns after each number.",
+   "Say the next number: One partner says a number, for example 39, 59, 79, 89, 19, 69. The other partner says the number that comes after it. Then change turns. Look at the chart and check that the next number is right.",
+   "Jumping in tens: 'Count in tens: 10, 20, 30 ... 100.' Then one partner counts from 1 to 100 and claps only on the tens numbers (10, 20, 30 ...). Then change turns."
+  ],
+  "check_hi": "The listening partner keeps a finger on the chart on the board and checks each number. If a number is missed or wrong, both partners find that number on the chart and count again from the start of that row. For example, if the mistake comes after 69, start again from 61. When they reach 100, they draw a star on the slate."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "01ddbc53eaa4",
+  "cost_usd": 0.0086
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.2.3__1",
+ "skill_id": "N3.2.3",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "6a1c56a0ba1f",
+ "created": "2026-11-21T06:06:03Z",
+ "content": {
+  "title_hi": "Bigger and smaller numbers and order: independent practice from the board",
+  "source": "board",
+  "materials_hi": [
+   "A notebook and pencil for each child",
+   "Sums written on the board before class (one board)",
+   "One slate for every two children, for the pair check"
+  ],
+  "board_hi": "Part 1: Write > or < in the middle\n• 4527 ___ 4572\n• 3089 ___ 3098\n• 6710 ___ 6701\n• 2999 ___ 3001\n• 8406 ___ 8460\n• 5132 ___ 5123\nPart 2: Write in order from smallest to biggest\n• 3415, 3145, 3541, 3154\nPart 3: Write in order from biggest to smallest\n• 7208, 7280, 7028, 7082\nPart 4: Draw a circle around the biggest and the smallest number\n• 5609, 5690, 5096, 5906\nPart 5: Write > or < between the three numbers\n• 9013 ___ 9031 ___ 9130",
+  "core_hi": "Tell the children: 'Copy the six sums of Part 1 into your notebook and write > or < between each pair. First look at the thousands digit. If it is the same, look at the hundreds, then the tens, then the ones.' After this, say: 'Write the four numbers of Part 2 in order from smallest to biggest.' This main part takes about 7 minutes.",
+  "extras_hi": [
+   "Part 3: Tell the children: 'Write 7208, 7280, 7028, 7082 in your notebook in order from biggest to smallest.' (about 5 minutes)",
+   "Part 4: Tell the children: 'From 5609, 5690, 5096, 5906, write the biggest and the smallest number in your notebook. Then write all four in order from smallest to biggest.' (about 5 minutes)",
+   "Part 5: Tell the children: 'Write 9013 ___ 9031 ___ 9130 in your notebook and write > or < in both blanks. Then write 4836, 4863, 4386, 4683 in order from biggest to smallest.' (about 5 minutes)"
+  ],
+  "check_hi": "Children work in pairs. They swap notebooks and check each answer together: first match the thousands digit, then the hundreds, then the tens, then the ones. Where the two answers are different, they look at that sum again on the slate, place by place, and put a tick on the right answer. Answers for the teacher: Part 1: <, <, >, <, <, >; Part 2: 3145, 3154, 3415, 3541; Part 3: 7280, 7208, 7082, 7028; Part 4: biggest 5906, smallest 5096, order 5096, 5609, 5690, 5906; Part 5: 9013 < 9031 < 9130, and 4863, 4836, 4683, 4386."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fb3adf3dc948",
+  "cost_usd": 0.0106
+ }
+}

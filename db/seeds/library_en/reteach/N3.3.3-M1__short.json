@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.3-M1__short",
+ "skill_id": "N3.3.3",
+ "domain_id": "numeracy",
+ "mode": "N3.3.3-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "39a1d53826f5",
+ "created": "2026-11-21T06:01:23Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt our tables, but some facts got mixed up with nearby facts.' Write on the board: 7 × 8 = 63 and say: '63 is 7 × 9. This is the answer to the next fact.' Then write the same sum correctly: 7 × 8 = 56. Tell the children: 'Do not think of the nearby fact, think of this exact fact.' Rub out the wrong line so that only the right line stays on the board.",
+   "we_do_hi": "",
+   "you_do_hi": "The children sit in pairs. Give each pair paper slips with table facts written without answers (like 6 × 7, 8 × 9), and some pebbles for counting. One child shows the slips in mixed-up order, the other says the answer quickly; use the pebbles only when the answer does not come to mind. If there are no slips, the children first do worksheet questions 1 to 3 in their notebooks; those who finish early do the rest of the questions. The teacher first goes quietly to the children who made this mistake. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "6 × 8",
+    "expected_hi": "48",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M1",
+      "misconception_name_hi": "Confuses adjacent table facts",
+      "misconception_name_en": "Confuses adjacent table facts",
+      "detect_en": "Errors are within ±1 of the correct product when interpreted as an adjacent fact in the same table",
+      "wrong_answer_hi": "54"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 9 × 3 = 30. Is this right or wrong? Write 'right' or 'wrong' on your slate.",
+    "expected_hi": "wrong",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.3-M1",
+      "misconception_name_hi": "Confuses adjacent table facts",
+      "misconception_name_en": "Confuses adjacent table facts",
+      "detect_en": "Errors are within ±1 of the correct product when interpreted as an adjacent fact in the same table",
+      "wrong_answer_hi": "right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write table facts without answers on paper slips (like 6 × 7, 8 × 9, 3 × 4, 4 × 6, 9 × 5), one set for each pair.",
+   "Keep 10-15 pebbles for each pair.",
+   "Keep ready to write on the board: 7 × 8 = 63 (wrong) and 7 × 8 = 56 (right)."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the answer to each fact from memory. Do not count up from the start.",
+   "instructions_en": "Write the answer to each fact from memory. Do not count up from the start.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "A partner shows fact cards in random order; the child says the product at once, without counting.",
+    "task_en": "A partner shows fact cards in random order; the child says the product at once, without counting.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips",
+     "Pebbles",
+     "Seeds"
+    ],
+    "look_for": {
+     "achieved_hi": "Says each product correctly within 3 seconds, without counting.",
+     "partial_hi": "Fast on tables 2, 5, 10; slow or gives a neighbouring fact on others.",
+     "not_yet_hi": "Counts from the start or adds pebbles for each fact.",
+     "achieved_en": "Says each product correctly within 3 seconds, without counting.",
+     "partial_en": "Fast on tables 2, 5, 10; slow or gives a neighbouring fact on others.",
+     "not_yet_en": "Counts from the start or adds pebbles for each fact."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 × 4 = ___",
+     "answer": "12",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "6 × 7 = ___",
+     "answer": "42",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "8 × 9 = ___",
+     "answer": "72",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.3-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "4 × 6 = ___",
+     "answer": "24",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "9 × 5 = ___",
+     "answer": "45",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "aadd1e6d5b2c",
+  "cost_usd": 0.0101
+ }
+}

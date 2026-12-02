@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.1__normal__long",
+ "skill_id": "N2.3.1",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:43:37Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt to find the tens and the ones.' Draw the tens-ones box on the board and write 32 + 45: 3 and 4 in the tens, 2 and 5 in the ones. Tell the children: 'Look, first we add the ones: 2 and 5 make 7. Then we add the tens: 3 and 4 make 7. The answer is 77.'",
+   "we_do_hi": "Write 61 + 23 in the box on the board and ask the children: 'Which digit goes in the ones, and which goes in the tens?' The children draw the box in their notebooks and write along with you: first add the ones, then the tens. Check the answer 84 together: ones below ones, tens below tens.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. Those who finish early, do the rest of the sums.' Go around and see that every child writes the digits in the right box. Sum 3 has no box: there, check that the ones are written below the ones."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Add on your slate: 42 + 15",
+    "expected_hi": "57",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "93"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "What is 34 + 52: 86 or 59?",
+    "expected_hi": "86",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "59"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a big tens-ones box on the board before the class.",
+   "A copy of the worksheet and a slate or notebook for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "In each problem add the ones first, then the tens. Keep ones under ones and tens under tens.",
+   "instructions_en": "In each problem add the ones first, then the tens. Keep ones under ones and tens under tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "24 + 13 = ___",
+    "answer": "37",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "4",
+    "row2_t": "1",
+    "row2_o": "3",
+    "answer_t": "3",
+    "answer_o": "7"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "43 + 25",
+     "answer": "68",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "16 + 72",
+     "answer": "88",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "35 + 62 = ___",
+     "answer": "97",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "22 + 47 = ___",
+     "answer": "69",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "71 + 18 = ___",
+     "answer": "89",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Reena has 33 marbles. She gets 45 more marbles. How many marbles does she have altogether now?",
+     "answer": "78",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2ff85b26fa99",
+  "cost_usd": 0.0087
+ }
+}

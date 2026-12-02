@@ -1,0 +1,120 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.5.2__normal__long",
+ "skill_id": "N1.5.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:02:07Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we saw flat shapes. Today we will see things we can hold in our hands.' Put on the table a ball, a box, a glass or a cylinder-shaped tin, and a cone-shaped thing like a joker cap. Pick up each thing and say its name, for example 'Look, this ball is a sphere. It is round on every side and it rolls.' Then name and show the cube, the cylinder and the cone too.",
+   "we_do_hi": "Pick up one thing at a time and ask the children: 'Which shape is this?' Ask two children for the reason. Put the cylinder and the cone together and ask: 'Which one has a pointed end?'",
+   "you_do_hi": "Give each pair a ball, a matchbox, a glass or pencil tin, and a paper cap. The children put these in four piles and say the name of each pile: sphere, cube, cylinder, cone. If there are no things, the children do the worksheet questions from the board in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) sphere 2) cone. Which shape is a ball like? Show 1 or 2 on your fingers.",
+    "expected_hi": "1 (sphere)",
+    "listen_for": [],
+    "shows_hi": "The child links a round thing to a sphere.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) cylinder 2) cone. Which shape is an ice cream cone like? Show 1 or 2 on your fingers.",
+    "expected_hi": "2 (cone)",
+    "listen_for": [],
+    "shows_hi": "The child can tell a cylinder and a cone apart.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep a ball, a box, a glass or cylinder-shaped tin, and a cone-shaped paper cap for the teacher.",
+   "One set for each pair: a round thing, a matchbox, a glass or pencil tin, a paper cap.",
+   "Write four names on the board: sphere, cube, cylinder, cone."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the shape name for each object: sphere, cube, cylinder or cone.",
+   "instructions_en": "Write the shape name for each object: sphere, cube, cylinder or cone.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Sort everyday objects into four piles by 3D shape and name each pile.",
+    "task_en": "Sort everyday objects into four piles by 3D shape and name each pile.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "ball",
+     "matchbox",
+     "glass",
+     "paper cap"
+    ],
+    "look_for": {
+     "achieved_hi": "Sorts all four piles correctly and names all four shapes",
+     "partial_hi": "Names 2-3 shapes or mixes up cylinder and cone",
+     "not_yet_hi": "Names one or no shape",
+     "achieved_en": "Sorts all four piles correctly and names all four shapes",
+     "partial_en": "Names 2-3 shapes or mixes up cylinder and cone",
+     "not_yet_en": "Names one or no shape"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Ball: write the name of its shape.",
+     "answer": "sphere",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Glass: write the name of its shape.",
+     "answer": "cylinder",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Ice cream cone: write the name of its shape.",
+     "answer": "cone",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Dice: write the name of its shape.",
+     "answer": "cube",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e5ca75fdce47",
+  "cost_usd": 0.0134
+ }
+}

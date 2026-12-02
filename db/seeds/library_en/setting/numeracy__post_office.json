@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__post_office",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "post office",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "4950f92529d2",
+ "created": "2026-11-21T06:03:32Z",
+ "content": {
+  "title_hi": "The Village Post Office",
+  "title_en": "The Village Post Office",
+  "theme": "post office",
+  "board_hi": "Draw a small post office on the board: a red post box, a window, and above it write 'Post Office'. Near the window, draw a table with four things on it. Under each thing, leave a blank space where the teacher can write the price or the count:\n• Postage stamp: ₹___\n• Postcard: ₹___\n• Envelope: ₹___\n• Bag of letters: ___ letters\nBelow, draw a postman and his bicycle. On the bicycle bag, write: 'Letters to give out today: ___'. Leave space empty at the side for new things.",
+  "narration_hi": "Look, this is the post office of our village. People come here to buy stamps, postcards and envelopes. Early every morning, Postman Bhaiya sets out on his bicycle with his bag of letters. Today we will help him with counting and sums at the post office.",
+  "opening_question_hi": "Ask the children: 'Has a letter or a parcel ever come to your house? Who brought it?'",
+  "closing_question_hi": "Ask the children: 'Whom did we help at the post office today, and how?' Then say: 'You did very good work today.'",
+  "materials_hi": [
+   "Board and chalk (red chalk for the post box, if you have coloured chalk)",
+   "If you like, an old postcard or envelope to show the children"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "395d1ae632b0",
+  "cost_usd": 0.0087
+ }
+}

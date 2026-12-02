@@ -1,0 +1,146 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.1__normal__medium",
+ "skill_id": "N3.3.1",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:44:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "On the board, add the hundreds to the tens-ones box and write: 258 + 176. Show the children: 'In the ones column, 8 + 6 = 14. Write 4 and write the carry 1 above the tens column. In the tens column, 5 + 7 + 1 = 13. Write 3 and write the carry 1 above the hundreds column.' Then add 2 + 1 + 1 = 4 in the hundreds column and tell them the answer is 434. Put your finger on both carries and say: 'Look, here we carried two times.'",
+   "we_do_hi": "Write on the board: 347 + 285. Ask the children about each column, one at a time: 'How much in the ones column? Where will we write the carry? How much in the tens column after adding the carry?' The children write in their notebooks along with you. At the end, they must not forget to add the carry in the hundreds column: the answer is 632.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' In this short time, get the children to start questions 1 and 2. The children finish the rest later at their seats. As you go round, check that the carry from the tens column to the hundreds column is written on top."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 239 + 185",
+    "expected_hi": "424",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "324"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 148 + 367 = 415. Is this right or wrong? Write right or wrong and the right answer on your slate.",
+    "expected_hi": "Wrong, 515",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.1-M1",
+      "misconception_name_hi": "Single carry works but double carry fails",
+      "misconception_name_en": "Single carry works but double carry fails",
+      "detect_en": "Problems with carry in ones only are correct; problems with carry in both ones AND tens are wrong — tens-to-hundreds carry is dropped",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds, tens and ones box on the board before the class, with space on top to write the carry.",
+   "Write the I Do and We Do sums on one side of the board: 258 + 176 and 347 + 285.",
+   "Keep one copy of the worksheet and a slate or notebook for every child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Add each sum. Start from the ones and write every carry in the carry cell above.",
+   "instructions_en": "Add each sum. Start from the ones and write every carry in the carry cell above.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "136 + 248 = ___",
+    "answer": "384",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "1",
+    "row1_t": "3",
+    "row1_o": "6",
+    "row2_h": "2",
+    "row2_t": "4",
+    "row2_o": "8",
+    "answer_h": "3",
+    "answer_t": "8",
+    "answer_o": "4"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "425 + 138",
+     "answer": "563",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "189 + 254",
+     "answer": "443",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "368 + 497 = ___",
+     "answer": "865",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N3.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "274 + 519 = ___",
+     "answer": "793",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "156 + 378 = ___",
+     "answer": "534",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "In the morning, 463 children came to a school. In the afternoon, 287 more children came. How many children came altogether?",
+     "answer": "750",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "fe225f0a33b5",
+  "cost_usd": 0.0088
+ }
+}

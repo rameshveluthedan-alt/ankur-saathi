@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.2__1",
+ "skill_id": "N1.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "fe95c4e84aab",
+ "created": "2026-11-21T06:03:59Z",
+ "content": {
+  "title_hi": "Count pebbles, match the number",
+  "source": "kit",
+  "materials_hi": [
+   "For every two children, 20 pebbles (or tamarind seeds) in a bag",
+   "A slate and chalk for each child",
+   "A number strip from 1 to 20 on the board"
+  ],
+  "board_hi": "Write the numbers 1 to 20 in a row on the board.\nBelow it, write:\n• Count: 7, 12, 9, 15\n• Touch each pebble and count it only once, then put it aside.",
+  "core_hi": "Give each pair a bag of 20 pebbles. Tell the children: 'The first number on the board is 7. One child counts out 7 pebbles. Touch each pebble, count it only once and put it aside. The other child counts them again to check.' Do the same for 12, 9 and 15. Change turns each time. The children write the number of each pile on their slates.",
+  "extras_hi": [
+   "Tell the children: 'One child takes out a handful of pebbles. Both of you count them on your own and write the number on your slates. Then match.' Do this three times. Each time, there should not be more than 20.",
+   "Tell the children: 'Draw 6 circles on your slate. Put one pebble in each circle. Then do the same with 11 circles, then 18 circles.' Each time, count the pebbles and check that there are as many as the circles.",
+   "Tell the children: 'Make a straight row of pebbles and count: 14. Then spread the same pebbles out and count again.' Then do the same with 17 and 20. Both counts should be the same."
+  ],
+  "check_hi": "For each pile, the other child in the pair counts again, putting the pebbles aside one by one. If both numbers are the same, put a tick on the slate. If they are different, put the pebbles in a row, count again together and match with the number strip on the board."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "cbb002f47f92",
+  "cost_usd": 0.011
+ }
+}

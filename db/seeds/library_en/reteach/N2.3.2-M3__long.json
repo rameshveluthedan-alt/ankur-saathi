@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.2-M3__long",
+ "skill_id": "N2.3.2",
+ "domain_id": "numeracy",
+ "mode": "N2.3.2-M3",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a02e37429378",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt addition with carry. Today we will see which digit goes in the carry. Write 26 + 19 in the tens-ones box on the board. Add the ones: 6 + 9 = 15. Then write 5 in the carry and add the tens: 2 + 1 + 5 = 8, answer 85. Say: 'Look, 15 has 1 ten and 5 ones. 5 is ones, it cannot go to the tens.' Now do the same sum again: from 15, 5 goes in the ones box, and 1 ten becomes the carry on top of the tens box. 2 + 1 + 1 = 4, answer 45. Then rub out the wrong working so that only the right working stays on the board.",
+   "we_do_hi": "Write on the board: 29 + 34 = 83 and 15 + 37 = 62. Ask the children: 'What is the sum of the ones? How many tens are in it? Which digit should go in the carry?' Correct both with the children: 63 and 52. Each time, show a bundle of 10 and say: 'The carry is always the tens digit.' At the end, solve a new sum together: 18 + 57. The children tell each step.",
+   "you_do_hi": "Tell the children: 'First do sums 1 to 3 on the worksheet. If you finish early, do the other sums.' On the usual round of the class, first go quietly to the children who put the ones digit in the carry yesterday, and check the carry in their sum 2. If more than a quarter of the children are wrong in the show-me questions, do the same step again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "What is 37 + 16: 53 or 73?",
+    "expected_hi": "53",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M3",
+      "misconception_name_hi": "Carries wrong digit",
+      "misconception_name_en": "Carries wrong digit",
+      "detect_en": "Tens column is consistently 1 more than expected (double-carry effect)",
+      "wrong_answer_hi": "73"
+     },
+     {
+      "misconception_id": "N2.3.2-M1",
+      "misconception_name_hi": "Place-value carry-over confusion: drops the carry",
+      "misconception_name_en": "Place-value carry-over confusion: drops the carry",
+      "detect_en": "Answer is exactly 10 less than correct. Ones column has a 2-digit number written, or only ones digit is written but tens carry is missing. Consistent across 3+ problems.",
+      "wrong_answer_hi": "43"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 33 + 49. Add and write the answer.",
+    "expected_hi": "82",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.2-M3",
+      "misconception_name_hi": "Carries wrong digit",
+      "misconception_name_en": "Carries wrong digit",
+      "detect_en": "Tens column is consistently 1 more than expected (double-carry effect)",
+      "wrong_answer_hi": "92"
+     },
+     {
+      "misconception_id": "N2.3.2-M2",
+      "misconception_name_hi": "Writes full ones sum without carrying",
+      "misconception_name_en": "Writes full ones sum without carrying",
+      "detect_en": "Answer has 3 digits where 2 expected, or ones column shows 2 digits (e.g., 34+28 → 512 where ones shows 12)",
+      "wrong_answer_hi": "712"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Some bundles of 10 sticks and some loose sticks (to show on the board)",
+   "Draw a tens-ones box on the board, with a place for the carry on top"
+  ],
+  "worksheet": {
+   "instructions_hi": "Start adding from the ones. Write only the tens digit in the carry box.",
+   "instructions_en": "Start adding from the ones. Write only the tens digit in the carry box.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "32 + 19",
+     "answer": "51",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "26 + 38",
+     "answer": "64",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.2-M3"
+    },
+    {
+     "number": 3,
+     "problem_hi": "18 + 25 = ___",
+     "answer": "43",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.2-M3"
+    },
+    {
+     "number": 4,
+     "problem_hi": "41 + 29 = ___",
+     "answer": "70",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "55 + 36 = ___",
+     "answer": "91",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A basket has 37 mangoes. Another basket has 24 mangoes. How many mangoes are there in both baskets altogether?",
+     "answer": "61",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3d8cae531e9f",
+  "cost_usd": 0.049
+ }
+}

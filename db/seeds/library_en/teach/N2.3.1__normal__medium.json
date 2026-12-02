@@ -1,0 +1,152 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.1__normal__medium",
+ "skill_id": "N2.3.1",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:43:11Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw the tens-ones box on the board and write 32 + 15: the ones of both numbers stay one below the other, and the tens one below the other. First add the ones: 'Look, 2 and 5 make 7.' Then the tens: '3 and 1 make 4.' Read the answer 47 and point with your finger to show that each digit is in its own box.",
+   "we_do_hi": "Write 41 + 26 in the box on the board. Ask the children: 'Which digits are in the ones? How much do 1 and 6 make?' Then ask the same for the tens. The children write along in the box in their notebooks and check the answer 67.",
+   "you_do_hi": "Tell the children: 'Take your worksheet. First solve sums 1 to 3 on the worksheet. Those who finish early, do the rest of the sums.' The children start sums 1 to 3 in five minutes and finish the rest of the work in the next block at their seats. As you go around, check that each digit is written in its own box."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 25 + 13",
+    "expected_hi": "38",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "56"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "51 + 24: 75 or 93? Write the right answer on your slate.",
+    "expected_hi": "75",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "93"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw two tens-ones boxes on the board before the class: one for 32 + 15 and another for 41 + 26.",
+   "A copy of the worksheet and a slate or notebook page for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Solve each sum in the Tens-Ones boxes. Add the ones first, then the tens.",
+   "instructions_en": "Solve each sum in the Tens-Ones boxes. Add the ones first, then the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "21 + 15 = ___",
+    "answer": "36",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "1",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "3",
+    "answer_o": "6"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "21 + 34",
+     "answer": "55",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "14 + 23",
+     "answer": "37",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "45 + 34",
+     "answer": "79",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "60 + 27",
+     "answer": "87",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "33 + 51",
+     "answer": "84",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "72 + 16",
+     "answer": "88",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8aca16d29773",
+  "cost_usd": 0.0087
+ }
+}

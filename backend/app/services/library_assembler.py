@@ -16,9 +16,17 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3] / "db" / "seeds" / "library"
+ROOT_EN = ROOT.parent / "library_en"           # the maths pieces in English (scripts/translate_library.py, 2 Dec): an English-medium class's quick and offline plans
 GROUPS = ("beginner", "progressor", "proficient")
 GROUP_HI = {"beginner": "शुरुआती", "progressor": "प्रगतिशील", "proficient": "दक्ष"}
+GROUP_EN = {"beginner": "Beginners", "progressor": "Progressors", "proficient": "Proficients"}
 _INDEX = {}
+
+
+def root_for(medium: str = None) -> Path:
+    """The library a plan is built from: the English pieces for an English-medium plan (the language of the plan being built, plan_language), else the Hindi."""
+    from app.services import plan_language
+    return ROOT_EN if (medium or plan_language.current()) == "en" else ROOT
 
 
 def _load(root: Path = ROOT) -> dict:
@@ -30,7 +38,7 @@ def _load(root: Path = ROOT) -> dict:
     idx = {"teach": {}, "reteach": {}, "independent": {}, "setting": {}, "tasks": {}, "tasks_extra": {}}
     man_f = root / "MANIFEST.json"
     ok = {k for k, p in json.loads(man_f.read_text(encoding="utf-8"))["pieces"].items() if p.get("status") == "ok"} if man_f.is_file() else set()
-    bank = bank_settings(root)                     # the anchor bank (BANK.json, 30 Nov): quick plans use only its settings; None = every setting
+    bank = bank_settings(ROOT if root == ROOT_EN else root)        # the anchor bank (BANK.json, 30 Nov): quick plans use only its settings; None = every setting. The English library uses the same bank
     for kind in idx:
         d = root / kind
         for f in sorted(d.glob("*.json")) if d.is_dir() else []:
@@ -112,8 +120,12 @@ def _pick_setting(idx: dict, domain: str, skills: dict, day_ordinal: int, avoid:
     return key, {g: tasks_by[g][key] for g in skills if key in tasks_by[g]}
 
 
-def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = ROOT):
-    """A plan (dict, in the AI plan's shape) for this context, or None when the library lacks a piece it needs."""
+def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = None):
+    """A plan (dict, in the AI plan's shape) for this context, or None when the library lacks a piece it needs. The library is the plan's language's (root_for)
+    unless one is given."""
+    from app.services import plan_language
+    t_ = plan_language.t
+    root = root or root_for()
     from orchestrate import group_layout
     from session_shape import worksheet_extras
     idx = _load(root)
@@ -153,22 +165,24 @@ def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = ROOT):
     for g in GROUPS:
         t = tasks.get(g)
         anchor[f"{g}_participation_hi"] = (t["task_hi"] if t else
-                                           f"इस समूह के बच्चे बोर्ड की चीज़ों से अपना अभ्यास करें: {str(indep[g].get('title_hi') or '').strip()}।")
+                                           t_(f"इस समूह के बच्चे बोर्ड की चीज़ों से अपना अभ्यास करें: {str(indep[g].get('title_hi') or '').strip()}।",
+                                              f"The children of this group practise with what is on the board: {str(indep[g].get('title_hi') or '').strip()}."))
     if setting.get("board_hi"):
-        anchor["narration_hi"] = f"बोर्ड पर बनाएँ: {setting['board_hi']} {anchor['narration_hi']}".strip()
+        anchor["narration_hi"] = f"{t_('बोर्ड पर बनाएँ:', 'Draw on the board:')} {setting['board_hi']} {anchor['narration_hi']}".strip()
 
     # the session, block by block
     blocks, t = [{"type": "anchor", "time_start": _clock(0), "duration_minutes": shape["anchor"]}], shape["anchor"]
     if shape["setup"]:
         blocks.append({"type": "setup", "time_start": _clock(t), "duration_minutes": shape["setup"],
-                       "script_hi": "सब बच्चे अपने-अपने समूह में बैठें। जिस समूह के साथ शिक्षक नहीं हैं, वह बोर्ड पर लिखा अपना काम शुरू करे।"})
+                       "script_hi": t_("सब बच्चे अपने-अपने समूह में बैठें। जिस समूह के साथ शिक्षक नहीं हैं, वह बोर्ड पर लिखा अपना काम शुरू करे।",
+                                       "All the children sit in their own groups. A group that is not with the teacher starts its own work written on the board.")})
         t += shape["setup"]
     trans = list(shape["transition_list"])
     for i, g in enumerate(rotation):
         mins = lay[g]["minutes"]
         others = [o for o in rotation if o != g]
         extras = max(0, min(3, (mins - 7) // 5))
-        other_txt = " · ".join(f"{GROUP_HI[o]} समूह: {_independent_text(indep[o], extras)}" for o in others)
+        other_txt = " · ".join(f"{t_(GROUP_HI[o] + ' समूह', GROUP_EN[o])}: {_independent_text(indep[o], extras)}" for o in others)
         tp = teach[g].get("talking_points") or {}
         blocks.append({"type": "teach", "teach_group": g, "time_start": _clock(t), "duration_minutes": mins, "other_groups_hi": other_txt,
                        "talking_points": {"i_do_hi": tp.get("i_do_hi") or "", "we_do_hi": tp.get("we_do_hi") or "", "you_do_hi": tp.get("you_do_hi") or ""},
@@ -177,7 +191,8 @@ def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = ROOT):
         if i < len(rotation) - 1 and trans:
             m = trans.pop(0)
             blocks.append({"type": "transition", "time_start": _clock(t), "duration_minutes": m,
-                           "script_hi": "अपना काम रोकें। अगला समूह शिक्षक के पास आएँ; बाकी समूह अपनी जगह पर अपना काम जारी रखें।"})
+                           "script_hi": t_("अपना काम रोकें। अगला समूह शिक्षक के पास आएँ; बाकी समूह अपनी जगह पर अपना काम जारी रखें।",
+                                           "Stop your work, please. The next group, please come to the teacher; the other groups carry on with their work at their seats.")})
             t += m
 
     # the worksheets: a 3 + N sheet keeps the core and the extras this session has time for; other sheets as made
@@ -208,12 +223,13 @@ def assemble(ctx, plan_date=None, avoid_setting: str = None, root: Path = ROOT):
              "body_hi": "यह योजना तैयार हिस्सों के पुस्तकालय से कोड ने बनाई है (AI से नहीं): हर समूह का पाठ उसी के कौशल के लिए लिखा गया है। "
                         "ये हिस्से AI ने तैयार किए हैं और अभी शिक्षा विशेषज्ञ की समीक्षा बाकी है।",
              "body_en": "This plan was put together by code from a library of ready-made pieces (no AI call today): each group's lesson was written for its own "
-                        "skill. The pieces were drafted by AI and are not yet reviewed by the education lead."},
+                        "skill. The pieces were drafted by AI and are not yet reviewed by the education lead."
+                        + t_("", " They were translated from Hindi by AI and checked by code: no Hindi left, every number kept.")},
             {"id": "groups", "title_hi": "ये तीन समूह क्यों", "title_en": "Why these three groups",
              "body_hi": "हर बच्चा अपने पिछले नतीजों के हिसाब से समूह में है; हर समूह अपने कौशल पर काम करता है।",
              "body_en": "Each child is in a group by their last results; each group works on its own skill."}]},
         "library": {"setting": setting_key, "setting_title_en": setting.get("title_en") or "", "anchor_tasks": [g for g in GROUPS if tasks.get(g)],      # the groups with a task of their own in the story
                     "pieces": used + [f"{skills[g]}__independent" for g in GROUPS], "reteach": reteach_of,
-                    "review_status": "ai_drafted"},
+                    "review_status": t_("ai_drafted", "ai_translated")},
     }
     return plan

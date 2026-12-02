@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.6__normal__medium",
+ "skill_id": "N2.3.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "22701ae209c4",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw 3 circles on the board and draw 4 dots in each circle. Show the children and say: 'Look, 3 times 4, that is 4 + 4 + 4 = 12. We write this in short as 3 × 4 = 12.' Write both forms on the board, one below the other: 4 + 4 + 4 = 12 and 3 × 4 = 12.",
+   "we_do_hi": "Draw 2 circles on the board, with 5 dots in each circle. Ask the children: 'How many times 5?' and write together: 5 + 5 = 10, 2 × 5 = 10. After this, write 2 + 2 + 2 + 2 on the board and ask the children how to write it as a multiplication; write together: 4 × 2 = 8.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet; those who finish early can do the rest.' In this short time, the children start sums 1 to 3 and finish the rest later at their seats. Go round the class and check that the children write the multiplication as repeated addition of the right number."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 4 × 4. Add and write the answer on your slate.",
+    "expected_hi": "16",
+    "listen_for": [],
+    "shows_hi": "The child can solve a multiplication by repeated addition.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 7 + 7 + 7. Write it as a multiplication on your slate.",
+    "expected_hi": "3 × 7",
+    "listen_for": [],
+    "shows_hi": "The child can change repeated addition into multiplication.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw 3 circles on the board beforehand, for 4 dots each.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write each multiplication as repeated addition and solve it. Write each repeated addition as a multiplication and solve it.",
+   "instructions_en": "Write each multiplication as repeated addition and solve it. Write each repeated addition as a multiplication and solve it.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "2 × 3 = 3 + 3 = ___",
+    "answer": "6",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write 3 × 5 as an addition and solve it.",
+     "answer": "5 + 5 + 5 = 15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write 6 + 6 + 6 + 6 as a multiplication and solve it.",
+     "answer": "4 × 6 = 24",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write 5 × 7 as an addition and solve it.",
+     "answer": "7 + 7 + 7 + 7 + 7 = 35",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write 2 × 9 as an addition and solve it.",
+     "answer": "9 + 9 = 18",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write 10 + 10 + 10 as a multiplication and solve it.",
+     "answer": "3 × 10 = 30",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 4 plates. There are 5 laddoos on each plate. How many laddoos are there in all? Write it as both an addition and a multiplication.",
+     "answer": "20",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8165dad4e954",
+  "cost_usd": 0.0109
+ }
+}

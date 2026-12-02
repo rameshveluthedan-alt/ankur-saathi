@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.3.4__1",
+ "skill_id": "N3.3.4",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "11911d61f446",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "title_hi": "Multiplication ladder: multiply a 2-digit number by a 1-digit number",
+  "source": "board",
+  "materials_hi": [
+   "One notebook or slate for each child",
+   "Board and chalk",
+   "One pencil for each pair"
+  ],
+  "board_hi": "Independent practice: Multiply\nMain sums:\n• 23 × 3\n• 14 × 5\n• 36 × 2\n• 27 × 4\n• 45 × 3\nExtra 1:\n• 18 × 6\n• 52 × 4\n• 39 × 7\nExtra 2:\n• 64 × 5\n• 87 × 3\n• 29 × 8\nExtra 3: Word problems\n• A box has 24 laddoos. How many laddoos are there in 6 such boxes altogether?\n• A row has 35 plants. How many plants are there in 9 rows altogether?\n• A bag has 48 marbles. How many marbles are there in 7 bags altogether?",
+  "core_hi": "Before class, write all the sums on the board. Say to the children: 'Write the five main sums from the board in your notebook, one below the other, and solve them. First multiply the ones, then the tens. Write the carry small above the tens and add it to the tens answer.' The children work alone. A child who gets stuck and needs help asks their partner.",
+  "extras_hi": [
+   "Say to the children: 'Now solve the three sums in Extra 1. Be careful, the ones answer is big in these. Write the carry correctly.'",
+   "Say to the children: 'Now solve the three sums in Extra 2. Their answers will be more than one hundred. Write the hundreds digit also.'",
+   "Say to the children: 'Now read the three word problems in Extra 3. For each one, write the multiplication sum, solve it and write the answer with its unit, like laddoos, plants or marbles.'"
+  ],
+  "check_hi": "After solving each sum, the children check it with addition: for 23 × 3, add 23 + 23 + 23 and see if the same answer comes. Then they swap notebooks with their partner and match answers. Where the answers are different, both look at the ones and the carry again together and put a tick next to the right answer."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "697c2574f064",
+  "cost_usd": 0.009
+ }
+}

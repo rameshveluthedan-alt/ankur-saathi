@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__festival_sweets",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "festival sweets",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "ecf86c23d351",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "title_hi": "The Diwali Sweet Shop",
+  "title_en": "The Diwali Sweet Shop",
+  "theme": "festival sweets",
+  "board_hi": "Draw a small sweet shop on the board. At the top, write 'Ramu Kaka's Sweet Shop'. Below it, draw four plates and write the name of one sweet on each plate: laddoo, jalebi, barfi, peda. Under each plate, draw an empty slip where a price or a count can be written and changed (for example, laddoo ₹12, jalebi ₹15). Draw a diya in one corner of the shop, and leave two empty plates on the right side for new sweets.",
+  "narration_hi": "Look, Diwali is here and Ramu Kaka's sweet shop is all decorated. Everyone in the village is coming to buy sweets. Today we will count the sweets at Kaka's shop and look at their prices.",
+  "opening_question_hi": "Look at the board: how many kinds of sweets are there in Kaka's shop?",
+  "closing_question_hi": "Which sweet would you like to buy for your home this Diwali, and what is its price?",
+  "materials_hi": [
+   "Chalk and coloured chalk (for the plates and the diya)",
+   "Empty slips drawn on the board, where the price or the count can be changed"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ff6eda578d9c",
+  "cost_usd": 0.0079
+ }
+}

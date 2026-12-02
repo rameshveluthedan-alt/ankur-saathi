@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.3.2__normal__medium",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5c831ce3567e",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a hundreds-tens-ones box on the board and write 532 − 218. Say: 'Look, in the ones we cannot take 8 from 2. So we borrow 1 ten from the tens: 3 tens become 2 tens, and the ones become 12. 12 − 8 = 4, 2 − 1 = 1, 5 − 2 = 3.' Write the answer 314 and tell the children that we always start from the ones.",
+   "we_do_hi": "Write 641 − 375 on the board and ask the children at each step: 'Can we take 5 from 1? From where will we borrow?' After the ones, borrow in the tens also: the children say that 6 hundreds become 5 and the tens become 13. Write the answer 266 together.",
+   "you_do_hi": "First the children solve sums 1 to 3 on the worksheet. Those who finish early do the other sums. In this short time, the children start sum 1 and finish the rest at their seats in the next period. Walk around and see that the children cut the top number and write it one less when they borrow."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 463 − 128",
+    "expected_hi": "335",
+    "listen_for": [],
+    "shows_hi": "The child can borrow for the ones and make the tens one less.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "724 − 359: 365 or 435? Show 1 or 2 on your fingers: 1) 365 2) 435",
+    "expected_hi": "1) 365",
+    "listen_for": [],
+    "shows_hi": "The child can borrow correctly in both the ones and the tens.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a hundreds-tens-ones box on the board and keep it ready.",
+   "Write 532 − 218 and 641 − 375 in one corner of the board beforehand."
+  ],
+  "worksheet": {
+   "instructions_hi": "Subtract. When you borrow, cross out the top digit and write the new number.",
+   "instructions_en": "Subtract. When you borrow, cross out the top digit and write the new number.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "352 − 127 = ___",
+    "answer": "225",
+    "show_pv_grid": true,
+    "pv_columns": 3,
+    "row1_h": "3",
+    "row1_t": "5",
+    "row1_o": "2",
+    "row2_h": "1",
+    "row2_t": "2",
+    "row2_o": "7",
+    "answer_h": "2",
+    "answer_t": "2",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "645 − 328",
+     "answer": "317",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "529 − 274",
+     "answer": "255",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 3,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "813 − 456 = ___",
+     "answer": "357",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "970 − 385 = ___",
+     "answer": "585",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "702 − 248 = ___",
+     "answer": "454",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A school had 436 notebooks. 179 notebooks were given out to the children. How many notebooks are left?",
+     "answer": "257",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ee791670fcb8",
+  "cost_usd": 0.0101
+ }
+}

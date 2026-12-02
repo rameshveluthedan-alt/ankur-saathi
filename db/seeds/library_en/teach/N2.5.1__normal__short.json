@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.5.1__normal__short",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "9b50cf64160f",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw a big rectangle on the board. Draw a standing line through its middle, from top to bottom. Tell the children: 'Look, if we fold the paper on this line, the two parts fit exactly on each other. This is the line of symmetry.' Then fold a paper in half and show that the two parts match.",
+   "we_do_hi": "",
+   "you_do_hi": "First solve questions 1 to 3 on the worksheet. Those who finish early do the other questions. Time is short: do question 1 now and finish the rest at your seats. Walk around the class and check that the line goes exactly through the middle of the shape."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw a square on the board. Draw a standing line exactly through its middle, from top to bottom. Are the two parts the same? 1) Yes 2) No",
+    "expected_hi": "1) Yes",
+    "listen_for": [],
+    "shows_hi": "The child understands that a line through the middle divides the shape into two equal parts.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw a long rectangle on the board. Draw a slanting line from one corner to the opposite corner. Is this a line of symmetry? Write on the slate: right or wrong.",
+    "expected_hi": "Wrong",
+    "listen_for": [],
+    "shows_hi": "The child knows that a line is a line of symmetry only if the two parts fit exactly when we fold.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A rectangle-shaped paper to fold and show.",
+   "Keep space empty on the board to draw the rectangle."
+  ],
+  "worksheet": {
+   "instructions_hi": "Draw each shape and its line of symmetry, or write the answer.",
+   "instructions_en": "Draw each shape and its line of symmetry, or write the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Draw a rectangle and draw a line of symmetry through the middle.",
+    "answer": "A standing line through the middle",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a square and draw one line of symmetry in it.",
+     "answer": "A standing or sleeping line through the middle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a circle and draw one line of symmetry in it.",
+     "answer": "A straight line through the centre",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Is the line from one corner of a rectangle to the opposite corner a line of symmetry? Write yes or no.",
+     "answer": "No",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write the number 3 big and draw its line of symmetry.",
+     "answer": "A sleeping line through the middle",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "How many lines of symmetry does a square have in all? Write the number.",
+     "answer": "4",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A handkerchief is like a square. If we fold it in half through the middle, how will the two parts be?",
+     "answer": "The same",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "10944dca58f3",
+  "cost_usd": 0.0116
+ }
+}

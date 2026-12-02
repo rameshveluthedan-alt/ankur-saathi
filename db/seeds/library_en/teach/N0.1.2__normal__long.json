@@ -1,0 +1,111 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.2__normal__long",
+ "skill_id": "N0.1.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we sorted things by a rule.' Then put things in a line on the floor: leaf, pebble, leaf, pebble, leaf, pebble, and say: 'Look, leaf-pebble comes again and again. The next thing is a leaf.' After this, put a new line: lid, button, button, lid, button, button. Clap on each part, say 'one lid, two buttons', and put the next lid.",
+   "we_do_hi": "Draw on the board: ○ △ ○ △ ○ and ask the children: 'What comes next?' One child answers, and the others show a thumb to say right or wrong. Then draw on the board: ★ □ □ ★ □ □ ★ and, saying 'one star, two boxes' with the children, draw the next two marks.",
+   "you_do_hi": "Give each pair some pebbles, leaves, buttons and bottle lids mixed together. Tell the children: 'First make a one-two, one-two pattern. Then make a one-two-two pattern and continue it three times.' If there are no things, the children draw the worksheet patterns in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: ● ■ ● ■ ● ? Draw the next mark on your slate.",
+    "expected_hi": "■",
+    "listen_for": [],
+    "shows_hi": "The child sees the part with two things that comes again and again.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Look at the board: △ ○ ○ △ ○ ○ △ ? Which is the next mark: 1) △ 2) ○ Show on your fingers.",
+    "expected_hi": "2 (○)",
+    "listen_for": [],
+    "shows_hi": "The child continues a one-two-two pattern.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect pebbles, leaves, buttons and bottle lids, about 6 of each kind for each pair.",
+   "Keep space on the board to write the two We Do patterns."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pattern and draw the next shapes in your notebook.",
+   "instructions_en": "Look at the pattern and draw the next shapes in your notebook.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "The child builds an AB pattern with two kinds of objects, then builds an ABB pattern and extends it for three repetitions.",
+    "task_en": "The child builds an AB pattern with two kinds of objects, then builds an ABB pattern and extends it for three repetitions.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "pebbles",
+     "leaves",
+     "buttons",
+     "bottle lids"
+    ],
+    "look_for": {
+     "achieved_hi": "Extends both patterns correctly three times without help",
+     "partial_hi": "AB correct, needs help with ABB",
+     "not_yet_hi": "Cannot find the repeating unit",
+     "achieved_en": "Extends both patterns correctly three times without help",
+     "partial_en": "AB correct, needs help with ABB",
+     "not_yet_en": "Cannot find the repeating unit"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "○ □ ○ □ ○ □ ___ ___ : Draw the next two marks.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "▲ ● ● ▲ ● ● ___ ___ ___ : Draw the next three marks.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "★ ◇ ◇ ★ ◇ ◇ ★ ___ ___ : Draw the next two marks.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "■ △ ■ △ ___ ___ : Draw the next two marks.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "870fc457d96b",
+  "cost_usd": 0.0111
+ }
+}

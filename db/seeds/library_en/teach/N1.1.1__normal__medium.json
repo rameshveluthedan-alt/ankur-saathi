@@ -1,0 +1,126 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.1.1__normal__medium",
+ "skill_id": "N1.1.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "90c7bbbe9eec",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw on the board: ○ △ ○ △ ○ △ and tell the children: 'Look, circle, triangle, then circle, triangle... This pair comes again and again.' After this, write on the board: red blue blue red blue blue, and draw a line under the repeating part each time to show that 'red' comes next.",
+   "we_do_hi": "Write on the board: ★ ★ ● ★ ★ ● ___ and ask the children which part repeats. Then fill in the next mark together. Then write: A B C A B C ___ ___ and fill in the next two letters with the children. At the end, ask the children to think of a pattern of their own with claps and finger snaps.",
+   "you_do_hi": "Tell the children: 'Take out your worksheet. First do question 1.' The children finish the other questions, 2 and 3, and the rest for those who finish early, in the next part, at their seats. Walk around and check that the children are drawing a line under the repeating part."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Look at the board: ○ □ ○ □ ○ ___ . What comes in the blank? Draw it on your slate.",
+    "expected_hi": "□",
+    "listen_for": [],
+    "shows_hi": "The child finds the next mark in an AB pattern.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Look at the board: ▲ ▲ ● ▲ ▲ ● ▲ ___ . What comes next? 1) ▲ 2) ● — show with your fingers.",
+    "expected_hi": "1) ▲",
+    "listen_for": [],
+    "shows_hi": "The child sees the whole repeating part in an AAB pattern, and does not look only at the last mark.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw on the board beforehand: ○ △ ○ △ ○ △ and red blue blue red blue blue",
+   "A slate or a notebook page for each child"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pattern. Underline the part that repeats and write the next shape or number in the blank.",
+   "instructions_en": "Look at the pattern. Underline the part that repeats and write the next shape or number in the blank.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "○ △ ○ △ ○ △ ___",
+     "answer": "○",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "★ ● ● ★ ● ● ★ ___",
+     "answer": "●",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "A A B A A B A ___",
+     "answer": "A",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "□ ○ △ □ ○ △ □ ___",
+     "answer": "○",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "5 7 5 7 5 7 5 ___",
+     "answer": "7",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "▲ ▲ ■ ▲ ▲ ■ ▲ ▲ ___",
+     "answer": "■",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3b386e3957a8",
+  "cost_usd": 0.0352
+ }
+}

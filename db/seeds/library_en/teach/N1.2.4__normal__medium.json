@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.4__normal__medium",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "583630eac2e9",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write 34 on the board and show 3 bundles of 10 sticks each and 4 loose sticks. Say: 'Look, 3 bundles means 3 tens, that is 30. And 4 loose sticks means 4 ones.' In the tens-ones box, write 3 under tens and 4 under ones. Then say: 'In 34, the value of 3 is 30, not 3.'",
+   "we_do_hi": "Write 52 on the board and ask the children: 'How many bundles will there be? How many loose sticks will be left?' When the children answer, put down 5 bundles and 2 loose sticks. Then fill in the digits in the tens-ones box and ask: 'What is the value of 5?'",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' The children do as much as they can in 5 minutes and finish the rest at their seats. Walk around and see who is swapping the places of tens and ones."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 67. What is the value of 6 in it?",
+    "expected_hi": "60",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M1",
+      "misconception_name_hi": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "misconception_name_en": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "detect_en": "When asked \"what does the 2 in 23 mean?\" child says \"2\" not \"20\" or \"2 tens\"",
+      "wrong_answer_hi": "6"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 8 tens and 3 ones. Which number is this?",
+    "expected_hi": "83",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "38"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "5 bundles of 10 sticks each and 9 loose sticks (to show the class)",
+   "Draw the tens-ones box on the board beforehand"
+  ],
+  "worksheet": {
+   "instructions_hi": "Find the tens and ones in each number and write them in the tens-ones box.",
+   "instructions_en": "Find the tens and ones in each number and write them in the tens-ones box.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "38 = 3 tens and 8 ones",
+    "answer": "38",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "3",
+    "row1_o": "8",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "3",
+    "answer_o": "8"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write 46 in the tens-ones box",
+     "answer": "4 tens, 6 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write seventy-five",
+     "answer": "75",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Value of 8 in 81 = ___",
+     "answer": "80",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.2.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "5 tens and 9 ones = ___",
+     "answer": "59",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "63 = ___ tens ___ ones",
+     "answer": "6 tens, 3 ones",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A bag has 4 bundles of 10 sticks each and 2 loose sticks. How many sticks are there altogether?",
+     "answer": "42",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8b96369f60b9",
+  "cost_usd": 0.0095
+ }
+}

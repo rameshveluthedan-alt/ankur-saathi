@@ -1,0 +1,122 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.1__normal__long",
+ "skill_id": "N2.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Say: 'Yesterday we looked at things and said which one is longer; today we will measure them.' Put your thumb at one edge of the desk, spread your hand to make a hand span, and put the next hand span where your little finger was, without leaving a gap, counting: 'One hand span, two hand spans...'. At the end, say clearly: 'This desk is five hand spans long.' Always say the name of the unit with the number.",
+   "we_do_hi": "With the children, measure from the classroom door to the window in steps: put the heel of one foot right against the toe of the other foot, and everyone counts together. Then measure the length of the board or the durrie with hand spans and ask the children: 'What did we measure with, and how many did we get?' Point out that no gap should be left between two hand spans or two steps.",
+   "you_do_hi": "Give each pair a book, a bottle and a stick or a broom stick; one child measures with hand spans, the other checks the count, then they swap turns, and they say each measure with the name of the unit. Where there are no things to measure, the children work from the worksheet in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "When we measure the desk with hand spans, do we leave a gap between two hand spans or not? 1) Leave a gap 2) Put them close together with no gap. Show on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child knows that units are placed one after another with no gap.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Listen: 'The durrie is 7 steps long.' How many steps long is the durrie? Show on your fingers.",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child understands the number and the unit of a measure together.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Collect a book, a bottle and a stick or a broom stick for each pair.",
+   "Write on the board: hand span, step"
+  ],
+  "worksheet": {
+   "instructions_hi": "Measure each object without leaving gaps and write the measurement with the unit name.",
+   "instructions_en": "Measure each object without leaving gaps and write the measurement with the unit name.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Measure your book with handspans and the distance from the door to the window with footsteps, and say each measurement with the unit name.",
+    "task_en": "Measure your book with handspans and the distance from the door to the window with footsteps, and say each measurement with the unit name.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Book",
+     "Bottle",
+     "Broom stick",
+     "Stick"
+    ],
+    "look_for": {
+     "achieved_hi": "Measures without gaps and states it with the unit, like 'four handspans'",
+     "partial_hi": "Measures but leaves gaps or does not say the unit name",
+     "not_yet_hi": "Places handspans or steps randomly, does not grasp measuring",
+     "achieved_en": "Measures without gaps and states it with the unit, like 'four handspans'",
+     "partial_en": "Measures but leaves gaps or does not say the unit name",
+     "not_yet_en": "Places handspans or steps randomly, does not grasp measuring"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Measure the length of your notebook with hand spans and write: ___ hand spans",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Measure the length of your desk or bench with hand spans and write: ___ hand spans",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Measure from the door to your seat with steps and write: ___ steps",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "item_type": "compare_bars",
+     "a": 9,
+     "b": 5,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the longer strip.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0dbd79ec5571",
+  "cost_usd": 0.0129
+ }
+}

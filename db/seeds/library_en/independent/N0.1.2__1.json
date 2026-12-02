@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N0.1.2__1",
+ "skill_id": "N0.1.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1761610998f4",
+ "created": "2026-11-21T06:09:50Z",
+ "content": {
+  "title_hi": "Complete the pattern: a garland of shapes",
+  "source": "board",
+  "materials_hi": [
+   "A slate and chalk for each child (or a notebook and pencil)",
+   "12 pebbles and 12 small sticks for every two children"
+  ],
+  "board_hi": "Draw these rows big on the board, with two empty spaces (__ __) at the end of each row:\n1) ○ □ ○ □ ○ □ __ __\n2) △ ○ △ ○ △ ○ __ __\n3) ○ □ □ ○ □ □ ○ __ __\n4) | ○ ○ | ○ ○ | __ __",
+  "core_hi": "Tell the children: 'Look at the first row on the board. Put your finger on each shape and say softly: circle, square, circle, square. What comes next? Draw the whole row on your slate and draw the next two shapes in the empty spaces.' In the same way, the children draw rows 1 to 4 on the slate and complete each row. A child who gets stuck says the row aloud and looks again.",
+  "extras_hi": [
+   "Pattern with pebbles and sticks: 'Sit in pairs. Put pebble, stick, pebble, stick, pebble, stick. Now put the next two things.' After this, put 'stick, pebble, pebble, stick, pebble, pebble' and then put the next three things.",
+   "Clap-and-pat pattern: Slowly do 'clap, pat on the knee, clap, pat', and on the slate draw ○ for each clap and | for each pat. Then do 'clap, pat, pat, clap, pat, pat', draw ○ | | ○ | | on the slate and add the next two shapes.",
+   "A pattern for your partner: One child starts a pattern with two shapes on the slate (like △ □ △ □ or △ □ □ △ □ □) and leaves two empty spaces at the end. The other child fills the empty spaces. Then they change turns."
+  ],
+  "check_hi": "After finishing each row, the children put their finger on it and say the whole row from the start: if the same order comes again and again till the end, the row is right. Partners look at each other's slates, and where the order changes, they put a finger there and say it again together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "da3d5d1e965b",
+  "cost_usd": 0.0111
+ }
+}

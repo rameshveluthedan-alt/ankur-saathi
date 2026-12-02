@@ -1,0 +1,135 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.2.3__normal__long",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:01:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the class in one sentence: 'Yesterday we counted from 1 to 5.' Write a big 6 on the board, put 6 sticks under it and say: 'Look, the circle of 6 is at the bottom.' Then write 9, put 9 sticks and say: 'Look, the circle of 9 is at the top.' In the same way, write 2 and 5 and show the difference: 2 sits on a straight line at the bottom and 5 has a cap on top.",
+   "we_do_hi": "Write the numbers on the board in this order: 3, 7, 1, 8, 4. Put your finger on each number, and the children hold up that many fingers. After this, the children draw 6 and 9 in the air with a finger and say if the circle is at the top or at the bottom.",
+   "you_do_hi": "Give each child number cards from 1 to 9. If there are no cards, write the numbers on paper slips and give them, along with pebbles or seeds. Say a number. The children pick up its card and put that many pebbles next to it. If there are no pebbles, have the children do the worksheet sums from the board in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write a big 9 on the board. 'Which number is this? Show that many fingers, or write the same number on your slate.'",
+    "expected_hi": "9",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M1",
+      "misconception_name_hi": "Mirror confusion: 6 and 9",
+      "misconception_name_en": "Mirror confusion: 6 and 9",
+      "detect_en": "Consistently reads 6 as 9 or vice versa; other numerals are correct",
+      "wrong_answer_hi": "6"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 2   2) 5. 'Which one is five? Show 1 or 2 fingers.'",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Get number cards or paper slips from 1 to 9 ready for each child.",
+   "Keep 9 sticks (TLM-001).",
+   "Collect 9 pebbles or seeds for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Recognise the numerals and do the task.",
+   "instructions_en": "Recognise the numerals and do the task.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Show numeral cards in random order. The child names each one and places that many pebbles. Include 6, 9, 2 and 5.",
+    "task_en": "Show numeral cards in random order. The child names each one and places that many pebbles. Include 6, 9, 2 and 5.",
+    "kit_materials_hi": [
+     "Number cards"
+    ],
+    "local_materials_hi": [
+     "Pebbles",
+     "Seeds",
+     "Paper slips"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 9 numerals without help.",
+     "partial_hi": "Names 6-8; mixes 6/9 or 2/5.",
+     "not_yet_hi": "Names fewer than 6.",
+     "achieved_en": "Names all 9 numerals without help.",
+     "partial_en": "Names 6-8; mixes 6/9 or 2/5.",
+     "not_yet_en": "Names fewer than 6."
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw that many circles next to the 4 written on the board.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "6, 9, 6, 9 is written on the board. Draw a ring around every 6.",
+     "answer": "",
+     "diagnostic_for_misconception": "N0.2.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "2, 5, 5, 2 is written on the board. Draw a ring around every 5.",
+     "answer": "",
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw that many lines next to the 7 written on the board.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw that many circles next to the 3 written on the board.",
+     "answer": "",
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6dc10d50a18c",
+  "cost_usd": 0.0103
+ }
+}

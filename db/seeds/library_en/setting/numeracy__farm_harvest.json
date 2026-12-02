@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__farm_harvest",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "farm harvest",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a565cc7317ec",
+ "created": "2026-11-21T06:06:23Z",
+ "content": {
+  "title_hi": "Ramu Kaka's Farm Harvest",
+  "title_en": "Ramu Kaka's Farm Harvest",
+  "theme": "farm harvest",
+  "board_hi": "Draw a simple farm in the middle of the board: the sun at the top, a bullock cart at the bottom.\nDraw four sacks near the bullock cart. Write the name of its thing on each sack, and below it leave an empty box for the number:\n• Sack of wheat: ___ kg\n• Sack of potatoes: ___ kg\n• Sack of onions: ___ kg\n• Sack of maize: ___ cobs\nOn the right, write 'Market' and draw a small shop with two empty boxes: 'Sold: ___' and 'Price: ₹___'.\nKeep the boxes empty, so that the numbers can be changed for each group's work.",
+  "narration_hi": "Look, the crop on Ramu Uncle's farm is ripe and the harvest is done. Today we will count the sacks in his bullock cart and help him with the sums all the way to the market. Listen carefully, there is something hidden in every sack.",
+  "opening_question_hi": "Ask the children: 'Which crops come from the fields in your home or village?'",
+  "closing_question_hi": "Ask the children: 'What did you learn today from the sums about Ramu Uncle's sacks?' Then say: 'We did very good work today.'",
+  "materials_hi": [
+   "Chalk and board",
+   "A duster to write and change the numbers in the boxes"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ff682edf4de1",
+  "cost_usd": 0.0088
+ }
+}

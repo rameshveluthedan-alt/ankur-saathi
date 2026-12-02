@@ -1,0 +1,45 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.4.2__1",
+ "skill_id": "N1.4.2",
+ "domain_id": "numeracy",
+ "mode": "variant 1",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "40ca472d8992",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "title_hi": "Put the events of the day in order",
+  "source": "board",
+  "materials_hi": [
+   "Board and chalk",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "Write three words at the top of the board: morning, afternoon, night.\nBelow them, draw four pictures and write its letter under each picture:\na) A child is brushing their teeth (a rising sun above)\nb) A child is eating food from a plate (a big sun above)\nc) A child is sleeping in bed (the moon and stars above)\nd) A child is going to school with a school bag\nBelow these, write: 'What comes first, what comes later? Write the letters in order.'",
+  "core_hi": "Tell the children: 'Look carefully at the four pictures on the board. What happens first in the day? On your slate, write the letters of the pictures in the same order in which these things happen in the day.'\nCorrect order: a, d, b, c.\nThen say: 'Next to each letter, write whether this happens in the morning, in the afternoon or at night.'\nCorrect answer: a - morning, d - morning, b - afternoon, c - night.",
+  "extras_hi": [
+   "Draw three more pictures on the board: e) A child is watering a plant, f) There is a small bud on the plant, g) A big flower has bloomed on the plant. Tell the children: 'What happened first, what happened next, what happened last? Write the letters in order on your slate.' Correct order: e, f, g.",
+   "Write on the board: 1) The moon comes out 2) The sun rises 3) Lunch. Tell the children: 'Put these in the order of the day and write the numbers on your slate.' Correct order: 2, 3, 1.",
+   "Write three pairs on the board: a) bathing - putting on clothes, b) eating food - washing hands, c) sleeping - spreading the bed. Tell the children: 'In each pair, draw a line under the thing that happens first.' Correct answer: a) bathing, b) washing hands, c) spreading the bed."
+  ],
+  "check_hi": "When all the children have finished writing, children swap slates in pairs and see if the order is the same. Where the order is different, both children think together about their own day: 'What do I do first?' and correct the order. The teacher comes back and looks at the slates."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e96f422ab597",
+  "cost_usd": 0.0124
+ }
+}

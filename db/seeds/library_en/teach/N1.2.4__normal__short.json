@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.4__normal__short",
+ "skill_id": "N1.2.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5cc7036c5e29",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 34. Show 3 bundles of ten sticks each and 4 loose sticks and say: 'Look, 3 bundles means 3 tens, that is 30. And 4 loose sticks means 4 ones.' In the tens-ones box, write 3 in the tens and 4 in the ones. At the end, ask the group: 'What is the value of 3 in 34?'",
+   "we_do_hi": "",
+   "you_do_hi": "First do questions 1 to 3 on the worksheet. If you finish early, do the other questions. The teacher walks around and checks that the children write the tens digit on the left and the ones digit on the right."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 52. What is the value of 5 in it?",
+    "expected_hi": "50",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M1",
+      "misconception_name_hi": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "misconception_name_en": "Treats digits independently (23 = \"2 and 3\" not \"20 and 3\")",
+      "detect_en": "When asked \"what does the 2 in 23 mean?\" child says \"2\" not \"20\" or \"2 tens\"",
+      "wrong_answer_hi": "5"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 76. Which is the tens digit in it?",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.4-M2",
+      "misconception_name_hi": "Reverses tens and ones positions",
+      "misconception_name_en": "Reverses tens and ones positions",
+      "detect_en": "Points to ones digit when asked about tens, or writes 5 in tens column and 4 in ones for \"forty-five\"",
+      "wrong_answer_hi": "6"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "3 bundles of ten sticks each and 4 loose sticks.",
+   "Draw the tens-ones box on the board and keep it ready."
+  ],
+  "worksheet": {
+   "instructions_hi": "Find the tens and ones of each number. Write the tens digit on the left and the ones digit on the right.",
+   "instructions_en": "Find the tens and ones of each number. Write the tens digit on the left and the ones digit on the right.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "25 = 2 tens 5 ones",
+    "answer": "2 tens 5 ones",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "5",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "2",
+    "answer_o": "5"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write 46 in the tens-ones box",
+     "answer": "4 tens 6 ones",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write fifty-eight",
+     "answer": "58",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N1.2.4-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Value of 7 in 73 = ___",
+     "answer": "70",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N1.2.4-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "How many tens in 38? ___",
+     "answer": "3",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "9 tens 1 one = ___",
+     "answer": "91",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "50 + 2 = ___",
+     "answer": "52",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "132a10662fff",
+  "cost_usd": 0.0095
+ }
+}

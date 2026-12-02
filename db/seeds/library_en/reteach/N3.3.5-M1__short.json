@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N3.3.5-M1__short",
+ "skill_id": "N3.3.5",
+ "domain_id": "numeracy",
+ "mode": "N3.3.5-M1",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "5cccd02a6c69",
+ "created": "2026-11-21T05:59:28Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to share equally. Write on the board: 18 ÷ 3 = 15. Tell the children: 'Look, here 3 has been taken away from 18. In dividing, we do not take away; we make equal groups.' Now make groups of 3 with 18 sticks and count: 'We made six groups, so 18 ÷ 3 = 6.' Rub out the wrong line, so that only the right way stays on the board. At the end, ask the group a quick question: 'In 12 ÷ 4, how many groups of 4 will we make?'",
+   "we_do_hi": "",
+   "you_do_hi": "First do sums 1 to 3 on the worksheet. Children who finish early do the rest of the sums. The children finish any sums left over in the next block, at their seats. Go to every child in the usual way, but first go quietly to the children who subtracted instead of dividing. If more than one quarter of the children give wrong answers in the show-me question, teach the same step again with sticks before starting the worksheet."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "35 ÷ 5",
+    "expected_hi": "7",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "30"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "28 ÷ 7: 4 or 21?",
+    "expected_hi": "4",
+    "listen_for": [
+     {
+      "misconception_id": "N3.3.5-M1",
+      "misconception_name_hi": "Confuses division with subtraction",
+      "misconception_name_en": "Confuses division with subtraction",
+      "detect_en": "Answer equals dividend minus divisor consistently",
+      "wrong_answer_hi": "21"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Count 18 sticks and keep them with you, to show at the board.",
+   "Keep ready to write on the board: 18 ÷ 3 = 15 (the wrong line, to be rubbed out later)."
+  ],
+  "worksheet": {
+   "instructions_hi": "Divide by making equal groups. Write the answer in the blank.",
+   "instructions_en": "Divide by making equal groups. Write the answer in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "20 ÷ 5 = ___",
+    "answer": "4",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "16 ÷ 2 = ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "45 ÷ 9 = ___",
+     "answer": "5",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "54 ÷ 6 = ___",
+     "answer": "9",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N3.3.5-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "30 ÷ 10 = ___",
+     "answer": "3",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "32 ÷ 8 = ___",
+     "answer": "4",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Share 70 laddoos equally into 10 boxes. How many laddoos will be in each box?",
+     "answer": "7",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "813fb4b50db7",
+  "cost_usd": 0.0096
+ }
+}

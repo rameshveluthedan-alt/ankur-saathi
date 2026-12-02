@@ -1,0 +1,152 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.4.1__normal__medium",
+ "skill_id": "N1.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "33c55e3d75fe",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Show the children two pencils of different lengths and match the ends of both at the same place on the edge of the table. Say: 'Look, both start from the same place. The one that goes further is long, the other one is short.' Then put two bottles side by side on the floor and say: 'The one that goes up higher is tall.'",
+   "we_do_hi": "Show two ribbons or pieces of rope and ask the children: 'Where do we match the ends?' Match the ends where the children say. Then ask: 'Which one is long, which one is short?' Repeat with another pair and have the children say the words long, short, tall.",
+   "you_do_hi": "Give each pair two pencils, two matchsticks and two leaves. The children match the ends of each pair and say which is long and which is short; if there are no things, they draw the strips from the worksheet in their notebooks and do it. The children finish the rest of the work at their seats in the next block. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw two lines on the board starting from the same place: the short one on top, the long one below. Is the long line the top one or the bottom one?",
+    "expected_hi": "The bottom one",
+    "listen_for": [],
+    "shows_hi": "The child can find the longer of two lengths.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Draw two pencils on the board, one pushed forward. Is this the right way to compare? Write right or wrong.",
+    "expected_hi": "Wrong",
+    "listen_for": [],
+    "shows_hi": "The child knows that we compare only after matching the ends.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep ready two pencils of different lengths, two bottles and two ribbons or pieces of rope.",
+   "Collect two pencils, two matchsticks and two leaves for each pair."
+  ],
+  "worksheet": {
+   "instructions_hi": "Tick the correct bar in each pair. You may draw the bars in your notebook.",
+   "instructions_en": "Tick the correct bar in each pair. You may draw the bars in your notebook.",
+   "required_count": 3,
+   "example_block": null,
+   "practice": true,
+   "observe": {
+    "task_hi": "Align the ends of two objects and say which is longer and which is shorter.",
+    "task_en": "Align the ends of two objects and say which is longer and which is shorter.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pencils",
+     "Matchsticks",
+     "Leaves",
+     "Ribbons"
+    ],
+    "look_for": {
+     "achieved_hi": "Aligns ends and names longer/shorter correctly for three pairs",
+     "partial_hi": "Correct but does not align ends, or mixes up words",
+     "not_yet_hi": "Cannot tell longer/shorter even side by side",
+     "achieved_en": "Aligns ends and names longer/shorter correctly for three pairs",
+     "partial_en": "Correct but does not align ends, or mixes up words",
+     "not_yet_en": "Cannot tell longer/shorter even side by side"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "compare_bars",
+     "a": 8,
+     "b": 3,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬   |   B: ▬▬▬"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_bars",
+     "a": 5,
+     "b": 11,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "A",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬   |   B: ▬▬▬▬▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 3,
+     "item_type": "compare_bars",
+     "a": 9,
+     "b": 7,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "A",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 4,
+     "item_type": "compare_bars",
+     "a": 4,
+     "b": 12,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the strip that is long.",
+     "answer": "B",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬   |   B: ▬▬▬▬▬▬▬▬▬▬▬▬"
+    },
+    {
+     "number": 5,
+     "item_type": "compare_bars",
+     "a": 10,
+     "b": 6,
+     "ask": "shorter",
+     "problem_hi": "Put a ✓ on the strip that is short.",
+     "answer": "B",
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬▬"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7d50adb08ba4",
+  "cost_usd": 0.0149
+ }
+}

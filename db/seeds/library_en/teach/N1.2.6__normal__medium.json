@@ -1,0 +1,137 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.6__normal__medium",
+ "skill_id": "N1.2.6",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e66c74c0364b",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 45, 23, 67, 28. Tell the children: 'First look at the tens. The number with the smaller tens is the smaller number.' Two numbers have 2 tens, so look at the ones and write them on the board in increasing order: 23, 28, 45, 67.",
+   "we_do_hi": "Write on the board: 81, 36, 39, 52. Ask the children: 'Which is the biggest number? Look at the tens.' Then keep asking for the next biggest number each time, and write them in decreasing order: 81, 52, 39, 36. Tell them: 'In decreasing order, we go from the biggest to the smallest.'",
+   "you_do_hi": "Tell the children: 'Do question 1 of the worksheet in your notebook. Look at the tens first, then the ones.' In this short time, question 1 is started. The children finish questions 2 and 3 at their seats in the next block, and those who finish early do the other questions."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Which number is bigger: 58 or 85?",
+    "expected_hi": "85",
+    "listen_for": [],
+    "shows_hi": "The child looks at the tens first to find the bigger number.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 74, 47, 61. In increasing order, which number comes first?",
+    "expected_hi": "47",
+    "listen_for": [],
+    "shows_hi": "The child starts increasing order with the smallest number.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: 45, 23, 67, 28 (I Do) and 81, 36, 39, 52 (We Do).",
+   "Each child has a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write the numbers in the order asked. Look at the tens first, then the ones.",
+   "instructions_en": "Write the numbers in the order asked. Look at the tens first, then the ones.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write in increasing order: 52, 25, 50",
+    "answer": "25, 50, 52",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write in increasing order: 34, 12, 56",
+     "answer": "12, 34, 56",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write in increasing order: 63, 36, 61, 16",
+     "answer": "16, 36, 61, 63",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write in decreasing order: 48, 84, 40, 89, 44",
+     "answer": "89, 84, 48, 44, 40",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write in increasing order: 71, 17, 27, 70, 7",
+     "answer": "7, 17, 27, 70, 71",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write in decreasing order: 95, 59, 65, 56",
+     "answer": "95, 65, 59, 56",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write in increasing order: 33, 30, 38, 13, 31",
+     "answer": "13, 30, 31, 33, 38",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "7c6f25bf68a1",
+  "cost_usd": 0.0093
+ }
+}

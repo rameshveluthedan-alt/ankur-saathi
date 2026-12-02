@@ -1,0 +1,48 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.4.1__2",
+ "skill_id": "N3.4.1",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "title_hi": "Measure-card game: cm and metre pairs",
+  "source": "kit",
+  "materials_hi": [
+   "One 30 cm scale for every 4 children, from the school",
+   "One measure-card set for every 4 children: 12 cards with the measures given below written on them (made of cardboard or thick paper)",
+   "One answer card for every 4 children (kept face down)",
+   "A notebook and pencil for each child",
+   "Things in the classroom to measure: pencil, eraser, notebook, book"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of 4 children one measure-card set. The set has 6 metre cards: 1 m, 2 m, 3 m, 4 m, 5 m, 7 m; and 6 centimetre cards: 100 cm, 200 cm, 300 cm, 400 cm, 500 cm, 700 cm.\nTell the children: 'Spread all the cards face down. Take turns to turn over two cards. If both show the same length, like 3 m and 300 cm, the pair is yours. Write the pair in your notebook: 3 m = 300 cm. If it is not a pair, turn the cards face down again.'\nWhen all 6 pairs are made, each child reads out the pairs in their notebook once to the group.",
+  "extras_hi": [
+   "Measure with the scale: in the group, each child takes a turn to measure these things, starting from 0 on the scale, and writes the length in cm in the notebook: your pencil, your eraser, the long side of your notebook, the short side of your book. Then the group says together which of the four things is the longest.",
+   "Mixed cards: spread the same cards face down again. This time turn over one card and, without turning another, write its other form in your notebook: if you see 4 m, write 400 cm; if you see 500 cm, write 5 m. Then find its partner card and check. Do all 12 cards.",
+   "Which is longer: write these pairs in your notebook and draw a circle around the bigger measure:\n• 2 m or 150 cm\n• 300 cm or 4 m\n• 1 m or 90 cm\n• 600 cm or 5 m\n• 7 m or 700 cm (if both are equal, circle both)"
+  ],
+  "check_hi": "Each group has an answer card kept face down, with this written on it:\n• 1 m = 100 cm, 2 m = 200 cm, 3 m = 300 cm, 4 m = 400 cm, 5 m = 500 cm, 7 m = 700 cm\n• Which is longer: 2 m, 4 m, 1 m, 600 cm, both equal\nTell the children: 'Turn over the answer card only when your work is finished, and check it against your notebook. Where something is different, remember: 1 metre has 100 centimetres.' For the measuring with the scale, two children measure the same thing again: if the measures are different, check whether the scale started at 0."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "51e140739581",
+  "cost_usd": 0.0127
+ }
+}

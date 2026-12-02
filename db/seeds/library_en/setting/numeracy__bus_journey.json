@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__bus_journey",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "bus journey",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "1c26b3c5e03e",
+ "created": "2026-11-21T05:16:19Z",
+ "content": {
+  "title_hi": "Bus Ride from the Village to the Town",
+  "title_en": "Bus Ride from the Village to the Town",
+  "theme": "bus journey",
+  "board_hi": "Draw a big bus with windows in the middle of the board. Draw a road below the bus and make three bus stops on the road: 'Village', 'Fair', 'Town'. Next to each stop, draw an empty circle. In it you can write how many passengers get on. On the right side of the board, draw a box called 'Ticket Shop'. In it, write three things with their prices: 'Ticket: ₹12', 'Water bottle: ₹15', 'Packet of groundnuts: ₹8'. Leave space after each price, so that the prices can be changed or new things can be added.",
+  "narration_hi": "Look, today a bus is going from our village to the town. On the way, the bus will also stop at the fair, and some people will get on at each stop. Today we will sit in this bus, count the passengers and buy things from the ticket shop.",
+  "opening_question_hi": "'Who among you has been on a bus? What do we need to get before we get on a bus?'",
+  "closing_question_hi": "'What did you like best on our bus ride today: counting the passengers or buying things from the shop? Show me on your fingers: 1 or 2.' The class did very good work today.",
+  "materials_hi": [
+   "Chalk or a marker for the board",
+   "A duster, so that the numbers in the circles and the prices can be changed"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "32a32e0f2c3a",
+  "cost_usd": 0.0087
+ }
+}

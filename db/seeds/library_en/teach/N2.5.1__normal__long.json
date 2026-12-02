@@ -1,0 +1,108 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.5.1__normal__long",
+ "skill_id": "N2.5.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a577d9bf8601",
+ "created": "2026-11-21T06:07:42Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children of yesterday's lesson in one sentence: 'We learnt to name shapes.' Show the children a paper rectangle and fold it down the middle. Then say: 'Look, the two halves fit exactly on each other, so this fold is a line of symmetry.' Draw a rectangle on the board and draw a standing line down the middle. Then fold the paper slanting and show that the corners stick out, so a slanting line is not a line of symmetry of a rectangle.",
+   "we_do_hi": "Draw a square on the board and ask the children: 'Where should we fold it so that the two halves are equal?' The children draw the line in the air with a finger. Then the teacher draws the standing line, the sleeping line and both slanting lines. After this, draw a heart shape on the board. The children say whether the line will be standing or sleeping, and the teacher draws it.",
+   "you_do_hi": "First, the children draw and solve questions 1 to 3 of the worksheet in their notebooks; those who finish early do the remaining questions. The teacher goes around and checks whether the line cuts the shape into exactly two equal halves."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a triangle on the board with both slanting sides equal, and draw a standing line down its middle, from top to bottom. Is this a line of symmetry? Write 'right' or 'wrong' on your slate.",
+    "expected_hi": "right",
+    "listen_for": [],
+    "shows_hi": "The child understands that the line cuts the shape into two equal halves.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw the letter T on the board. What will its line of symmetry be like? 1) standing 2) sleeping. Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child can tell which way the fold goes.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "A rectangular piece of paper, to fold and show",
+   "Space on the board to draw a rectangle, a square and a heart shape"
+  ],
+  "worksheet": {
+   "instructions_hi": "Draw one line of symmetry in each shape.",
+   "instructions_en": "Draw one line of symmetry in each shape.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw a square and draw one line of symmetry.",
+     "answer": "A standing or sleeping line through the middle",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw a rectangle and draw one line of symmetry.",
+     "answer": "A standing or sleeping line through the middle",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Draw a circle and draw one line of symmetry.",
+     "answer": "Any line that goes through the centre",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw the letter A and draw its line of symmetry.",
+     "answer": "A standing line through the middle",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Draw the letter H and draw one line of symmetry.",
+     "answer": "A standing or sleeping line through the middle",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Draw a leaf and draw its line of symmetry.",
+     "answer": "The line along the middle vein",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:05:15Z",
+  "attempt": "retry",
+  "source_sha": "919642db61e5",
+  "cost_usd": 0.05
+ }
+}

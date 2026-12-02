@@ -271,9 +271,23 @@ def write_result(man: dict, key: str, kind: str, src: Path, english, cost: float
 
 
 def parse_reply(text: str):
+    """The reply's JSON object. A reply wrapped in a ```json fence is unwrapped first (the full run, 2 Dec: 5 of 119 replies were fenced and were all
+    asked again for nothing), and text after the object is ignored (one reply wrote 'Correction: ...' and a second copy: the first is judged)."""
     from app.services.model_json import parse_model_json
+    body = (text or "").strip()
+    m = re.match(r"^```[a-zA-Z]*\s*\n(.*?)\n?```\s*$", body, re.S) or re.match(r"^```[a-zA-Z]*\s*\n(.*)$", body, re.S)
+    if m:
+        body = m.group(1).strip()
+    start = body.find("{")
+    if start > 0:
+        body = body[start:]
     try:
-        data, _note = parse_model_json(text)
+        data, _end = json.JSONDecoder().raw_decode(body)
+        return data if isinstance(data, dict) else None
+    except json.JSONDecodeError:
+        pass
+    try:
+        data, _note = parse_model_json(body)
         return data if isinstance(data, dict) else None
     except Exception:
         return None

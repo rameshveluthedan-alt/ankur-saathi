@@ -1,0 +1,50 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.3.4__2",
+ "skill_id": "N2.3.4",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "title_hi": "Subtraction card pairs: sums with borrowing",
+  "source": "kit",
+  "materials_hi": [
+   "One card set for every two children (4 sets for a group of 8 children): 18 cards of thick paper. Write the sum on the front and the answer on the back.",
+   "6 cards of Set A (main part): 52 − 27, 63 − 36, 41 − 19, 70 − 46, 85 − 59, 94 − 65",
+   "4 cards of Set B: 33 − 17, 46 − 28, 81 − 53, 72 − 48",
+   "4 cards of Set C ('Right or wrong?'): 54 − 26 = 32, 73 − 45 = 38, 62 − 37 = 25, 90 − 23 = 73",
+   "4 cards of Set D (word problems): the 3 word problems given in the 'very much more' part above, and on one card write 'Well done! All cards finished'",
+   "Keep each set in an envelope or with a rubber band, and write A, B, C, D on it",
+   "Each child's notebook and pencil"
+  ],
+  "board_hi": "Write the sum on the card in the tens-ones box in your notebook.\nSubtract the ones first. If the top digit in the ones is smaller, borrow 1 ten.\nTurn the card over only after writing the answer.",
+  "core_hi": "Give every two children the 6 cards of Set A, placed face down.\n• Tell the children: 'One child picks up a card. Both of you do the same sum in the tens-ones box in your notebooks.'\n• 'Both of you match your answers, then turn the card over and look at the answer on the back.'\n• 'The other child picks up the next card.' In this way, do all 6 cards: 52 − 27, 63 − 36, 41 − 19, 70 − 46, 85 − 59, 94 − 65.",
+  "extras_hi": [
+   "Give the 4 cards of Set B and let the children take turns to do them the same way: 33 − 17, 46 − 28, 81 − 53, 72 − 48. Tell the children: 'In each sum, after borrowing, write the new number above the tens.'",
+   "Give the 4 cards of Set C. Tell the children: 'Read each card. Write right or wrong in your notebook. If it is wrong, do the sum again in the box and write the right answer.' Cards: 54 − 26 = 32, 73 − 45 = 38, 62 − 37 = 25, 90 − 23 = 73.",
+   "Give the word problem cards of Set D. The children read the word problem, write the subtraction in their notebook and solve it.\n• There were 45 pencils in the class. 17 pencils were given out. How many pencils are left?\n• There were 62 people on a bus. 25 people got off. How many people are left on the bus?\n• A shop had 80 bananas. 36 bananas were sold. How many bananas are left?"
+  ],
+  "check_hi": "The answer is written on the back of each card: Set A: 25, 27, 22, 24, 26, 29. Set B: 16, 18, 28, 24. Set C: wrong (right answer 28), wrong (right answer 28), right, wrong (right answer 67). Set D: 28, 37, 44. If the answer does not match, both children check together whether they borrowed in the ones and whether they took 1 away from the tens, then do the sum again."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "74a2686bee9f",
+  "cost_usd": 0.0105
+ }
+}

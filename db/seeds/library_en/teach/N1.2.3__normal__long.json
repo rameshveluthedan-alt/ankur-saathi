@@ -1,0 +1,125 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.2.3__normal__long",
+ "skill_id": "N1.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "cca3a76aa8f6",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we made bundles of ten sticks each.' Show 2 bundles and 6 loose sticks. Say 'twenty-six' and, in the tens-ones box, first write 2 in the tens column, then 6 in the ones column. Next, show 1 bundle and 4 loose sticks. Say 'fourteen' and explain: 'Look, fourteen has one bundle, so we write 1 in the tens column first, then 4 in the ones column.'",
+   "we_do_hi": "Show the sticks and ask the children: 'How many tens and how many ones?' Then the children take turns to say which digit to write first. In this way, write thirty-five, fifteen and fifty-two together. Each time, write the tens digit first, then the ones digit.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. Those who finish quickly can do the rest of the questions.' Go first to the children who write the digits in reverse order. Ask them: 'How many bundles are in this? Write that digit first.'"
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: forty-two. The children write it in digits on their slates.",
+    "expected_hi": "42",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.3-M1",
+      "misconception_name_hi": "Digit reversal in writing (writes 31 for 13)",
+      "misconception_name_en": "Digit reversal in writing (writes 31 for 13)",
+      "detect_en": "Consistently writes digits in wrong order: \"thirteen\" → writes 31; but reads 31 correctly as thirty-one",
+      "wrong_answer_hi": "24"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Say a number: sixteen. The children write it in digits on their slates.",
+    "expected_hi": "16",
+    "listen_for": [
+     {
+      "misconception_id": "N1.2.3-M2",
+      "misconception_name_hi": "Teen number confusion (11-19)",
+      "misconception_name_en": "Teen number confusion (11-19)",
+      "detect_en": "Errors concentrated in 11-19 range; numbers 20+ are written correctly",
+      "wrong_answer_hi": "61"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 5 bundles of ten sticks each and 9 loose sticks.",
+   "Draw the tens-ones box on the board.",
+   "Keep one copy of the worksheet for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read the number name and write it in digits. Write the tens digit first, then the ones digit.",
+   "instructions_en": "Read the number name and write it in digits. Write the tens digit first, then the ones digit.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write thirty-six: ___",
+     "answer": "36",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write sixty-one: ___",
+     "answer": "61",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N1.2.3-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write seventeen: ___",
+     "answer": "17",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N1.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write sixty-four: ___",
+     "answer": "64",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write nineteen: ___",
+     "answer": "19",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Write fifty-eight: ___",
+     "answer": "58",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "1dd862cf63aa",
+  "cost_usd": 0.0087
+ }
+}

@@ -17892,6 +17892,7 @@
   "N3.3.1__2": {
    "cost_usd": 0.0634,
    "domain_id": "numeracy",
+   "edited": "2 Dec 2026: the pairs were told to add hundreds, tens, ones with a carry; now ones first, then tens, then hundreds (found in the English review). For the education lead's review.",
    "fatal": [],
    "kind": "independent",
    "length": null,

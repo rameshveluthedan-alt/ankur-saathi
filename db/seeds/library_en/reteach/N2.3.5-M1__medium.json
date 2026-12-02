@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M1__medium",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M1",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e6e359874833",
+ "created": "2026-11-21T06:06:03Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we solved word problems.' Write on the board: 'Rani had 52 toffees. She gave away 17. How many are left?' Below it write 52 + 17 = 69 and say: 'Look, she gave them away, so the toffees became fewer. Then adding is not right.' Now draw a line under 'gave away', solve the same sum with 52 − 17 = 35, and rub out the wrong line, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 'There were 64 birds on a tree. 25 flew away. How many are left? 64 + 25 = 89'. Ask the children which word tells us that the number became smaller. Then correct it with everyone to 64 − 25 = 39. After that, solve a new sum together: 'There were 73 people on a bus. 28 got off. How many are left?' (73 − 28 = 45).",
+   "you_do_hi": "'First solve sums 1 to 3 on the worksheet. Those who finish early can do the other sums.' For now, only sums 1 and 2 are started. The children finish the other sums in the next block at their seats. During the usual round of the class, first go quietly to the children who added instead of subtracting last time. Do not name anyone."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "There were 56 bananas in a shop. 23 were sold. How many are left? Which one is right: 1) 56 + 23 or 2) 56 − 23? Show on your fingers.",
+    "expected_hi": "2) 56 − 23",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "1) 56 + 23"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "There were 70 rupees in a piggy bank. 34 rupees were spent. How many rupees are left? Write the answer on your slate.",
+    "expected_hi": "36",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "104"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: 'Rani had 52 toffees. She gave away 17. How many are left?'",
+   "Every child should have a slate or an empty notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Decide whether things increased or decreased, then add or subtract and write the answer. Write any carry in the carry cell.",
+   "instructions_en": "Read each problem carefully. Decide whether things increased or decreased, then add or subtract and write the answer. Write any carry in the carry cell.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "There were 27 pens in a shop. 15 more pens came. How many pens are there altogether? 27 + 15",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There are 32 boys and 25 girls in the class. How many children are there altogether?",
+     "answer": "57",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "The gardener had 68 flowers. He sold 25 flowers. How many flowers are left?",
+     "answer": "43",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There were 91 leaves on a tree. 36 leaves fell. How many leaves are left? = ___",
+     "answer": "55",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 44 marbles in a bag. 29 marbles were lost. How many marbles are left? = ___",
+     "answer": "15",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 46 plants in the school. 38 new plants were planted. How many plants are there now altogether? = ___",
+     "answer": "84",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Meena had 80 rupees. She bought a book for 47 rupees. How many rupees does she have left?",
+     "answer": "33",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b6d558ddca46",
+  "cost_usd": 0.0153
+ }
+}

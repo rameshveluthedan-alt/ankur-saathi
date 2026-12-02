@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N0.2.3-M2__short",
+ "skill_id": "N0.2.3",
+ "domain_id": "numeracy",
+ "mode": "N0.2.3-M2",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "4696d8521ecb",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we learnt to recognise numbers. Write a big 2 on the board and say: 'Look, someone may read this as five. That is wrong.' Then run your finger over the same 2 and say: 'Two has a round tummy at the top and a straight line at the bottom. Five has a cap on top and a tummy below.' Write 5 next to it and show both. Then wipe off the wrong reading, so only the correct 2 and 5 stay on the board.",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair number cards 1 to 9. If there are no cards, write 2, 5, 6, 9 on paper slips and give them. One child picks up a card. The other child says the number and puts down that many sticks or pebbles. First go quietly to the children who mixed up 2 and 5 yesterday. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write a big 5 on the board. 'Which number is this? Show that many fingers.'",
+    "expected_hi": "5 fingers",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "2 fingers"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 2   2) 5. 'Which one is two? Show 1 or 2 fingers.'",
+    "expected_hi": "1",
+    "listen_for": [
+     {
+      "misconception_id": "N0.2.3-M2",
+      "misconception_name_hi": "Mirror confusion: 2 and 5",
+      "misconception_name_en": "Mirror confusion: 2 and 5",
+      "detect_en": "Reads 2 as 5 or vice versa; pattern is consistent across sessions",
+      "wrong_answer_hi": "2"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Number cards 1 to 9, one set for each pair; if there are none, write 2, 5, 6, 9 on paper slips",
+   "9 sticks or pebbles for each pair",
+   "Make flash cards: cut thick paper to the size of a playing card. Write a number on one side. On the other side, draw that many dots or a tens-and-ones picture. These cards will be shown in the lesson: 1 for the Progressors. 1 card altogether."
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the numeral and draw that many circles below it.",
+   "instructions_en": "Look at the numeral and draw that many circles below it.",
+   "required_count": 3,
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "The child picks numeral cards in random order, names each numeral and places that many sticks, especially 2, 5, 6, 9.",
+    "task_en": "The child picks numeral cards in random order, names each numeral and places that many sticks, especially 2, 5, 6, 9.",
+    "kit_materials_hi": [
+     "Number cards"
+    ],
+    "local_materials_hi": [
+     "Sticks",
+     "Pebbles",
+     "Bottle caps",
+     "Paper slips with numbers written on them"
+    ],
+    "look_for": {
+     "achieved_hi": "Names all 9 numerals correctly without help, no 2/5 confusion",
+     "partial_hi": "Names 6-8 numerals, sometimes confuses 2/5 or 6/9",
+     "not_yet_hi": "Identifies fewer than 6 numerals",
+     "achieved_en": "Names all 9 numerals correctly without help, no 2/5 confusion",
+     "partial_en": "Names 6-8 numerals, sometimes confuses 2/5 or 6/9",
+     "not_yet_en": "Identifies fewer than 6 numerals"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "3 : Draw that many circles.",
+     "answer": "3 circles",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "5 : Draw that many circles.",
+     "answer": "5 circles",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "2 : Draw that many circles.",
+     "answer": "2 circles",
+     "row_type": null,
+     "diagnostic_for_misconception": "N0.2.3-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "7 : Draw that many circles.",
+     "answer": "7 circles",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "4 : Draw that many circles.",
+     "answer": "4 circles",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c10b2d590fc0",
+  "cost_usd": 0.0103
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__school_sports_day",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "school sports day",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "258884f09e30",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Our School Sports Day",
+  "title_en": "Our School Sports Day",
+  "theme": "school sports day",
+  "board_hi": "Draw the school ground in the middle of the board: a flag, a race line and a water pot. On one side of the ground, draw three boxes and leave an empty space below each box: 'Lemons for the lemon-and-spoon race', 'Sacks for the sack race', 'Ropes for skipping'. On the other side, draw the prize table: 'Medals', 'Pencils', 'Laddoos', with an empty space below each one to write the price or the count. In the top corner, write the names of two teams: 'Red Team' and 'Blue Team', and leave an empty space next to each name to write the points.",
+  "narration_hi": "Today is Sports Day at our village school, and flags are waving on the ground. The Red Team and the Blue Team are ready for the race, the sack race and skipping. Come, today we will help count the sports things and the prizes.",
+  "opening_question_hi": "Look at the board: what things do we need for Sports Day? Which game do you like the most?",
+  "closing_question_hi": "On Sports Day today, how did we help with counting and sums? We did very good work today.",
+  "materials_hi": [
+   "Chalk or marker (to draw the ground, the boxes and the prize table on the board)",
+   "Duster (to change the numbers below the boxes and the prizes)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "44fd6c1fe60a",
+  "cost_usd": 0.0086
+ }
+}

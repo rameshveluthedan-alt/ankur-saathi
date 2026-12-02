@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N1.3.3",
+ "skill_id": "N1.3.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:15Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__bird_watching",
+    "task_hi": "Draw 4 parrots on a tree branch on the board. Say to the children: 'There were 4 parrots on the branch. 3 more parrots flew in. How many parrots are on the branch now?' The children write the answer on the slate. Then ask: '8 ducks were swimming in the pond. 2 ducks came out. How many ducks are in the pond now?'",
+    "answer_hi": "7 parrots; 6 ducks"
+   },
+   {
+    "setting": "numeracy__festival_sweets",
+    "task_hi": "Draw 5 laddoos on a plate of laddoos. Say to the children: 'There were 5 laddoos on the plate. Ramu Uncle put 4 more laddoos on it. How many laddoos are on the plate now?' The children write on the slate. Then ask: 'There were 7 jalebis on the plate of jalebis. 3 jalebis were sold. How many jalebis are left now?'",
+    "answer_hi": "9 laddoos; 4 jalebis"
+   },
+   {
+    "setting": "numeracy__bus_journey",
+    "task_hi": "Draw 6 people in the windows of a bus. Say to the children: '6 people got on the bus in the village. At the fair, 2 more people got on. How many people are in the bus now?' The children write on the slate. Then ask: 'There were 9 people in the bus. 4 people got off in the town. How many people are in the bus now?'",
+    "answer_hi": "8 people; 5 people"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "53acfd91449b",
+  "cost_usd": 0.009
+ }
+}

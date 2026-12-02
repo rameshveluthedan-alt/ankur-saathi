@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.2__2",
+ "skill_id": "N2.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "title_hi": "Make numbers with digit cards: hundreds, tens, ones",
+  "source": "kit",
+  "materials_hi": [
+   "One set of digit cards for every four children: 10 cards from 0 to 9 (write them on pieces of cardboard)",
+   "Three big cards for every four children: 'Hundreds', 'Tens', 'Ones'",
+   "A notebook and pencil for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of four children one set of digit cards and the three cards 'Hundreds', 'Tens', 'Ones'. Tell the children: 'Put the three big cards on the desk from left to right in this order: Hundreds, Tens, Ones. Turn the digit cards face down and mix them. Take turns. One child picks three cards and puts the first under Hundreds, the second under Tens and the third under Ones. If 0 comes under Hundreds, swap it with the card under Tens or Ones. Everyone writes the number in their notebook, and also writes how many hundreds, how many tens and how many ones it has. Then mix the cards again and the next child takes a turn.' Each child gets at least two turns.",
+  "extras_hi": [
+   "Tell the children: 'Now write the number in expanded form. For example, hundreds 4, tens 0, ones 7 make 400 + 0 + 7 = 407. Each child writes the number from their turn in the same way.' Play for four turns.",
+   "Tell the children: 'One child picks three cards and shows them to everyone without putting them down. Each child writes in their notebook the biggest number that can be made with these three digits. Then check together: did you put the biggest digit in the hundreds place?' Play three turns.",
+   "Tell the children: 'One child puts down three cards to make a number, then asks: What is the value of the middle digit in this number? The others write it in their notebooks, like the value of 8 in 582 is 80.' Each child asks once."
+  ],
+  "check_hi": "After each turn, the four children in the group check their notebooks with each other. If the answers are different, they look at 'Hundreds', 'Tens', 'Ones' written above the cards, read the value of each digit again and add to check, like 300 + 60 + 5 = 365. All the children put a tick on the answer that is right."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "ecde13d80ab9",
+  "cost_usd": 0.0085
+ }
+}

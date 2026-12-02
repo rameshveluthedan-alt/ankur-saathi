@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.2.4__2",
+ "skill_id": "N2.2.4",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "title_hi": "Counting card game: which card comes next?",
+  "source": "kit",
+  "materials_hi": [
+   "One card set for every 4 children: 20 cards of thick paper with 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 and 5, 15, 25, 35, 45, 55, 65, 75, 85, 95 written on them",
+   "Another card set for every 4 children: 20 cards with 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40 written on them",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each group of 4 children the first card set (cards from 10 to 100 and from 5 to 95). Tell the children: 'Mix the cards and put them face down. Take turns to pick up one card. Put the cards that count in 10s in one row, from small to big: 10, 20, 30 ... 100.' Then: 'Now put the other cards in the right places in the same row, so that it counts in 5s: 5, 10, 15, 20 ... 100.' At the end, the group reads the whole row together slowly, one by one, and each child writes counting in 5s from 5 to 50 on their slate.",
+  "extras_hi": [
+   "Give the second card set (cards from 2 to 40). Tell the children: 'Mix all the cards, then put them in order counting in 2s: 2, 4, 6 ... 40.' When the row is ready, one child closes their eyes and another child takes away one card from the row. The child who opens their eyes writes on the slate which number is missing. Change turns four times.",
+   "Take only the 10s cards from the first card set (10 to 100). Tell the children: 'Put the cards face down. Pick up one card and on your slate write the next two numbers that come after it, counting in 10s.' For example, if you pick 30, write 40, 50. If you pick 70, write 80, 90. If you get 90 or 100, put the card back and pick another. Each child picks four cards.",
+   "Take the cards 5, 15, 25 ... 95 from the first card set. Tell the children: 'Pick up one card and on your slate write the next three numbers that come after it, counting in 5s.' For example, if you pick 15, write 20, 25, 30. If you pick 45, write 50, 55, 60. If you get 85 or 95, put the card back. Each child picks four cards."
+  ],
+  "check_hi": "Tell the children: 'When the row is complete, look at each card: when counting in 10s, every card ends in 0; when counting in 5s, the cards end in 5 and 0, one after the other; when counting in 2s, the cards end in 2, 4, 6, 8, 0 again and again. If a card does not follow this rule, put it in the right place.' A partner checks the numbers written on the slate against the row of cards."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "b2c59a5f7c09",
+  "cost_usd": 0.0107
+ }
+}

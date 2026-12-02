@@ -1,0 +1,125 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.1__normal__short",
+ "skill_id": "N2.4.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:06:51Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Show the children how to measure the length of the desk with hand spans: put your thumb where your little finger was, leave no gap in between, and keep counting each hand span. At the end, say: 'This desk is five hand spans long.' Ask the children: 'What word did we say with the measure?'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair a notebook, a school bag and a broom stick; they measure the notebook or the bag with hand spans and say the measure with the name of the unit, like 'four hand spans'. Those who finish early measure from the classroom door to the window with steps. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw on the board: on one line, three hand spans with gaps between them. On another line, three hand spans touching each other. Which measure is right, 1 or 2? Show a finger.",
+    "expected_hi": "2",
+    "listen_for": [],
+    "shows_hi": "The child knows that we do not leave gaps between units when measuring.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "A desk is seven hand spans long. Show on your fingers: how many hand spans?",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child understands a measure as a count of units.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep classroom things ready: notebooks, school bags, broom sticks (one each for every pair).",
+   "Keep space on the board to draw two lines for the CFU."
+  ],
+  "worksheet": {
+   "instructions_hi": "Measure each object with your handspan or footsteps. Leave no gaps. Write the measurement with the unit name.",
+   "instructions_en": "Measure each object with your handspan or footsteps. Leave no gaps. Write the measurement with the unit name.",
+   "required_count": 3,
+   "example_block": null,
+   "sheet_kind": "observed",
+   "practice": true,
+   "observe": {
+    "task_hi": "Measure the length of a school bag with handspans, leaving no gaps, and say the measurement with the unit, e.g. 'four handspans'.",
+    "task_en": "Measure the length of a school bag with handspans, leaving no gaps, and say the measurement with the unit, e.g. 'four handspans'.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Notebook",
+     "School bag",
+     "Broom stick",
+     "Pencil box"
+    ],
+    "look_for": {
+     "achieved_hi": "Places handspans end to end, counts correctly and names the unit",
+     "partial_hi": "Measures but leaves gaps or does not name the unit",
+     "not_yet_hi": "Places hands randomly; does not understand measuring",
+     "achieved_en": "Places handspans end to end, counts correctly and names the unit",
+     "partial_en": "Measures but leaves gaps or does not name the unit",
+     "not_yet_en": "Places hands randomly; does not understand measuring"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Measure the length of your notebook with hand spans and write: ___ hand spans",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Measure the length of your school bag with hand spans and write: ___ hand spans",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Measure from the classroom door to your seat with steps and write: ___ steps",
+     "answer": "",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "item_type": "compare_bars",
+     "a": 9,
+     "b": 5,
+     "ask": "longer",
+     "problem_hi": "Put a ✓ on the longer strip.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ▬▬▬▬▬▬▬▬▬   |   B: ▬▬▬▬▬"
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "650e0fa50cd9",
+  "cost_usd": 0.0129
+ }
+}

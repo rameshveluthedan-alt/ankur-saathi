@@ -1,0 +1,140 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.1__normal__short",
+ "skill_id": "N2.3.1",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "21be61919548",
+ "created": "2026-11-21T04:42:47Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Draw the tens-ones box on the board and write 32 + 45: 3 and 4 in the tens column, 2 and 5 in the ones column. First add the ones: 2 + 5 = 7, then the tens: 3 + 4 = 7, the answer is 77. At the end, ask the group: 'Ones below ones, tens below tens: which do we add first?'",
+   "we_do_hi": "",
+   "you_do_hi": "The children solve question 1 on the worksheet now, writing each digit in the right box. After this, they solve questions 2 and 3 at their seats; those who finish early do the rest of the questions. First check the notebooks of the children whose digits are slipping out of the box."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 31 + 24. Write the answer on your slate.",
+    "expected_hi": "55",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "73"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 52 + 13. Is the answer 65 or 83? One finger = 65, two fingers = 83.",
+    "expected_hi": "65 (one finger)",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.1-M1",
+      "misconception_name_hi": "Column misalignment (adds ones to tens)",
+      "misconception_name_en": "Column misalignment (adds ones to tens)",
+      "detect_en": "Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically",
+      "wrong_answer_hi": "83 (two fingers)"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Draw the tens-ones box on the board beforehand, with space to write 32 + 45.",
+   "Every child should have a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Write tens under tens and ones under ones. Add the ones first, then the tens.",
+   "instructions_en": "Write tens under tens and ones under ones. Add the ones first, then the tens.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "21 + 15 = ___",
+    "answer": "36",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "1",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "3",
+    "answer_o": "6"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "24 + 13",
+     "answer": "37",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "41 + 35",
+     "answer": "76",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "62 + 17 = ___",
+     "answer": "79",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.1-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "53 + 34 = ___",
+     "answer": "87",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "16 + 42 = ___",
+     "answer": "58",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "70 + 28 = ___",
+     "answer": "98",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8f874aec79b8",
+  "cost_usd": 0.0072
+ }
+}

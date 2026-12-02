@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__milk_collection",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "milk collection",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "101ccc60c94f",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "title_hi": "The Village Milk Collection Centre",
+  "title_en": "The Village Milk Collection Centre",
+  "theme": "milk collection",
+  "board_hi": "Draw a small milk dairy on the board. At the top, write: 'Village Milk Dairy'. Below it, draw four milk cans. On each can, draw the animal of one milk farmer (cow, buffalo, goat, cow). Under each can, leave a blank space and write: 'Morning ___ litres'. On the right side, draw a big tanker and write on it: 'Milk altogether ___ litres'. At the very bottom, draw a strip: 'Price of one litre ₹___'. The teacher can change the numbers in the blank spaces to suit the work of each group.",
+  "narration_hi": "Look, this is the milk dairy of our village. Every morning, people fill cans with milk from their cows, buffaloes and goats and bring them here. Today we will help the dairy man and count how much milk has come.",
+  "opening_question_hi": "Who gives milk in your home or village: a cow, a buffalo or a goat? Raise your finger and tell me.",
+  "closing_question_hi": "Today, which can at the dairy had the most milk? Write the number of that can on your slate and show it. You all did very good work today.",
+  "materials_hi": [
+   "Board and chalk (white and coloured)",
+   "Blank spaces for four cans, where the numbers can be changed",
+   "Children's slates or notebooks"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "0198ff386eb8",
+  "cost_usd": 0.0087
+ }
+}

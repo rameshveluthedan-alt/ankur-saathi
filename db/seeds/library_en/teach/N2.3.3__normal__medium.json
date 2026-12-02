@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.3__normal__medium",
+ "skill_id": "N2.3.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "defe6bea9ecd",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 58 − 23. Show 5 bundles of ten sticks and 8 loose sticks, then say: 'Look, first the ones: we take away 3 from 8, 5 are left; then the tens: we take away 2 bundles from 5, 3 are left.' Write the answer 35 in the tens-ones box and say: 'We always start with the ones.'",
+   "we_do_hi": "Write on the board: 76 − 34. Ask the children: 'In the ones, take away 4 from 6. How many are left?' Then: 'In the tens, take away 3 from 7. How many are left?' When the children answer, write 42 in the tens-ones box.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 and 2 on the worksheet; finish the rest of the sums at your seats next time.' Walk around and check that the children start with the ones."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Solve on your slate: 68 − 32",
+    "expected_hi": "36",
+    "listen_for": [],
+    "shows_hi": "The child knows how to subtract ones from ones and tens from tens.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "97 − 45: 52 or 42? Write the right answer on your slate.",
+    "expected_hi": "52",
+    "listen_for": [],
+    "shows_hi": "The child subtracts the tens digits correctly and finds the right answer.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Keep ready 7 bundles of ten sticks and 10 loose sticks (TLM-001).",
+   "Draw the tens-ones box on the board beforehand.",
+   "One copy of the worksheet for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "In each problem, subtract the ones first, then the tens. Write the answer in the tens-ones box.",
+   "instructions_en": "In each problem, subtract the ones first, then the tens. Write the answer in the tens-ones box.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "47 − 15 = ___",
+    "answer": "32",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "4",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "3",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "69 − 25",
+     "answer": "44",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "87 − 53",
+     "answer": "34",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "64 − 24 = ___",
+     "answer": "40",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "78 − 35 = ___",
+     "answer": "43",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "99 − 57 = ___",
+     "answer": "42",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 86 mangoes in a basket. 32 mangoes were sold. How many mangoes are left in the basket?",
+     "answer": "54",
+     "row_type": null,
+     "answer_type": "wide",
+     "word_problem_text": null,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "9eafeefc9567",
+  "cost_usd": 0.0094
+ }
+}

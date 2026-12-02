@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.2.3__normal__medium",
+ "skill_id": "N3.2.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "medium",
+ "minutes": 14,
+ "model": "claude-opus-5-5",
+ "prompt_version": "12933dffe155",
+ "created": "2026-11-21T06:00:57Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Write on the board: 3472 and 3427. Show the children that we match the digits from the left: thousands 3 and 3 are the same, hundreds 4 and 4 are the same, tens 7 and 2, here 7 is bigger. Write on the board: 3472 > 3427, and say: 'Where the digits are different for the first time, that is where we decide.'",
+   "we_do_hi": "Write on the board: 5160 ___ 5106. Ask the children in which place the digits are different for the first time. Then put the > sign together. After this, write 2815, 2581, 2158 on the board. With the children, look at the thousands, then the hundreds, and put them in order from smallest to biggest.",
+   "you_do_hi": "Tell the children: 'First do sum 1 on the worksheet.' The children finish sums 2 and 3 later at their seats. Those who finish early do sums 4 to 6. Walk around and check that the children match the digits from the left."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) 6083 2) 6380. Which is the bigger number? Show 1 or 2 on your fingers.",
+    "expected_hi": "2) 6380",
+    "listen_for": [],
+    "shows_hi": "When the thousands are the same, the child compares the hundreds digit.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 9124 ___ 9142. Which sign goes in the blank, > or <? Write it on your slate.",
+    "expected_hi": "<",
+    "listen_for": [],
+    "shows_hi": "The child goes up to the tens digit and picks the right sign.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before class: 3472 and 3427, 5160 ___ 5106, and 2815, 2581, 2158.",
+   "Keep a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Compare the numbers digit by digit from the left. Write the bigger or smaller number, or put the numbers in order.",
+   "instructions_en": "Compare the numbers digit by digit from the left. Write the bigger or smaller number, or put the numbers in order.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "Write the bigger number from 4385 and 4358.",
+    "answer": "4385",
+    "show_pv_grid": false,
+    "pv_columns": 4
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Write the bigger number from 6214 and 4612: ___",
+     "answer": "6214",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Write the bigger number from 7385 and 7358: ___",
+     "answer": "7385",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Write in order from smallest to biggest: 4920, 4092, 4290, 4902",
+     "answer": "4092, 4290, 4902, 4920",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Write the smaller number from 8031 and 8130: ___",
+     "answer": "8031",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Write the bigger number from 3609 and 3690: ___",
+     "answer": "3690",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "2475 people live in Rampur village and 2547 people live in Sitapur village. Which village has more people?",
+     "answer": "Sitapur",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "bce2a9baeaac",
+  "cost_usd": 0.0106
+ }
+}

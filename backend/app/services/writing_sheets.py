@@ -600,6 +600,14 @@ def _material_words(materials) -> set:
     return out
 
 
+_MATERIAL_STOP_EN = {"the", "and", "with", "for", "each", "some", "any", "other", "things", "written", "like", "small", "big", "your", "their", "own", "set", "sets"}
+
+
+def _material_words_en(materials) -> set:
+    """The key words of English materials, in small letters ('Bottle caps' -> bottle, caps), without the everyday words that every You Do has."""
+    return {w for w in (x.lower() for m in materials for x in re.split(r"[^A-Za-z]+", str(m or ""))) if len(w) >= 3 and w not in _MATERIAL_STOP_EN}
+
+
 def _gives_answer_away(p: dict) -> bool:
     """An ordinary item whose answer's numbers are all in its own question: 'चित्र: 4 लाल गेंद, 3 पीली गेंद … लाल कितनी? -> लाल 4, पीली 3' (N0.1.1)."""
     if p.get("item_type"):
@@ -801,7 +809,9 @@ def _check_observed(plan: dict, lvl: str, ws: dict, where: str) -> list:
         materials = obs["kit_materials_hi"] + obs["local_materials_hi"]
         if not materials:
             issues.append(f"{where}: no materials for the task (a kit TLM or everyday objects)")
-        elif not any((w[:4] if len(w) > 4 else w) in you_do for w in _material_words(materials)):        # a stem: 'तीलियों' names 'तीलियाँ'
+        elif plan_language.is_english() and not any((w[:4] if len(w) > 4 else w) in you_do.lower() for w in _material_words_en(materials)):   # English (2 Dec): 'Pebbles' is named by 'pebbles'
+            issues.append(f"{where}: the You Do names none of the task's materials ({', '.join(materials)})")
+        elif not plan_language.is_english() and not any((w[:4] if len(w) > 4 else w) in you_do for w in _material_words(materials)):        # a stem: 'तीलियों' names 'तीलियाँ'
             issues.append(f"{where}: the You Do names none of the task's materials ({', '.join(materials)})")
     m = _EVERY_CHILD.search(_lesson_text(plan, lvl, ("you_do_hi",)))
     if m:

@@ -1,0 +1,120 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.3.3__normal__long",
+ "skill_id": "N1.3.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "7119e5da47ac",
+ "created": "2026-11-21T05:58:25Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt to add and subtract.' Write on the board: 'There are 4 mangoes in the basket. 3 more mangoes were put in. How many mangoes are there now?' Put down 4 pebbles and add 3 more, then say: 'Look, more were put in, so there are more now. So we add: 4 + 3 = 7.'",
+   "we_do_hi": "Write on the board: '8 birds were sitting on a branch. 2 birds flew away. How many birds are left?' Ask the children: 'Did the birds become more or less?' Then together take away 2 pebbles from 8 and write: 8 - 2 = 6. Tell the children to add when they hear words like 'more' and 'got', and to subtract when they hear words like 'flew away', 'ate' and 'gave away'.",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. If you finish early, do the rest of the sums.' Walk around and check that each child first chooses the right sign: add or subtract."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Listen: 'There are 5 birds on the tree. 2 more birds came.' Will we add or subtract? 1) add 2) subtract. Show on your fingers.",
+    "expected_hi": "1) add",
+    "listen_for": [],
+    "shows_hi": "The child picks the right operation from the words of the sum.",
+    "grounded": false
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Listen: 'There were 9 toffees in the bag. 4 toffees were eaten.' How many toffees are left? Write the number on your slate.",
+    "expected_hi": "5",
+    "listen_for": [],
+    "shows_hi": "In a sum where things become less, the child subtracts and gets the right answer.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "9 pebbles or sticks for the teacher",
+   "Write on the board beforehand: 'There are 4 mangoes in the basket. 3 more mangoes were put in. How many mangoes are there now?'"
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Decide whether to add or subtract, then solve and write the answer.",
+   "instructions_en": "Read each problem carefully. Decide whether to add or subtract, then solve and write the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There are 2 pencils in the box. 6 more pencils were put in. How many pencils are there now?",
+     "answer": "8",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There were 9 laddoos on the plate. 5 laddoos were eaten. How many laddoos are left?",
+     "answer": "4",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "There are 3 ducks in the pond. 6 more ducks came. How many ducks are there now?",
+     "answer": "9",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 8 balloons in a hand. 6 balloons flew away. How many balloons are left?",
+     "answer": "2",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 5 bananas on the plate. 4 bananas were given away. How many bananas are left?",
+     "answer": "1",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "3 people were sitting in the bus. 2 more people got in. How many people are in the bus now?",
+     "answer": "5",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "2764382f1265",
+  "cost_usd": 0.0133
+ }
+}

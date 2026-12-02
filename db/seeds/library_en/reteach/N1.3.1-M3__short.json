@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N1.3.1-M3__short",
+ "skill_id": "N1.3.1",
+ "domain_id": "numeracy",
+ "mode": "N1.3.1-M3",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "69bcd6250082",
+ "created": "2026-11-21T06:09:05Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the class in one sentence: 'Yesterday we learnt to add two numbers.' Write 7 + 5 on the board. Show how you try to raise first 7 fingers and then 5 fingers: 'Look, the fingers are finished, and we did not get the answer.' Do the same 7 + 5 the right way: 'Keep 7 in your head. Now raise only 5 fingers and count on: 8, 9, 10, 11, 12.' Write 12 on the board, rub out the wrong finger way, and ask a short question: 'What will 9 + 4 be?'",
+   "we_do_hi": "",
+   "you_do_hi": "If more than one quarter of the children show a wrong answer in the show-me, at once do the step again with sticks: keep the bigger number in your head and count on. Then tell the children: 'First do sums 1 to 3 on the worksheet. Those who finish early, do the other sums. Finish the work that is left at your seats next time.' On the usual round of the class, first go quietly to the children who made this mistake last time."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "What is 8 + 6? Write the answer on your slate.",
+    "expected_hi": "14",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.1-M3",
+      "misconception_name_hi": "Finger counting ceiling (fails when sum > 10)",
+      "misconception_name_en": "Finger counting ceiling (fails when sum > 10)",
+      "detect_en": "Correct for sums ≤ 10 but errors when sum is 11-18; may refuse to attempt or guess",
+      "wrong_answer_hi": "10"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "choose",
+    "question_hi": "9 + 7: 16 or 15? Write your answer on your slate.",
+    "expected_hi": "16",
+    "listen_for": [
+     {
+      "misconception_id": "N1.3.1-M2",
+      "misconception_name_hi": "Off-by-one error in counting-on",
+      "misconception_name_en": "Off-by-one error in counting-on",
+      "detect_en": "Answers are consistently exactly 1 less than correct: 5+3=7, 4+2=5, 6+3=8",
+      "wrong_answer_hi": "15"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write 7 + 5 on the board beforehand.",
+   "Keep 20 sticks nearby to teach again if needed."
+  ],
+  "worksheet": {
+   "instructions_hi": "Keep the bigger number in your head and count on. Write the answer.",
+   "instructions_en": "Keep the bigger number in your head and count on. Write the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "8 + 4 = ___",
+    "answer": "12",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "8",
+    "row2_t": "",
+    "row2_o": "4",
+    "answer_t": "1",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "6 + 3",
+     "answer": "9",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "8 + 5",
+     "answer": "13",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N1.3.1-M3"
+    },
+    {
+     "number": 3,
+     "problem_hi": "9 + 6 = ___",
+     "answer": "15",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": "N1.3.1-M3"
+    },
+    {
+     "number": 4,
+     "problem_hi": "4 + 7 = ___",
+     "answer": "11",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "8 + 8 = ___",
+     "answer": "16",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There are 7 mangoes in a basket. 9 more mangoes are put in it. How many mangoes are in the basket now?",
+     "answer": "16",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c9a071a4f8d3",
+  "cost_usd": 0.0094
+ }
+}

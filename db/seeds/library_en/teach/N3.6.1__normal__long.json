@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.6.1__normal__long",
+ "skill_id": "N3.6.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "58305da893ea",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Yesterday we counted things and wrote how many there were; today we will read them in a bar graph. Show the bar graph drawn on the board: parrot, myna, pigeon (each box = 1 bird). Count the boxes in the parrot bar one by one with your finger and say: 'Look, there are 6 boxes up to the top, so there are 6 parrots.' Then point to the tallest bar and say: 'The tallest bar is for pigeons, so there are the most pigeons.' Lastly, count the boxes for pigeons and mynas and find the difference: '8 take away 3 leaves 5.'",
+   "we_do_hi": "Show another bar graph: yellow, green and white flowers (each box = 1 flower). Ask the children: 'How many green flowers are there?', 'Which colour has the fewest flowers?' The children write the answers in their notebooks. Then one child at a time tells how they counted. After that, find the difference between green and white flowers together: '9 take away 2 is 7.'",
+   "you_do_hi": "First, the children do questions 1 to 3 on the worksheet; those who finish early do the rest of the questions. The children count the boxes in each bar with a finger. Walk around and see who adds the two numbers in a difference question, or who misses a box when counting a bar."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a bar graph on the board: ball bar 10 boxes, doll bar 4 boxes, top bar 7 boxes (each box = 1 toy). How many tops are there?",
+    "expected_hi": "7",
+    "listen_for": [],
+    "shows_hi": "The child can count the boxes in a bar and read one value.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "In the same bar graph, which toy is the fewest? 1) Ball 2) Doll. Show 1 or 2 on your fingers.",
+    "expected_hi": "2) Doll",
+    "listen_for": [],
+    "shows_hi": "The child can compare the heights of the bars and find the fewest.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Draw a bar graph on the board: parrot 6 boxes, myna 3 boxes, pigeon 8 boxes (each box = 1 bird).",
+   "Draw another bar graph on the board: yellow flowers 4 boxes, green flowers 9 boxes, white flowers 2 boxes (each box = 1 flower).",
+   "Each child should have a slate or a page in the notebook."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count the ■ in each bar (each ■ = 1). Then write the answer.",
+   "instructions_en": "Count the ■ in each bar (each ■ = 1). Then write the answer.",
+   "required_count": 3,
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Plants planted:\nMonday ■■■■\nTuesday ■■■■■■■\nWednesday ■■■\nHow many plants were planted on Tuesday? ___",
+     "answer": "7",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Fruits in the basket:\nMango ■■■■■\nBanana ■■■■■■■■\nApple ■■■■■■\nWhich fruit is the most? ___",
+     "answer": "Banana",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Bangles in the box:\nRed ■■■■■■■■■\nBlue ■■■■\nHow many more red bangles than blue bangles are there? ___",
+     "answer": "5",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Animals of the village:\nCow ■■■■■■\nGoat ■■\nBuffalo ■■■■\nWhich animal is the fewest? ___",
+     "answer": "Goat",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Things in the school bag:\nPen ■■■■■■■■■\nPencil ■■■\nHow many more pens than pencils are there? ___",
+     "answer": "6",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Stories read:\nThursday ■■■■■■■■\nFriday ■■■■■\nHow many stories were read on Thursday? ___",
+     "answer": "8",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "4efc9ba67a93",
+  "cost_usd": 0.0162
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N1.1.1__normal__short",
+ "skill_id": "N1.1.1",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "d6b3b140c54e",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "In front of the children, do this order: clap, snap, clap, snap, then stop and ask, 'What comes now?' After this, do this order: clap, snap, snap, clap, snap, snap, and say, 'Look, the same part is repeating again and again.' Write on the board: △ ○ △ ○ ___ and draw a line under the repeating part △ ○, then draw △ in the blank.",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. Those who finish early, do the other questions.' In this short time, have the children start question 1. They finish the other questions in the next part, at their seats. Walk around and check that the children keep a finger under the repeating part as they go on."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: ☆ ♥ ☆ ♥ ☆ ___. Which shape comes in the blank? Draw it on your slate.",
+    "expected_hi": "♥",
+    "listen_for": [],
+    "shows_hi": "The child can see a repeat with two things (AB) and continue the order.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: □ ○ ☆ □ ○ ___. Which is the next shape: 1) □ 2) ☆? Show with your fingers.",
+    "expected_hi": "2) ☆",
+    "listen_for": [],
+    "shows_hi": "The child looks at the whole repeating part with three things (ABC), not just two things.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Try the clap-snap order once beforehand.",
+   "Each child should have a slate and chalk, or a notebook and pencil.",
+   "Write on the board beforehand: △ ○ △ ○ ___"
+  ],
+  "worksheet": {
+   "instructions_hi": "Look at the pattern carefully. Draw the next shape in the blank.",
+   "instructions_en": "Look at the pattern carefully. Draw the next shape in the blank.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "△ ○ △ ○ ___",
+    "answer": "△",
+    "show_pv_grid": false,
+    "pv_columns": 2,
+    "row1_t": "",
+    "row1_o": "",
+    "row2_t": "",
+    "row2_o": "",
+    "answer_t": "",
+    "answer_o": ""
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "☆ ♥ ☆ ♥ ☆ ___",
+     "answer": "♥",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "□ ○ ☆ □ ○ ___",
+     "answer": "☆",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "◇ ◇ △ ◇ ◇ ___",
+     "answer": "△",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "♥ □ □ ♥ □ ___",
+     "answer": "□",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "◇ ○ ◇ ○ ___",
+     "answer": "◇",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "△ ♥ ○ △ ♥ ___",
+     "answer": "○",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "pv_columns": 2,
+     "pv_row2": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "564ec68fb1bb",
+  "cost_usd": 0.0308
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N1.5.2",
+ "skill_id": "N1.5.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:15Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__cricket_match",
+    "task_hi": "On the board, point to the ball and the wicket in the field. Ask the children: 'What shape is the ball: sphere or cube?' Then show one long round stick of the wicket and ask: 'What shape is this stick like: cylinder or cone?' The children write 1 (first choice) or 2 (second choice) on the slate and show it.",
+    "answer_hi": "Ball: sphere (1); stick: cylinder (1)"
+   },
+   {
+    "setting": "numeracy__festival_sweets",
+    "task_hi": "Draw three things near the plates: a laddu, a square piece of barfi and a round sweet box. Tell the children: 'Tell the shape of each thing: sphere, cube or cylinder.' Point to each thing and ask. The children write the first letters of the shape on the slate: S, C or Cy.",
+    "answer_hi": "Laddu: sphere; piece of barfi: cube; round box: cylinder"
+   },
+   {
+    "setting": "numeracy__village_fair",
+    "task_hi": "Draw four things at the shops: an ice cream cone, a ball like a balloon, a dice and a dholak. Ask the children: 'Which shop has the cone? Show the shop number (1, 2, 3 or 4) on your fingers.' Then ask: 'Which shop has the cube?'",
+    "answer_hi": "Cone: shop 1 (ice cream cone); cube: shop 3 (dice)"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "44f64ebcb799",
+  "cost_usd": 0.0077
+ }
+}

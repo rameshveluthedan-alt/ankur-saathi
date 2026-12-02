@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N3.4.3__2",
+ "skill_id": "N3.4.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:59Z",
+ "content": {
+  "title_hi": "Weight card game: grams or kilograms?",
+  "source": "kit",
+  "materials_hi": [
+   "1 card set for every 4 children (12 object cards and 2 heading cards: 'grams' and 'kilograms'), made by the teacher from thick paper",
+   "1 answer card for every 4 children (right answers written on the back)",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Put these 12 object cards in the card set, each with the name of the object and a small picture: a pencil, a sack of rice, a banana, a child, an eraser, a pumpkin, a spoon, a watermelon, a letter, a bag of atta, a matchbox, a bicycle.\nSay to the children: 'Put both heading cards on the table. Take turns to pick up a card, read the name and think: will we weigh this in grams or in kilograms? Put the card under the right heading. If the others agree, the next child picks up a card.'\nAfter all the cards are placed, each child makes two lists in their notebook: 'grams' and 'kilograms'.",
+  "extras_hi": [
+   "Put 6 pairs of cards in the card set: 1 kg and 800 grams; 500 grams and 1 kg; 2 kg and 1500 grams; 1000 grams and 1 kg; 300 grams and 3 kg; 1 kg 200 grams and 1100 grams. Say to the children: 'In each pair, put the heavier card on top. If both are equal, put them side by side. Then write the heavier one in your notebook.'",
+   "Put 5 cards in the card set: 1 kg = ___ grams; 2 kg = ___ grams; 3000 grams = ___ kg; 4 kg = ___ grams; 5000 grams = ___ kg. Say to the children: 'Read each card and write the answer for the blank in your notebook. One friend reads the answer, the others check.'",
+   "Put 5 weight cards in the card set: 250 grams, 1 kg, 700 grams, 2 kg, 1500 grams. Say to the children: 'Put the cards in a row from the lightest to the heaviest. Then write the same order in your notebook.'"
+  ],
+  "check_hi": "When the work is done, one child turns over the answer card and the group checks.\nWrite on the answer card:\n• Main part: Grams: pencil, banana, eraser, spoon, letter, matchbox. Kilograms: sack of rice, child, pumpkin, watermelon, bag of atta, bicycle.\n• Extra 1: 1 kg; 1 kg; 2 kg; equal; 3 kg; 1 kg 200 grams.\n• Extra 2: 1000; 2000; 3; 4000; 5.\n• Extra 3: 250 grams, 700 grams, 1 kg, 1500 grams, 2 kg.\nWhere an answer is different, the group thinks again together, remembers 1 kg = 1000 grams and corrects it."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "bb8bd278a7a5",
+  "cost_usd": 0.0148
+ }
+}

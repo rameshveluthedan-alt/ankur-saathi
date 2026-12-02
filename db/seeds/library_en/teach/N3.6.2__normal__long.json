@@ -1,0 +1,121 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N3.6.2__normal__long",
+ "skill_id": "N3.6.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "fb2cdeaa9895",
+ "created": "2026-11-21T06:08:40Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we learnt to count things and write the number.' Draw a table with two columns on the board: Animal | Tally marks | Total. Then slowly read this list: dog, cow, dog, cat, dog, dog, cow, dog, dog. For each name, draw one standing line in the correct row. On the dog's fifth line, say: 'Look, the fifth line cuts across the four lines: ||||/ = one bunch of 5.' At the end, write the totals: dog 6, cow 2, cat 1, and 9 altogether.",
+   "we_do_hi": "Draw a new table on the board: Season | Tally marks | Total, with three rows: summer, winter, rainy season. Tell the children: 'When I say the name of the season you like best, raise your hand.' For each hand, ask the children where the next line will go, and draw the fifth line across. Then count the bunches in fives with the children and write the total for each row. Add all the rows and write the total altogether.",
+   "you_do_hi": "Tell the children: 'First do questions 1 to 3 on the worksheet. If you finish early, do the other questions.' Walk around and check whether the children draw the fifth line across. Also check whether they add the totals correctly."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: ||||/ ||||/ |||. How many are these? Write the number on your slate.",
+    "expected_hi": "13",
+    "listen_for": [],
+    "shows_hi": "The child counts the bunches in fives and adds the lines left over.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 1) ||||/ ||||/ |   2) |||||||||||. Which is the correct way to show eleven? Show 1 or 2 on your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "The child knows that a bunch is made by drawing the fifth line across.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Before the class, draw an empty table with three columns on the board: Animal | Tally marks | Total, with three rows: dog, cow, cat.",
+   "Below it, draw another empty table: Season | Tally marks | Total, with three rows: summer, winter, rainy season.",
+   "Have a slate or a notebook page ready for each child."
+  ],
+  "worksheet": {
+   "instructions_hi": "Count and write tally marks carefully. Remember: ||||/ means a bundle of 5.",
+   "instructions_en": "Count and write tally marks carefully. Remember: ||||/ means a bundle of 5.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "||||/ || = ___",
+    "answer": "7",
+    "show_pv_grid": false,
+    "pv_columns": 2
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "||||/ ||| How many are there? ___",
+     "answer": "8",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Show twelve with tally marks: ___",
+     "answer": "||||/ ||||/ ||",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Favourite colour: red ||||/ |, blue ||||/ ||||/, green |||. How many children are there altogether? ___",
+     "answer": "19",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "||||/ ||||/ ||||/ | How many are there? ___",
+     "answer": "16",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "Show nine with tally marks: ___",
+     "answer": "||||/ ||||",
+     "row_type": "plain",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "Children told us their favourite fruit: mango 7, banana 4, guava 2. How many children told us a fruit altogether?",
+     "answer": "13",
+     "row_type": null,
+     "answer_type": "wide",
+     "show_pv_grid": false,
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8ea0dc59e137",
+  "cost_usd": 0.0526
+ }
+}

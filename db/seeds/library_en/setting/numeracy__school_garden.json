@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__school_garden",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "school garden",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "97d41ae7f84c",
+ "created": "2026-11-21T05:16:11Z",
+ "content": {
+  "title_hi": "Our School Garden",
+  "title_en": "Our School Garden",
+  "theme": "school garden",
+  "board_hi": "Draw a garden on the board: four beds, with one plant in each bed. Marigold flowers in the first bed, tomatoes in the second, ladies' fingers in the third and spinach in the fourth. Leave an empty box under each bed to write the count (like 'Marigold flowers: ___'). In one corner of the garden, draw a bucket of water and some lotas. At the bottom, leave a long empty strip to write questions later. Write the counts in chalk, so that they can be rubbed out and changed.",
+  "narration_hi": "Look, this is our school garden. Today we will count the flowers and vegetables in the garden and help to water the plants. Come, let us see what is growing in our garden.",
+  "opening_question_hi": "Ask the children: 'Which plants can we see in our garden? Count on your fingers and tell me, how many beds are there?'",
+  "closing_question_hi": "Ask the children: 'Which bed in the garden had the most things today? Write the number for that plant on your slate and show me.' At the end, say: 'We did very good work today.'",
+  "materials_hi": [
+   "Chalk and duster (for the garden picture and the counts that change)",
+   "A slate or a notebook page for each child"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "a0e5590e7de2",
+  "cost_usd": 0.0083
+ }
+}

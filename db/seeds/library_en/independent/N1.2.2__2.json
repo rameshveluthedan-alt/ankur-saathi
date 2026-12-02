@@ -1,0 +1,47 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.2.2__2",
+ "skill_id": "N1.2.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:23Z",
+ "content": {
+  "title_hi": "Counting bag: count and match with the card",
+  "source": "kit",
+  "materials_hi": [
+   "For every two children, a bag or box with 20 pebbles (or seeds, tamarind seeds)",
+   "For each pair, a set of number cards from 1 to 20 (20 cards written on cardboard)",
+   "Each child's slate and chalk",
+   "For each pair, 5 slips with a pile number written on them: 7, 12, 15, 18, 20"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each pair a bag, a set of number cards and five slips. Tell the children: 'Pick up a slip, read the number on it, and take out that many pebbles from the bag, counting one by one. Touch each pebble with your finger and move it as you count.' The first child takes out the pebbles. The other child counts them again, touching each one. If both counts match, take the next slip and change roles. Do all five slips: 7, 12, 15, 18, 20.",
+  "extras_hi": [
+   "One child takes a handful of pebbles from the bag and spreads them on the desk. The other child touches and counts each pebble, picks up the right number card and puts it next to the pile. Then change roles. Do this four times. If the pile has more than 20, put some pebbles back in the bag.",
+   "Put the number cards face down. Take turns to turn over a card, read the number and put that many pebbles in a row. The partner counts to check. Then put the same pebbles in a circle and count again: 'Did the count change?' Do five cards.",
+   "Slate work: the partner makes a pile of pebbles (between 10 and 20). The other child counts and writes the number on their slate. The partner matches it with their own count. Do four piles, changing roles each time. Children who finish early put the 20 pebbles in pairs of two and then count them one by one again."
+  ],
+  "check_hi": "Both children do each count on their own: the first child counts, then the partner counts the same pebbles again, touching and moving each one. If both numbers and the number card match, the work is right. If the numbers do not match, put all the pebbles in a row and count again slowly together."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6fc36954d904",
+  "cost_usd": 0.011
+ }
+}

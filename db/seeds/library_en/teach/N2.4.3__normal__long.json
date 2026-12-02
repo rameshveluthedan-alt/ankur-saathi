@@ -1,0 +1,113 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.4.3__normal__long",
+ "skill_id": "N2.4.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "a9a9acd5df95",
+ "created": "2026-11-21T06:01:23Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the class in one sentence: 'Last time we saw ₹1 and ₹10 coins.' Put ₹1, ₹2, ₹5, ₹10 coins and ₹10, ₹20, ₹50 notes on the table. Pick up each one, show the number written on it and say: 'Look, this is a five rupee coin.' Then show how to make ₹7: first put the ₹5 coin, then the ₹2 coin, and say: 'Five and two, seven rupees.'",
+   "we_do_hi": "Write ₹12 on the board and ask the children which coins or notes to put. The children tell, and the teacher puts a ₹10 note and a ₹2 coin. Then ask: 'Can we make ₹12 in another way too?' Put ₹5, ₹5 and ₹2 and count with the children. At the end, the children tell one way to make ₹15 and the teacher puts the money as they tell.",
+   "you_do_hi": "Give each pair toy coins and notes; if there are none, give paper slips with ₹1, ₹2, ₹5, ₹10, ₹20 written on them. Tell the children: 'First make ₹9, then make ₹16 in two different ways.' Children who do not have the materials do the worksheet sums in their notebooks. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "answer",
+    "question_hi": "Draw a coin on the board and write 5 in the middle. How many rupees is it? Write the number on your slate.",
+    "expected_hi": "5",
+    "listen_for": [],
+    "shows_hi": "The child knows the value of a coin from the number written on it.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: ₹10 + ₹5 + ₹1. How many rupees altogether: 1) ₹16 2) ₹15? Show on your fingers.",
+    "expected_hi": "1) ₹16",
+    "listen_for": [],
+    "shows_hi": "The child puts different coins and notes together and counts the total amount.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Toy coins and notes (₹1, ₹2, ₹5, ₹10 coins; ₹10, ₹20, ₹50 notes), one set for each pair; if there are none, make them by writing amounts on paper slips.",
+   "Write on the board: ₹12 and ₹15."
+  ],
+  "worksheet": {
+   "instructions_hi": "For each item, draw circles for coins and notes and write their value inside.",
+   "instructions_en": "For each item, draw circles for coins and notes and write their value inside.",
+   "required_count": 3,
+   "practice": true,
+   "observe": {
+    "task_hi": "Name each coin and note, then make ₹9, and make ₹16 in two different ways.",
+    "task_en": "Name each coin and note, then make ₹9, and make ₹16 in two different ways.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Paper slips with ₹1, ₹2, ₹5, ₹10, ₹20 written on them",
+     "Bottle caps with amounts written on them"
+    ],
+    "look_for": {
+     "achieved_hi": "Names every coin and note and makes ₹16 two ways",
+     "partial_hi": "Names coins but makes amounts only with help or one way",
+     "not_yet_hi": "Cannot name denominations beyond ₹1 and ₹10",
+     "achieved_en": "Names every coin and note and makes ₹16 two ways",
+     "partial_en": "Names coins but makes amounts only with help or one way",
+     "not_yet_en": "Cannot name denominations beyond ₹1 and ₹10"
+    }
+   },
+   "example_block": null,
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Draw circles for coins to make ₹8 and write the amount in them.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Draw one note and circles for coins to make ₹13, and write the amount in them.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 3,
+     "problem_hi": "Make ₹20 in two different ways: draw the circles for each way and write the amount.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 4,
+     "problem_hi": "Draw circles to make ₹11 and write the amount in them.",
+     "answer": "",
+     "row_type": null,
+     "diagnostic_for_misconception": null
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "e360980ba847",
+  "cost_usd": 0.0131
+ }
+}

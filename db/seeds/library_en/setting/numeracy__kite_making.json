@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "piece": "setting",
+ "key": "numeracy__kite_making",
+ "skill_id": null,
+ "domain_id": "numeracy",
+ "mode": "kite making",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "2158123ccbbc",
+ "created": "2026-11-21T06:02:47Z",
+ "content": {
+  "title_hi": "The Kite Shop",
+  "title_en": "The Kite Shop",
+  "theme": "kite making",
+  "board_hi": "Draw a small kite shop on the board. Write at the top: 'Ramu Uncle's Kite Shop'. Below it, draw four things in separate boxes, and leave an empty space next to each one to write a number or a price:\n• Red kite: ___ rupees\n• Yellow kite: ___ rupees\n• Thread spool: ___ rupees\n• Coloured paper tail: ___ rupees\nDraw a basket next to the shop and write: 'Kites in the basket: ___'. The numbers can be changed to suit the work of each group.",
+  "narration_hi": "Makar Sankranti is coming, and all the children in the village are getting ready to fly kites. Look, Ramu Uncle's shop has colourful kites, thread spools and paper tails. Today we will count and work out prices at this shop.",
+  "opening_question_hi": "Who among you has ever flown a kite or seen one flying? What do we need to make a kite?",
+  "closing_question_hi": "What sums did we do at the shop today? When you buy a kite or something else at home, how will you work it out?",
+  "materials_hi": [
+   "Board and chalk (white and coloured)",
+   "A paper kite or a picture of one to show (if available)"
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "c8112c4715ca",
+  "cost_usd": 0.0083
+ }
+}

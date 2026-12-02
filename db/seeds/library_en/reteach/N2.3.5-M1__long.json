@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M1__long",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M1",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "704250201037",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we solved story sums.' Write on the board: 'Reena had 52 toffees. She gave 17 toffees to her friends. How many are left?' First write 52 + 17 = 69 and say: 'Look, here we added. But when we give away toffees, they become fewer, not more.' Solve the same sum with 52 − 17 = 35. Draw a circle around the words 'gave to'. Then rub out the wrong line 52 + 17 = 69, so that only the right way stays on the board.",
+   "we_do_hi": "Write on the board: 'There were 64 birds on a tree. 23 flew away. How many are left?' and below it 64 + 23 = 87. Ask the children which word tells us that the things became fewer. Then do 64 − 23 = 41 together. In the same way, take 'Ravi had 70 rupees. He lost 26 rupees.' with 70 + 26 = 96 and correct it together to 70 − 26 = 44. Then solve a new sum together: 'There were 38 mangoes in a bag. Mother put in 25 more. How many are there now?' (38 + 25 = 63, here the things became more).",
+   "you_do_hi": "Tell the children: 'First solve sums 1 to 3 on the worksheet. In each sum, first underline the word that tells us whether things became more or fewer. Those who finish early can do the other sums.' During the round of the class, first go quietly to the children who added instead of subtracting last time, without naming anyone. If more than one quarter of the children added in the show-me, show one subtraction sum again with sticks before You Do."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 'Meena had 46 balloons. 19 balloons burst. How many are left?' Which one is right: 1) 46 + 19  2) 46 − 19? Show on your fingers.",
+    "expected_hi": "2",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "1"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "answer",
+    "question_hi": "Write on the board: 'There were 53 people on a bus. 28 people got off. How many people are on the bus now?' Write the answer on your slate.",
+    "expected_hi": "25",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "81"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: the I Do sum (Reena and 52 toffees) and the two We Do sums with their wrong lines 64 + 23 = 87 and 70 + 26 = 96.",
+   "Every child should have a slate or a notebook page.",
+   "Keep bundles of tens and loose sticks nearby, to show subtraction again if needed."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Underline the word that tells whether things increased or decreased. Then add or subtract and write the answer. If there is a carry in an addition, write it in the carry cell.",
+   "instructions_en": "Read each problem carefully. Underline the word that tells whether things increased or decreased. Then add or subtract and write the answer. If there is a carry in an addition, write it in the carry cell.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "There are 27 boys and 15 girls in the class. How many children are there altogether? 27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There were 36 cows in the field. 28 more cows came. How many cows are there now?",
+     "answer": "64",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "There were 72 pencils in the shop. 35 pencils were sold. How many pencils are left?",
+     "answer": "37",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "Raju had 60 marbles. He lost 24 marbles. How many marbles are left? ___",
+     "answer": "36",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 4,
+     "problem_hi": "Neeta picked 45 flowers. Then she picked 39 more flowers. How many flowers did she pick in all? ___",
+     "answer": "84",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 91 bananas in a box. 48 bananas were eaten. How many bananas are left? ___",
+     "answer": "43",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 58 passengers on a train. At a station, 19 passengers got off. How many passengers are on the train now?",
+     "answer": "39",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": "2 Dec 2026, English review (sample_english_review_V1): 'a page of the notebook' reads 'a notebook page'.",
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "203d692ed3d4",
+  "cost_usd": 0.0153
+ }
+}

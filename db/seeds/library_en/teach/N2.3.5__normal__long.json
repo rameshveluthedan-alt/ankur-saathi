@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N2.3.5__normal__long",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "long",
+ "minutes": 22,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0b94a5977b86",
+ "created": "2026-11-21T05:58:26Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we added and subtracted 2-digit numbers.' Write on the board: 'Reena had 52 toffees. She gave away 17 toffees. How many are left?' Explain aloud: 'She gave them away, so the toffees became fewer. So we will subtract.' Then solve 52 - 17 = 35 on the board.",
+   "we_do_hi": "Write on the board: 'There are 34 boys and 28 girls in the class. How many children are there altogether?' Ask the children: 'Did the number go up or go down?' Then solve 34 + 28 = 62 together. Next, write: '29 out of 63 balloons burst. How many are left?' The children say that we will subtract. Then solve 63 - 29 = 34 together.",
+   "you_do_hi": "The children first solve questions 1 to 3 on the worksheet. Those who finish early do the remaining questions. Tell the children: 'In each question, first write the add or subtract sign, then solve it.' Walk around the class and check who added instead of subtracting in question 2."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Write on the board: 'Mohan had 61 marbles. He lost 24 marbles. How many are left?' How will we solve this sum? 1) Add 2) Subtract",
+    "expected_hi": "2) Subtract",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M1",
+      "misconception_name_hi": "Operation selection error: adds when should subtract",
+      "misconception_name_en": "Operation selection error: adds when should subtract",
+      "detect_en": "Computation is correct but operation is wrong; \"gave away\" / \"ate\" / \"lost\" problems are solved with addition",
+      "wrong_answer_hi": "1) Add"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: 'There were 74 birds on a tree. 38 birds flew away. How many are left?' Write the answer.",
+    "expected_hi": "36",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "44"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board before the class: Reena's toffee word problem (she gave away 17 out of 52).",
+   "Write the two We Do word problems (34 boys and 28 girls; 29 out of 63 balloons burst) in a separate place and keep them ready.",
+   "One copy of the worksheet for each child, and a slate or a notebook page."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. First decide: add or subtract? Then write the sign, solve and write the answer.",
+   "instructions_en": "Read each problem carefully. First decide: add or subtract? Then write the sign, solve and write the answer.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "There were 27 potatoes in a bag. 15 more potatoes were put in. How many potatoes are there now? 27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "There were 32 people on a bus. 15 more people got on. How many people are on the bus now?",
+     "answer": "47",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "Sita had 56 pencils. She gave 23 pencils to her friends. How many pencils are left now?",
+     "answer": "33",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M1"
+    },
+    {
+     "number": 3,
+     "problem_hi": "There were 84 bananas in a shop. 47 bananas were sold. How many bananas are left?",
+     "answer": "37",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There are 38 cows and 26 buffaloes in a field. How many animals are there altogether?",
+     "answer": "64",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "There were 48 laddoos in a box. The children ate 19 laddoos. How many laddoos are left?",
+     "answer": "29",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "There were 55 books in the library. 39 new books came. How many books are there altogether now?",
+     "answer": "94",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:54Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "6c2930a94aa8",
+  "cost_usd": 0.0122
+ }
+}

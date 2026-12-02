@@ -1,0 +1,166 @@
+{
+ "format": 1,
+ "piece": "teach",
+ "key": "N0.1.3__normal__short",
+ "skill_id": "N0.1.3",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "34ccde6f5c0b",
+ "created": "2026-11-21T06:10:44Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Put two heaps in front of the children: one with 4 pebbles and the other with 2 pebbles. Count each heap, touching each pebble with your finger, and say: 'Look, this heap has more and that heap has less.' Then put 3 pebbles in each heap and say: 'Now both are equal.'",
+   "we_do_hi": "",
+   "you_do_hi": "Give each pair of children a mix of pebbles, buttons and bottle caps. The children make two heaps of up to 5 things and say which has more, which has less, or if both are equal. Watch the children shown in the app as they work."
+  },
+  "cfu": [
+   {
+    "kind": "choose",
+    "question_hi": "Draw two boxes on the board: 5 circles in the first and 4 circles in the second. Which box has more? Show 1 or 2 with your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "Can find which has more even when the numbers are close.",
+    "grounded": false
+   },
+   {
+    "kind": "choose",
+    "question_hi": "Draw two boxes on the board: 2 stars in the first and 3 stars in the second. Which box has less? Show 1 or 2 with your fingers.",
+    "expected_hi": "1",
+    "listen_for": [],
+    "shows_hi": "Understands the word 'less' and picks the right box.",
+    "grounded": false
+   }
+  ],
+  "prep_hi": [
+   "Pebbles, buttons and bottle caps: about 10 things for each pair of children",
+   "7 pebbles for the teacher (to show the class)"
+  ],
+  "worksheet": {
+   "instructions_hi": "Count both boxes and tick the one asked for.",
+   "instructions_en": "Count both boxes and tick the one asked for.",
+   "required_count": 3,
+   "practice": true,
+   "example_block": null,
+   "observe": {
+    "task_hi": "Make two groups of up to 5 objects and say which has more, which has less, or if they are the same.",
+    "task_en": "Make two groups of up to 5 objects and say which has more, which has less, or if they are the same.",
+    "kit_materials_hi": [],
+    "local_materials_hi": [
+     "Pebbles",
+     "Buttons",
+     "Bottle caps"
+    ],
+    "look_for": {
+     "achieved_hi": "Correctly says more, less or same for every pair, even close ones like 4 and 5",
+     "partial_hi": "Correct when the difference is large, struggles with close quantities",
+     "not_yet_hi": "Cannot tell more from less for groups of 3 to 5",
+     "achieved_en": "Correctly says more, less or same for every pair, even close ones like 4 and 5",
+     "partial_en": "Correct when the difference is large, struggles with close quantities",
+     "not_yet_en": "Cannot tell more from less for groups of 3 to 5"
+    }
+   },
+   "problems": [
+    {
+     "number": 1,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "●",
+      "count": 5
+     },
+     "b": {
+      "s": "●",
+      "count": 2
+     },
+     "ask": "more",
+     "problem_hi": "Put a ✓ on the box that has more.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ●●●●●   |   B: ●●"
+    },
+    {
+     "number": 2,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "★",
+      "count": 3
+     },
+     "b": {
+      "s": "★",
+      "count": 4
+     },
+     "ask": "less",
+     "problem_hi": "Put a ✓ on the box that has less.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: ★★★   |   B: ★★★★"
+    },
+    {
+     "number": 3,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "△",
+      "count": 4
+     },
+     "b": {
+      "s": "△",
+      "count": 5
+     },
+     "ask": "more",
+     "problem_hi": "Put a ✓ on the box that has more.",
+     "answer": "B",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: △△△△   |   B: △△△△△"
+    },
+    {
+     "number": 4,
+     "item_type": "compare_boxes",
+     "a": {
+      "s": "□",
+      "count": 1
+     },
+     "b": {
+      "s": "□",
+      "count": 3
+     },
+     "ask": "less",
+     "problem_hi": "Put a ✓ on the box that has less.",
+     "answer": "A",
+     "diagnostic_for_misconception": null,
+     "row_type": null,
+     "answer_type": "box",
+     "show_letter_grid": false,
+     "board_hi": "A: □   |   B: □□□"
+    }
+   ],
+   "sheet_kind": "observed"
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "8c5111232776",
+  "cost_usd": 0.0143
+ }
+}

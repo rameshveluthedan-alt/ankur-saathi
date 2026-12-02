@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N1.3.2__2",
+ "skill_id": "N1.3.2",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:01:35Z",
+ "content": {
+  "title_hi": "Subtraction cards: a game in pairs",
+  "source": "kit",
+  "materials_hi": [
+   "1 set of sum cards for each pair (12 cards, with the sum on the front and the answer on the back)",
+   "18 pebbles or small sticks for each pair",
+   "1 slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Give each pair a set of cards and 18 pebbles. Write these sums on the front of the cards and the answers on the back: 9 - 4, 12 - 5, 15 - 7, 8 - 3, 11 - 6, 14 - 9, 17 - 8, 10 - 2, 13 - 4, 16 - 7, 18 - 9, 7 - 5.\nTell the children: 'Put the cards face down in a pile. One child picks up the top card and reads the sum. Both of you write the answer on your slates. If you find it hard, count out pebbles and take away that many. Then turn the card over and check the answer. Take turns.'\nEach pair finishes all 12 cards in about 7 minutes.",
+  "extras_hi": [
+   "Shuffle the cards again. This time the children first write the answer on their slates, then check with pebbles. Tell the children: 'Keep the cards you got wrong aside and solve them again at the end.'",
+   "Give each pair 6 new cards with these sums: 14 - 6, 11 - 3, 16 - 8, 13 - 7, 12 - 9, 15 - 6. Tell the children: 'Solve the sums and write the answers on your slates. Then turn the cards over and check.'",
+   "Matching game: give the children 6 answer cards with 8, 6, 9, 5, 4, 7 written on them, and these 6 sum cards: 17 - 9, 13 - 7, 18 - 9, 11 - 6, 12 - 8, 15 - 8. Tell the children: 'Put the right answer card next to each sum card.'"
+  ],
+  "check_hi": "After each sum, turn the card over and check the answer on the back against the answer on the slate. If the answers are different, the pair counts again with pebbles: first put down as many pebbles as the bigger number, then take away as many as the smaller number, and count the pebbles left. In the matching game, the pair checks each pair of cards with pebbles."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "59f813f899c3",
+  "cost_usd": 0.0106
+ }
+}

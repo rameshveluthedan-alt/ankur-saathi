@@ -1,0 +1,46 @@
+{
+ "format": 1,
+ "piece": "independent",
+ "key": "N2.4.3__2",
+ "skill_id": "N2.4.3",
+ "domain_id": "numeracy",
+ "mode": "variant 2",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "0ad34c329e3c",
+ "created": "2026-11-21T06:04:22Z",
+ "content": {
+  "title_hi": "Coin shop: Make-the-amount card game",
+  "source": "kit",
+  "materials_hi": [
+   "Paper coins and notes, one bag for each pair: 10 coins of 1 rupee, 5 coins of 2 rupees, 4 coins of 5 rupees, 3 notes of 10 rupees, 1 note of 20 rupees, 1 note of 50 rupees (make 5 bags for the class)",
+   "Amount cards: 12 cards, each with one amount written on it: 3, 7, 8, 12, 15, 17, 20, 25, 30, 35, 45, 60 rupees",
+   "A slate or notebook for each child"
+  ],
+  "board_hi": "",
+  "core_hi": "Seat the children in pairs and give each pair one bag and a pile of amount cards. Tell the children: 'First take out all the coins and notes from the bag. Look at each coin and note, say its value and put them in separate piles by value: 1, 2, 5, 10, 20, 50.' Then say: 'One child picks a card from the pile. The other child makes that amount with coins and notes. Then both count together and write on the slate which coins you used, like 7 rupees = 5 + 2. Now change turns.' Do these cards first: 3, 7, 8, 12, 15, 20 rupees.",
+  "extras_hi": [
+   "Two ways for the same amount: Tell the children: 'Make each amount in two different ways and write both ways on your slate.' Amounts: 10 rupees, 12 rupees, 15 rupees, 20 rupees. For example, 10 = 5 + 5 and 10 = 2 + 2 + 2 + 2 + 2.",
+   "Fewest coins: Tell the children: 'Make each amount with as few coins and notes as you can, and write how many you used.' Amounts: 17 rupees, 25 rupees, 35 rupees, 45 rupees.",
+   "Shop game: One child is the shopkeeper, the other is the customer. The shopkeeper writes the prices of three things on the slate: pencil 5 rupees, eraser 3 rupees, notebook 20 rupees. Tell the children: 'The customer pays exactly the right money for each thing, not more and not less. The shopkeeper counts and checks that the money is right.' Then the shopkeeper writes two new things with prices of 30 rupees and 60 rupees, and they change turns."
+  ],
+  "check_hi": "After making each amount, the other child in the pair counts the coins and notes again one by one and checks that the total is the same as the amount on the card. If the amount does not match, both together name the coin values again and make the amount again. Both also count again together each addition written on the slate."
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "07626910aff4",
+  "cost_usd": 0.0131
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N3.3.4",
+ "skill_id": "N3.3.4",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:05Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__festival_sweets",
+    "task_hi": "On the board, below the plate of laddoos, write: 'A box has 24 laddoos'. Ask the children: 'How many laddoos will there be in 3 such boxes altogether? Solve 24 × 3 on your slate.' Then ask: 'A plate has 15 jalebis. How many jalebis are there in 6 such plates?' Ask two children why they multiplied the ones first.",
+    "answer_hi": "24 × 3 = 72 laddoos; 15 × 6 = 90 jalebis"
+   },
+   {
+    "setting": "numeracy__train_station",
+    "task_hi": "On the board, below each coach, write: '32 people in each coach'. Ask the children: 'The train has 4 coaches. How many people are sitting in all? Solve 32 × 4 on your slate.' Then ask: 'In another train, one coach has 18 people. How many people are there in 5 such coaches?'",
+    "answer_hi": "32 × 4 = 128 people; 18 × 5 = 90 people"
+   },
+   {
+    "setting": "numeracy__farm_harvest",
+    "task_hi": "On the board, below each sack, write: 'One sack has 26 kilos of wheat'. Ask the children: 'There are 3 such sacks on the bullock cart. How many kilos of wheat are there altogether? Solve 26 × 3 on your slate.' Then ask: 'One sack has 13 kilos of rice. How many kilos are there in 7 such sacks?' Ask two children about the carry.",
+    "answer_hi": "26 × 3 = 78 kilos; 13 × 7 = 91 kilos"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:55Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "3c4524c3ded1",
+  "cost_usd": 0.009
+ }
+}

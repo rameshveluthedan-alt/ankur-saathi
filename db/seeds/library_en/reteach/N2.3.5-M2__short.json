@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "piece": "reteach",
+ "key": "N2.3.5-M2__short",
+ "skill_id": "N2.3.5",
+ "domain_id": "numeracy",
+ "mode": "N2.3.5-M2",
+ "length": "short",
+ "minutes": 7,
+ "model": "claude-opus-5-5",
+ "prompt_version": "e78d1a2d2512",
+ "created": "2026-11-21T06:05:34Z",
+ "content": {
+  "talking_points": {
+   "i_do_hi": "Remind the children in one sentence: 'Yesterday we read the problem and decided whether to add or subtract.' Write on the board: A shop had 52 pens. 27 were sold. How many pens are left? 52 − 27 = 35. Tell the children: 'Look, here in the ones we could not take 7 from 2, so the smaller number was taken from the bigger one. This is the mistake.' Now solve the same problem by borrowing 1 ten: 12 − 7 = 5, 4 − 2 = 2, the answer is 25. Then rub out the wrong working so that only the right working stays on the board, and ask the group one question: 'What will we do if the top number in the ones column is smaller?'",
+   "we_do_hi": "",
+   "you_do_hi": "Tell the children: 'Solve problem 1 on the worksheet now; then finish problems 2 and 3, and then the remaining problems, at your seats.' First, quietly check the notebooks of the children who made a calculation mistake last time, as part of the usual round of the class. If more than a quarter of the children give a wrong answer to the show-me question, show the same step again with sticks before the worksheet."
+  },
+  "cfu": [
+   {
+    "kind": "compute",
+    "question_hi": "Write on the board: A basket had 64 mangoes. 38 were sold. How many are left? 64 − 38",
+    "expected_hi": "26",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "34"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   },
+   {
+    "kind": "spot_error",
+    "question_hi": "Look at the board: 46 + 37 = 73. Right or wrong?",
+    "expected_hi": "Wrong, 83",
+    "listen_for": [
+     {
+      "misconception_id": "N2.3.5-M2",
+      "misconception_name_hi": "Correct operation but cannot compute",
+      "misconception_name_en": "Correct operation but cannot compute",
+      "detect_en": "Operation symbol is correct, but answer is wrong due to carry/borrow errors — diagnose the underlying operation misconception",
+      "wrong_answer_hi": "Right"
+     }
+    ],
+    "shows_hi": "",
+    "grounded": true
+   }
+  ],
+  "prep_hi": [
+   "Write on the board beforehand: A shop had 52 pens. 27 were sold. How many pens are left?",
+   "Each child should have a slate or a notebook page.",
+   "Keep bundles of ten and loose sticks nearby, in case you need to show the step again."
+  ],
+  "worksheet": {
+   "instructions_hi": "Read each problem carefully. Decide whether to add or subtract, then solve in the Tens-Ones box. Write the carry in its place.",
+   "instructions_en": "Read each problem carefully. Decide whether to add or subtract, then solve in the Tens-Ones box. Write the carry in its place.",
+   "required_count": 3,
+   "example_block": {
+    "problem_hi": "A class has 27 boys and 15 girls. How many children are there altogether? 27 + 15 = ___",
+    "answer": "42",
+    "show_pv_grid": true,
+    "pv_columns": 2,
+    "row1_t": "2",
+    "row1_o": "7",
+    "row2_t": "1",
+    "row2_o": "5",
+    "answer_t": "4",
+    "answer_o": "2"
+   },
+   "problems": [
+    {
+     "number": 1,
+     "problem_hi": "Reena had 34 toffees. Her mother gave her 23 more. How many toffees does she have now?",
+     "answer": "57",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 2,
+     "problem_hi": "A garden had 73 flowers. 46 flowers were picked. How many flowers are left?",
+     "answer": "27",
+     "row_type": "grid",
+     "show_pv_grid": true,
+     "pv_columns": 2,
+     "pv_row2": true,
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 3,
+     "problem_hi": "A bag had 38 marbles. 47 more marbles were put in. How many marbles are there now? ___",
+     "answer": "85",
+     "row_type": "plain",
+     "diagnostic_for_misconception": "N2.3.5-M2"
+    },
+    {
+     "number": 4,
+     "problem_hi": "There were 81 birds in a tree. 34 flew away. How many birds are left? ___",
+     "answer": "47",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 5,
+     "problem_hi": "A library had 56 books. 24 more books came. How many books are there now? ___",
+     "answer": "80",
+     "row_type": "plain",
+     "diagnostic_for_misconception": null
+    },
+    {
+     "number": 6,
+     "problem_hi": "A farmer had 62 sheep. He sold 19 sheep. How many sheep does he have now?",
+     "answer": "43",
+     "row_type": null,
+     "answer_type": "wide",
+     "diagnostic_for_misconception": null
+    }
+   ]
+  }
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "afea1537eff7",
+  "cost_usd": 0.0144
+ }
+}

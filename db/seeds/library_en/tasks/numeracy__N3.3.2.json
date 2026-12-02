@@ -1,0 +1,75 @@
+{
+ "format": 1,
+ "piece": "tasks",
+ "key": "numeracy__N3.3.2",
+ "skill_id": "N3.3.2",
+ "domain_id": "numeracy",
+ "mode": "normal",
+ "length": null,
+ "minutes": null,
+ "model": "claude-opus-5-5",
+ "prompt_version": "dc764d165f0f",
+ "created": "2026-11-21T06:30:05Z",
+ "settings": [
+  "numeracy__bangle_stall",
+  "numeracy__bird_watching",
+  "numeracy__building_a_hut",
+  "numeracy__bus_journey",
+  "numeracy__classroom_library",
+  "numeracy__cricket_match",
+  "numeracy__farm_harvest",
+  "numeracy__festival_sweets",
+  "numeracy__fishing_pond",
+  "numeracy__kitchen_and_cooking",
+  "numeracy__kite_making",
+  "numeracy__milk_collection",
+  "numeracy__post_office",
+  "numeracy__rain_and_puddles",
+  "numeracy__school_canteen",
+  "numeracy__school_garden",
+  "numeracy__school_sports_day",
+  "numeracy__shop_counting_stock",
+  "numeracy__tailor_s_shop",
+  "numeracy__train_station",
+  "numeracy__tree_planting",
+  "numeracy__village_fair",
+  "numeracy__village_market",
+  "numeracy__water_from_the_well",
+  "numeracy__wedding_preparations"
+ ],
+ "content": {
+  "tasks": [
+   {
+    "setting": "numeracy__milk_collection",
+    "task_hi": "On the board, write under the first can: 'Milk that came in the morning: 432 litres'. Below it write: 'Sent to the shops: 178 litres'. Ask the children: 'How much milk is left in the dairy now? Solve 432 − 178 on your slate. In the ones we cannot take 8 from 2, so borrow from the tens.' Then ask two children to explain each step of the borrowing.",
+    "answer_hi": "254 litres"
+   },
+   {
+    "setting": "numeracy__train_station",
+    "task_hi": "On the board, write next to the train: 'Passengers in the train: 615'. On the platform write: 'Got down at Rampur station: 247'. Tell the children: 'How many passengers are left in the train now? Solve 615 − 247 on your slate.' After that ask: 'Did you borrow in the ones? In the tens?'",
+    "answer_hi": "368 passengers (borrowing in both the ones and the tens)"
+   },
+   {
+    "setting": "numeracy__farm_harvest",
+    "task_hi": "On the board, write on the first sack: 'Wheat: 503 kg'. Next to the bullock cart write: 'Sold in the market: 265 kg'. Tell the children: 'How much wheat is left? Solve 503 − 265 on your slate. Be careful: the tens column has 0, so you must borrow from the hundreds.' Ask two children how they borrowed.",
+    "answer_hi": "238 kg"
+   }
+  ]
+ },
+ "medium": "en",
+ "review_status": "ai_translated",
+ "reviewed_by": null,
+ "review_notes": null,
+ "checks": {
+  "ok": true,
+  "fatal": []
+ },
+ "translation": {
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "created": "2026-12-02T08:10:56Z",
+  "attempt": "batch (re-applied)",
+  "source_sha": "be07b8c13f13",
+  "cost_usd": 0.0101
+ }
+}
