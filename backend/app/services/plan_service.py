@@ -1423,7 +1423,7 @@ async def _generate_dainik_yojana(
         reteach_competencies=reteach_competencies,
         reteach_groups=decided_groups,
         group_skill_ids={"beginner": beginner_target_id, "progressor": competency_id, "proficient": proficient_comp.id},
-        week_notes=(week_info or {}).get('notes'),
+        week_notes=english_week_note((week_info or {}).get('notes')) if plan_language.is_english() else (week_info or {}).get('notes'),
         intervention_mode=intervention_mode,
         group_skills=group_skills,
         stick_policy=stick_policy,
@@ -1793,6 +1793,10 @@ async def _generate_dainik_yojana(
         for w in left:
             print(f"     - {w}")
         validation_warnings += left
+        n = english_seats(plan_json)               # 'go to your place' (Hindi अपनी जगह): 'your seats' (2 Dec review: 'place' is place value in maths)
+        if n:
+            repaired["English 'seats'"] += n
+        validation_warnings += english_sheet_checks(plan_json)
     # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
     plan_json["_checks"] = plan_checks(validation_warnings, repaired)
     # the plan's length, read by the plan screen's time chip: the time the teacher chose (not the AI's own total_minutes); a recorded sample plan keeps the length it was made for (90 for the six today)
@@ -1880,6 +1884,75 @@ def hindi_left_in_english(plan: dict, limit: int = 12) -> list:
 
     visit(plan, "")
     return found[:limit] + ([f"... and {len(found) - limit} more texts with Hindi in this English-medium plan"] if len(found) > limit else [])
+
+
+# ── An English-medium plan's own wording and sheet checks (2 Dec, the review of the English batch's plans) ──
+_EN_SEATS = ((re.compile(r"\b(at|to|in) (?:its|their) own place\b"), r"\1 their seats"),
+             (re.compile(r"\b(at|to|in) (?:its|their) place\b"), r"\1 their seats"),
+             (re.compile(r"\b(at|to|in) your (?:own )?place\b"), r"\1 your seats"))
+_GIVES_AWAY_EN = re.compile(r"[●○■□▲★]|\b(?:count|dots?|sticks?|pebbles?|circles?|pictures?|draw)\b", re.I)
+
+
+def english_week_note(note):
+    """The state plan's note, for an English-medium class: 'Hindi number names are irregular for teens' (N1.2.3's week) is true of English
+    teens too ('thirteen' says the ones first), so it is said of number names, not of Hindi ones (shown on the plan and given to the model)."""
+    return re.sub(r"\bHindi number names\b", "Number names (11 to 19)", note) if note else note
+
+
+def english_seats(plan: dict) -> int:
+    """'go to your place', 'at its own place' (the Hindi अपनी जगह word for word) become 'your seats', 'their seats': in a maths lesson
+    'place' is place value. Returns how many texts changed."""
+    changed = 0
+
+    def visit(o):
+        nonlocal changed
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if str(k).startswith("_") or k in _NOT_READ:
+                    continue
+                if isinstance(v, str):
+                    new = v
+                    for rx, rep in _EN_SEATS:
+                        new = rx.sub(rep, new)
+                    if new != v:
+                        o[k] = new
+                        changed += 1
+                else:
+                    visit(v)
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                if isinstance(v, str):
+                    new = v
+                    for rx, rep in _EN_SEATS:
+                        new = rx.sub(rep, new)
+                    if new != v:
+                        o[i] = new
+                        changed += 1
+                else:
+                    visit(v)
+
+    visit(plan)
+    return changed
+
+
+def english_sheet_checks(plan: dict) -> list:
+    """Warnings for an English-medium plan's worksheets: an item that names its own answer ('Write the numeral for 3 dots: ● ● ●', answer 3),
+    and problems on one sheet with the same answer (the rule says none; the review found 79 three times in a row)."""
+    from app.services import hindi_numbers as hn
+    issues = []
+    for level, ws, problems in hn._sheets(plan):
+        by_answer = {}
+        for pr in problems:
+            text, ans = str(pr.get("problem_hi") or ""), hn._answer_int(pr)
+            if ans is None:
+                continue
+            by_answer.setdefault(ans, []).append(pr.get("number"))
+            if _GIVES_AWAY_EN.search(text) and not re.search(r"[+×÷−=]", text) and re.search(rf"(?<![\d,.]){ans}(?![\d,]|\.\d)", text):
+                issues.append(f"worksheets.{level} problem {pr.get('number')}: the item states its own answer ({ans})")
+        for ans, nums in by_answer.items():
+            if len(nums) > 1:
+                issues.append(f"worksheets.{level} problems {', '.join(str(x) for x in nums)} have the same answer ({ans})")
+    return issues
 
 
 CHECKS_MAX_WARNINGS = 40

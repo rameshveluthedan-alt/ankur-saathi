@@ -366,9 +366,10 @@ def repair_flash_cards(plan) -> list:
     if plan_language.is_english():              # an English-medium plan (1 Dec): its prep list is in English
         idx = next((i for i, x in enumerate(prep) if re.search(r"\bcards?\b", str(x), re.I) and re.search(r"flash|TLM", str(x), re.I)), None)
         tlm = re.search(r"TLM-\d+", str(prep[idx])) if idx is not None else None
-        lists = "; ".join(f"for the {_GROUP_EN[g]}, {', '.join(str(c) for c in cards)}" for g, cards in by_group.items() if g in _GROUP_EN)
+        lists = "; ".join(f"for the {_GROUP_EN[g]}: {', '.join(str(c) for c in cards)}" for g, cards in by_group.items() if g in _GROUP_EN)
         line = (f"Make flash cards{' (' + tlm.group() + ')' if tlm else ''}: cut thick paper to the size of playing cards. Write the number on one side, "
-                f"and on the other draw that many dots or tens-and-ones pictures. The lesson shows these cards: {lists}. {total} cards in all.")
+                f"and on the other draw that many dots or tens-and-ones pictures. The lesson shows these cards: {lists}. "
+                f"{total} {'card' if total == 1 else 'cards'} in all.")
     else:
         idx = next((i for i, x in enumerate(prep) if "कार्ड" in str(x) and ("फ्लैश" in str(x) or "TLM" in str(x))), None)
         tlm = re.search(r"TLM-\d+", str(prep[idx])) if idx is not None else None

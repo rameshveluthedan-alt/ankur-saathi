@@ -457,7 +457,7 @@ def build_system_prompt(domain_id: Optional[str] = None, cfu: bool = False, medi
         parts.append("\n## RE-TEACH RULES (use them only when YESTERDAY'S FEEDBACK in the context says the teacher decided to RE-TEACH a group)\n" + RETEACH_MAIN_RULES)
         parts.append(_output_schema(domain_id))
         parts.append(ENGLISH_LAST_WORD)
-        return "\n".join(parts)
+        return _english_rules("\n".join(parts))
     parts = [_SYSTEM_ROLE, HINDI_STYLE_SECTION]
     if cfu:
         parts.append(CFU_RULES)
@@ -487,15 +487,32 @@ ENGLISH_STYLE_SECTION = (
     "'Write on the board: ...', 'Ask the children: ...', 'Say each sentence twice.' Never the teacher's first person ('I will write'). "
     "What the children do: 'The children write in their notebooks.' Words said to the children go in quotes; in the anchor, spoken to the "
     "children, use 'we' ('Today we will ...').\n"
-    "- Address a group politely: 'Beginners, please go to your place', 'Progressors, please come to me'. The groups are the Beginners, the "
-    "Progressors and the Proficients.\n"
+    "- Keep the two voices apart in every talking point, the You Do included: words for the children are introduced and quoted (Tell the "
+    "children: 'First solve problems 1 to 3 of the worksheet. If you finish early, do the rest.'), and the teacher's own actions are said to "
+    "the teacher ('Walk around.', 'Visit first the children who ...'). Never 'the teacher visits' or 'show it to the teacher' in the teacher's "
+    "lines: the teacher is 'you'.\n"
+    "- Address a group politely: 'Beginners, please go back to your seats', 'Progressors, please come to me'. Never 'your place' or 'its own "
+    "place' for where children sit ('place' means place value in a maths lesson): 'your seats', 'at their seats'. The groups are the "
+    "Beginners, the Progressors and the Proficients.\n"
+    "- A carry is modelled in the order the child writes it: add the ones, write the ones digit, write the small 1 above the tens, THEN add "
+    "the tens with the carry. Never 'write the carry first', and never write the carry after the tens are added.\n"
+    "- Worksheet instructions speak only of what is on the sheet: no 'Look at the example' unless a problem IS a worked example, no "
+    "'underlined digit' (the sheet cannot underline: name the digit, 'In 67, what is the value of the 6?'), no 'match' unless there is "
+    "something to match. With no printer (Has printer: no) the children copy the sheet from the board into their notebooks: the "
+    "instructions say what to draw ('Draw a Tens | Ones box in your notebook for problems 1 and 2'), never 'the box below', and a blank "
+    "is 'Answer: ___', not '? = ___'.\n"
+    "- An other-groups line sends a group only to work this plan gives it (its worksheet, its own board problems, the number chart): "
+    "never to 'extension problems' the plan does not contain. A group whose teach block is over goes on with its OWN worksheet, at its "
+    "own skill, never back to easier sums.\n"
+    "- The anchor's closing question is a new question (for example 'With ₹100, which two things can we buy?'), not the opening one again.\n"
     "- Write each line once, in its final form: never correct yourself inside a line. Work out an example BEFORE you write it.\n"
     "- An example in a problem must never be an answer on the sheet.\n"
     "- When sorting or comparing objects, 'size' is big or small and 'shape' is round, triangle, square: check that each show-me question's "
     "expected answer follows the rule the question names.\n"
     "- Use 'independent practice' for the work a group does on its own.\n"
     "- Where a rule in these instructions quotes Hindi wording or a Hindi example, write its plain English meaning instead "
-    "(for example 'पहले वर्कशीट के सवाल 1 से 3 हल करें' becomes 'First solve problems 1 to 3 of the worksheet', 'अगली कक्षा में' becomes 'in the next class').\n")
+    "(for example 'पहले वर्कशीट के सवाल 1 से 3 हल करें' becomes \"Tell the children: 'First solve problems 1 to 3 of the worksheet.'\", "
+    "'अगली कक्षा में' becomes 'in the next class').\n")
 
 ENGLISH_LAST_WORD = ("\n## LANGUAGE, ONCE MORE\nThis is an ENGLISH-MEDIUM class. Every text value in the JSON is in English, the *_hi fields included. "
                      "The context you are given has Hindi names and Hindi templates: use their meaning, write it in English.\n")
@@ -510,6 +527,18 @@ _EN_PROMPT_SWAPS = (
     # an observed task's kit TLM (2 Dec, the English batch: 14 kit names left in Hindi, «संख्या चार्ट 1-100»): by the English name the TLM list now gives
     ("the TLM(s) from the TLM list above that fit this task, by their Hindi name", "the TLM(s) from the TLM list above that fit this task, by their English name as the list gives it"),
 )
+# the English system prompt's output rules (2 Dec, the review of the English plans: 'at its own place', अपनी जगह, read as place value;
+# 'the teacher visits FIRST' copied as third person into the teacher's lines)
+_EN_SYSTEM_SWAPS = (
+    ("say that the group finishes the rest at its own place in the next block", "say that the group finishes the rest at their seats in the next block"),
+    ("In you_do_hi the teacher visits FIRST the children who made the mistake", "In you_do_hi you (the teacher) visit FIRST the children who made the mistake"),
+)
+
+
+def _english_rules(text: str) -> str:
+    for old, new in _EN_SYSTEM_SWAPS:
+        text = text.replace(old, new)
+    return text
 
 
 def _english_medium_section(ctx: "OrchestrationContext") -> str:
@@ -522,8 +551,12 @@ def _english_medium_section(ctx: "OrchestrationContext") -> str:
         lines.append(f"- {label}: {comp.id}, {getattr(comp, 'name_en', '') or comp.name_hi}")
     lines.append("The mistakes and templates above may be in Hindi: use their meaning, in English.")
     # 2 Dec, the English batch: 26 back-up items such as 'Count 7 pebbles. How many?' (answer 7): the rule's only example was Hindi
-    lines.append("A worksheet item never states its own answer: not 'Count 7 pebbles. How many?' or 'Draw 6 circles. How many are there?', but "
-                 "'Count the pebbles your teacher gives you. How many?' (the number goes only in \"answer\" and, for an observed task, in the materials).")
+    lines.append("A worksheet item never states its own answer: not 'Count 7 pebbles. How many?', 'Draw 6 circles. How many are there?' or "
+                 "'Write the numeral for 3 dots: ● ● ●', but 'Count the pebbles your teacher gives you. How many?' or 'Count the dots and write "
+                 "the numeral: ● ● ●' (the number goes only in \"answer\" and, for an observed task, in the materials).")
+    # 2 Dec, the review of the English plans: a show-me question whose listed wrong answer no child could give to it (asked 8 + 7, listening for 515)
+    lines.append("Each show-me question's listen_for wrong answer must be one a child could give to THAT question as asked: to hear 515 "
+                 "(the full ones sum written in), ask for the whole sum 38 + 27, not only the ones.")
     return "\n".join(lines) + "\n"
 
 

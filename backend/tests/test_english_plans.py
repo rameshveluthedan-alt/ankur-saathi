@@ -61,7 +61,40 @@ hi_sys, en_sys = orchestrate.build_system_prompt("numeracy", cfu=True), orchestr
 check("Hindi medium: the system prompt is the one it always was (rule 5 in Hindi, the Hindi style)", orchestrate._RULE_5_HI in hi_sys and "HINDI STYLE" in hi_sys and "ENGLISH STYLE" not in hi_sys)
 check("English medium: rule 5 says English medium and that the _hi fields are written in English", orchestrate._RULE_5_EN in en_sys and orchestrate._RULE_5_HI not in en_sys)
 check("English medium: the English style replaces the Hindi style (and its Hindi tone rules)", "ENGLISH STYLE" in en_sys and "HINDI STYLE" not in en_sys)
-check("English medium: the same output format and show-me rules", orchestrate._output_schema("numeracy") in en_sys and orchestrate.CFU_RULES in en_sys)
+check("English medium: the same output format and show-me rules", orchestrate._english_rules(orchestrate._output_schema("numeracy")) in en_sys and orchestrate.CFU_RULES in en_sys)
+# 2 Dec, the review of the English plans
+check("English medium: every system-prompt swap finds its Hindi-prompt text (and the Hindi prompt keeps it)",
+      all(o in hi_sys and o not in en_sys and n in en_sys for o, n in orchestrate._EN_SYSTEM_SWAPS), [o[:40] for o, n in orchestrate._EN_SYSTEM_SWAPS if o not in hi_sys or n not in en_sys])
+check("English medium: 'your seats', never 'your place'; the two voices; the carry order; no-printer sheet instructions; other groups only to real work",
+      "go back to your seats" in en_sys and "go to your place" not in en_sys and "Tell the children: 'First solve problems 1 to 3" in en_sys
+      and "write the small 1 above the tens, THEN add" in en_sys and "Draw a Tens | Ones box in your notebook" in en_sys and "'extension problems'" in en_sys)
+check("Hindi medium: none of these English rules", "your seats" not in hi_sys and "small 1 above the tens, THEN" not in hi_sys)
+
+print("the English plan's own wording and sheet checks (no database)")
+p = {"rotation_schedule": {"blocks": [{"type": "transition", "script_hi": "Beginners, please take your notebooks to your place. Progressors, come to me."},
+                                      {"type": "teach", "teach_group": "beginner", "other_groups_hi": "The group finishes at its own place in the next block.",
+                                       "talking_points": {"we_do_hi": "Help children who start from the wrong place. Write 5 in the ones place."}}]},
+     "prep_hi": ["Go to your own place."], "_checks": {"x": "to your place"}}
+n = plan_service.english_seats(p)
+b = p["rotation_schedule"]["blocks"]
+check("seats: 'your place' / 'its own place' become 'your seats' / 'their seats'", n == 3 and "to your seats." in b[0]["script_hi"]
+      and "at their seats in the next" in b[1]["other_groups_hi"] and p["prep_hi"] == ["Go to your seats."], (n, b, p["prep_hi"]))
+check("seats: 'the wrong place', 'the ones place' and the app's own data are left alone", b[1]["talking_points"]["we_do_hi"].endswith("the wrong place. Write 5 in the ones place.")
+      and p["_checks"]["x"] == "to your place")
+ws = {"worksheets": {"beginner": {"problems": [
+    {"number": 1, "problem_hi": "Write the numeral for 3 dots: ● ● ●", "answer": "3"},
+    {"number": 2, "problem_hi": "Count the dots and write the numeral: ● ● ● ● ●", "answer": "5"},
+    {"number": 3, "problem_hi": "46 + 33 = ___", "answer": "79"},
+    {"number": 4, "problem_hi": "51 + 28 = ___", "answer": "79"},
+    {"number": 5, "problem_hi": "Which is bigger, 45 or 54?", "answer": "54"},
+    {"number": 6, "problem_hi": "Count 13 sticks and 1 more. How many?", "answer": "14"}]}}}
+w = plan_service.english_sheet_checks(ws)
+check("sheet: 'Write the numeral for 3 dots' names its own answer; 'Count the dots' does not; a comparison is not flagged",
+      any("problem 1: the item states its own answer (3)" in x for x in w) and not any("problem 2" in x or "problem 5" in x or "problem 6:" in x for x in w), w)
+check("sheet: problems with the same answer are named", any("problems 3, 4 have the same answer (79)" in x for x in w), w)
+check("state plan note: 'Hindi number names' is said of number names in an English plan",
+      plan_service.english_week_note("Hindi number names are irregular for teens — explicit teaching needed.") == "Number names (11 to 19) are irregular for teens — explicit teaching needed."
+      and plan_service.english_week_note(None) is None)
 check("English medium: the system prompt is fixed text too (cached between plans)", en_sys == orchestrate.build_system_prompt("numeracy", cfu=True, medium="en"))
 
 
@@ -87,7 +120,8 @@ async def main():
         # 2 Dec, the English batch: kit names left in Hindi on the observed sheets, and items such as 'Count 7 pebbles. How many?'
         check("the TLM list gives English names (TLM-001 Bundling sticks, not बंडल की छड़ियाँ)", "- TLM-001: Bundling sticks (" in user and "- TLM-001: बंडल" not in user)
         check("an observed task's kit TLM is asked for by its English name", any("by their Hindi name" in o and "by their English name" in n for o, n in orchestrate._EN_PROMPT_SWAPS))
-        check("the no-give-away rule has an English example", "'Count 7 pebbles. How many?'" in user)
+        check("the no-give-away rule has an English example", "'Count 7 pebbles. How many?'" in user and "'Write the numeral for 3 dots: ● ● ●'" in user)
+        check("the show-me rule: a listed wrong answer must fit the question as asked", "one a child could give to THAT question as asked" in user)
         check("the plan records its medium", r["plan"].get("medium") == "en")
         w = r["validation_warnings"]
         check("the Hindi the fake model wrote is named in the warnings (an English plan must not carry it)", any("Hindi in an English-medium plan" in x for x in w), w[:3])

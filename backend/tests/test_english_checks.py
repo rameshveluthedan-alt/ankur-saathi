@@ -105,7 +105,10 @@ with plan_language.using("en"):
     check("cards: read from the English lesson", "23, 47, 58, 61" in line0 and "305" in line0, line0)
     check("cards: the line is English, keeps the TLM code", line0.startswith("Make flash cards (TLM-007)") and "6 cards in all" not in line0 and "5 cards in all" in line0, line0)
     check("cards: no Hindi in the line", not plan_language._DEVANAGARI.search(line0))
-    check("cards: by group, the explanation's 2 and 3 are not cards", "for the Beginners, 23, 47, 58, 61; for the Progressors, 305." in line0, line0)
+    check("cards: by group, the explanation's 2 and 3 are not cards", "for the Beginners: 23, 47, 58, 61; for the Progressors: 305." in line0, line0)
+    one = {"rotation_schedule": {"blocks": [{"type": "teach", "teach_group": "beginner", "talking_points": {"i_do_hi": "Hold up the card 5 and ask its name."}}]}, "prep_hi": []}
+    hindi_numbers.repair_flash_cards(one)
+    check("cards: one card is '1 card in all' (2 Dec review: '5. 1 cards in all')", one["prep_hi"] and one["prep_hi"][0].endswith("for the Beginners: 5. 1 card in all."), one["prep_hi"])
     check("cards: repair_place_value runs for English (repeats + cards)", isinstance(hindi_numbers.repair_place_value(plan), list))
 
     # an observed task's materials named in the You Do (2 Dec: 'Pebbles' was not found in 'give each pair 20 pebbles': 8 false warnings in the English library)
