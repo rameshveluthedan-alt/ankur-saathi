@@ -16625,6 +16625,7 @@
   "N2.3.2-M2__short": {
    "cost_usd": 0.0342,
    "domain_id": "numeracy",
+   "edited": "2 Dec 2026: the prep line put the carry box above the ones; the carry is written above the tens (found in the English review). For the education lead's review.",
    "fatal": [],
    "kind": "reteach",
    "length": "short",
@@ -16723,6 +16724,7 @@
   "N2.3.2__1": {
    "cost_usd": 0.0249,
    "domain_id": "numeracy",
+   "edited": "2 Dec 2026: the answer row had 13 answers for 14 sums (one 83 of Part 3 missing); added (found in the English review). For the education lead's review.",
    "fatal": [],
    "kind": "independent",
    "length": null,

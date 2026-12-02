@@ -48,7 +48,7 @@
    }
   ],
   "prep_hi": [
-   "बोर्ड पर दहाई-इकाई का बॉक्स बनाकर रखें, जिसमें इकाई के ऊपर हासिल की छोटी जगह हो।",
+   "बोर्ड पर दहाई-इकाई का बॉक्स बनाकर रखें, जिसमें दहाई के ऊपर हासिल की छोटी जगह हो।",
    "हर बच्चे के पास स्लेट या कॉपी का एक पन्ना हो।"
   ],
   "worksheet": {
@@ -136,5 +136,5 @@
  "cost_usd": 0.0342,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "2 Dec 2026: the prep line put the carry box above the ones; the carry is written above the tens (found in the English review). For the education lead's review."
 }

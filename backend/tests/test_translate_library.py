@@ -46,6 +46,8 @@ hindi = {"a": "बोर्ड पर 34 + 28 = 62 लिखें", "b": "५ �
 check("checks: a good reply passes", tl.check_strings(hindi, {"a": "Write 34 + 28 = 62 on the board", "b": "5 mangoes"}) == [])
 r = tl.check_strings(hindi, {"a": "Write 34 + 28 on the board", "b": "5 मैंगो"})
 check("checks: a lost number and Hindi left are caught", any("numbers lost" in x and "62" in x for x in r) and any("Hindi left" in x for x in r), r)
+check("checks: '10-10 के बंडल' is one 10 ('bundles of 10 each')", tl.check_strings({"p": "8 बंडल (10-10 के) और 13 खुली छड़ियाँ"}, {"p": "8 bundles (of 10 each) and 13 loose sticks"}) == [])
+check("checks: a real range keeps both numbers", tl.check_strings({"p": "सवाल 1-3 हल करें"}, {"p": "Solve questions 1 to"}) != [])
 check("checks: Devanagari digits count as numbers", tl.check_strings({"b": "५ आम"}, {"b": "five mangoes"}) != [])
 check("checks: a missing and an added path", any("missing" in x for x in tl.check_strings(hindi, {"a": "34 28 62", "c": "x"})) and any("added" in x for x in tl.check_strings(hindi, {"a": "34 28 62", "b": "5", "c": "x"})))
 check("checks: a reply that is not an object", tl.check_strings(hindi, ["x"]) != [])
@@ -152,6 +154,14 @@ async def run_batch():
         check("batch: the Hindi library is untouched", not any(str(tl.SRC) in str(f) for f in files))
         rc = tl.recheck(man, log=lambda *a: None)
         check("recheck: every English piece still ok", rc.get("ok") == n, rc)
+        # reapply: the batch replies again (no call); the one that lost a number keeps its retry's English
+        before = json.loads((tl.OUT / man["pieces"][broken_key]["kind"] / f"{broken_key}.json").read_text(encoding="utf-8"))
+        calls_before, cost_before = len(msgs.calls), sum(p["cost_usd"] for p in man["pieces"].values())
+        ra = await tl.reapply(man, "msgbatch_test", "sk-test", http=http, log=lambda *a: None)
+        after = json.loads((tl.OUT / man["pieces"][broken_key]["kind"] / f"{broken_key}.json").read_text(encoding="utf-8"))
+        check("reapply: the good replies applied again, the failing one kept as it was, no call, no cost",
+              ra.get("ok") == n - 1 and ra.get("kept as it was") == 1 and len(msgs.calls) == calls_before and before["content"] == after["content"]
+              and abs(sum(p["cost_usd"] for p in man["pieces"].values()) - cost_before) < 1e-9, ra)
 
 
 asyncio.run(run_batch())

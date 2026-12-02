@@ -14,6 +14,8 @@ in the piece, and every number of each Hindi string is in its English. A piece t
     # half price (Message Batches), REAL and billed, only with the project lead's OK:
     AI_ENABLED=true venv/Scripts/python.exe ../scripts/translate_library.py --env-file .env submit --skills N2.3.2 --max-usd 1
     AI_ENABLED=true venv/Scripts/python.exe ../scripts/translate_library.py --env-file .env collect --max-usd 1      # again until every batch has ended
+    # a collected batch's replies again under corrected checks (no call, no cost):
+    venv/Scripts/python.exe ../scripts/translate_library.py --env-file .env reapply --batch msgbatch_...
     # the checks again on every English piece (no AI):
     venv/Scripts/python.exe ../scripts/translate_library.py --env-file .env recheck
 
@@ -58,12 +60,13 @@ You get a JSON object: {piece key: {path: Hindi text}}. Reply with JSON only, th
 Rules:
 - Simple Indian English that a Grade 1-3 child and a busy teacher understand: short sentences, everyday words, Indian contexts (rupees and ₹, mangoes, rotis, a bus stop, a village market).
 - Keep every number, sum and symbol exactly as written (34 + 28 = 62, ₹10, 1-5, TLM-007). Numbers stay as digits.
-- The teacher's lines are short polite instructions to the teacher: 'Write on the board: ...', 'Ask the children: ...', 'Say each sentence twice.' Never the teacher's first person ('I will write'). A note that is not in quotes is about the class, in the third person ('The children finish the rest later at their places.'). In words spoken to the children, use 'we' ('Today we will ...').
+- The teacher's lines are short polite instructions to the teacher: 'Write on the board: ...', 'Ask the children: ...', 'Say each sentence twice.' Never the teacher's first person ('I will write'). A note that is not in quotes is about the class, in the third person ('The children finish the rest later at their seats.'). In words spoken to the children, use 'we' ('Today we will ...').
 - The groups are the Beginners, the Progressors and the Proficients. Address a group politely: 'Progressors, please come to me.'
 - Keep WHERE each thing is written or done exactly as in the Hindi: on the board, in the notebook, on the slate, on the worksheet. 'Copy the sums from the board into your notebook' must never read as writing on the board.
 - Use ONE name for each thing, the same in every text: the ones column, the tens column, the hundreds column (इकाई / दहाई / सैकड़ा, and their खाना), the tens-ones box (the drawn place-value box), the carry (हासिल), the answer row (the line of answers on the board that children check against: उत्तर मिलाने वाली पंक्ति, उत्तर मिलाने के लिए), the word problem (शब्द-सवाल), Part 1, Part 2 (भाग).
 - Prefer the simplest word: 'altogether' or 'in all' (not 'in total'), 'another basket' (not 'the second basket' when it means another one), 'write the numbers one below the other' (not 'write the sum one below the other'), 'write the answer with its unit: 83 mangoes'.
 - Maths words: दहाई = tens, इकाई = ones, सैकड़ा = hundreds, हासिल = carry, उधार = borrow, जोड़ = add / addition, घटाना = subtract, योग = sum / total, अंतर = difference, गुणा = multiply, भाग (in a sum) = divide, तीली / छड़ी = stick, बंडल = bundle, स्वतंत्र अभ्यास = independent practice, सही / गलत = right / wrong.
+- Never translate a Hindi idiom word for word: write what an Indian English-medium teacher would say. अपनी जगह पर = at their seats (at your seats); पक्का करना = practise / make sure; दहाई आगे जाती है, हासिल जाता है = one ten is carried to the tens column; सामान्य चक्कर = the usual round of the class.
 - Words in quotes are what is said or written for the children: translate them as the children would hear or read them.
 - Keep the meaning and the steps exactly; do not add explanations or examples, and do not fix the content: translate what is there.
 - Inside a text never use the double quote character ("): use single quotes (' ') to quote. No Hindi and no Devanagari letter anywhere in the reply."""
@@ -110,6 +113,12 @@ def set_path(obj, path: str, value) -> None:
     obj[steps[-1]] = value
 
 
+def _one_each(text: str) -> str:
+    """Hindi says 'ten each' by repeating the number: '10-10 के बंडल' is 'bundles of 10 each' in English, ONE 10 (the N2.3.2 trial, 2 Dec: the
+    check counted two, failed two right translations, and one retry kept '10-10' to pass)."""
+    return re.sub(r"(?<![\d.])(\d+)\s*-\s*\1(?![\d.])", r"\1", text)
+
+
 def check_strings(hindi: dict, english) -> list:
     """The reasons a reply for ONE piece is not usable (empty = fine): the same paths, no Hindi left, every number kept."""
     if not isinstance(english, dict):
@@ -129,7 +138,7 @@ def check_strings(hindi: dict, english) -> list:
             continue
         if DEV.search(e):
             out.append(f"{p}: Hindi left: {''.join(DEV.findall(e))[:20]}")
-        lost = collections.Counter(NUM.findall(h.translate(DEV_DIGITS))) - collections.Counter(NUM.findall(e))
+        lost = collections.Counter(NUM.findall(_one_each(h.translate(DEV_DIGITS)))) - collections.Counter(NUM.findall(e))
         if lost:
             out.append(f"{p}: numbers lost: {dict(lost)}")
     return out
@@ -410,6 +419,48 @@ async def collect(db, man, api_key, max_usd, http=None, anthropic_client=None, l
     return dict(counts)
 
 
+async def reapply(man, batch_id, api_key, http=None, log=print) -> dict:
+    """The replies of a batch already collected, put back under the CURRENT checks (after a check is corrected): no call, no cost. A piece takes
+    its batch reply only when that reply passes now; otherwise it keeps what it has (a retry's English, or its failure)."""
+    import httpx
+    b = next((x for x in man["batches"] if x["id"] == batch_id), None)
+    if b is None:
+        log(f"No batch {batch_id} in the English manifest.")
+        return {}
+    src = {pc[0]: pc for pc in source_pieces()}
+    client = http or httpx.AsyncClient(timeout=300)
+    counts = collections.Counter()
+    try:
+        info = (await client.get(f"{API}/{batch_id}", headers=_headers(api_key))).json()
+        res = await client.get(info["results_url"], headers=_headers(api_key))
+        for line in res.text.splitlines():
+            if not line.strip():
+                continue
+            item = json.loads(line)
+            result = item.get("result") or {}
+            data = parse_reply(_text_of(result["message"].get("content"))) if result.get("type") == "succeeded" else None
+            for key in b["map"].get(item.get("custom_id")) or []:
+                if key not in src:
+                    continue
+                _k, kind, _s, path = src[key]
+                english = (data or {}).get(key)
+                rec = json.loads(path.read_text(encoding="utf-8"))
+                hindi = strings_of(rec["content"])
+                reasons = check_strings(hindi, english)
+                if not reasons:
+                    reasons = english_piece(rec, {p: e for p, e in english.items() if p in hindi})[1]
+                if reasons:
+                    counts["kept as it was"] += 1
+                    continue
+                counts[write_result(man, key, kind, path, english, 0.0, "batch (re-applied)")] += 1
+        save_manifest(man)
+    finally:
+        if http is None:
+            await client.aclose()
+    log(f"Re-applied batch {batch_id}: {dict(counts)}")
+    return dict(counts)
+
+
 def recheck(man, log=print) -> dict:
     """The checks again on every English piece against its Hindi source (no AI); a changed Hindi piece is marked 'stale'."""
     src = {pc[0]: pc for pc in source_pieces()}
@@ -432,7 +483,8 @@ async def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     import anchor_common as ac
     ac.add_db_args(ap)
-    ap.add_argument("command", choices=("plan", "submit", "collect", "recheck"))
+    ap.add_argument("command", choices=("plan", "submit", "collect", "reapply", "recheck"))
+    ap.add_argument("--batch", help="reapply: the batch id")
     ap.add_argument("--skills", help="comma-separated skill ids (default: every maths skill)")
     ap.add_argument("--max-usd", type=float, default=1.0)
     ap.add_argument("--redo", action="store_true", help="translate again even if 'ok'")
@@ -453,6 +505,9 @@ async def main():
     s = get_settings()
     if not s.anthropic_api_key or s.anthropic_api_key.startswith("sk-dummy") or s.anthropic_api_key == "dummy":
         sys.exit("No real API key in this environment: nothing sent (use 'plan' to see what would be).")
+    if args.command == "reapply":                        # reads a batch's results: no call, no cost, no meter
+        await reapply(man, args.batch, s.anthropic_api_key)
+        return
     db = await ac.connect(args)
     try:
         ai_budget.operator_mode(True)
