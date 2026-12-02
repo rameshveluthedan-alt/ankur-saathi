@@ -507,6 +507,8 @@ _EN_PROMPT_SWAPS = (
     ("Rotation chart, transition scripts (Hindi), independent station activities", "Rotation chart, transition scripts (English), independent station activities"),
     ("**Has printer:** हाँ", "**Has printer:** yes"),
     ("**Has printer:** नहीं (board-copy mode)", "**Has printer:** no (board-copy mode)"),
+    # an observed task's kit TLM (2 Dec, the English batch: 14 kit names left in Hindi, «संख्या चार्ट 1-100»): by the English name the TLM list now gives
+    ("the TLM(s) from the TLM list above that fit this task, by their Hindi name", "the TLM(s) from the TLM list above that fit this task, by their English name as the list gives it"),
 )
 
 
@@ -518,8 +520,19 @@ def _english_medium_section(ctx: "OrchestrationContext") -> str:
     for label, g in (("Beginners", ctx.beginner), ("Progressors", ctx.progressor), ("Proficients", ctx.proficient)):
         comp = g.target_competency
         lines.append(f"- {label}: {comp.id}, {getattr(comp, 'name_en', '') or comp.name_hi}")
-    lines.append("The mistakes, templates and TLM names above may be in Hindi: use their meaning, in English.")
+    lines.append("The mistakes and templates above may be in Hindi: use their meaning, in English.")
+    # 2 Dec, the English batch: 26 back-up items such as 'Count 7 pebbles. How many?' (answer 7): the rule's only example was Hindi
+    lines.append("A worksheet item never states its own answer: not 'Count 7 pebbles. How many?' or 'Draw 6 circles. How many are there?', but "
+                 "'Count the pebbles your teacher gives you. How many?' (the number goes only in \"answer\" and, for an observed task, in the materials).")
     return "\n".join(lines) + "\n"
+
+
+def _english_tlm_names(prompt: str, ctx: "OrchestrationContext") -> str:
+    """An English-medium prompt's TLM list gives each TLM its English name (the Hindi prompt keeps the Hindi one)."""
+    for t in ctx.available_tlms:
+        if getattr(t, "name_en", ""):
+            prompt = prompt.replace(f"- {t.id}: {t.name_hi} (", f"- {t.id}: {t.name_en} (")
+    return prompt
 
 
 HINDI_STYLE_SECTION = (
@@ -1087,6 +1100,7 @@ Return ONE JSON object in the OUTPUT FORMAT given in the system instructions, fo
     if ctx.medium == "en":                      # an English-medium class (1 Dec): three phrases say English, and the skills by their English names; a Hindi prompt is unchanged
         for old, new in _EN_PROMPT_SWAPS:
             prompt = prompt.replace(old, new)
+        prompt = _english_tlm_names(prompt, ctx)
         prompt += _english_medium_section(ctx)
     return prompt
 

@@ -84,6 +84,10 @@ async def main():
               and not re.search(r"- Progressors: N2\.3\.2, [ऀ-ॿ]", user), user[-700:])
         check("...and its 'Hindi narration' / 'Hindi talking points' / 'transition scripts (Hindi)' say English",
               "English narration" in user and "English talking points" in user and "transition scripts (English)" in user and "Hindi narration" not in user)
+        # 2 Dec, the English batch: kit names left in Hindi on the observed sheets, and items such as 'Count 7 pebbles. How many?'
+        check("the TLM list gives English names (TLM-001 Bundling sticks, not बंडल की छड़ियाँ)", "- TLM-001: Bundling sticks (" in user and "- TLM-001: बंडल" not in user)
+        check("an observed task's kit TLM is asked for by its English name", any("by their Hindi name" in o and "by their English name" in n for o, n in orchestrate._EN_PROMPT_SWAPS))
+        check("the no-give-away rule has an English example", "'Count 7 pebbles. How many?'" in user)
         check("the plan records its medium", r["plan"].get("medium") == "en")
         w = r["validation_warnings"]
         check("the Hindi the fake model wrote is named in the warnings (an English plan must not carry it)", any("Hindi in an English-medium plan" in x for x in w), w[:3])
