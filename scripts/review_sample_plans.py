@@ -28,6 +28,7 @@ import argparse
 import copy
 import html
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -67,9 +68,12 @@ def sign_plan(plan: dict, by: str, today: str) -> dict:
     return out
 
 
+_ENGLISH = False          # the page being rendered is an English-medium plan's (2 Dec): its _hi fields hold English, and no Hindi pass applies
+
+
 def _label(key: str) -> str:
     k = str(key)
-    for suffix, text in (("_hi", " (Hindi)"), ("_en", " (English)")):
+    for suffix, text in (("_hi", "" if _ENGLISH else " (Hindi)"), ("_en", " (English)")):
         if k.endswith(suffix):
             return k[: -len(suffix)].replace("_", " ") + text
     return k.replace("_", " ")
@@ -88,6 +92,10 @@ def as_teacher_sees(plan: dict):
     return shown, n
 
 
+def _lang() -> str:
+    return "en" if _ENGLISH else "hi"
+
+
 def _empty(v) -> bool:
     return v is None or v == "" or v == [] or v == {}
 
@@ -100,17 +108,49 @@ def _node(value, key=None) -> str:
         return f"{head}<ul>" + "".join(f"<li>{_node(v, k)}</li>" for k, v in value.items() if not _empty(v)) + "</ul>"
     if isinstance(value, list):
         if all(not isinstance(v, (dict, list)) for v in value):
-            return f"{head}<ul>" + "".join(f'<li><span lang="hi">{esc(str(v))}</span></li>' for v in value if not _empty(v)) + "</ul>"
+            return f"{head}<ul>" + "".join(f'<li><span lang="{_lang()}">{esc(str(v))}</span></li>' for v in value if not _empty(v)) + "</ul>"
         return f"{head}<ol>" + "".join(f"<li>{_node(v)}</li>" for v in value if not _empty(v)) + "</ol>"
-    body = f'<span lang="hi">{esc("" if value is None else str(value))}</span>'
+    body = f'<span lang="{_lang()}">{esc("" if value is None else str(value))}</span>'
     return f"{head}: {body}" if key is not None else body
 
 
 def render_sheet(plan: dict, skill: str, today: str = "") -> str:
-    """One readable page for a recorded plan: its warnings first, then every part in the order a teacher meets it, then what to do after reading."""
+    """One readable page for a recorded plan: its warnings first, then every part in the order a teacher meets it, then what to do after reading.
+    An English-medium plan (plan['medium'] == 'en', the English batch of 2 Dec) gets a page in its own terms: no '(Hindi)' labels, no polite-Hindi pass,
+    the English to judge, and nothing to sign (English plans are not kept as recorded plans)."""
+    global _ENGLISH
+    if plan.get("medium") == "en":
+        _ENGLISH = True
+        try:
+            return _render_english(plan, skill, today)
+        finally:
+            _ENGLISH = False
+    return _render(plan, skill, today)
+
+
+def _render_english(plan: dict, skill: str, today: str) -> str:
+    page = _render(plan, skill, today, shown=plan)
+    swaps = (
+        (f"Review: recorded plan {html.escape(skill)}", f"Review: English-medium plan {html.escape(skill)}"),
+        (f"<h1>Recorded plan {html.escape(skill)}: for a reader</h1>", f"<h1>English-medium plan {html.escape(skill)}: for a reader</h1>"),
+        ("<p class='note'>The polite-Hindi pass could not be loaded: this is the recorded text as it is.</p>",
+         "<p class='note'>An <b>English-medium</b> plan, as a teacher will see it (after the app's own repairs and checks).</p>"),
+        ("not whether the Hindi is natural", "not whether the English is natural"),
+        ("<li><b>The Hindi</b> is natural and polite, as a teacher would really say it to children of this age (not translated-sounding, not too difficult).</li>",
+         "<li><b>The English</b> is simple and natural, as a teacher in an English-medium class in India would say it to children of this age (short sentences, no difficult words).</li>"),
+        ("suit a village classroom", "suit the classroom"),
+    )
+    for old, new in swaps:
+        page = page.replace(old, new)
+    page = re.sub(r"<h2>When you have read it</h2>.*?</div>", "<h2>When you have read it</h2><p>Say what to change, and where. English plans are not kept "
+                  "as recorded plans, so there is nothing to sign.</p></div>", page, count=1, flags=re.S)
+    return page.replace("lang='hi'", "lang='en'")
+
+
+def _render(plan: dict, skill: str, today: str = "", shown=None) -> str:
     esc = html.escape
     warnings = plan.get("_recorded_warnings") or []
-    shown, n_changed = as_teacher_sees(plan)
+    shown, n_changed = (shown, None) if shown is not None else as_teacher_sees(plan)
     sections = []
     keys = [k for k in ORDER if k in shown] + [k for k in shown if k not in ORDER and not str(k).startswith("_")]
     for k in keys:
