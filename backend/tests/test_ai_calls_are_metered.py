@@ -39,7 +39,8 @@ def functions(path):
 
 # 1. where the app calls the AI at all
 allowed = {"backend/app/services/plan_service.py", "backend/app/services/review_service.py", "prompts/orchestrate.py",
-           "scripts/generate_library.py"}      # the block-library generator: every call goes through ai_budget.record (kind 'library')
+           "scripts/generate_library.py",      # the block-library generator: every call goes through ai_budget.record (kind 'library')
+           "scripts/translate_library.py"}     # the library in English (2 Dec): the retry call and every batch reply metered (kind 'library'), checked below
 for base in ("backend/app", "prompts", "scripts"):
     for path in sorted((ROOT / base).rglob("*.py")):
         rel = str(path.relative_to(ROOT)).replace("\\", "/")
@@ -58,6 +59,12 @@ rep = plan["repair_stick_overflows"]
 creates, guards, recs = line_of(rep, "messages.create"), line_of(rep, "ai_budget.guard"), line_of(rep, "ai_budget.record_ctx")
 if not (creates and guards and recs and min(guards) < min(creates) < min(recs)):
     failures.append("repair_stick_overflows must call ai_budget.guard before messages.create and ai_budget.record_ctx after it")
+
+tr = functions(ROOT / "scripts/translate_library.py")
+creates, recs = line_of(tr["retry_one"], "messages.create"), line_of(tr["retry_one"], "ai_budget.record")
+if not (creates and recs and min(creates) < min(recs) and line_of(tr["collect"], "ai_budget.record")
+        and line_of(tr["main"], "ai_budget.check")):
+    failures.append("translate_library: main must call ai_budget.check, retry_one must meter right after messages.create, and collect must meter each batch reply")
 
 review = functions(ROOT / "backend/app/services/review_service.py")
 cv = review["call_vision"]
