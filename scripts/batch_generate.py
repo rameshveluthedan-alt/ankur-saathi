@@ -10,6 +10,11 @@ and gives the evaluation numbers for the deck.
     python scripts/batch_generate.py                                 # all 101 skills (about 2 hours, about $13)
     python scripts/batch_generate.py --only N2.3.2,L2.6.1 --redo     # run named skills again
     python scripts/batch_generate.py --stub --limit 4 --yes          # a dry run with a FAKE model: no key, no cost
+    python scripts/batch_generate.py --medium en --only N1.2.3,N2.3.2   # ENGLISH-medium maths plans (the Chennai pilot, Dec 2026)
+
+--medium en sets the test teacher's class to English medium for the run and puts it back afterwards. Only maths skills are run
+(Hindi literacy is Hindi for every class); the report is docs/batch/batch_results_en.csv and the plans go to docs/batch/plans_en.
+An English plan with Hindi left in it carries the warning 'hindi_left_in_english'. No recorded samples are saved (they are Hindi).
 
 It uses backend/.env (your ANTHROPIC_API_KEY and DATABASE_URL), so it spends YOUR credits. It asks before it starts,
 stops when the estimated spend reaches --max-cost, and can be interrupted and resumed: skills already recorded as ok are skipped.
@@ -56,6 +61,25 @@ def domain_of(cid: str) -> str:
     return "numeracy" if cid.startswith("N") else "r1_literacy"
 
 
+def plans_dir(args) -> Path:
+    """Where each plan is written as it is: English-medium plans apart from the Hindi ones."""
+    return ROOT / "docs" / "batch" / ("plans_en" if getattr(args, "medium", "hi") == "en" else "plans")
+
+
+def english_settings(args) -> str:
+    """For --medium en: only maths, its own report file, no recorded samples. Returns an error message, or ''."""
+    if args.medium != "en":
+        return ""
+    if args.domain == "r1_literacy" or (args.only and any(not x.strip().startswith("N") for x in args.only.split(","))):
+        return "--medium en runs maths skills only: Hindi literacy is Hindi for every class."
+    if args.save_samples:
+        return "--medium en saves no recorded samples (the recorded plans are Hindi)."
+    args.domain = "numeracy"
+    if args.out is None:
+        args.out = str(ROOT / "docs" / "batch" / "batch_results_en.csv")
+    return ""
+
+
 # ── a fake model for dry runs ───────────────────────────────────────────────
 
 def stub_plan(domain: str, prompt: str) -> dict:
@@ -87,7 +111,13 @@ def install_stub(plan_service):
         async def create(self, **kw):
             prompt = kw["messages"][0]["content"]
             domain = "r1_literacy" if "FIXED READING PASSAGES" in prompt else "numeracy"
-            return SimpleNamespace(content=[SimpleNamespace(type="text", text=json.dumps(stub_plan(domain, prompt), ensure_ascii=False))],
+            plan = stub_plan(domain, prompt)
+            from app.services import plan_language
+            if plan_language.is_english():                       # an English-medium plan: the fake model writes English too
+                walk = lambda o: ({k: walk(v) for k, v in o.items()} if isinstance(o, dict) else [walk(v) for v in o] if isinstance(o, list)
+                                  else ("Do it together" if isinstance(o, str) and re.search(r"[ऀ-ॿ]", o) else o))
+                plan = walk(plan)
+            return SimpleNamespace(content=[SimpleNamespace(type="text", text=json.dumps(plan, ensure_ascii=False))],
                                    stop_reason="end_turn", usage="Usage(input_tokens=9000, output_tokens=9500)")
     class FC:
         def __init__(self, **kw): self.messages = FM()
@@ -202,7 +232,7 @@ async def run_one(database, plan_service, worksheet_service, fetch_anchor_activi
                 snap = stored["groups_snapshot"]; snap = json.loads(snap) if isinstance(snap, str) else (snap or {})
                 from app.services import ai_budget as _recorded          # imported here: this function can run before main() has imported anything
                 # EVERY plan is written out as it is, with its warnings, before anything else: a plan that was paid for must never be lost because it was not kept as a sample (found 25 Oct: two runs, $0.87, nothing left)
-                raw_dir = ROOT / "docs" / "batch" / "plans"; raw_dir.mkdir(parents=True, exist_ok=True)
+                raw_dir = plans_dir(args); raw_dir.mkdir(parents=True, exist_ok=True)
                 (raw_dir / ".gitignore").write_text("*\n", encoding="utf-8")                       # scratch: never committed
                 (raw_dir / f"{cid}.json").write_text(json.dumps(_recorded.raw_plan_record({k: v for k, v in plan_data.items() if k != "served_from"}, warns, stub=args.stub), ensure_ascii=False, indent=1), encoding="utf-8")
                 # only plans from the real model are kept as samples, and by default only CLEAN ones; --accept-warnings keeps a plan WITH its warnings written inside, to be reviewed by a person
@@ -239,7 +269,8 @@ async def main():
     ap.add_argument("--price-out", type=float, default=None, help="USD per million output tokens (default: AI_PRICE_OUTPUT_PER_MTOK from the settings)")
     ap.add_argument("--save-samples", action="store_true", help="save each clean plan to db/seeds/sample_plans/ (the recorded plans served when the AI limit is reached)")
     ap.add_argument("--accept-warnings", action="store_true", help="with --save-samples: also keep a plan that has warnings, with the warnings written inside the file and _reviewed_by empty until a person has read it (the gate refuses to pass until it is filled)")
-    ap.add_argument("--out", default=str(ROOT / "docs" / "batch" / "batch_results.csv"))
+    ap.add_argument("--medium", choices=["hi", "en"], default="hi", help="the class's medium for the run: en = English-medium maths plans (the teacher's own setting is put back afterwards)")
+    ap.add_argument("--out", default=None, help="the report file (default docs/batch/batch_results.csv; with --medium en, batch_results_en.csv)")
     ap.add_argument("--teacher-id", default=DEMO_TEACHER)
     ap.add_argument("--start-date", default="2031-01-01", help="first scratch plan date (far in the future, so real plans are never touched)")
     ap.add_argument("--upgrade-csv", action="store_true", help="only bring the report file up to date with the current columns (a backup is kept), then stop: no plans are generated, nothing is spent")
@@ -249,6 +280,11 @@ async def main():
     ap.add_argument("--yes", action="store_true", help="do not ask for confirmation")
     ap.add_argument("--database-url", help="override DATABASE_URL")
     args = ap.parse_args()
+    problem = english_settings(args)
+    if problem:
+        sys.exit(problem)
+    if args.out is None:
+        args.out = str(ROOT / "docs" / "batch" / "batch_results.csv")
     if args.upgrade_csv:
         migrate_csv(Path(args.out))
         return
@@ -296,7 +332,7 @@ async def main():
         return
     est = len(todo) * 0.13
     print(f"{len(todo)} skill(s) to run ({len(comps) - len(todo)} skipped). Model: {'FAKE (stub)' if args.stub else get_settings().claude_model}.")
-    print(f"Every plan is also written, as it is, to {ROOT / 'docs' / 'batch' / 'plans'} (git ignores that folder).")
+    print(f"Every plan is also written, as it is, to {plans_dir(args)} (git ignores that folder).")
     if args.save_samples and not args.accept_warnings:
         print("Note: --save-samples keeps a plan as a recorded sample only if it has NO warnings. Add --accept-warnings to keep plans with warnings for a person to review.")
     print(f"Estimated cost {'$0 (stub)' if args.stub else f'about ${est:.0f} (12 to 14 cents each)'}; about {len(todo) * (0 if args.stub else 70) / 3600:.1f} hours; results go to {out_path}")
@@ -308,26 +344,38 @@ async def main():
     new_file = not out_path.exists()
     start = date.fromisoformat(args.start_date)
     spent, ok_n, rows = 0.0, 0, []
-    with out_path.open("a", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=FIELDS)
-        if new_file:
-            w.writeheader()
-        for i, comp in enumerate(todo):
-            if spent >= args.max_cost:
-                print(f"Stopped: the estimated spend ${spent:.2f} reached --max-cost ${args.max_cost:.2f}. Run again to resume.")
-                break
-            row = await run_one(database, plan_service, worksheet_service, fetch_anchor_activity, comp, start + timedelta(days=i), args.teacher_id, args)
-            w.writerow(row); fh.flush()
-            rows.append(row); spent += float(row["est_cost_usd"] or 0)
-            flag = "ok " if row["status"] == "ok" and not row["warnings_after"] and row["render_ok"] == "yes" else "!! "
-            print(f"  {flag}{row['competency_id']:<8} {row['seconds']:>6}s  ${row['est_cost_usd']}  warnings={row['warnings_after']}  repairs={row['stick_repairs']}+{row['worksheet_repairs']}  anchor={row['anchor_match']}  {row['error'][:60]}")
-            ok_n += row["status"] == "ok"
+    from app.services import class_medium
+    async with database.get_db() as db:
+        medium_before = await class_medium.get(db, args.teacher_id)
+        if args.medium != medium_before:
+            await class_medium.set_medium(db, args.teacher_id, args.medium)
+            print(f"The test teacher's class is {args.medium} medium for this run (it was {medium_before}; put back at the end).")
+    try:
+        with out_path.open("a", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=FIELDS)
+            if new_file:
+                w.writeheader()
+            for i, comp in enumerate(todo):
+                if spent >= args.max_cost:
+                    print(f"Stopped: the estimated spend ${spent:.2f} reached --max-cost ${args.max_cost:.2f}. Run again to resume.")
+                    break
+                row = await run_one(database, plan_service, worksheet_service, fetch_anchor_activity, comp, start + timedelta(days=i), args.teacher_id, args)
+                w.writerow(row); fh.flush()
+                rows.append(row); spent += float(row["est_cost_usd"] or 0)
+                flag = "ok " if row["status"] == "ok" and not row["warnings_after"] and row["render_ok"] == "yes" else "!! "
+                print(f"  {flag}{row['competency_id']:<8} {row['seconds']:>6}s  ${row['est_cost_usd']}  warnings={row['warnings_after']}  repairs={row['stick_repairs']}+{row['worksheet_repairs']}  anchor={row['anchor_match']}  {row['error'][:60]}")
+                ok_n += row["status"] == "ok"
+    finally:
+        if args.medium != medium_before:                         # the teacher's own setting back, even after an error or Ctrl+C
+            async with database.get_db() as db:
+                await class_medium.set_medium(db, args.teacher_id, medium_before)
+            print(f"The test teacher's class is back to {medium_before} medium.")
     if not args.keep_plans:
         async with database.get_db() as db:
             n = await db.fetchval("WITH d AS (DELETE FROM daily_plans WHERE teacher_id=$1 AND plan_date >= $2 AND plan_date < $3 RETURNING 1) SELECT count(*) FROM d",
                                   args.teacher_id, start, start + timedelta(days=len(todo) + 1))
         print(f"Removed {n} scratch plans from the database.")
-    print(f"The plans themselves are in {ROOT / 'docs' / 'batch' / 'plans'}. To keep one as a recorded sample: copy <skill>.json to db/seeds/sample_plans/, have it read (python scripts/review_sample_plans.py sheet <skill>) and sign it (python scripts/review_sample_plans.py sign <skill> --by \"Name\").")
+    print(f"The plans themselves are in {plans_dir(args)}. To keep one as a recorded sample: copy <skill>.json to db/seeds/sample_plans/, have it read (python scripts/review_sample_plans.py sheet <skill>) and sign it (python scripts/review_sample_plans.py sign <skill> --by \"Name\").")
     await database.close_pool()
     clean = sum(1 for r in rows if r["status"] == "ok" and not r["warnings_after"] and r["render_ok"] == "yes")
     print(f"\nDone: {len(rows)} run, {ok_n} generated, {clean} fully clean (no warnings, worksheets render), estimated spend ${spent:.2f}.")

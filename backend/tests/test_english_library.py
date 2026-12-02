@@ -137,6 +137,23 @@ async def main():
 
 
 asyncio.run(main())
+
+# ── the real-model batch for English medium (scripts/batch_generate.py --medium en, step 5): maths only, its own report and plans ──
+import argparse
+import batch_generate as bg
+def bg_args(**kw):
+    a = dict(medium="en", domain=None, only=None, save_samples=False, out=None)
+    a.update(kw)
+    return argparse.Namespace(**a)
+a = bg_args()
+check("batch en: maths only, its own report and plans folder", bg.english_settings(a) == "" and a.domain == "numeracy"
+      and a.out.endswith("batch_results_en.csv") and bg.plans_dir(a).name == "plans_en", (a, bg.plans_dir(a)))
+check("batch en: Hindi literacy refused", "maths skills only" in bg.english_settings(bg_args(domain="r1_literacy"))
+      and "maths skills only" in bg.english_settings(bg_args(only="N2.3.2,L2.6.1")))
+check("batch en: no recorded samples (they are Hindi)", "no recorded samples" in bg.english_settings(bg_args(save_samples=True)))
+h = bg_args(medium="hi")
+check("batch hi: unchanged (no domain forced, the usual folder)", bg.english_settings(h) == "" and h.domain is None and h.out is None and bg.plans_dir(h).name == "plans")
+
 if failures:
     print(f"\nFAILED: {len(failures)}")
     sys.exit(1)

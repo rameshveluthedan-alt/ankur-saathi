@@ -165,7 +165,8 @@ async def main():
     rolls = sorted({int(r["roll_number"]) for rows in truth.values() for r in rows})
 
     # misconceptions + competency name from the database (optional)
-    misconceptions, name_hi = [], args.competency
+    medium = "en" if plan.get("medium") == "en" and domain == "numeracy" else "hi"      # an English-medium plan's sheets are marked with the English prompt, as in the app
+    misconceptions, name_hi, name_en = [], args.competency, None
     if not args.no_db:
         try:
             import asyncpg
@@ -173,6 +174,7 @@ async def main():
             misconceptions = [dict(r) for r in await conn.fetch(
                 "SELECT id, name_en, name_hi, error_pattern, diagnostic_indicator, example_correct, example_incorrect, severity, frequency FROM misconceptions WHERE competency_id=$1 ORDER BY sort_order", args.competency)]
             name_hi = (await conn.fetchval("SELECT name_hi FROM competencies WHERE id=$1", args.competency)) or args.competency
+            name_en = await conn.fetchval("SELECT name_en FROM competencies WHERE id=$1", args.competency)
             await conn.close()
         except Exception as e:
             print(f"(no database: scoring without the misconception list: {type(e).__name__})")
@@ -186,7 +188,10 @@ async def main():
             sys.exit("Cancelled.")
 
     prompt = build_vision_prompt(worksheet_level=args.level, competency_id=args.competency, competency_name_hi=name_hi, problems=problems,
-                                 misconceptions=misconceptions, group_roll_numbers=rolls, photo_count=1, required_count=required, domain_id=domain)
+                                 misconceptions=misconceptions, group_roll_numbers=rolls, photo_count=1, required_count=required, domain_id=domain,
+                                 medium=medium, competency_name_en=name_en)
+    if medium == "en":
+        print("English-medium plan: the photos are marked with the English prompt.")
     rows_out, photo_log = [], []
     for f in files:
         state["photo"] = f.name
@@ -195,7 +200,7 @@ async def main():
             data = client_compress(data)
         t0 = time.time()
         try:
-            results, usage = await review_service.call_vision([data], prompt)
+            results, usage = await review_service.call_vision([data], prompt, medium=medium)
             err = ""
         except Exception as e:
             results, usage, err = [], {"input_tokens": 0, "output_tokens": 0}, f"{type(e).__name__}: {e}"[:200]
