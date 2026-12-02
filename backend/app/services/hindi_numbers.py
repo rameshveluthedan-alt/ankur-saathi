@@ -18,7 +18,7 @@ import random
 import re
 import unicodedata
 
-from app.services import plan_language
+from app.services import english_numbers, plan_language
 
 
 def _n(s) -> str:
@@ -246,6 +246,8 @@ def strip_given_digits(plan) -> list:
 
 def _template(pr, ans):
     """Recognise the three problem shapes the code can regenerate safely. Returns (kind, data) or None."""
+    if plan_language.is_english():
+        return _template_en(pr, ans)
     text = _n(pr.get("problem_hi") or "")
     ms = list(_PV.finditer(text))
     if ms:
@@ -271,6 +273,53 @@ def _template(pr, ans):
     return None
 
 
+# an English-medium sheet (2 Dec, the review: N1.2.3's 'Twenty-four = ___' and 'Thirteen = ___' were the lesson's own 24 and 13)
+_PV_EN = re.compile(r"\b(\d)\s+(hundreds?|tens?|ones?)\b", re.I)
+_PLACE_EN = {"hundred": 2, "hundreds": 2, "ten": 1, "tens": 1, "one": 0, "ones": 0}
+_FILLER_EN = re.compile(r"(?:\b(?:write|the|numeral|number|in|digits?|for|as|a)\b|[\s,.:;=_?!'\"()-])*", re.I)
+
+
+def _template_en(pr, ans):
+    """The English shapes the code can regenerate: '2 tens and 4 ones = ___', '20 + 4 = ___' and a number name alone ('Twenty-four = ___',
+    'Write forty-seven in digits'). Anything else (a story, a picture, a question about one digit) is left to the warning."""
+    text = str(pr.get("problem_hi") or "")
+    ms = list(_PV_EN.finditer(text))
+    if ms:
+        rest = re.sub(r"\band\b|[\s,.:=_]", "", _PV_EN.sub("", text), flags=re.I)
+        digs = {_PLACE_EN[m.group(2).lower()]: int(m.group(1)) for m in ms}
+        if rest == "" and len(digs) == len(ms) and sum(d * 10 ** p for p, d in digs.items()) == ans:
+            return "pv_en", {"text": text, "matches": ms}
+        return None
+    m = re.fullmatch(r"\s*(\d+(?:\s*\+\s*\d+)+)\s*=\s*_*\s*", text)
+    if m:
+        terms = [int(x) for x in re.findall(r"\d+", m.group(1))]
+        if all(re.fullmatch(r"[1-9]0*", str(t)) for t in terms) and sum(terms) == ans:
+            return "exp", {"text": text, "span": m.span(1), "terms": terms}
+        return None
+    # a question about one digit of one number: 'In 47, what is the value of the 4?' (40), 'In 52, how many tens are there?' (5)
+    nums = list(re.finditer(r"(?<![\d.])\d+(?![\d]|\.\d)", text))
+    big = [m for m in nums if int(m.group()) >= 10]
+    ref = re.search(r"\bthe (\d)\b", text)
+    if len(big) == 1 and len(nums) == 1 + (1 if ref else 0):
+        ds, p = big[0].group(), None
+        if ref and ds.count(ref.group(1)) == 1:
+            p = len(ds) - 1 - ds.index(ref.group(1))
+        elif not ref:
+            places = {w.lower().rstrip("s") for w in re.findall(r"\b(hundreds?|tens?|ones?)\b", text, re.I)}
+            p = {"hundred": 2, "ten": 1, "one": 0}[places.pop()] if len(places) == 1 else None
+        if p is not None and p < len(ds):
+            dg = int(ds[len(ds) - 1 - p])
+            mode = "digit" if ans == dg else ("value" if ans == dg * 10 ** p else None)
+            if mode and dg:
+                return "digit_en", {"text": text, "n": int(ds), "span": big[0].span(), "ref": ref.span(1) if ref else None, "p": p, "mode": mode}
+        return None
+    rx = english_numbers.name_re(ans)
+    w = rx.search(text) if rx else None
+    if w and not re.search(r"\d", text) and english_numbers.values(text) == {ans} and _FILLER_EN.fullmatch(text[:w.start()] + " " + text[w.end():]):
+        return "word_en", {"text": text, "span": w.span()}
+    return None
+
+
 def _pick(orig, avoid, rng):
     """A fresh number with the same number of digits and the same zeros as orig, not in avoid."""
     s = str(orig)
@@ -292,12 +341,39 @@ def repair_place_value_repeats(plan) -> list:
             avoid.add(int(exa))
         for pr in problems:
             ans = _answer_int(pr)
-            if ans is None or ans not in lesson or _PLAIN_ADD.match(str(pr.get("problem_hi") or "")):
+            if ans is None or _PLAIN_ADD.match(str(pr.get("problem_hi") or "")):
                 continue
-            tpl = _template(pr, ans)
+            tpl = _template(pr, ans) if (ans in lesson or plan_language.is_english()) else None
             if not tpl:
                 continue
             kind, d = tpl
+            if kind == "digit_en":                  # the repeated number is the one asked about, not the answer
+                if d["n"] not in lesson:
+                    continue
+                rng = random.Random(f"{level}:{pr.get('number')}:{d['n']}")
+                for _ in range(200):
+                    n2 = _pick(d["n"], avoid | lesson, rng)
+                    if n2 is None:
+                        break
+                    s2 = str(n2)
+                    dg = int(s2[len(s2) - 1 - d["p"]])
+                    new = dg if d["mode"] == "digit" else dg * 10 ** d["p"]
+                    if dg and (d["ref"] is None or s2.count(str(dg)) == 1) and new not in avoid:
+                        break
+                else:
+                    n2 = None
+                if n2 is None:
+                    continue
+                t, old_text = d["text"], pr["problem_hi"]
+                cuts = sorted([(d["span"], s2)] + ([(d["ref"], str(dg))] if d["ref"] else []), reverse=True)
+                for (s, e), rep in cuts:
+                    t = t[:s] + rep + t[e:]
+                pr["problem_hi"], pr["answer"] = t, str(new)
+                avoid.update({n2, new})
+                log.append(f"{level} problem {pr.get('number')}: «{old_text}» repeats {d['n']}, a number the lesson already used; replaced by «{t}» (= {new})")
+                continue
+            if ans not in lesson:
+                continue
             new = _pick(ans, avoid, random.Random(f"{level}:{pr.get('number')}:{ans}"))
             if new is None:
                 continue
@@ -311,6 +387,17 @@ def repair_place_value_repeats(plan) -> list:
                 digits = str(new)
                 terms = [int(ch) * 10 ** (len(digits) - 1 - i) for i, ch in enumerate(digits) if ch != "0"]
                 new_text = d["text"][:d["span"][0]] + " + ".join(str(t) for t in terms) + d["text"][d["span"][1]:]
+            elif kind == "pv_en":
+                digits = str(new).zfill(max(_PLACE_EN[m.group(2).lower()] for m in d["matches"]) + 1)
+                def _place(m):
+                    p = _PLACE_EN[m.group(2).lower()]
+                    dg = digits[len(digits) - 1 - p]
+                    return f"{dg} {('one', 'ten', 'hundred')[p]}{'' if dg == '1' else 's'}"        # 1 ten, 3 tens
+                new_text = _PV_EN.sub(_place, d["text"])
+            elif kind == "word_en":
+                word = english_numbers.name(new)
+                old = d["text"][d["span"][0]:d["span"][1]]
+                new_text = d["text"][:d["span"][0]] + (word[:1].upper() + word[1:] if old[:1].isupper() else word) + d["text"][d["span"][1]:]
             else:
                 new_text = d["text"][:d["span"][0]] + name(new) + d["text"][d["span"][1]:]
             pr["problem_hi"], pr["answer"] = new_text, str(new)

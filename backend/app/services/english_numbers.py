@@ -29,6 +29,14 @@ def name_re(n):
     return re.compile(rf"\b{ONES[h]}\s+hundred" + (rf"(?:\s+and)?\s+{_below_100(r)}" if r else "") + r"\b", re.I)
 
 
+def name(n: int) -> str:
+    """The English name of n (0 to 999), written as a worksheet writes it: 'twenty-four', 'one hundred and five'."""
+    h, r = divmod(n, 100)
+    t, o = divmod(r, 10)
+    low = ONES[r] if r < 20 else TENS[t] + (f"-{ONES[o]}" if o else "")
+    return low if not h else f"{ONES[h]} hundred" + (f" and {low}" if r else "")
+
+
 def has_name(text, n) -> bool:
     rx = name_re(n)
     return bool(rx and rx.search(str(text or "")))

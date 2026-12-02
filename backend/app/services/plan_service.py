@@ -1796,6 +1796,12 @@ async def _generate_dainik_yojana(
         n = english_seats(plan_json)               # 'go to your place' (Hindi अपनी जगह): 'your seats' (2 Dec review: 'place' is place value in maths)
         if n:
             repaired["English 'seats'"] += n
+        for line in english_other_groups_carry(plan_json):
+            print(f"   {line}")
+            repaired["other groups: carry sums"] += 1
+        for line in english_duplicate_answers(plan_json):
+            print(f"   {line}")
+            repaired["same answer on a sheet"] += 1
         validation_warnings += english_sheet_checks(plan_json)
     # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
     plan_json["_checks"] = plan_checks(validation_warnings, repaired)
@@ -1933,6 +1939,128 @@ def english_seats(plan: dict) -> int:
 
     visit(plan)
     return changed
+
+
+_GROUP_RX_EN = re.compile(r"\b(Beginners|Progressors|Proficients)\b")
+_GROUP_OF_EN = {"Beginners": "beginner", "Progressors": "progressor", "Proficients": "proficient"}
+_SUM_RX = re.compile(r"(?<![\d.])(\d+)\s*\+\s*(\d+)(?!\d|\.\d)")        # '52 + 36.' at the end of a sentence too
+
+
+def _carries(a: int, b: int) -> bool:
+    return (a % 10) + (b % 10) >= 10
+
+
+def _fresh_carry_sum(a: int, b: int, cap: int, avoid: set, rng):
+    """A sum with the digits of a + b (as many as a, as many as b) whose ones carry, total at most cap, not a number in avoid."""
+    for _ in range(500):
+        x = rng.randint(10 ** (len(str(a)) - 1) if a >= 10 else 1, 10 ** len(str(a)) - 1)
+        y = rng.randint(10 ** (len(str(b)) - 1) if b >= 10 else 1, 10 ** len(str(b)) - 1)
+        if _carries(x, y) and x + y <= cap and not ({x, y, x + y} & avoid) and x % 10 and y % 10:
+            return x, y
+    return None
+
+
+def english_other_groups_carry(plan: dict) -> list:
+    """A group whose own lesson (earlier in the session) was addition WITH a carry is not sent back to sums without one in the later blocks'
+    other-groups lines (2 Dec, the review: N3.3.1's Beginners, after their carry lesson, given '34 + 25 and 52 + 36'). Its sheet tells: every
+    plain sum on it carries. Each such example sum is replaced by a fresh one that carries, and 'without a carry' becomes 'with a carry'."""
+    from app.services import hindi_numbers as hn
+    import random as _random
+    carry_groups, cap, avoid = set(), {}, set()
+    for level, ws, problems in hn._sheets(plan):
+        sums = [tuple(map(int, m.groups())) for p in problems for m in [_SUM_RX.search(str(p.get("problem_hi") or ""))]
+                if m and hn._PLAIN_ADD.match(str(p.get("problem_hi") or ""))]
+        if len(sums) >= 2 and all(_carries(a, b) for a, b in sums):
+            carry_groups.add(level)
+            cap[level] = 99 if max(a + b for a, b in sums) <= 99 else 999
+        avoid |= {a for a in (hn._answer_int(p) for p in problems) if a is not None}
+        avoid |= hn.lesson_numbers(plan, level)
+    if not carry_groups:
+        return []
+    log, taught = [], set()
+    for b in (plan.get("rotation_schedule") or {}).get("blocks") or []:
+        if b.get("type") != "teach":
+            continue
+        text = str(b.get("other_groups_hi") or "")
+        cuts = [(m.start(), _GROUP_OF_EN[m.group(1)]) for m in _GROUP_RX_EN.finditer(text)]
+        pieces, last = [], 0
+        for i, (start, g) in enumerate(cuts):
+            end = cuts[i + 1][0] if i + 1 < len(cuts) else len(text)
+            seg = text[start:end]
+            if g in carry_groups and g in taught and any(not _carries(int(x), int(y)) for x, y in _SUM_RX.findall(seg)):
+                rng = _random.Random(f"{g}:{b.get('teach_group')}:{seg[:40]}")
+
+                def swap(m, g=g, rng=rng):
+                    a, c = int(m.group(1)), int(m.group(2))
+                    if _carries(a, c):
+                        return m.group(0)
+                    new = _fresh_carry_sum(a, c, cap[g], avoid, rng)
+                    if not new:
+                        return m.group(0)
+                    avoid.update({new[0], new[1], new[0] + new[1]})
+                    return f"{new[0]} + {new[1]}"
+                new_seg = _SUM_RX.sub(swap, seg)
+                new_seg = re.sub(r"\b(?:without a|with no) carry\b", "with a carry", new_seg)
+                new_seg = re.sub(r"\b(?:have|has|need|needs) no carry\b", lambda m: m.group(0).replace(" no ", " a "), new_seg)
+                new_seg = re.sub(r"\bno carry\b", "a carry", new_seg)
+                if new_seg != seg:
+                    log.append(f"other groups in the {b.get('teach_group')} block: the {g} group, after its carry lesson, was given sums without a carry; "
+                               f"now «{new_seg.strip()[:90]}»")
+                    seg = new_seg
+            pieces.append(text[last:start] + seg)
+            last = end
+        if cuts:
+            b["other_groups_hi"] = "".join(pieces) + text[last:]
+        if b.get("teach_group"):
+            taught.add(b["teach_group"])
+    return log
+
+
+def _columns(a: int, b: int) -> tuple:
+    """Each column's carry (True/False), ones first, up to the longer number."""
+    out, c = [], 0
+    for i in range(max(len(str(a)), len(str(b)))):
+        s = (a // 10 ** i) % 10 + (b // 10 ** i) % 10 + c
+        c = 1 if s >= 10 else 0
+        out.append(bool(c))
+    return tuple(out)
+
+
+def english_duplicate_answers(plan: dict) -> list:
+    """Two plain sums on one sheet with the same answer (2 Dec, the review: 46 + 33, 51 + 28 and 64 + 15, all 79): every sum after the first
+    gets new numbers with the same shape (the same digits count, the same ones-column total, the same carries), so a problem built for a
+    mistake still shows it. Sums that are not plain ('a + b') are left to the warning."""
+    from app.services import hindi_numbers as hn
+    import random as _random
+    log = []
+    for level, ws, problems in hn._sheets(plan):
+        avoid = {a for a in (hn._answer_int(p) for p in problems) if a is not None} | hn.lesson_numbers(plan, level)
+        seen = set()
+        for pr in problems:
+            text, ans = str(pr.get("problem_hi") or ""), hn._answer_int(pr)
+            m = _SUM_RX.search(text)
+            if ans is None or not m or not hn._PLAIN_ADD.match(text) or int(m.group(1)) + int(m.group(2)) != ans:
+                seen.add(ans)
+                continue
+            if ans not in seen:
+                seen.add(ans)
+                continue
+            a, b = int(m.group(1)), int(m.group(2))
+            cap, shape, ones, rng = (99 if ans <= 99 else 999), _columns(a, b), a % 10 + b % 10, _random.Random(f"{level}:{pr.get('number')}:{a}+{b}")
+            for _ in range(800):
+                x = rng.randint(10 ** (len(str(a)) - 1) if a >= 10 else 1, 10 ** len(str(a)) - 1)
+                y = rng.randint(10 ** (len(str(b)) - 1) if b >= 10 else 1, 10 ** len(str(b)) - 1)
+                if x % 10 + y % 10 == ones and _columns(x, y) == shape and x + y <= cap and x + y not in avoid | seen \
+                        and (x % 10 or not a % 10) and (y % 10 or not b % 10):           # no new 0 in the ones (39 + 30 is a weaker problem)
+                    pr["problem_hi"] = text[:m.start()] + f"{x} + {y}" + text[m.end():]
+                    pr["answer"] = str(x + y)
+                    avoid.add(x + y)
+                    seen.add(x + y)
+                    log.append(f"{level} problem {pr.get('number')}: {a} + {b} = {ans} was another problem's answer; now {x} + {y} = {x + y}")
+                    break
+            else:
+                seen.add(ans)
+    return log
 
 
 def english_sheet_checks(plan: dict) -> list:

@@ -184,7 +184,7 @@ async def run_one(database, plan_service, worksheet_service, fetch_anchor_activi
     async with database.get_db() as db:
         try:
             with contextlib.redirect_stdout(buf):
-                res = await plan_service.generate_dainik_yojana(db, teacher_id, cid, domain, plan_date)
+                res = await plan_service.generate_dainik_yojana(db, teacher_id, cid, domain, plan_date, session_minutes=getattr(args, "minutes", None))
             row["status"] = "ok"
             warns = list(res.get("validation_warnings") or [])
         except Exception as e:                                    # a failed skill is a result, not a crash
@@ -270,6 +270,7 @@ async def main():
     ap.add_argument("--save-samples", action="store_true", help="save each clean plan to db/seeds/sample_plans/ (the recorded plans served when the AI limit is reached)")
     ap.add_argument("--accept-warnings", action="store_true", help="with --save-samples: also keep a plan that has warnings, with the warnings written inside the file and _reviewed_by empty until a person has read it (the gate refuses to pass until it is filled)")
     ap.add_argument("--medium", choices=["hi", "en"], default="hi", help="the class's medium for the run: en = English-medium maths plans (the teacher's own setting is put back afterwards)")
+    ap.add_argument("--minutes", type=int, choices=[45, 60, 90], default=None, help="the session length of every plan (default: the test teacher's own setting)")
     ap.add_argument("--out", default=None, help="the report file (default docs/batch/batch_results.csv; with --medium en, batch_results_en.csv)")
     ap.add_argument("--teacher-id", default=DEMO_TEACHER)
     ap.add_argument("--start-date", default="2031-01-01", help="first scratch plan date (far in the future, so real plans are never touched)")

@@ -486,6 +486,21 @@ def _lesson_results(block: dict) -> set:
     return out
 
 
+def _worked_without_sign(text: str) -> set:
+    """Sums a talking point works through without writing 'a + b' (2 Dec, the review: N3.3.1's I Do 'Make 38 with 3 bundles and 8 loose
+    sticks, and 27 with ... the answer is 65', then the show-me question 'Is the answer to 38 + 27 55 or 65?'): two numbers of 10 or more in
+    the text whose sum or difference is also in it. English-medium plans only for now."""
+    nums = sorted({int(x) for x in NUM_RE.findall(_prep(text)) if int(x) >= 10})
+    have, out = set(nums), set()
+    for i, a in enumerate(nums):
+        for b in nums[i:]:
+            if a + b in have:
+                out.add(("+", a, b))
+            if b - a in have and b != a:
+                out.add(("-", b, a))
+    return out
+
+
 def _avoid_for(plan: dict, group: str, block: dict) -> tuple:
     """(operations this group's LESSON uses (I Do, We Do, You Do), operations its WORKSHEET uses). A question repeating a lesson example is dropped: the answer was shown seconds earlier.
     One repeating a worksheet problem is KEPT and noted: a skill with few possible examples (single-digit sums: 45 pairs; multiplication tables) cannot avoid it, and the first broad run lost
@@ -493,6 +508,8 @@ def _avoid_for(plan: dict, group: str, block: dict) -> tuple:
     lesson, worksheet = set(), set()
     for text in (block.get("talking_points") or {}).values():
         lesson |= ops_in(str(text or ""))
+        if _en():
+            lesson |= _worked_without_sign(str(text or ""))
     sheet = (plan.get("worksheets") or {}).get(group) or {}
     for p in sheet.get("problems") or []:
         worksheet |= ops_in(str(p.get("problem_hi") or ""))

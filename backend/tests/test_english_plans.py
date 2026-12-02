@@ -92,6 +92,61 @@ w = plan_service.english_sheet_checks(ws)
 check("sheet: 'Write the numeral for 3 dots' names its own answer; 'Count the dots' does not; a comparison is not flagged",
       any("problem 1: the item states its own answer (3)" in x for x in w) and not any("problem 2" in x or "problem 5" in x or "problem 6:" in x for x in w), w)
 check("sheet: problems with the same answer are named", any("problems 3, 4 have the same answer (79)" in x for x in w), w)
+from app.services import plan_language, hindi_numbers, cfu, english_numbers
+check("number names: name() writes what name_re reads", all(english_numbers.has_name(english_numbers.name(k), k) for k in range(0, 1000))
+      and english_numbers.name(24) == "twenty-four" and english_numbers.name(105) == "one hundred and five")
+with plan_language.using("en"):
+    rp = {"rotation_schedule": {"blocks": [{"type": "teach", "teach_group": "progressor", "talking_points": {
+        "i_do_hi": "Write on the board: 13. Show 1 ten and 3 ones.", "we_do_hi": "Say 'twenty-four' and the children write 24."}}]},
+        "worksheets": {"progressor": {"problems": [{"number": 1, "problem_hi": "Twenty-four = ___", "answer": "24"},
+                                                    {"number": 2, "problem_hi": "1 ten and 3 ones = ___", "answer": "13"},
+                                                    {"number": 3, "problem_hi": "Write fifty-eight in digits.", "answer": "58"},
+                                                    {"number": 4, "problem_hi": "Meena has 2 bundles and 4 sticks. How many?", "answer": "24"}]}}}
+    log = hindi_numbers.repair_place_value_repeats(rp)
+    pr = rp["worksheets"]["progressor"]["problems"]
+    check("repeats (English): a number name or a tens-and-ones problem the lesson used gets a fresh number, the answer with it",
+          len(log) == 2 and english_numbers.has_name(pr[0]["problem_hi"], int(pr[0]["answer"])) and pr[0]["problem_hi"][0].isupper()
+          and int(pr[0]["answer"]) not in (13, 24, 58) and re.fullmatch(r"\d tens? and \d ones? = ___", pr[1]["problem_hi"]) and pr[1]["answer"] != "13", (log, pr))
+    check("repeats (English): a problem the lesson did not use, and a story, are left alone", pr[2]["answer"] == "58" and pr[3]["answer"] == "24")
+    blk = {"talking_points": {"i_do_hi": "Make 38 with 3 bundles and 8 loose sticks, and 27 with 2 bundles and 7. The answer is 65."}}
+    check("show-me: a sum the lesson worked with sticks (38 and 27, answer 65) counts as a lesson example", ("+", 27, 38) in cfu._avoid_for({}, "beginner", blk)[0])
+    og = {"worksheets": {"beginner": {"problems": [{"number": i + 1, "problem_hi": f"{a} + {b} = ___", "answer": str(a + b)} for i, (a, b) in enumerate(((25, 18), (47, 26), (38, 45)))]},
+                         "progressor": {"problems": [{"number": 1, "problem_hi": "234 + 158", "answer": "392"}]}},
+          "rotation_schedule": {"blocks": [
+              {"type": "teach", "teach_group": "beginner", "other_groups_hi": "Progressors: sums like 34 + 25. Proficients: read."},
+              {"type": "teach", "teach_group": "progressor", "other_groups_hi": "Beginners, please do extra sums without a carry like 34 + 25 and 52 + 36. Proficients: 189 + 247."}]}}
+    ps_log = plan_service.english_other_groups_carry(og)
+    bl = og["rotation_schedule"]["blocks"]
+    sums = [tuple(map(int, m)) for m in plan_service._SUM_RX.findall(bl[1]["other_groups_hi"].split("Proficients")[0])]
+    check("other groups: after their carry lesson, the Beginners get sums that carry ('with a carry'); others and earlier blocks untouched",
+          len(ps_log) == 1 and len(sums) == 2 and all(plan_service._carries(a, b) and a + b <= 99 for a, b in sums) and "with a carry" in bl[1]["other_groups_hi"]
+          and bl[1]["other_groups_hi"].endswith("Proficients: 189 + 247.") and bl[0]["other_groups_hi"] == "Progressors: sums like 34 + 25. Proficients: read.", (ps_log, bl))
+    og["rotation_schedule"]["blocks"][1]["other_groups_hi"] = "Beginners: fast finishers add 34 + 15 and 52 + 23, which have no carry."
+    plan_service.english_other_groups_carry(og)
+    check("other groups: '... which have no carry' becomes '... which have a carry'", og["rotation_schedule"]["blocks"][1]["other_groups_hi"].endswith("which have a carry."),
+          og["rotation_schedule"]["blocks"][1]["other_groups_hi"])
+    dp = {"worksheets": {"beginner": {"problems": [{"number": i + 1, "problem_hi": f"{a} + {b} = ___", "answer": str(a + b)} for i, (a, b) in enumerate(((46, 33), (51, 28), (64, 15), (23, 41)))]}}}
+    dlog = plan_service.english_duplicate_answers(dp)
+    probs = dp["worksheets"]["beginner"]["problems"]
+    got = [tuple(map(int, plan_service._SUM_RX.search(x["problem_hi"]).groups())) for x in probs]
+    check("same answer: the 2nd and 3rd 79 get new sums of the same shape (ones total 9, no carry), each answer its own",
+          len(dlog) == 2 and probs[0]["answer"] == "79" and len({x["answer"] for x in probs}) == 4
+          and all(a % 10 + b % 10 == 9 and a % 10 and b % 10 and not any(plan_service._columns(a, b)) and str(a + b) == x["answer"] for (a, b), x in zip(got[:3], probs))
+          and got[3] == (23, 41), (dlog, got))
+    check("same answer: none left for the warning", not plan_service.english_sheet_checks(dp))
+    dq = {"rotation_schedule": {"blocks": [{"type": "teach", "teach_group": "proficient", "talking_points": {"i_do_hi": "Write 47 on the board. The 4 means 40."}}]},
+          "worksheets": {"proficient": {"problems": [{"number": 1, "problem_hi": "In 47, what is the value of the 4?", "answer": "40"},
+                                                     {"number": 2, "problem_hi": "In 47, how many tens are there?", "answer": "4"},
+                                                     {"number": 3, "problem_hi": "In 83, what is the value of the 8?", "answer": "80"}]}}}
+    qlog = hindi_numbers.repair_place_value_repeats(dq)
+    q1, q2, q3 = dq["worksheets"]["proficient"]["problems"]
+    m1 = re.fullmatch(r"In (\d\d), what is the value of the (\d)\?", q1["problem_hi"])
+    m2 = re.fullmatch(r"In (\d\d), how many tens are there\?", q2["problem_hi"])
+    check("repeats (English): a question about one digit of the lesson's number gets a new number, its digit and its answer",
+          len(qlog) == 2 and m1 and m1.group(1) != "47" and m1.group(1)[0] == m1.group(2) and q1["answer"] == str(int(m1.group(2)) * 10)
+          and m2 and m2.group(1) != "47" and q2["answer"] == m2.group(1)[0] and q3["problem_hi"] == "In 83, what is the value of the 8?", (qlog, q1, q2))
+with plan_language.using("hi"):
+    check("Hindi: the lesson's unsigned sums are not read (unchanged)", cfu._avoid_for({}, "beginner", blk)[0] == set())
 check("state plan note: 'Hindi number names' is said of number names in an English plan",
       plan_service.english_week_note("Hindi number names are irregular for teens — explicit teaching needed.") == "Number names (11 to 19) are irregular for teens — explicit teaching needed."
       and plan_service.english_week_note(None) is None)
