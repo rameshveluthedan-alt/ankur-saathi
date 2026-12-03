@@ -1799,9 +1799,17 @@ async def _generate_dainik_yojana(
         for line in english_other_groups_carry(plan_json):
             print(f"   {line}")
             repaired["other groups: carry sums"] += 1
+        for line in english_plain_repeats(plan_json):
+            print(f"   {line}")
+            repaired["lesson's numbers on a sheet"] += 1
         for line in english_duplicate_answers(plan_json):
             print(f"   {line}")
             repaired["same answer on a sheet"] += 1
+        if domain_id == "numeracy":                 # the sheet warnings again, on the repaired sheets (they were found before these repairs)
+            stale = ("repeats a number the lesson", "repeats an example solved", "all have the answer")
+            validation_warnings = [w for w in validation_warnings if not any(s in str(w) for s in stale)]
+            validation_warnings += [w for w in validate_plan_shape(plan_json, domain_id, extras=session_shape(ctx.available_minutes)["extras"] if served_from in ("ai", "library") else None,
+                                                                  sheet_kinds=ctx.sheet_kinds) if any(s in str(w) for s in stale)]
         validation_warnings += english_sheet_checks(plan_json)
     # what the checks found, kept with the plan for the pilot report (scripts/pilot_daily.py, 1 Dec): the warnings nobody repaired, and what the code repaired
     plan_json["_checks"] = plan_checks(validation_warnings, repaired)
@@ -1893,9 +1901,10 @@ def hindi_left_in_english(plan: dict, limit: int = 12) -> list:
 
 
 # ── An English-medium plan's own wording and sheet checks (2 Dec, the review of the English batch's plans) ──
-_EN_SEATS = ((re.compile(r"\b(at|to|in) (?:its|their) own place\b"), r"\1 their seats"),
-             (re.compile(r"\b(at|to|in) (?:its|their) place\b"), r"\1 their seats"),
-             (re.compile(r"\b(at|to|in) your (?:own )?place\b"), r"\1 your seats"))
+_NOT_PV = r"(?![\s-]+(?:value|values|holder|chart)\b)"              # 'in your place value chart' is place value, not a seat (the full batch, 2 Dec)
+_EN_SEATS = ((re.compile(rf"\b(at|to|in) (?:its|their) own place\b{_NOT_PV}"), r"\1 their seats"),
+             (re.compile(rf"\b(at|to|in) (?:its|their) place\b{_NOT_PV}"), r"\1 their seats"),
+             (re.compile(rf"\b(at|to|in) your (?:own )?place\b{_NOT_PV}"), r"\1 your seats"))
 _GIVES_AWAY_EN = re.compile(r"[●○■□▲★]|\b(?:count|dots?|sticks?|pebbles?|circles?|pictures?|draw)\b", re.I)
 
 
@@ -2026,40 +2035,146 @@ def _columns(a: int, b: int) -> tuple:
     return tuple(out)
 
 
+_PLAIN_OP = re.compile(r"^\s*(\d+)\s*([+\-−×x*÷/])\s*(\d+)\s*(=\s*_*)?\s*$")
+_OP_SIGN = {"+": "+", "-": "−", "−": "−", "×": "×", "x": "×", "*": "×", "÷": "÷", "/": "÷"}
+
+
+def _op_value(a: int, op: str, b: int):
+    op = _OP_SIGN[op]
+    if op == "+":
+        return a + b
+    if op == "−":
+        return a - b if a > b else None
+    if op == "×":
+        return a * b
+    return a // b if b and a % b == 0 else None
+
+
+def _borrows(a: int, b: int) -> tuple:
+    out, br = [], 0
+    for i in range(len(str(a))):
+        da, db = (a // 10 ** i) % 10 - br, (b // 10 ** i) % 10
+        br = 1 if da < db else 0
+        out.append(bool(br))
+    return tuple(out)
+
+
+def _op_shape(a: int, op: str, b: int, v: int) -> tuple:
+    """What makes two problems 'the same kind': the digits of each number and of the answer, and, per operation, what a mistake shows in:
+    the ones-column total and the carries (+), the borrows and a ones digit equal or 0 (−), the carry out of the ones (×)."""
+    op = _OP_SIGN[op]
+    base = (len(str(a)), len(str(b)), len(str(v)))
+    if op == "+":
+        return base + (a % 10 + b % 10, _columns(a, b))
+    if op == "−":
+        return base + (_borrows(a, b), a % 10 == b % 10, a % 10 == 0)
+    if op == "×":
+        return base + ((a % 10) * (b % 10) >= 10,)
+    return base
+
+
+def _rand_len(rng, n: int) -> int:
+    return rng.randint(10 ** (len(str(n)) - 1) if n >= 10 else 1, 10 ** len(str(n)) - 1)
+
+
+def _fresh_same_shape(a: int, op: str, b: int, avoid: set, rng):
+    """New numbers for 'a op b' with the same shape (_op_shape), no number of 10 or more from avoid, no new 0 in the ones."""
+    v0, op = _op_value(a, op, b), _OP_SIGN[op]
+    shape = _op_shape(a, op, b, v0)
+    big = max(a, b, v0)                 # the range stays: within the 49-stick pair kit, within 99, within 999
+    limit = STICK_PAIR_KIT_TOTAL if big <= STICK_PAIR_KIT_TOTAL else (99 if big <= 99 else 999)
+    table = op in "×÷" and b < 10                 # 6 × 7, 28 ÷ 7: the table (the 7) stays, the other number changes
+    for _ in range(3000):
+        y = b if table else _rand_len(rng, b)
+        if op == "÷":
+            x = y * _rand_len(rng, v0)
+        else:
+            x = _rand_len(rng, a)
+        v = _op_value(x, op, y)
+        if v is None or (x, y) == (a, b) or max(x, y, v) > limit or _op_shape(x, op, y, v) != shape:
+            continue
+        if 1 in (x, y) and 1 not in (a, b) or any(n >= 11 and len(set(str(n))) == 1 for n in (x, y)) or (v % 10 == 0 and v0 % 10):
+            continue                              # no 22 × 1, no 22 − 11, no new round answer (5 × 2 = 10)
+        if any(n >= 10 and n in avoid for n in (x, y, v)) or v in avoid:
+            continue
+        if (x % 10 == 0 and a % 10) or (y % 10 == 0 and b % 10):
+            continue
+        return x, y, v
+    return None
+
+
+def _plain_ops(plan: dict):
+    """(level, problem, a, op, b, answer) for every worksheet problem that is ONLY 'a op b = ___' with its answer right."""
+    from app.services import hindi_numbers as hn
+    for level, ws, problems in hn._sheets(plan):
+        for pr in problems:
+            m = _PLAIN_OP.match(str(pr.get("problem_hi") or ""))
+            ans = hn._answer_int(pr)
+            if m and ans is not None and _op_value(int(m.group(1)), m.group(2), int(m.group(3))) == ans:
+                yield level, pr, int(m.group(1)), m.group(2), int(m.group(3)), ans
+
+
+def _set_op(pr: dict, x: int, op: str, y: int, v: int):
+    m = _PLAIN_OP.match(str(pr["problem_hi"]))
+    t = pr["problem_hi"]
+    pr["problem_hi"] = t[:m.start(1)] + str(x) + t[m.end(1):m.start(3)] + str(y) + t[m.end(3):]
+    pr["answer"] = str(v)
+
+
 def english_duplicate_answers(plan: dict) -> list:
-    """Two plain sums on one sheet with the same answer (2 Dec, the review: 46 + 33, 51 + 28 and 64 + 15, all 79): every sum after the first
-    gets new numbers with the same shape (the same digits count, the same ones-column total, the same carries), so a problem built for a
-    mistake still shows it. Sums that are not plain ('a + b') are left to the warning."""
+    """Two plain problems on one sheet with the same answer (2 Dec, the review: 46 + 33, 51 + 28 and 64 + 15, all 79; the full batch:
+    52 − 27 and 71 − 46, 20 ÷ 5 and 28 ÷ 7): every one after the first gets new numbers of the same shape (_op_shape), so a problem built
+    for a mistake still shows it. A story or a graph question with the same answer is left to the warning."""
     from app.services import hindi_numbers as hn
     import random as _random
-    log = []
+    log, seen, avoid = [], {}, {}
     for level, ws, problems in hn._sheets(plan):
-        avoid = {a for a in (hn._answer_int(p) for p in problems) if a is not None} | hn.lesson_numbers(plan, level)
-        seen = set()
-        for pr in problems:
-            text, ans = str(pr.get("problem_hi") or ""), hn._answer_int(pr)
-            m = _SUM_RX.search(text)
-            if ans is None or not m or not hn._PLAIN_ADD.match(text) or int(m.group(1)) + int(m.group(2)) != ans:
-                seen.add(ans)
-                continue
-            if ans not in seen:
-                seen.add(ans)
-                continue
-            a, b = int(m.group(1)), int(m.group(2))
-            cap, shape, ones, rng = (99 if ans <= 99 else 999), _columns(a, b), a % 10 + b % 10, _random.Random(f"{level}:{pr.get('number')}:{a}+{b}")
-            for _ in range(800):
-                x = rng.randint(10 ** (len(str(a)) - 1) if a >= 10 else 1, 10 ** len(str(a)) - 1)
-                y = rng.randint(10 ** (len(str(b)) - 1) if b >= 10 else 1, 10 ** len(str(b)) - 1)
-                if x % 10 + y % 10 == ones and _columns(x, y) == shape and x + y <= cap and x + y not in avoid | seen \
-                        and (x % 10 or not a % 10) and (y % 10 or not b % 10):           # no new 0 in the ones (39 + 30 is a weaker problem)
-                    pr["problem_hi"] = text[:m.start()] + f"{x} + {y}" + text[m.end():]
-                    pr["answer"] = str(x + y)
-                    avoid.add(x + y)
-                    seen.add(x + y)
-                    log.append(f"{level} problem {pr.get('number')}: {a} + {b} = {ans} was another problem's answer; now {x} + {y} = {x + y}")
-                    break
-            else:
-                seen.add(ans)
+        avoid[level] = {a for a in (hn._answer_int(p) for p in problems) if a is not None} | hn.lesson_numbers(plan, level)
+        seen[level] = {hn._answer_int(p) for p in problems if hn._answer_int(p) is not None and not _PLAIN_OP.match(str(p.get("problem_hi") or ""))}
+    for level, pr, a, op, b, ans in list(_plain_ops(plan)):
+        if ans not in seen[level]:
+            seen[level].add(ans)
+            continue
+        new = _fresh_same_shape(a, op, b, avoid[level] | seen[level], _random.Random(f"{level}:{pr.get('number')}:{a}{op}{b}"))
+        if not new:
+            continue
+        x, y, v = new
+        _set_op(pr, x, op, y, v)
+        avoid[level].update({x, y, v})
+        seen[level].add(v)
+        log.append(f"{level} problem {pr.get('number')}: {a} {_OP_SIGN[op]} {b} = {ans} was another problem's answer; now {x} {_OP_SIGN[op]} {y} = {v}")
+    return log
+
+
+def english_plain_repeats(plan: dict) -> list:
+    """A plain problem ('86 − 51 = ___') whose numbers (10 or more) or answer the lesson already used (the full batch, 2 Dec: 15 of the 56
+    'repeats a number' warnings): new numbers of the same shape, as the place-value repair does for its shapes. A story is left to the warning."""
+    from app.services import hindi_numbers as hn
+    import random as _random
+    log, avoid = [], {}
+    for level, ws, problems in hn._sheets(plan):
+        avoid[level] = {a for a in (hn._answer_int(p) for p in problems) if a is not None} | hn.lesson_numbers(plan, level)
+    from app.services import cfu as _cfu
+    flagged = {(m.group(1), m.group(2)) for w in hn.find_numeric_overlaps(plan)
+               for m in [re.match(r"worksheets\.(\w+) problem (\S+) repeats a number", str(w))] if m}
+    taught = {}
+    for g, blk in hn._teach_blocks(plan).items():
+        taught[g] = set()
+        for k in ("i_do_hi", "we_do_hi"):
+            taught[g] |= _cfu.ops_in(str((blk.get("talking_points") or {}).get(k) or ""))
+    for level, pr, a, op, b, ans in list(_plain_ops(plan)):
+        o = _cfu._norm_op(_OP_SIGN[op].replace("−", "-"))
+        key = (o, *sorted((a, b))) if o in "+*" else (o, a, b)
+        # only what the checks flag: a number the lesson used (find_numeric_overlaps; it lets a sum reuse one number), or the lesson's own example
+        if (level, str(pr.get("number"))) not in flagged and key not in taught.get(level, set()):
+            continue
+        new = _fresh_same_shape(a, op, b, avoid[level], _random.Random(f"rep:{level}:{pr.get('number')}:{a}{op}{b}"))
+        if not new:
+            continue
+        x, y, v = new
+        _set_op(pr, x, op, y, v)
+        avoid[level].update({x, y, v})
+        log.append(f"{level} problem {pr.get('number')}: {a} {_OP_SIGN[op]} {b} used the lesson's numbers; now {x} {_OP_SIGN[op]} {y} = {v}")
     return log
 
 

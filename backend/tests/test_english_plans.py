@@ -81,6 +81,9 @@ check("seats: 'your place' / 'its own place' become 'your seats' / 'their seats'
       and "at their seats in the next" in b[1]["other_groups_hi"] and p["prep_hi"] == ["Go to your seats."], (n, b, p["prep_hi"]))
 check("seats: 'the wrong place', 'the ones place' and the app's own data are left alone", b[1]["talking_points"]["we_do_hi"].endswith("the wrong place. Write 5 in the ones place.")
       and p["_checks"]["x"] == "to your place")
+pv = {"t": "Write it in your place value chart. Go to your own place-value work. Then go to your place."}
+plan_service.english_seats(pv)
+check("seats: 'in your place value chart' is place value, left alone", pv["t"] == "Write it in your place value chart. Go to your own place-value work. Then go to your seats.", pv["t"])
 ws = {"worksheets": {"beginner": {"problems": [
     {"number": 1, "problem_hi": "Write the numeral for 3 dots: ● ● ●", "answer": "3"},
     {"number": 2, "problem_hi": "Count the dots and write the numeral: ● ● ● ● ●", "answer": "5"},
@@ -145,6 +148,27 @@ with plan_language.using("en"):
     check("repeats (English): a question about one digit of the lesson's number gets a new number, its digit and its answer",
           len(qlog) == 2 and m1 and m1.group(1) != "47" and m1.group(1)[0] == m1.group(2) and q1["answer"] == str(int(m1.group(2)) * 10)
           and m2 and m2.group(1) != "47" and q2["answer"] == m2.group(1)[0] and q3["problem_hi"] == "In 83, what is the value of the 8?", (qlog, q1, q2))
+    # plain −, × and ÷ problems too (the full 45-minute batch, 2 Dec): the same answer twice, and the lesson's own numbers
+    sp = {"rotation_schedule": {"blocks": [{"type": "teach", "teach_group": "progressor", "talking_points": {"i_do_hi": "Work out 86 - 51 = 35 on the board.", "we_do_hi": "Do 6 × 7 = 42."}}]},
+          "worksheets": {"progressor": {"problems": [{"number": 1, "problem_hi": "52 − 27 = ___", "answer": "25"}, {"number": 2, "problem_hi": "71 − 46 = ___", "answer": "25"},
+                                                     {"number": 3, "problem_hi": "86 − 51 = ___", "answer": "35"}, {"number": 4, "problem_hi": "28 ÷ 7 = ___", "answer": "4"},
+                                                     {"number": 5, "problem_hi": "20 ÷ 5 = ___", "answer": "4"}, {"number": 6, "problem_hi": "6 × 7 = ___", "answer": "42"}]}}}
+    rlog, dlog2 = plan_service.english_plain_repeats(sp), plan_service.english_duplicate_answers(sp)
+    pp = sp["worksheets"]["progressor"]["problems"]
+    vals = []
+    for x in pp:
+        m = plan_service._PLAIN_OP.match(x["problem_hi"])
+        vals.append((int(m.group(1)), m.group(2), int(m.group(3)), int(x["answer"])))
+    check("plain problems: every answer is right after the repairs", all(plan_service._op_value(a, o, b) == v for a, o, b, v in vals), vals)
+    check("plain problems: the lesson's 86 − 51 and 6 × 7 are replaced (6 × 7 keeps its table, the 7), with the same borrows",
+          vals[2][:3] != (86, "−", 51) and plan_service._borrows(vals[2][0], vals[2][2]) == plan_service._borrows(86, 51)
+          and vals[5][2] == 7 and vals[5][0] != 6, (rlog, vals))
+    check("plain problems: the 2nd 25 and the 2nd 4 get new numbers (the second division keeps its 5), answers all different",
+          len({v for *_, v in vals}) == 6 and vals[0][:3] == (52, "−", 27) and vals[4][2] == 5, (dlog2, vals))
+    check("plain problems: the sheet warnings are gone", not hindi_numbers.find_numeric_overlaps(sp) and not any("same answer" in w for w in plan_service.english_sheet_checks(sp)))
+    ok_shape = all(plan_service._fresh_same_shape(a, o, b, set(), __import__("random").Random(i)) is not None
+                   for i, (a, o, b) in enumerate(((23, "+", 14), (38, "+", 27), (52, "−", 27), (90, "−", 46), (32, "×", 3), (6, "×", 7), (28, "÷", 7), (96, "÷", 4))))
+    check("plain problems: a fresh problem of the same shape exists for each kind", ok_shape)
 with plan_language.using("hi"):
     check("Hindi: the lesson's unsigned sums are not read (unchanged)", cfu._avoid_for({}, "beginner", blk)[0] == set())
 check("state plan note: 'Hindi number names' is said of number names in an English plan",
