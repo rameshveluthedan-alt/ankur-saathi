@@ -16,8 +16,8 @@
    },
    {
     "setting": "r1_literacy__making_rotis",
-    "task_hi": "बोर्ड पर रोटियों की टोकरी के नीचे लिखें: 'टोकरी में एक रोटी है।' फिर नीचे लिखें: 'टोकरी में पाँच ___ हैं।' बच्चों से पूछें: 'एक रोटी, तो पाँच क्या? स्लेट पर एक शब्द लिखें।' इसके बाद लिखें: 'तवे पर दो ___ रखे हैं।' विकल्प: 1) बेलन 2) तवे नहीं, 1) गिलास 2) गिलासें। बच्चे स्लेट पर 1 या 2 लिखें।",
-    "answer_hi": "रोटियाँ; गिलास (1)"
+    "task_hi": "बोर्ड पर रोटियों की टोकरी के नीचे लिखें: 'टोकरी में एक रोटी है।' फिर नीचे लिखें: 'टोकरी में पाँच ___ हैं।' (रोटी / रोटियाँ) बच्चे स्लेट पर सही शब्द लिखें। इसके बाद लिखें: 'दादी ने आटा ___।' विकल्प: 1) गूँधा 2) गूँधी। बच्चे स्लेट पर 1 या 2 लिखें।",
+    "answer_hi": "रोटियाँ; गूँधा (1)"
    },
    {
     "setting": "r1_literacy__harvest_time",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0176,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
+ "review_notes": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review. | hand fix 11 Dec 2026 (anchor review step 1: confirmed error): r1_literacy__making_rotis",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

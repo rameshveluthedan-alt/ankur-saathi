@@ -17,7 +17,7 @@
   "tasks": [
    {
     "setting": "numeracy__bus_journey",
-    "task_hi": "Point to the empty box at each bus stop on the board and say how many people get on the bus at each stop. Tell the children: 'Three people got on the bus at the village. Write three on your slate.' Then at 'Fair': 'Five people got on here. Write five on your slate.' Then at 'Town': 'Eight people are ready to get off here. Write eight on your slate.' Each time, the children hold up their slates, then write the same number big in the empty box for that stop. The children also draw the number in the air with their finger.",
+    "task_hi": "Point to the empty box at each bus stop on the board and say how many people get on the bus at each stop. Tell the children: 'Three people got on the bus at the village. Write three on your slate.' Then at 'Fair': 'Five people got on here. Write five on your slate.' Then at 'Town': 'Eight people are ready to get off here. Write eight on your slate.' Each time, the children hold up their slates, and then the teacher writes the same number big in the empty box for that stop. The children also draw the number in the air with their finger.",
     "answer_hi": "Village: 3, Fair: 5, Town: 8"
    }
   ]
@@ -25,7 +25,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): numeracy__bus_journey",
  "checks": {
   "ok": true,
   "fatal": []

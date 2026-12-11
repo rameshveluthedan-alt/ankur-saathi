@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__festival_sweets",
-    "task_hi": "On the board, write under the plates: laddoos 54, jalebis 29. Ask the children: 'There were 54 laddoos on the laddoo plate. 31 laddoos were sold. How many laddoos are left?' Then ask: 'There are 29 jalebis on the jalebi plate. The teacher puts 14 more jalebis. How many jalebis are there now?' The children write the answers on their slates.",
+    "task_hi": "On the board, write under the plates: laddoos 54, jalebis 29. Ask the children: 'There were 54 laddoos on the laddoo plate. 31 laddoos were sold. How many laddoos are left?' Then ask: 'There are 29 jalebis on the jalebi plate. The shopkeeper adds 14 more jalebis. How many jalebis are there now?' The children write the answers on their slates.",
     "answer_hi": "23 laddoos; 43 jalebis"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): numeracy__festival_sweets",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "dfa674d5eed8",
+  "source_sha": "795373e5f433",
   "cost_usd": 0.0122
  }
 }

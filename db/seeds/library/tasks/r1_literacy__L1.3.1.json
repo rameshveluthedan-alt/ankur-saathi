@@ -21,8 +21,8 @@
    },
    {
     "setting": "r1_literacy__the_friendly_elephant",
-    "task_hi": "बोर्ड पर हाथी के पास बड़े अक्षरों में लिखें: क, ख, ग, घ, ङ, और उसके नीचे अ, आ, इ, ई। एक-एक अक्षर की ओर इशारा करें और पूछें: 'यह कौन-सा अक्षर है?' इसके बाद पूछें: 'हाथी शब्द किस अक्षर से शुरू होता है? स्लेट पर लिखें।'",
-    "answer_hi": "क, ख, ग, घ, ङ; अ, आ, इ, ई; हाथी: ह"
+    "task_hi": "बोर्ड पर हाथी के पास चित्रों के पहले अक्षर बड़े अक्षरों में लिखें: ह, क, ब, ग, त, और उसके नीचे स्वर अ, आ, इ, ई। एक-एक अक्षर की ओर इशारा करके पूछें: 'यह कौन-सा अक्षर है?' इसके बाद पूछें: 'हाथी शब्द किस अक्षर से शुरू होता है? स्लेट पर लिखें।'",
+    "answer_hi": "ह, क, ब, ग, त; अ, आ, इ, ई; हाथी: ह"
    }
   ]
  },
@@ -38,7 +38,7 @@
  "cost_usd": 0.0156,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): r1_literacy__the_friendly_elephant",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

@@ -17,7 +17,7 @@
    {
     "setting": "r1_literacy__the_class_picnic",
     "task_hi": "बोर्ड पर दरी की टोकरी में बने आम, केला और लड्डू दिखाएँ। बच्चों से कहें: 'आम किस स्वर से शुरू होता है? उसे स्लेट पर बड़ा और साफ़ लिखें।' फिर कहें: 'केला और लड्डू के पहले अक्षर भी एक-एक करके लिखें।' हर बार स्लेट ऊपर करवाकर अक्षर की बनावट देखें।",
-    "answer_hi": "अ, क, ल"
+    "answer_hi": "आ, क, ल"
    },
    {
     "setting": "r1_literacy__the_river_bank",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0166,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): r1_literacy__the_class_picnic",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

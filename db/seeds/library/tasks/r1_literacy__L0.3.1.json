@@ -11,8 +11,8 @@
   "tasks": [
    {
     "setting": "r1_literacy__village_market",
-    "task_hi": "पहली दुकान की तख्ती पर लिखे 'आम', 'केला', 'अमरूद' दिखाएँ। बोर्ड के कोने में बड़े अक्षरों में लिखें: अ, क, ग। पूछें: 'आम किस अक्षर से शुरू होता है? सही अक्षर पर उँगली से इशारा करें।' फिर पूछें: 'केला किस अक्षर से शुरू होता है?' बच्चे अपनी जगह से इशारा करें और अक्षर का नाम बोलें।",
-    "answer_hi": "आम: अ; केला: क"
+    "task_hi": "पहली दुकान की तख्ती पर लिखे 'आम', 'केला', 'अमरूद' दिखाएँ। बोर्ड के कोने में बड़े अक्षरों में लिखें: अ, आ, क। पूछें: 'अमरूद किस अक्षर से शुरू होता है? सही अक्षर पर उँगली से इशारा करें।' फिर पूछें: 'आम किस अक्षर से शुरू होता है? केला किससे?' बच्चे इशारा करें और अक्षर का नाम बोलें।",
+    "answer_hi": "अमरूद: अ; आम: आ; केला: क"
    },
    {
     "setting": "r1_literacy__the_village_well",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0168,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): r1_literacy__village_market",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

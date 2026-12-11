@@ -19,8 +19,8 @@
   "tasks": [
    {
     "setting": "numeracy__school_garden",
-    "task_hi": "Draw six flowers near the garden on the board: three yellow marigolds and three red flowers, all mixed up. Tell the children: 'Look, the flowers are mixed up. We have to put the yellow flowers on one side and the red flowers on the other side.' Point to one flower at a time and ask: 'Which side will this go to?' The children say: 'With the yellow ones' or 'With the red ones'.",
-    "answer_hi": "Yellow marigolds: 3, red flowers: 3"
+    "task_hi": "Draw six vegetables near the garden on the board: three round tomatoes and three long ladies' fingers, all mixed up. Draw two baskets at the side — one marked round, one marked long. Tell the children: 'We will sort round tomatoes into one basket and long ladies' fingers into the other.' Point to each vegetable and ask: 'Which basket will this go in?'",
+    "answer_hi": "Round tomatoes: 3, long ladies' fingers: 3"
    },
    {
     "setting": "numeracy__village_market",
@@ -37,7 +37,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): numeracy__school_garden",
  "checks": {
   "ok": true,
   "fatal": []
@@ -47,7 +47,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "8ff6165211c9",
+  "source_sha": "8b6b6a7242ad",
   "cost_usd": 0.0088
  }
 }

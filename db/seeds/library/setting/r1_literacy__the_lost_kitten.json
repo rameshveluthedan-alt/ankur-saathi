@@ -8,7 +8,7 @@
  "length": null,
  "minutes": null,
  "content": {
-  "title_hi": "खोई हुई बिल्ली का बच्चा",
+  "title_hi": "खोया हुआ बिल्ली का बच्चा",
   "title_en": "The Lost Kitten",
   "theme": "the lost kitten",
   "board_hi": "बोर्ड पर एक छोटे गाँव का सरल चित्र बनाएँ: बीच में एक घर, घर के पास एक पेड़, एक कुआँ, एक खाट और एक टोकरी। टोकरी के पीछे से एक बिल्ली के बच्चे की पूँछ दिखती हुई बनाएँ। हर चीज़ के नीचे उसका नाम बड़े अक्षरों में लिखें:\n• घर\n• पेड़\n• कुआँ\n• खाट\n• टोकरी\n• बिल्ली\nचित्र के दाईं ओर कुछ जगह खाली छोड़ें, ताकि आगे के काम के शब्द और वाक्य वहाँ लिखे जा सकें।",
@@ -32,5 +32,5 @@
  "cost_usd": 0.0092,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): title gender"
 }

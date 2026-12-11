@@ -4821,12 +4821,13 @@
    "cost_usd": 0.0088,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.1.1",
-   "source_sha": "8ff6165211c9",
+   "source_sha": "8b6b6a7242ad",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__N0.1.2": {
    "cost_usd": 0.0111,
@@ -4909,12 +4910,13 @@
    "cost_usd": 0.0082,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N0.2.4",
    "source_sha": "37789b5e80ed",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__N0.5.1": {
    "cost_usd": 0.0079,
@@ -5239,12 +5241,13 @@
    "cost_usd": 0.0122,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.3.5",
-   "source_sha": "dfa674d5eed8",
+   "source_sha": "795373e5f433",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__N2.3.6": {
    "cost_usd": 0.0109,
@@ -5503,12 +5506,13 @@
    "cost_usd": 0.0099,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.6.2",
-   "source_sha": "56c2827e315b",
+   "source_sha": "49de1722b667",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__bangle_stall": {
    "cost_usd": 0.009,

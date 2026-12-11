@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__bird_watching",
-    "task_hi": "On the board, near the pond, write: parrots 6, ducks 9. Tell the children: 'Make tally marks for the parrots on your slate. Remember, the fifth mark goes across the first four.' Then have them make marks for the ducks too.",
-    "answer_hi": "parrots: |||| | ; ducks: |||| ||||"
+    "task_hi": "Run a quick class vote: 'Which bird do you like best — parrot, duck, or sparrow?' Count raised hands (for example: parrots 6, ducks 9). Tell the children: 'Make a 2-column table on your slate (Bird | Tally & Count). Remember: draw 4 vertical strokes and slash the 5th diagonally across them to make a bundle of 5.'",
+    "answer_hi": "For example counts — Parrots: one 5-bundle + 1 (6); Ducks: one 5-bundle + 4 (9) [or table matching live class vote]"
    },
    {
     "setting": "numeracy__school_garden",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): numeracy__bird_watching",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "56c2827e315b",
+  "source_sha": "49de1722b667",
   "cost_usd": 0.0099
  }
 }

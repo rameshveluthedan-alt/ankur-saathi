@@ -11,8 +11,8 @@
   "tasks": [
    {
     "setting": "r1_literacy__a_letter_from_grandmother",
-    "task_hi": "लिफ़ाफ़े के नीचे चिट्ठी की एक पंक्ति बोर्ड पर लिखें: 'मैं और नाना जी भी तुम्हें याद करते हैं।' बच्चों से कहें: 'इस पंक्ति में छोटे जोड़ने वाले शब्द ढूँढें और पढ़ें।' फिर हर शब्द पर उँगली रखकर पूछें: 'यह कौन-सा शब्द है?' बच्चे स्लेट पर उनमें से एक शब्द लिखकर दिखाएँ।",
-    "answer_hi": "और, भी, हैं"
+    "task_hi": "लिफ़ाफ़े के नीचे चिट्ठी की एक पंक्ति बोर्ड पर लिखें: 'मैं और नाना जी भी तुम्हें याद करते हैं।' बच्चों से कहें: 'इस पंक्ति में छोटे जोड़ने वाले शब्द ढूँढें और पढ़ें।' फिर 'और' व 'भी' पर उँगली रखकर पूछें: 'यह कौन-सा शब्द है?' बच्चे स्लेट पर उनमें से एक शब्द लिखकर दिखाएँ।",
+    "answer_hi": "और, भी"
    },
    {
     "setting": "r1_literacy__the_village_well",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0171,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error): r1_literacy__a_letter_from_grandmother",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

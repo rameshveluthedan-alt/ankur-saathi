@@ -19118,6 +19118,7 @@
    "cost_usd": 0.0211,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19126,7 +19127,7 @@
    "prompt_version": "8588deff287c",
    "skill_id": "N0.1.1",
    "status": "ok",
-   "updated": "2026-11-21T05:17:18Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__N0.1.2": {
    "cost_usd": 0.0185,
@@ -19650,6 +19651,7 @@
    "cost_usd": 0.0167,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19658,7 +19660,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.3.5",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__N2.3.6": {
    "cost_usd": 0.0173,
@@ -19986,6 +19988,7 @@
    "cost_usd": 0.0163,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19994,7 +19997,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.6.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "numeracy__bangle_stall": {
    "cost_usd": 0.0105,
@@ -20462,6 +20465,7 @@
    "cost_usd": 0.0168,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -20470,7 +20474,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L0.3.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L0.3.2": {
    "cost_usd": 0.0162,
@@ -20574,6 +20578,7 @@
    "cost_usd": 0.0156,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -20582,7 +20587,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L1.3.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:07Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L1.3.1__extra": {
    "cost_usd": 0.0107,
@@ -20770,6 +20775,7 @@
    "cost_usd": 0.0166,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -20778,7 +20784,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L1.7.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L1.7.1__extra": {
    "cost_usd": 0.011,
@@ -20924,6 +20930,7 @@
    "cost_usd": 0.0171,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -20932,7 +20939,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L2.4.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L2.5.1": {
    "cost_usd": 0.024,
@@ -21036,6 +21043,7 @@
    "cost_usd": 0.0169,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -21044,7 +21052,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L2.6.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L2.7.1": {
    "cost_usd": 0.0167,
@@ -21064,6 +21072,7 @@
    "cost_usd": 0.015,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -21072,7 +21081,7 @@
    "prompt_version": "0274d0c892d2",
    "skill_id": "L2.7.1",
    "status": "ok",
-   "updated": "2026-11-21T07:21:06Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L2.7.2": {
    "cost_usd": 0.0242,
@@ -21190,6 +21199,7 @@
    "cost_usd": 0.0168,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -21198,7 +21208,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L3.6.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L3.6.1__extra": {
    "cost_usd": 0.0213,
@@ -21289,6 +21299,7 @@
    "domain_id": "r1_literacy",
    "edited": "1 Dec 2026: a self-correction removed (both versions had been left in the text); the AI's final version kept. For the education lead's review.",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -21297,7 +21308,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L3.7.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__L3.7.2__extra": {
    "cost_usd": 0.0115,
@@ -21569,6 +21580,7 @@
    "cost_usd": 0.0092,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 11 Dec 2026 (anchor review step 1: confirmed error)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -21577,7 +21589,7 @@
    "prompt_version": "474dbdc1b317",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-11-21T05:59:53Z"
+   "updated": "2026-12-11T14:52:55Z"
   },
   "r1_literacy__the_moon_at_night": {
    "cost_usd": 0.0081,
