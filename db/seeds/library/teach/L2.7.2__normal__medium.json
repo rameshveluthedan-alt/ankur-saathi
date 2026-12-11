@@ -15,7 +15,7 @@
   "cfu": [
    {
     "kind": "answer",
-    "question_hi": "बोर्ड पर लिखें: 'माँ खाना बनाती है। माँ कपड़े धोती है।' इन दोनों को जोड़ने के लिए कौन-सा शब्द लगेगा? 1) और 2) ।",
+    "question_hi": "बोर्ड पर लिखें: 'माँ खाना बनाती हैं। माँ कपड़े धोती हैं।' इन दोनों को जोड़ने के लिए कौन-सा शब्द लगेगा? 1) और 2) ।",
     "expected_hi": "1) और",
     "listen_for": [
      {
@@ -142,5 +142,5 @@
  "cost_usd": 0.0548,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

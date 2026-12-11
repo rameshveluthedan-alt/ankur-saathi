@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__village_fair",
-    "task_hi": "On the slip of the first shop at the fair, write: People who came today 6,312. Tell the children: 'Read this number.' Then show the empty slip of another shop and say: 'The people who came yesterday were seven thousand nine. Write this in numbers on your slate.'",
+    "task_hi": "Next to the 'Village Fair' flag at the top, write: 'Visitors today: 6,312'. Tell the children: 'Read this number.' Then point to the blank line below and say: 'Yesterday seven thousand nine people came. Write this in digits on your slate.'",
     "answer_hi": "six thousand three hundred twelve; 7009"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "00acbc05ea87",
+  "source_sha": "3a507129e7c7",
   "cost_usd": 0.0101
  }
 }

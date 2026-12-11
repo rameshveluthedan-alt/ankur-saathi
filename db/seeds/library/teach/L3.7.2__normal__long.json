@@ -57,7 +57,7 @@
     },
     {
      "number": 2,
-     "problem_hi": "दीदी खाना (बनाता / बनाती) है।",
+     "problem_hi": "दीदी खाना (बनाते / बनाती) हैं।",
      "answer": "बनाती",
      "row_type": "plain",
      "answer_type": "box",
@@ -84,7 +84,7 @@
     },
     {
      "number": 5,
-     "problem_hi": "नानी कहानी (सुनाता / सुनाती) है।",
+     "problem_hi": "नानी कहानी (सुनाते / सुनाती) हैं।",
      "answer": "सुनाती",
      "row_type": "plain",
      "answer_type": "box",
@@ -106,5 +106,5 @@
  "cost_usd": 0.0202,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

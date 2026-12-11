@@ -37,6 +37,23 @@ STYLE_PROMPT = (
     f"- Call the Tens | Ones frame 'दहाई-इकाई का {FRAME_WORD}' (plural '{FRAME_WORD}'), never 'खाना', 'खाने' or 'ग्रिड'. Keep 'हासिल', 'खुली छड़ियाँ' and "
     "'शब्द-सवाल' as they are, and end the lesson with a praise for the whole class such as 'आज बहुत अच्छा काम हुआ'.\n"
     "- दहाई and इकाई are feminine: write 'कितनी दहाई और कितनी इकाई', not 'कितने दहाई'.\n"
+    # 11 Dec 2026, the user's rule after the anchor review ('दादी दवा पीती है', 'माँ खाना बना रही है' in the library)
+    "- People older than the children (दादी, दादा, नानी, नाना, माँ, पापा, काका, चाचा, दीदी, भैया, the shopkeeper, the doctor, the teacher) always take "
+    "the respectful plural verb, in stories, board sentences, dictation and worksheets alike: 'दादी आटा गूँधती हैं', 'पापा पानी पीते हैं', "
+    "'रामू काका दाम लिखते हैं', never 'दादी आटा गूँधती है'. A grammar exercise that asks for a form offers the respectful ones: "
+    "'नानी कहानी ___ हैं। (सुनाते / सुनाती)'.\n"
+)
+
+# 11 Dec 2026, the user's rules for every plan and library piece, Hindi and English medium alike (the anchor review: colour-coded bangles
+# and strips on a board that has only white chalk; a ₹128 paper kite, 425 people on one bus, 4,725 kg in one sack)
+CONTENT_RULES = (
+    "- White chalk only: many government schools have no coloured chalk. Never list coloured chalk in the materials, and never make a task "
+    "depend on colour on the board (sorting red from yellow, a colour pattern, a red strip and a blue strip). Use what white chalk can show: "
+    "big and small, round and long, plain, dotted and striped, numbered items, or real objects the children hold.\n"
+    "- Realistic quantities: every price, weight, count and distance must be believable in an Indian village or small town (a paper kite "
+    "₹5-20, a banana ₹5-10, a sack of wheat about 50 kg, about 40-60 people on a bus). When a skill needs 3- or 4-digit numbers, give them a "
+    "believable carrier: a day's total at the bus stand, the harvest in a godown, a fair's visitors, a bus or train number, a bundle of ten "
+    "kites; never 425 people on one bus or 4,725 kg in one sack.\n"
 )
 
 _DEV = "\u0900-\u0963\u0966-\u097F"          # letters, vowel signs and digits: NOT the danda ।  (U+0964) or ॥ (U+0965), which are punctuation

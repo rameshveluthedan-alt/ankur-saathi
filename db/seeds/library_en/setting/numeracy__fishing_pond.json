@@ -19,14 +19,14 @@
   "opening_question_hi": "Tell me, what colours of fish can you see in the pond?",
   "closing_question_hi": "Today, which colour of fish was there the most in the pond? Point with your finger at a fish of that colour.",
   "materials_hi": [
-   "Board and coloured chalk (red, yellow, blue)",
+   "Board and chalk",
    "A duster to clean the board, so that the numbers in the circles and the prices can be changed"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "2d8aad0164e4",
+  "source_sha": "b166fa6d99b5",
   "cost_usd": 0.0086
  }
 }

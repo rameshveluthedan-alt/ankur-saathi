@@ -16,8 +16,7 @@
   "opening_question_hi": "बच्चो, आप कभी दवाखाने गए हैं? वहाँ आपने क्या-क्या देखा था?",
   "closing_question_hi": "दादी जल्दी ठीक हो जाएँ, इसके लिए उन्हें क्या करना चाहिए?",
   "materials_hi": [
-   "बोर्ड और चॉक",
-   "रंगीन चॉक (दवा और पट्टी के लिए)"
+   "बोर्ड और चॉक"
   ]
  },
  "checks": {
@@ -32,5 +31,5 @@
  "cost_usd": 0.0077,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

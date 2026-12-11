@@ -16,7 +16,7 @@
   "opening_question_hi": "आपके घर या गाँव में कौन-कौन से पेड़ लगे हैं? पेड़ हमें क्या-क्या देते हैं?",
   "closing_question_hi": "आज हमने मैदान में कितने पौधे लगाए, और आपको कौन-सा पौधा लगाना सबसे अच्छा लगा?",
   "materials_hi": [
-   "बोर्ड और रंगीन चॉक",
+   "बोर्ड और चॉक",
    "पौधों की गिनती और दाम बदलने के लिए डस्टर"
   ]
  },
@@ -32,5 +32,5 @@
  "cost_usd": 0.0093,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

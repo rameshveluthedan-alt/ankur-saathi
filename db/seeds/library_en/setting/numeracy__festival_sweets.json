@@ -19,14 +19,14 @@
   "opening_question_hi": "Look at the board: how many kinds of sweets are there in Kaka's shop?",
   "closing_question_hi": "Which sweet would you like to buy for your home this Diwali, and what is its price?",
   "materials_hi": [
-   "Chalk and coloured chalk (for the plates and the diya)",
+   "Chalk",
    "Empty slips drawn on the board, where the price or the count can be changed"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ff6eda578d9c",
+  "source_sha": "882b6a61a2f5",
   "cost_usd": 0.0079
  }
 }

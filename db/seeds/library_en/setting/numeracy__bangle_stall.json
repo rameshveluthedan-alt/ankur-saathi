@@ -19,14 +19,14 @@
   "opening_question_hi": "What colours of bangles have you seen at a bangle stall at a fair?",
   "closing_question_hi": "Today, which colour of bangles did we work out best at the stall? Next time at the fair, which colour of bangles would you like to count?",
   "materials_hi": [
-   "Board and chalk (white, and if possible red, green, yellow and blue coloured chalk)",
+   "Board and chalk",
    "Some real bangles brought from home to show (if they are easy to get)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "5582f8e3a2d4",
+  "source_sha": "69275efb409e",
   "cost_usd": 0.009
  }
 }

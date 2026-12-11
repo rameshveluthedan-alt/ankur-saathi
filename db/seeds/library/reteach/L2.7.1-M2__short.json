@@ -62,8 +62,8 @@
     "चिड़ियाँ पेड़ पर बैठी हैं।",
     "मैं दूध पीता हूँ।",
     "बंदर केले खाते हैं।",
-    "माँ बाज़ार में है।",
-    "दीदी गाना गाती है।"
+    "माँ बाज़ार में हैं।",
+    "दीदी गाना गाती हैं।"
    ],
    "problems": [
     {
@@ -102,7 +102,7 @@
     {
      "number": 4,
      "problem_hi": "वाक्य 4",
-     "answer": "माँ बाज़ार में है।",
+     "answer": "माँ बाज़ार में हैं।",
      "row_type": null,
      "answer_type": "lines",
      "answer_lines": 2,
@@ -113,7 +113,7 @@
     {
      "number": 5,
      "problem_hi": "वाक्य 5",
-     "answer": "दीदी गाना गाती है।",
+     "answer": "दीदी गाना गाती हैं।",
      "row_type": null,
      "answer_type": "lines",
      "answer_lines": 2,
@@ -140,5 +140,5 @@
  "cost_usd": 0.0986,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

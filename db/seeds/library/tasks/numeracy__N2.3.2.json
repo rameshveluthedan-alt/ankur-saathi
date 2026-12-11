@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__village_market",
-    "task_hi": "बोर्ड पर केले के नीचे 29 रुपये और पतंग के नीचे 54 रुपये लिखें। बच्चों से पूछें: 'केला और पतंग दोनों खरीदें तो कुल कितने रुपये लगेंगे? स्लेट पर 29 + 54 हल करें।' इसके बाद पूछें: 'इकाई में 9 और 4 जोड़कर हासिल कितना आया?'",
+    "task_hi": "बोर्ड पर केले के गुच्छे के नीचे 29 रुपये और मिट्टी के घड़े के नीचे 54 रुपये लिखें। बच्चों से पूछें: 'केले और घड़ा दोनों खरीदें तो कुल कितने रुपये लगेंगे? स्लेट पर 29 + 54 हल करें।' इसके बाद पूछें: 'इकाई में 9 और 4 जोड़कर हासिल कितना आया?'",
     "answer_hi": "83 रुपये (हासिल 1)"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0184,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_market",
  "settings": [
   "numeracy__bus_journey",
   "numeracy__school_garden",

@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__train_station",
-    "task_hi": "Write the number of passengers on four coaches of a train: first coach 2075, second 2705, third 2057, fourth 2750. Tell the children: 'Which coach has the fewest passengers? Show the coach number on your fingers.' Then say: 'Now write all four numbers on your slate in order from biggest to smallest.'",
-    "answer_hi": "Third coach (2057); order: 2750, 2705, 2075, 2057"
+    "task_hi": "On the station board, write four train numbers: Train 1: 2075, Train 2: 2705, Train 3: 2057, Train 4: 2750. Tell the children: 'Which train has the smallest number? Show 1, 2, 3, or 4 on your fingers.' Then say: 'Now write all four numbers on your slate from biggest to smallest.'",
+    "answer_hi": "Third train (2057); order: 2750, 2705, 2075, 2057"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__train_station",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "7d981247d24a",
+  "source_sha": "774ccabb638b",
   "cost_usd": 0.0106
  }
 }

@@ -16,7 +16,7 @@
   "cfu": [
    {
     "kind": "answer",
-    "question_hi": "यह वाक्य दो बार बोलें: 'मेरी माँ खाना बनाती है।' इसमें कितने शब्द हैं? उँगलियों पर दिखाएँ।",
+    "question_hi": "यह वाक्य दो बार बोलें: 'मेरी माँ खाना बनाती हैं।' इसमें कितने शब्द हैं? उँगलियों पर दिखाएँ।",
     "expected_hi": "5",
     "listen_for": [],
     "shows_hi": "बच्चा पूरे वाक्य में शब्दों को अलग-अलग पहचानता है।",
@@ -123,5 +123,5 @@
  "cost_usd": 0.0265,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

@@ -19,14 +19,13 @@
   "opening_question_hi": "Look at the board: what things are there in the canteen? Which of these things do you like the most?",
   "closing_question_hi": "How did we help uncle in the canteen today? Where do you see this kind of counting at home or in the market? We did very good work today.",
   "materials_hi": [
-   "Chalk and duster (to change the prices and the counts)",
-   "Coloured chalk (for the pictures of the things)"
+   "Chalk and duster (to change the prices and the counts)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +35,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "1e96839ff6eb",
+  "source_sha": "a152b3171194",
   "cost_usd": 0.0087
  }
 }

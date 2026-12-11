@@ -23,15 +23,15 @@
    },
    {
     "setting": "numeracy__bird_watching",
-    "task_hi": "Write on the board next to the parrot box: 18, 19, ___, ___. Tell the children: 'The parrots are coming to the tree one by one. Say the two numbers that come after 19.' Then write next to the duck box: 97, 98, ___, ___ and ask: 'Count the ducks in the pond: which two numbers will come after 98?' The children write the answers in digits on their slates.",
-    "answer_hi": "20, 21; 99, 100"
+    "task_hi": "Write on the board next to the parrot box: 18, 19, ___, ___. Tell the children: 'Parrots are arriving at the tree one by one. Say the two numbers that come after 19.' Then write the total birds spotted all month: 77, 78, ___, ___ and ask: 'Which two numbers come after 78?' The children say the answers aloud in turns.",
+    "answer_hi": "20, 21; 79, 80"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bird_watching",
  "checks": {
   "ok": true,
   "fatal": []
@@ -41,7 +41,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "fdd0c8f55e2d",
+  "source_sha": "daa54a6980c3",
   "cost_usd": 0.0086
  }
 }

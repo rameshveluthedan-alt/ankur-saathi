@@ -12,6 +12,7 @@ from datetime import date
 from typing import Optional
 
 from hindi_style import STYLE_PROMPT          # the Hindi tone rules from Vaishnavi's review (prompts/hindi_style.py)
+from hindi_style import CONTENT_RULES         # white chalk only, realistic quantities (11 Dec): Hindi and English medium alike
 from cfu_prompt import render_cfu_section, rank_mistakes, CFU_RULES   # check-for-understanding show-me questions in every lesson (prompts/cfu_prompt.py, docs/CFU.md)
 from session_shape import session_shape, group_slots, pace_text   # how the session's minutes are shared out (prompts/session_shape.py)
 
@@ -512,7 +513,8 @@ ENGLISH_STYLE_SECTION = (
     "- Use 'independent practice' for the work a group does on its own.\n"
     "- Where a rule in these instructions quotes Hindi wording or a Hindi example, write its plain English meaning instead "
     "(for example 'पहले वर्कशीट के सवाल 1 से 3 हल करें' becomes \"Tell the children: 'First solve problems 1 to 3 of the worksheet.'\", "
-    "'अगली कक्षा में' becomes 'in the next class').\n")
+    "'अगली कक्षा में' becomes 'in the next class').\n"
+    "- People older than the children (a grandmother, a mother, an uncle, the shopkeeper) are spoken of warmly and respectfully.\n" + CONTENT_RULES)
 
 ENGLISH_LAST_WORD = ("\n## LANGUAGE, ONCE MORE\nThis is an ENGLISH-MEDIUM class. Every text value in the JSON is in English, the *_hi fields included. "
                      "The context you are given has Hindi names and Hindi templates: use their meaning, write it in English.\n")
@@ -588,7 +590,7 @@ HINDI_STYLE_SECTION = (
     "square ones is 'आकृति का नियम', never 'आकार'; big apart from small is 'आकार का नियम'. Check that each show-me question's expected answer "
     "follows the rule the question names.\n"
     "- A group addressed in an instruction takes the respectful plural, like the whole class: 'शुरुआती समूह अपनी जगह जाएँ', 'प्रगतिशील समूह मेरे "
-    "पास आएँ', 'दक्ष समूह छाँटें और बताएँ' (never 'जाए', 'आए', 'छाँटे').\n" + STYLE_PROMPT)
+    "पास आएँ', 'दक्ष समूह छाँटें और बताएँ' (never 'जाए', 'आए', 'छाँटे').\n" + STYLE_PROMPT + CONTENT_RULES)
 
 
 _SYSTEM_ROLE = """You are the Ankur Saathi orchestration engine. You generate a complete Dainik Yojana (daily teaching plan) for an Indian FLN classroom using a station rotation model.

@@ -19,7 +19,7 @@
   "tasks": [
    {
     "setting": "numeracy__bus_journey",
-    "task_hi": "Write on the board: '258 people got on the bus from the village to the fair. From the fair to the town, 167 more people got on.' Ask the children: 'How many people got on in all? Solve 258 + 167 on your slate.' Then ask: 'Was there a carry in the ones column? In the tens column?'",
+    "task_hi": "Write on the board: '258 passengers travelled on all morning buses, and 167 passengers travelled on the evening buses.' Ask the children: 'How many passengers travelled in all today? Solve 258 + 167 on your slate.' Then ask: 'Was there a carry in the ones column? In the tens column?'",
     "answer_hi": "425 (a carry in both the ones column and the tens column)"
    },
    {
@@ -29,7 +29,7 @@
    },
    {
     "setting": "numeracy__village_market",
-    "task_hi": "Write the prices under the things: pot ₹185, kite ₹128. Ask the children: 'If we buy both the pot and the kite, how many rupees will it cost in all? Solve 185 + 128 on your slate.' Then ask: 'What did you get when you added the ones, and where did you write the carry?'",
+    "task_hi": "Write the prices under the things: pot ₹185, bundle of ten kites ₹128. Ask the children: 'If we buy both the pot and the bundle of kites, how many rupees will it cost in all? Solve 185 + 128 on your slate.' Then ask: 'What did you get when you added the ones, and where did you write the carry?'",
     "answer_hi": "₹313 (ones 13, carry 1 to the tens column)"
    }
   ]
@@ -37,7 +37,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bus_journey | hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_market",
  "checks": {
   "ok": true,
   "fatal": []
@@ -47,7 +47,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "d3c1b3463b7e",
+  "source_sha": "52372a0e7749",
   "cost_usd": 0.0088
  }
 }

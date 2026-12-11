@@ -16,7 +16,7 @@
   "opening_question_hi": "बताइए, हाट में आपको सबसे ज़्यादा कौन-सी चीज़ लेना अच्छा लगता है?",
   "closing_question_hi": "आज हाट में हमने कौन-सी चीज़ें गिनीं? आज बहुत अच्छा काम हुआ।",
   "materials_hi": [
-   "बोर्ड और रंगीन चॉक",
+   "बोर्ड और चॉक",
    "डस्टर, ताकि दाम और गिनती बदली जा सकें"
   ]
  },
@@ -32,5 +32,5 @@
  "cost_usd": 0.0655,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

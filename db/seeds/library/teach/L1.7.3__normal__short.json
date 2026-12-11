@@ -48,7 +48,7 @@
     {
      "number": 1,
      "problem_hi": "अलग-अलग करके लिखें: माँरोटीबनातीहै",
-     "answer": "माँ रोटी बनाती है।",
+     "answer": "माँ रोटी बनाती हैं।",
      "row_type": null,
      "answer_type": "lines",
      "answer_lines": 2,
@@ -110,5 +110,5 @@
  "cost_usd": 0.041,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

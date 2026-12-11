@@ -16,7 +16,7 @@
   "opening_question_hi": "बारिश के बाद आपकी गली में पानी के गड्ढों में आपने क्या-क्या देखा है?",
   "closing_question_hi": "आज बारिश वाली गली में हमने कौन-सी संख्याएँ ढूँढीं? आज बहुत अच्छा काम हुआ।",
   "materials_hi": [
-   "बोर्ड और रंगीन चॉक",
+   "बोर्ड और चॉक",
    "कागज़ की एक नाव (दिखाने के लिए)"
   ]
  },
@@ -32,5 +32,5 @@
  "cost_usd": 0.0084,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

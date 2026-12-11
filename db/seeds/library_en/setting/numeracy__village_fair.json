@@ -19,14 +19,14 @@
   "opening_question_hi": "Look at the shops of the fair on the board. Which shop would you like to go to first at the fair?",
   "closing_question_hi": "At the fair today, which thing did you work with, its price or its count? Write the price or the count of that thing in your notebook and raise your hand. We did very good work today!",
   "materials_hi": [
-   "Board and coloured chalk",
+   "Board and chalk",
    "Duster (to change the prices and counts on the slips)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "07f9ead61130",
+  "source_sha": "2f2845f71498",
   "cost_usd": 0.0092
  }
 }

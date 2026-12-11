@@ -16,8 +16,7 @@
   "opening_question_hi": "आपके घर के पास की दुकान में कौन-कौन सी चीज़ें मिलती हैं? एक चीज़ का नाम बताएँ।",
   "closing_question_hi": "आज हमने काका की कितनी मदद की? दुकान में सबसे ज़्यादा कौन-सी चीज़ है, उँगली से बोर्ड की ओर इशारा करें।",
   "materials_hi": [
-   "बोर्ड और चॉक",
-   "रंगीन चॉक (संख्याएँ अलग रंग में लिखने के लिए)"
+   "बोर्ड और चॉक"
   ]
  },
  "checks": {
@@ -32,5 +31,5 @@
  "cost_usd": 0.0084,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

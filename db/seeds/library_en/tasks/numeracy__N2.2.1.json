@@ -19,7 +19,7 @@
   "tasks": [
    {
     "setting": "numeracy__bus_journey",
-    "task_hi": "Next to each stop, write how many kilometres away it is: 125 next to the village, 340 next to the fair, 608 next to the town. Tell the children: 'Read the number at each stop.' Then say: 'Today four hundred seventeen passengers got on the bus. Write this number on your slate.'",
+    "task_hi": "Write the bus route numbers at each stop: Bus No. 125 at Village, Bus No. 340 at Fair, Bus No. 608 at Town. Tell the children: 'Read each bus number.' Then say: 'Today four hundred seventeen passengers visited the town bus stand in all. Write this number on your slate.'",
     "answer_hi": "one hundred twenty-five, three hundred forty, six hundred eight; 417"
    },
    {
@@ -29,7 +29,7 @@
    },
    {
     "setting": "numeracy__village_market",
-    "task_hi": "Below each thing, write its price in rupees: bunch of bananas 145, basket of mangoes 380, clay pot 250, kite 106. Tell the children: 'Read the price of each thing.' Then say: 'A new bedsheet costs nine hundred fourteen rupees. Write this number on your slate.'",
+    "task_hi": "Below each thing, write its price in rupees: basket of bananas 145, basket of mangoes 380, clay pot 250, bundle of ten kites 106. Tell the children: 'Read the price of each thing.' Then say: 'A new bedsheet costs nine hundred fourteen rupees. Write this number on your slate.'",
     "answer_hi": "one hundred forty-five, three hundred eighty, two hundred fifty, one hundred six; 914"
    }
   ]
@@ -37,7 +37,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bus_journey | hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_market",
  "checks": {
   "ok": true,
   "fatal": []
@@ -47,7 +47,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "c2c6de41de9f",
+  "source_sha": "35147d1693de",
   "cost_usd": 0.0089
  }
 }

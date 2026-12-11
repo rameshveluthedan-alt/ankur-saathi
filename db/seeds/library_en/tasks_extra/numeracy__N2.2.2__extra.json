@@ -17,7 +17,7 @@
   "tasks": [
    {
     "setting": "numeracy__bus_journey",
-    "task_hi": "On the board, in the empty space near the bus stop 'Fair', write: '247 people got off at the fair.' Ask the children: 'How many hundreds, how many tens and how many ones are there in this number? Write on your slate.' Then write near the stop 'Town': 300 + 50 + 8, and ask: 'The bus went this many kilometres altogether up to the town. Which number is this? Write on your slate.'",
+    "task_hi": "On the board, near the 'Fair' stop, write: '247 passengers came to the bus stand today.' Ask the children: 'How many hundreds, how many tens, and how many ones are in this number? Write on your slate.' Then write near 'Town': 300 + 50 + 8, and ask: 'What is this bus route number? Write it on your slate.'",
     "answer_hi": "247: 2 hundreds, 4 tens, 7 ones; 300 + 50 + 8 = 358"
    }
   ]
@@ -25,7 +25,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bus_journey",
  "checks": {
   "ok": true,
   "fatal": []
@@ -35,7 +35,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "f61dee0c32ad",
+  "source_sha": "3291c431552e",
   "cost_usd": 0.0085
  }
 }

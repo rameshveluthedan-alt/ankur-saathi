@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__village_fair",
-    "task_hi": "मेले की पहली दुकान की पर्ची में लिखें: आज आए लोग 6,312। बच्चों से कहें: 'यह संख्या पढ़ें।' फिर दूसरी दुकान की खाली पर्ची दिखाकर बोलें: 'कल आए लोग थे सात हज़ार नौ। इसे स्लेट पर अंकों में लिखें।'",
+    "task_hi": "ऊपर 'गाँव का मेला' वाले झंडे के पास लिखें: 'आज आए लोग: 6,312'। बच्चों से कहें: 'यह संख्या पढ़ें।' फिर उसके नीचे खाली जगह दिखाकर बोलें: 'कल आए लोग थे सात हज़ार नौ। इसे स्लेट पर अंकों में लिखें।'",
     "answer_hi": "छह हज़ार तीन सौ बारह; 7009"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0164,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

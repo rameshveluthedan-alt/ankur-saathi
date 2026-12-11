@@ -24,7 +24,7 @@
    },
    {
     "kind": "choose",
-    "question_hi": "बोर्ड पर लिखें: 'माँ खाना बनाती है'। इसके अंत में कौन-सा चिह्न लगेगा? 1) । 2) ?",
+    "question_hi": "बोर्ड पर लिखें: 'माँ खाना बनाती हैं'। इसके अंत में कौन-सा चिह्न लगेगा? 1) । 2) ?",
     "expected_hi": "1) ।",
     "listen_for": [],
     "shows_hi": "बच्चा पहचानता है कि बताने वाले वाक्य के अंत में पूर्ण विराम लगता है।",
@@ -115,5 +115,5 @@
  "cost_usd": 0.0208,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

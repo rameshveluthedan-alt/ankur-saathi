@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__tailor_s_shop",
-    "task_hi": "On the board, draw two strips of cloth on a tailor's table, with the left ends of both starting from the same line: the red strip is long and the blue strip is short. Ask the children: 'We need a long strip for a kurta. Which strip is long, the red one or the blue one?' Then ask: 'Which strip is short?' The children show one finger (red) or two fingers (blue).",
-    "answer_hi": "The red one is long; the blue one is short"
+    "task_hi": "On the board, draw two strips of cloth on the tailor's table, both starting from the same left line: Strip 1 striped (long) and Strip 2 dotted (short). Ask the children: 'We need the longer strip for a kurta. Which strip is longer, 1 (striped) or 2 (dotted)?' Then ask: 'Which strip is shorter?' The children show 1 or 2 fingers.",
+    "answer_hi": "Strip 1 (striped) is longer; Strip 2 (dotted) is shorter"
    },
    {
     "setting": "numeracy__train_station",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__tailor_s_shop",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "03ca1d7c9c37",
+  "source_sha": "92ba2fabb077",
   "cost_usd": 0.0122
  }
 }

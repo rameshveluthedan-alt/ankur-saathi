@@ -19,14 +19,14 @@
   "opening_question_hi": "Which trees are there at your home or in your village? What do trees give us?",
   "closing_question_hi": "How many plants did we plant on the ground today, and which plant did you like planting the most?",
   "materials_hi": [
-   "Board and coloured chalk",
+   "Board and chalk",
    "Duster to change the count and price of the plants"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "e5f75af2a1a5",
+  "source_sha": "e520e43d0945",
   "cost_usd": 0.0081
  }
 }

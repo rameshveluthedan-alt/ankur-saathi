@@ -19,14 +19,13 @@
   "opening_question_hi": "What things can you buy at the shop near your home? Tell the name of one thing.",
   "closing_question_hi": "How much did we help Uncle today? Which thing does the shop have the most of? Point to it on the board with your finger.",
   "materials_hi": [
-   "Board and chalk",
-   "Coloured chalk (to write the numbers in a different colour)"
+   "Board and chalk"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +35,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "80fd4156ff53",
+  "source_sha": "bb31ce79c31a",
   "cost_usd": 0.0077
  }
 }

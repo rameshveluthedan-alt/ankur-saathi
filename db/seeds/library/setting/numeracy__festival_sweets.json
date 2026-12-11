@@ -16,7 +16,7 @@
   "opening_question_hi": "बोर्ड पर देखें: काका की दुकान में कितनी तरह की मिठाइयाँ रखी हैं?",
   "closing_question_hi": "आज आप दिवाली पर अपने घर के लिए कौन-सी मिठाई लेना चाहेंगे, और उसका दाम क्या है?",
   "materials_hi": [
-   "चॉक और रंगीन चॉक (थालियों और दीये के लिए)",
+   "चॉक",
    "बोर्ड पर बनी खाली पर्चियाँ, जिन पर दाम या गिनती बदली जा सके"
   ]
  },
@@ -32,5 +32,5 @@
  "cost_usd": 0.0084,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)"
 }

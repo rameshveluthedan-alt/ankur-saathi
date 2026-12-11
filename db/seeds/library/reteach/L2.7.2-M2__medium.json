@@ -32,7 +32,7 @@
    },
    {
     "kind": "choose",
-    "question_hi": "कौन सा सही लिखा है? 1) माँ रोटी बनाती है। हम खाते हैं। 2) माँ रोटी। बनाती है हम खाते हैं।",
+    "question_hi": "कौन सा सही लिखा है? 1) माँ रोटी बनाती हैं। हम खाते हैं। 2) माँ रोटी। बनाती हैं हम खाते हैं।",
     "expected_hi": "1",
     "listen_for": [
      {
@@ -148,5 +148,5 @@
  "cost_usd": 0.0301,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

@@ -19,14 +19,14 @@
   "opening_question_hi": "After the rain, what things have you seen in the puddles in your lane?",
   "closing_question_hi": "Which numbers did we find in the rainy lane today? We did very good work today.",
   "materials_hi": [
-   "Board and coloured chalk",
+   "Board and chalk",
    "One paper boat (to show the children)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "3e60f13d559f",
+  "source_sha": "c23dda17a7ab",
   "cost_usd": 0.0077
  }
 }

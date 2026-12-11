@@ -58,7 +58,7 @@
     },
     {
      "number": 2,
-     "problem_hi": "नानी कहानी ___ है। (सुनाता / सुनाती)",
+     "problem_hi": "नानी कहानी ___ हैं। (सुनाते / सुनाती)",
      "answer": "सुनाती",
      "row_type": null,
      "answer_type": "lines",
@@ -121,5 +121,5 @@
  "cost_usd": 0.0222,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

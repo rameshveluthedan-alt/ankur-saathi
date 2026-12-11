@@ -78,7 +78,7 @@
     {
      "number": 4,
      "problem_hi": "शब्द अलग करके सही वाक्य लिखें: 'दादीकहानीसुनातीहै'",
-     "answer": "दादी कहानी सुनाती है।",
+     "answer": "दादी कहानी सुनाती हैं।",
      "row_type": null,
      "answer_type": "lines",
      "answer_lines": 2,
@@ -110,5 +110,5 @@
  "cost_usd": 0.0442,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }

@@ -59,7 +59,7 @@
    "passage_block": null,
    "sheet_kind": "dictation",
    "dictation_sentences": [
-    "नानी कहानी सुनाती है।",
+    "नानी कहानी सुनाती हैं।",
     "मीना और दीपू झूला झूलते हैं।",
     "मैं अपनी किताब में चित्र बनाती हूँ।",
     "बिल्ली दूध पीती है।",
@@ -69,7 +69,7 @@
     {
      "number": 1,
      "problem_hi": "वाक्य 1",
-     "answer": "नानी कहानी सुनाती है।",
+     "answer": "नानी कहानी सुनाती हैं।",
      "row_type": null,
      "answer_type": "lines",
      "answer_lines": 2,
@@ -138,5 +138,5 @@
  "cost_usd": 0.084,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null
+ "review_notes": "hand fix 11 Dec 2026 (respectful Hindi for elders)"
 }
