@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-The anchor activities in one Excel workbook, for the education lead to review (30 Nov 2026). READ-ONLY: it reads the database and the block library's files.
+The anchor activities in one Excel workbook, for the education lead to review (30 Nov 2026; 11 Dec: Hindi and English side by side, the English from db/seeds/library_en).
+READ-ONLY: it reads the database and the block libraries' files.
 
     python scripts/export_anchors_xlsx.py --env-file backend/.env -o C:\\dev\\plan_review\\anchors_review.xlsx [--proposal Ankur_Saathi_Unified_Anchors.xlsx]
 
@@ -44,6 +45,8 @@ from openpyxl.worksheet.datavalidation import DataValidation
 import anchor_common as ac
 
 LIB = ROOT / "db" / "seeds" / "library"
+LIB_EN = ROOT / "db" / "seeds" / "library_en"                                  # the English-medium library: the same keys, English text (Maths only)
+NO_EN = "(Hindi reading: no English version)"
 _BANK = json.loads((LIB / "BANK.json").read_text(encoding="utf-8"))          # the one list, also read by the quick plan (library_assembler)
 BANK_SETTINGS = list(_BANK["quick_plan_settings"])
 RESTORED = set(_BANK.get("restored") or [])
@@ -55,6 +58,7 @@ TIER = {"exact": "written for this skill", "related": "written for a skill just 
 # colour words as WHOLE words (a prefix would catch हर, "every", in almost every line)
 _DEV = "\u0900-\u097F"
 COLOUR = re.compile(rf"(?<![{_DEV}])(रंगीन|रंग|रंगों|लाल|पीला|पीली|पीले|हरा|हरी|हरे|नीला|नीली|नीले|गुलाबी|नारंगी|बैंगनी|भूरा|भूरी)(?![{_DEV}])")
+COLOUR_EN = re.compile(r"\b(colou?r(?:ed|s|ful)?|red|yellow|green|blue|pink|orange|purple|brown)\b", re.I)
 HEAD = PatternFill("solid", fgColor="1F4E78")
 PROPOSED = PatternFill("solid", fgColor="DDEBF7")
 REVIEW = PatternFill("solid", fgColor="FFF2CC")
@@ -96,9 +100,9 @@ def sheet(wb, title, headers, widths, rows, review=False, proposed_cols=(), free
     return ws
 
 
-def lib(kind):
+def lib(kind, root=LIB):
     out = []
-    for f in sorted((LIB / kind).glob("*.json")):
+    for f in sorted((root / kind).glob("*.json")):
         out.append(json.loads(f.read_text(encoding="utf-8")))
     return out
 
@@ -120,6 +124,14 @@ def colours(text):
     return sorted(set(COLOUR.findall(text or "")))
 
 
+def colours_en(text):
+    return sorted({w.lower() for w in COLOUR_EN.findall(text or "")})
+
+
+def setting_text(c):
+    return " ".join(str(c.get(f) or "") for f in ("board_hi", "narration_hi", "opening_question_hi", "closing_question_hi")) + " " + " ".join(c.get("materials_hi") or [])
+
+
 async def build(db, out_path, proposal):
     from app.services import group_skills as gs
     from orchestrate import fetch_anchor_activity
@@ -138,11 +150,22 @@ async def build(db, out_path, proposal):
         return "\n".join(seen)
 
     settings = {s["key"]: s for s in lib("setting")}
+    settings_en = {s["key"]: s for s in lib("setting", LIB_EN)}
     tasks = collections.defaultdict(list)                 # setting -> [(skill, task, answer, set)]
     for t in lib("tasks") + lib("tasks_extra"):
         for task in (t.get("content") or {}).get("tasks") or []:
             tasks[task.get("setting")].append((t.get("skill_id"), task.get("task_hi", ""), task.get("answer_hi", ""), "top-up" if t.get("piece") == "tasks_extra" else "first set"))
+    tasks_en = {}                                         # (setting, skill, set) -> (task, answer) in English
+    for t in lib("tasks", LIB_EN) + lib("tasks_extra", LIB_EN):
+        for task in (t.get("content") or {}).get("tasks") or []:
+            tasks_en[(task.get("setting"), t.get("skill_id"), "top-up" if t.get("piece") == "tasks_extra" else "first set")] = (task.get("task_hi", ""), task.get("answer_hi", ""))
+    en_status = collections.Counter(s.get("review_status") or "?" for s in settings_en.values())
     skills_of = {k: {x[0] for x in v} for k, v in tasks.items()}
+
+    def en_task(key, sid, which):
+        if not key.startswith("numeracy"):
+            return NO_EN, ""
+        return tasks_en.get((key, sid, which)) or ("(missing in the English library)", "")
     anchors = {a["id"]: a for a in await db.fetch("""SELECT id, domain_id, title_en, title_hi, description_en, template_body, primary_competency_ids, secondary_competency_ids,
                                                            grade_range, duration_minutes, tlm_ids, source, is_active FROM anchor_activities ORDER BY domain_id, id""")}
 
@@ -152,32 +175,44 @@ async def build(db, out_path, proposal):
         pv, pn = proposal.get(key, ("", ""))
         if key in settings:
             s, c = settings[key], settings[key].get("content") or {}
+            se = settings_en.get(key)
+            ce = (se or {}).get("content") or {}
+            en = (lambda f: ce.get(f) or "") if se else (lambda f: NO_EN if not key.startswith("numeracy") else "(missing in the English library)")
             sk = skills_of.get(key, set())
-            whole = " ".join(str(c.get(f) or "") for f in ("board_hi", "narration_hi", "opening_question_hi", "closing_question_hi")) + " " + " ".join(c.get("materials_hi") or [])
-            col = colours(whole)
+            col = colours(setting_text(c)) + (colours_en(setting_text(ce)) if se else [])
             if col:
                 colour_hits.append(f"{key}: {', '.join(col)}")
-            group_tasks = "\n\n".join(f"{sid} ({GRADE.get(comps[sid]['grade_level'], '') if sid in comps else ''}): {t}" for sid, t, _, _ in
-                                      sorted(tasks.get(key, []), key=lambda x: order.get(x[0], 999)))
+            ordered = sorted(tasks.get(key, []), key=lambda x: order.get(x[0], 999))
+            grade = lambda sid: GRADE.get(comps[sid]['grade_level'], '') if sid in comps else ''
+            group_tasks = "\n\n".join(f"{sid} ({grade(sid)}): {t}" for sid, t, _, _ in ordered)
+            group_tasks_en = "\n\n".join(f"{sid} ({grade(sid)}): {en_task(key, sid, w)[0]}" for sid, _, _, w in ordered) if key.startswith("numeracy") else NO_EN
             if key in RESTORED:
                 pv = "Keep (restored)"
                 pn = ("Restored 30 Nov: without it some Hindi skills had only one setting" + (", and L0.1.1's lesson day had no setting for all three groups" if "friendly_elephant" in key else "")
                       + (". " + pn if pn and "Redundant" not in pn and "Low-yield" not in pn else ""))
+            mats_en = "\n".join(ce.get("materials_hi") or []) if se else en("materials_hi")
+            status = s.get("review_status", "") + (f" / English: {se.get('review_status', '')}" if se else "")
             bank_rows.append([n, key, "Quick-plan setting", SUBJECT.get(s.get("domain_id")), c.get("title_en", ""), c.get("title_hi", ""), topics_txt(sk), len(sk), skills_txt(sk),
-                              c.get("board_hi", ""), c.get("narration_hi", ""), c.get("opening_question_hi", ""), c.get("closing_question_hi", ""), "\n".join(c.get("materials_hi") or []),
-                              group_tasks, ", ".join(col) if col else "none", pv, pn, s.get("review_status", "")])
+                              c.get("board_hi", ""), en("board_hi"), c.get("narration_hi", ""), en("narration_hi"), c.get("opening_question_hi", ""), en("opening_question_hi"),
+                              c.get("closing_question_hi", ""), en("closing_question_hi"), "\n".join(c.get("materials_hi") or []), mats_en,
+                              group_tasks, group_tasks_en, ", ".join(col) if col else "none", pv, pn, status])
         else:
             a = anchors.get(key)
             if not a:
                 continue
             sk = list(a["primary_competency_ids"] or []) + list(a["secondary_competency_ids"] or [])
             col = colours(a["template_body"])
+            none_en = "(Hindi template only)"
             bank_rows.append([n, key, "AI template, hands-on (AI plans only: needs quick-plan tasks)", SUBJECT.get(a["domain_id"]), a["title_en"], a["title_hi"], topics_txt(sk), len(sk),
-                              skills_txt(sk), "", a["template_body"], "", "", ", ".join(a["tlm_ids"] or []), "(none: the AI writes each group's part)",
-                              ", ".join(col) if col else "none", pv, pn, a["source"]])
-    sheet(wb_holder[0], "Bank (33)", ["No", "Key", "Kind", "Subject", "Title", "शीर्षक", "Topic areas", "Skills", "Skills with a task", "Board drawing", "Story (or the template)",
-                                      "Opening question", "Closing question", "Materials", "What each group does (every task)", "Colour words (to check)", "Proposed verdict", "Proposed fix", "Status"],
-          [5, 26, 16, 8, 22, 22, 26, 7, 32, 48, 52, 30, 30, 26, 70, 14, 14, 40, 11], bank_rows, review=True, proposed_cols=("Proposed verdict", "Proposed fix"))
+                              skills_txt(sk), "", "", a["template_body"], none_en, "", "", "", "", ", ".join(a["tlm_ids"] or []), ", ".join(a["tlm_ids"] or []),
+                              "(none: the AI writes each group's part)", "(none: the AI writes each group's part)", ", ".join(col) if col else "none", pv, pn, a["source"]])
+    sheet(wb_holder[0], "Bank (33)", ["No", "Key", "Kind", "Subject", "Title", "शीर्षक", "Topic areas", "Skills", "Skills with a task",
+                                      "Board drawing (Hindi)", "Board drawing (English)", "Story (Hindi, or the template)", "Story (English)",
+                                      "Opening question (Hindi)", "Opening question (English)", "Closing question (Hindi)", "Closing question (English)",
+                                      "Materials (Hindi)", "Materials (English)", "What each group does (Hindi, every task)", "What each group does (English, every task)",
+                                      "Colour words (to check)", "Proposed verdict", "Proposed fix", "Status (Hindi / English)"],
+          [5, 26, 16, 8, 22, 22, 26, 7, 32, 44, 44, 48, 48, 28, 28, 28, 28, 24, 24, 64, 64, 16, 14, 40, 18], bank_rows, review=True,
+          proposed_cols=("Proposed verdict", "Proposed fix"))
 
     # ---- coverage ----
     bank_set = set(BANK_SETTINGS)
@@ -212,10 +247,12 @@ async def build(db, out_path, proposal):
     for key, lst in sorted(tasks.items()):
         for sid, t, ans, which in sorted(lst, key=lambda x: order.get(x[0], 999)):
             cc = comps.get(sid) or {}
-            task_rows.append([key, "yes" if key in bank_set else "no", SUBJECT.get(cc.get("domain_id"), ""), sid, cc.get("name_en", ""), GRADE.get(cc.get("grade_level"), ""),
-                              f"{cc.get('sub_en', '')} ({cc.get('sub_hi', '')})" if cc else "", t, ans, which, ", ".join(colours(t)) or ""])
-    sheet(wb_holder[0], "Quick-plan tasks", ["Setting", "In the bank", "Subject", "Skill", "Skill name", "Grade", "Topic area", "What the group does", "Answer", "Set", "Colour words"],
-          [26, 8, 8, 9, 32, 10, 26, 70, 28, 10, 12], task_rows, freeze="E2")
+            t_en, ans_en = en_task(key, sid, which)
+            task_rows.append([key, "yes" if key in bank_set else "no", SUBJECT.get(cc.get("domain_id"), ""), sid, cc.get("name_en", ""), cc.get("name_hi", ""), GRADE.get(cc.get("grade_level"), ""),
+                              f"{cc.get('sub_en', '')} ({cc.get('sub_hi', '')})" if cc else "", t, t_en, ans, ans_en, which, ", ".join(colours(t) + colours_en(t_en)) or ""])
+    sheet(wb_holder[0], "Quick-plan tasks", ["Setting", "In the bank", "Subject", "Skill", "Skill name", "कौशल", "Grade", "Topic area", "What the group does (Hindi)",
+                                             "What the group does (English)", "Answer (Hindi)", "Answer (English)", "Set", "Colour words"],
+          [26, 8, 8, 9, 32, 30, 10, 26, 60, 60, 24, 24, 10, 14], task_rows, freeze="F2")
 
     # ---- archived ----
     arch = []
@@ -239,7 +276,8 @@ async def build(db, out_path, proposal):
                 a["description_en"], a["template_body"], "in the bank" if a["id"] in BANK_HANDS_ON else "AI plans still use it; the proposal retires it once AI plans use the bank"] for a in anchors.values()]
     sheet(wb_holder[0], "AI anchors (14)", ["ID", "Subject", "Title", "शीर्षक", "Topic area", "Written for", "Also fits", "Grades", "Minutes", "What it is", "The template (in full)", "Proposal"],
           [11, 8, 24, 22, 26, 34, 34, 16, 8, 34, 80, 14], ai_rows)
-    return {"bank": len(bank_rows), "colour": colour_hits, "two_options": two, "no_day_setting": missing_day, "gaps": [r[0] for r in cov_rows if r[8] != "Strong (2+)"],
+    return {"en_settings": len(settings_en), "en_status": dict(en_status), "en_missing_tasks": sum(1 for r in task_rows if r[9] == "(missing in the English library)"),
+            "bank": len(bank_rows), "colour": colour_hits, "two_options": two, "no_day_setting": missing_day, "gaps": [r[0] for r in cov_rows if r[8] != "Strong (2+)"],
             "tasks": len(task_rows), "archived": len(arch), "n_maths": sum(1 for k in BANK_SETTINGS if k.startswith("numeracy")), "n_hindi": sum(1 for k in BANK_SETTINGS if k.startswith("r1_"))}
 
 
@@ -263,22 +301,29 @@ async def main():
         await db.close()
 
     lines = [
-        ("Ankur Saathi: the proposed anchor bank, for review", True, 14),
-        (f"Made {datetime.date.today():%d %b %Y} from the lab database and the block library. Changes here do not change the app.", False, 11),
+        ("Ankur Saathi: the anchor stories and their NIPUN skills, in Hindi and English, for review", True, 14),
+        (f"Made {datetime.date.today():%d %b %Y} from the block libraries (Hindi: db/seeds/library; English: db/seeds/library_en) and the lab database. Changes here do not change the app.", False, 11),
         ("", False, 11),
         ("What an anchor is: the whole-class opening of a lesson (a story or a scene on the board) that each of the three groups joins at its own level.", False, 11),
-        (f"The proposed bank: {info['bank']} anchors = {info['n_maths'] + info['n_hindi']} quick-plan settings ({info['n_maths']} Maths, {info['n_hindi']} Hindi) "
-         "+ 5 hands-on AI templates. The other settings and the other 9 AI templates would be archived (sheet Archived).", False, 11),
+        (f"The bank: {info['bank']} anchors = {info['n_maths'] + info['n_hindi']} quick-plan settings ({info['n_maths']} Maths, {info['n_hindi']} Hindi) + 5 hands-on AI templates. "
+         "Since 30 Nov the quick plans use ONLY the bank's settings, in Hindi and in English medium. The other settings are no longer used by quick plans; "
+         "the other 9 AI templates are still used by AI plans and would be retired later (sheet Archived).", False, 11),
+        ("How a lesson picks its anchor: the setting with a task for the most of the day's three skills (one per group); ties take turns by the day, and yesterday's is avoided. "
+         "So a setting can be picked for a skill it fits only loosely: mark such cases in 'Skills it really fits'.", False, 11),
+        (f"Hindi and English: each text has a Hindi column and an English column side by side. The English is the English-medium library ({info['en_settings']} Maths settings, "
+         f"status {', '.join(f'{k}: {v}' for k, v in info['en_status'].items())}): translated from the Hindi by AI, not yet reviewed. "
+         "It is Maths only: Hindi reading stays in Hindi, so the Hindi settings have no English. The AI templates exist in Hindi only."
+         + (f" {info['en_missing_tasks']} Maths tasks have no English version yet." if info['en_missing_tasks'] else ""), False, 11),
         ("The proposal (blue columns) was written by an AI review and checked against the library by code. NOTHING in it is a human review yet: the yellow columns are for you.", False, 11),
         ("", False, 11),
         ("Look at these first", True, 13),
-        (f"1. Colour (a black-and-white board, and children who cannot read colour words): {len(info['colour'])} bank settings mention a colour word in their board drawing, story, questions or materials (a word, not always a need for coloured chalk: read each): "
+        (f"1. Colour (a black-and-white board, and children who cannot read colour words): {len(info['colour'])} bank settings mention a colour word (Hindi or English) in their board drawing, story, questions or materials (a word, not always a need for coloured chalk: read each): "
          + "; ".join(info["colour"]) + ".", False, 11),
         (f"2. Skills with only TWO settings in the bank ({len(info['two_options'])}): their lessons will see the same two stories in turn. " + ", ".join(info["two_options"]) + ".", False, 11),
         ("3. Coverage: " + ("every skill has 2 or more settings, and every lesson day has a setting with a task for all three groups." if not info["gaps"] and not info["no_day_setting"]
                             else f"skills under 2 settings: {', '.join(info['gaps']) or 'none'}; lesson days with no setting for all three groups: {', '.join(info['no_day_setting']) or 'none'}."), False, 11),
         ("4. The 5 hands-on AI templates have no ready task per group, so a quick plan cannot use them until those tasks are written (they are counted nowhere in Skill coverage).", False, 11),
-        ("5. Every quick-plan setting and task was drafted by AI and has not been reviewed.", False, 11),
+        ("5. Every quick-plan setting and task was drafted by AI (the English translated by AI) and has not been reviewed.", False, 11),
         ("", False, 11),
         ("How to review (the yellow columns of 'Bank (33)')", True, 13),
         ("Reviewer verdict: Keep as it is / Keep with fixes / Archive / Drop.", False, 11),
