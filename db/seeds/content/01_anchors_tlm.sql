@@ -34,7 +34,7 @@ INSERT INTO tlm_references (id, name_en, name_hi, description_en, domain_ids, co
 ('TLM-006', 'Coins and notes (play money)', 'खिलौने के सिक्के और नोट',
  'Replica Indian currency for money-related activities.',
  ARRAY['numeracy'], ARRAY['N2.4.3'], 'diy',
- 'Print denominations on card stock: ₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100. Children can cut and colour.'),
+ 'Print denominations on card stock: ₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100. Cut them out before class and write each value large, so it is easy to read.'),
 
 ('TLM-007', 'Flash cards (numbers)', 'फ्लैश कार्ड (संख्या)',
  'Cards with numerals on one side, quantity representation (dots/objects) on the other.',

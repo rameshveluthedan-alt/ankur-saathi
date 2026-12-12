@@ -167,7 +167,7 @@ INSERT INTO misconceptions (id, competency_id, name_en, name_hi, error_pattern, 
  'Errors are random and inconsistent; when given pre-aligned problems on place-value grid, accuracy improves dramatically',
  '23 + 14: align 3+4=7 (ones), 2+1=3 (tens) → 37',
  '23 + 14: misaligned → adds 2+4=6, 3+1=4 → 64',
- 'Always provide problems on place-value grid (T|O columns). Colour-code columns. Transition to self-drawn columns gradually.',
+ 'Always provide problems on place-value grid (T|O columns). Write T and O large at the top and draw a thick line between the columns. Transition to self-drawn columns gradually.',
  ARRAY['INT-OP-004'], 'moderate', 'common', 1),
 
 -- N2.3.2: 2-digit addition WITH carry — most common diagnostic target
@@ -198,7 +198,7 @@ INSERT INTO misconceptions (id, competency_id, name_en, name_hi, error_pattern, 
  'Tens column is consistently 1 more than expected (double-carry effect)',
  '34 + 28: ones=12, carry 1, tens=3+2+1=6 → 62',
  '34 + 28: ones=12, carry 2, tens=3+2+2=7 → 72',
- 'Colour-code: "In 12, the LEFT digit (1) goes UP, the RIGHT digit (2) stays DOWN." Practise with visible carry boxes.',
+ 'Point and say: "In 12, the LEFT digit (1) goes UP, the RIGHT digit (2) stays DOWN." Practise with visible carry boxes.',
  ARRAY['INT-OP-005'], 'moderate', 'uncommon', 3),
 
 ('N2.3.2-M4', 'N2.3.2',
@@ -239,7 +239,7 @@ INSERT INTO misconceptions (id, competency_id, name_en, name_hi, error_pattern, 
  'Errors on problems that do NOT require borrowing but are presented mixed with borrowing problems; no-borrow problems now get wrong answers',
  '48 - 13 = 35 (no borrow needed: 8-3=5, 4-1=3)',
  '48 - 13 = 45 (borrows unnecessarily: 18-3=15? or similar confusion)',
- 'Teach the CHECK first: "Look at the ones. Top bigger or smaller? If top is bigger, just subtract! If top is smaller, THEN borrow." Use colour-coding: green = no borrow, red = borrow.',
+ 'Teach the CHECK first: "Look at the ones. Top bigger or smaller? If top is bigger, just subtract! If top is smaller, THEN borrow." Mark each problem before solving it: a tick (✓) for no borrow, a circle (○) for borrow.',
  ARRAY['INT-OP-006'], 'moderate', 'common', 3),
 
 -- N2.3.5: Word problems
