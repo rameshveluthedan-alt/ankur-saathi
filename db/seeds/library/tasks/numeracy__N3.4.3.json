@@ -11,8 +11,8 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोर्ड पर बोरियों के नीचे भार लिखें: गेहूँ की बोरी 25 किग्रा, चावल की बोरी 18 किग्रा, आलू की बोरी 30 किग्रा। फिर बच्चों से पूछें: 'सबसे भारी बोरी कौन-सी है? स्लेट पर उसका भार लिखें।' इसके बाद पूछें: 'बोरी का भार ग्राम में बताएँगे या किलोग्राम में?'",
-    "answer_hi": "आलू की बोरी, 30 किग्रा; किलोग्राम में"
+    "task_hi": "बोर्ड पर बोरियों के नीचे असली भार लिखें: गेहूँ की बोरी 25 किग्रा, चावल की बोरी 50 किग्रा, आलू की बोरी 30 किग्रा। फिर बच्चों से पूछें: 'सबसे भारी बोरी कौन-सी है? स्लेट पर उसका भार लिखें।' इसके बाद पूछें: 'बोरी का भार ग्राम में बताएँगे या किलोग्राम में?'",
+    "answer_hi": "चावल की बोरी, 50 किग्रा; किलोग्राम में"
    },
    {
     "setting": "numeracy__kitchen_and_cooking",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0167,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

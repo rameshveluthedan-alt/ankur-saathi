@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "बोर्ड पर चार डंडे दिखाएँ और हर डंडे पर 3 चूड़ियाँ बनाएँ। बच्चों से पूछें: 'हर डंडे पर 3 चूड़ियाँ हैं और डंडे 4 हैं। इसे जोड़ के रूप में लिखें और कुल चूड़ियाँ बताएँ।' बोर्ड पर लिखें: 3 + 3 + 3 + 3 = ___ और 4 × 3 = ___। बच्चे स्लेट पर उत्तर लिखें।",
+    "task_hi": "बोर्ड पर मेज़ के पास 4 छोटे डिब्बे बनाएँ और हर डिब्बे में 3 छोटी चूड़ियाँ (o) बनाएँ। बच्चों से पूछें: 'हर डिब्बे में 3 चूड़ियाँ हैं और डिब्बे 4 हैं। इसे जोड़ के रूप में लिखें और कुल चूड़ियाँ बताएँ।' बोर्ड पर लिखें: 3 + 3 + 3 + 3 = ___ और 4 × 3 = ___। बच्चे स्लेट पर उत्तर लिखें।",
     "answer_hi": "3 + 3 + 3 + 3 = 12, 4 × 3 = 12"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0173,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

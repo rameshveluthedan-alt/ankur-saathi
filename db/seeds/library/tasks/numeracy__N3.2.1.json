@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बैलगाड़ी के पास गेहूँ की बोरी के नीचे के खाली बॉक्स में लिखें: 4,725 किलो। बच्चों से कहें: 'इस संख्या को पढ़ें, फिर हर बच्चा स्लेट पर लिखे कि इसमें कितने हज़ार, कितने सौ, कितनी दहाई और कितनी इकाई हैं।' इसके बाद बोलें: 'धान की बोरी में तीन हज़ार आठ सौ छह किलो धान है। इसे स्लेट पर अंकों में लिखें।'",
+    "task_hi": "बोरियों के ऊपर लिखें 'मंडी में आज आई कुल फ़सल' और गेहूँ के नीचे लिखें: 4,725 किलो। बच्चों से कहें: 'इस संख्या को पढ़ें, फिर स्लेट पर लिखें कि इसमें कितने हज़ार, कितने सौ, कितनी दहाई और कितनी इकाई हैं।' इसके बाद बोलें: 'आज मंडी में तीन हज़ार आठ सौ छह किलो चावल आया। इसे स्लेट पर अंकों में लिखें।'",
     "answer_hi": "चार हज़ार सात सौ पच्चीस; 4 हज़ार, 7 सौ, 2 दहाई, 5 इकाई; 3806"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0164,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

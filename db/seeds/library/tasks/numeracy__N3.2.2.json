@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोर्ड पर एक बोरी के नीचे लिखें: 'गेहूँ: 5000 + 600 + 0 + 8 दाने।' बच्चों से कहें: 'इसे एक संख्या में स्लेट पर लिखें।' इसके बाद पूछें: 'दहाई के स्थान पर कौन-सा अंक आया?'",
+    "task_hi": "बोरियों के ऊपर लिखें 'मंडी में आज आई कुल फ़सल' और गेहूँ के नीचे लिखें: '5000 + 600 + 0 + 8 किलो।' बच्चों से कहें: 'इसे एक संख्या में स्लेट पर लिखें।' इसके बाद पूछें: 'दहाई के स्थान पर कौन-सा अंक आया?'",
     "answer_hi": "5608; दहाई के स्थान पर 0"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0149,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

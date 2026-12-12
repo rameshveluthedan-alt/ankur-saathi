@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "बोर्ड पर लाल चूड़ियों के डंडे के नीचे लिखें: 'हर डिब्बे में 6 चूड़ियाँ, 4 डिब्बे'। बच्चों से पूछें: 'हर डिब्बे में 6 चूड़ियाँ हैं और 4 डिब्बे हैं। कुल कितनी चूड़ियाँ? 6 का पहाड़ा याद करके स्लेट पर लिखें।' इसके बाद पूछें: 'और अगर 7 डिब्बे हों तो?'",
+    "task_hi": "बोर्ड पर ट्रे 3 (मोटे कड़े) के नीचे लिखें: 'हर डिब्बे में 6 कड़े, 4 डिब्बे'। बच्चों से पूछें: 'हर डिब्बे में 6 कड़े हैं और 4 डिब्बे हैं। कुल कितने कड़े? 6 का पहाड़ा याद करके स्लेट पर लिखें।' इसके बाद पूछें: 'और अगर 7 डिब्बे हों तो?'",
     "answer_hi": "6 × 4 = 24; 6 × 7 = 42"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.016,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

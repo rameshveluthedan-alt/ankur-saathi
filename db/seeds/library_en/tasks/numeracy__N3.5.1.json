@@ -41,13 +41,13 @@
   "tasks": [
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "On the board, mark three corners on a hut: 1) the corner where the wall meets the ground, 2) the top point of the roof, 3) the wide corner where the roof sticks out past the wall (more open than the point). Ask the children: 'Write the name of each corner on your slate: right angle, acute angle or obtuse angle.'",
+    "task_hi": "On the board, mark three corners on the new house: 1) the corner where the wall meets the ground, 2) the top point of the roof, 3) where the upright wall line meets the sloping roof line, the corner on the inside of the house (draw a small arc in it; it is more open than the point). Ask the children: 'Write the name of each corner on your slate: right angle, acute angle, or obtuse angle.'",
     "answer_hi": "1) right angle 2) acute angle 3) obtuse angle"
    },
    {
     "setting": "numeracy__kite_making",
-    "task_hi": "Draw a kite on the board and write 1, 2, 3, 4 on its four corners: the top corner 1 and the bottom corner 3 are thin and sharp, the side corners 2 and 4 are wide and open. Ask the children: 'What kind of angles are corner 1 and corner 2? Write on your slate.'",
-    "answer_hi": "Corner 1: acute angle; Corner 2: obtuse angle"
+    "task_hi": "Draw a tall diamond-shaped kite on the board (stretched top-to-bottom so the top and bottom corners are clearly sharper than 90° and the side corners wider than 90°), numbered 1, 2, 3, 4. Ask: 'What kind of angles are sharp corner 1 and wide corner 2? Write on your slate.' Also point to a corner of the square kite and name it.",
+    "answer_hi": "Corner 1: acute angle; Corner 2: obtuse angle; square kite corner: right angle"
    },
    {
     "setting": "numeracy__train_station",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__kite_making",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "925c6efd1cfa",
+  "source_sha": "43a6a62c7738",
   "cost_usd": 0.0087
  }
 }

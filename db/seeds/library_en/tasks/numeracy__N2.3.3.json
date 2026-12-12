@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, below the stand of red bangles, write: 'Red bangles: 48'. Tell the children: 'There were 48 red bangles in the shop. At the fair, 25 red bangles were sold. How many red bangles are left now? Solve 48 - 25 on your slate.' Then write the answer in 'Red bangles: ___' on the board.",
+    "task_hi": "On the board, below Tray 1 (big bangles), write: 'Big bangles: 48'. Tell the children: 'There were 48 big bangles at the stall. At the fair, 25 bangles were sold. How many bangles are left now? Solve 48 - 25 on your slate.' Then write the answer in the blank on the board.",
     "answer_hi": "23 bangles"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "cca18783c2c5",
+  "source_sha": "5ad60dba319d",
   "cost_usd": 0.0094
  }
 }

@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "On the board, show the floor of a hut as a square, each side 5 metres. Tell the children: 'Ramu Uncle will tie a rope all around the floor. How many metres of rope does he need?' After this, write the sides of the triangle-shaped part of the roof: 3 metres, 4 metres, 5 metres, and ask: 'What is the perimeter of this triangle?'",
-    "answer_hi": "Square: 20 metres; triangle: 12 metres"
+    "task_hi": "On the board, show the floor of the new house as a square, each side 5 metres. Tell the children: 'The builders will tie a rope all around the floor. How many metres of rope do they need?' After this, write the sides of the triangular roof: 4 metres, 4 metres, 5 metres, and ask: 'What is the perimeter of this triangle?'",
+    "answer_hi": "Square: 20 metres; triangle: 13 metres"
    },
    {
     "setting": "numeracy__school_sports_day",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "219c28f3bbba",
+  "source_sha": "0af5e609564d",
   "cost_usd": 0.0125
  }
 }

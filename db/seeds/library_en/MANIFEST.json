@@ -4833,12 +4833,13 @@
    "cost_usd": 0.0111,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.1.2",
-   "source_sha": "d6eede560435",
+   "source_sha": "64a84e73a047",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N0.1.3": {
    "cost_usd": 0.0083,
@@ -4899,12 +4900,13 @@
    "cost_usd": 0.0082,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.2.4",
-   "source_sha": "655efa2ba99c",
+   "source_sha": "4c04f29f229b",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N0.2.4__extra": {
    "cost_usd": 0.0082,
@@ -4922,23 +4924,25 @@
    "cost_usd": 0.0079,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.5.1",
-   "source_sha": "fe75666cd780",
+   "source_sha": "807293ea7ca5",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.1.1": {
    "cost_usd": 0.0281,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.1.1",
-   "source_sha": "ddc8d33949dd",
+   "source_sha": "892719a80c28",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.1": {
    "cost_usd": 0.0086,
@@ -4955,13 +4959,13 @@
    "cost_usd": 0.0086,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N1.2.1",
-   "source_sha": "daa54a6980c3",
+   "source_sha": "d98f25fd0cef",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.2": {
    "cost_usd": 0.011,
@@ -4978,45 +4982,49 @@
    "cost_usd": 0.0087,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.2.3",
-   "source_sha": "ec576e071066",
+   "source_sha": "ea260bebe8f0",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.4": {
    "cost_usd": 0.0095,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.2.4",
-   "source_sha": "9d1ac1eb6184",
+   "source_sha": "feb110013760",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.5": {
    "cost_usd": 0.0084,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.2.5",
-   "source_sha": "c93c0d15d90c",
+   "source_sha": "66be2b6d0521",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.6": {
    "cost_usd": 0.0093,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.2.6",
-   "source_sha": "32ada063cd3d",
+   "source_sha": "bb0207176a55",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.3.1": {
    "cost_usd": 0.006,
@@ -5033,12 +5041,13 @@
    "cost_usd": 0.006,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N1.3.1",
-   "source_sha": "397c5c0f51da",
+   "source_sha": "99e1708ac788",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.3.2": {
    "cost_usd": 0.0077,
@@ -5078,23 +5087,25 @@
    "cost_usd": 0.0094,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.4.2",
-   "source_sha": "e219549a8c86",
+   "source_sha": "bb41dadb35de",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.5.1": {
    "cost_usd": 0.0091,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.5.1",
-   "source_sha": "46fe8e6c1832",
+   "source_sha": "ee97d81828a2",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.5.2": {
    "cost_usd": 0.0077,
@@ -5111,12 +5122,13 @@
    "cost_usd": 0.0077,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N1.5.2",
-   "source_sha": "27c5818ca968",
+   "source_sha": "88394d70032e",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.1": {
    "cost_usd": 0.0089,
@@ -5134,23 +5146,25 @@
    "cost_usd": 0.0089,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N2.2.1",
-   "source_sha": "2ecb197481e9",
+   "source_sha": "a94362b50aa9",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.2": {
    "cost_usd": 0.0085,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.2.2",
-   "source_sha": "414047f22a23",
+   "source_sha": "9e476d4055e2",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.2__extra": {
    "cost_usd": 0.0085,
@@ -5168,23 +5182,25 @@
    "cost_usd": 0.0084,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.2.3",
-   "source_sha": "ac7454da186f",
+   "source_sha": "5b6d3eb966b1",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.4": {
    "cost_usd": 0.0107,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.2.4",
-   "source_sha": "1ebe0f6cab46",
+   "source_sha": "75999d3f8bd3",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.1": {
    "cost_usd": 0.0072,
@@ -5213,12 +5229,13 @@
    "cost_usd": 0.0094,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.3.3",
-   "source_sha": "cca18783c2c5",
+   "source_sha": "5ad60dba319d",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.4": {
    "cost_usd": 0.0071,
@@ -5235,12 +5252,13 @@
    "cost_usd": 0.0071,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "model": "claude-opus-5-5",
    "skill_id": "N2.3.4",
-   "source_sha": "c386e1b21016",
+   "source_sha": "4e4557e5cfcf",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.5": {
    "cost_usd": 0.0122,
@@ -5258,23 +5276,25 @@
    "cost_usd": 0.0109,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.3.6",
-   "source_sha": "aebd163219ad",
+   "source_sha": "976afa1116f1",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.4.1": {
    "cost_usd": 0.0085,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.4.1",
-   "source_sha": "5d00c03412bb",
+   "source_sha": "5771a222f00b",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.4.2": {
    "cost_usd": 0.0055,
@@ -5302,12 +5322,13 @@
    "cost_usd": 0.0127,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.4.3",
-   "source_sha": "0ac4640e53da",
+   "source_sha": "2e68200cc4a0",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.5.1": {
    "cost_usd": 0.0116,
@@ -5335,36 +5356,37 @@
    "cost_usd": 0.0101,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.2.1",
-   "source_sha": "3a507129e7c7",
+   "source_sha": "11991358eaf5",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.2.2": {
    "cost_usd": 0.011,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.2.2",
-   "source_sha": "4928d4e23167",
+   "source_sha": "954631c64136",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.2.3": {
    "cost_usd": 0.0106,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.2.3",
-   "source_sha": "774ccabb638b",
+   "source_sha": "dbca313f71bd",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.1": {
    "cost_usd": 0.0088,
@@ -5382,34 +5404,37 @@
    "cost_usd": 0.0101,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.3.2",
-   "source_sha": "be07b8c13f13",
+   "source_sha": "b255968919a2",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.3": {
    "cost_usd": 0.0092,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.3.3",
-   "source_sha": "dfa590096197",
+   "source_sha": "7903cef8662f",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.4": {
    "cost_usd": 0.009,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.3.4",
-   "source_sha": "3c4524c3ded1",
+   "source_sha": "e17f2c867462",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.5": {
    "cost_usd": 0.0101,
@@ -5426,12 +5451,13 @@
    "cost_usd": 0.0122,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.3.6",
-   "source_sha": "6a02c2431b09",
+   "source_sha": "0753b93ce175",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.6__extra": {
    "cost_usd": 0.0075,
@@ -5448,12 +5474,13 @@
    "cost_usd": 0.0088,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.4.1",
-   "source_sha": "6292f026f04c",
+   "source_sha": "1a33a2797b3d",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.4.2": {
    "cost_usd": 0.0096,
@@ -5470,34 +5497,37 @@
    "cost_usd": 0.0098,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.4.3",
-   "source_sha": "ee15023db851",
+   "source_sha": "31b9ef6e6dba",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.5.1": {
    "cost_usd": 0.0087,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.5.1",
-   "source_sha": "925c6efd1cfa",
+   "source_sha": "43a6a62c7738",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.5.2": {
    "cost_usd": 0.0125,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N3.5.2",
-   "source_sha": "219c28f3bbba",
+   "source_sha": "0af5e609564d",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.6.1": {
    "cost_usd": 0.0112,
@@ -5526,13 +5556,13 @@
    "cost_usd": 0.009,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "69275efb409e",
+   "source_sha": "b933541d6d02",
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__bird_watching": {
    "cost_usd": 0.0088,
@@ -5549,12 +5579,13 @@
    "cost_usd": 0.008,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "566eecf16243",
+   "source_sha": "46fba2ebf516",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__bus_journey": {
    "cost_usd": 0.0087,
@@ -5593,12 +5624,13 @@
    "cost_usd": 0.0088,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "ff682edf4de1",
+   "source_sha": "5a8ae63eaef3",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__festival_sweets": {
    "cost_usd": 0.0079,
@@ -5639,12 +5671,13 @@
    "cost_usd": 0.0083,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "c8112c4715ca",
+   "source_sha": "605c68992485",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__milk_collection": {
    "cost_usd": 0.0087,
@@ -5731,13 +5764,13 @@
    "cost_usd": 0.0092,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "4f2a8b35a75c",
+   "source_sha": "89a22b317046",
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__train_station": {
    "cost_usd": 0.009,

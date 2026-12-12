@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write below the four sacks: wheat 58, rice 53, maize 92, chana 29. Tell the children: 'Write the numbers of the sacks on your slate in order from the smallest to the biggest.' After this, ask: 'Now write the same numbers in order from the biggest to the smallest.'",
+    "task_hi": "Write 'Sacks that came to the market today' above the four sacks, and write the number of sacks below them: wheat 58, rice 53, potatoes 92, onions 29. Tell the children: 'Write the numbers on your slate in order from smallest to biggest.' After this, ask: 'Now write the same numbers from biggest to smallest.'",
     "answer_hi": "Increasing order: 29, 53, 58, 92; decreasing order: 92, 58, 53, 29"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "32ada063cd3d",
+  "source_sha": "bb0207176a55",
   "cost_usd": 0.0093
  }
 }

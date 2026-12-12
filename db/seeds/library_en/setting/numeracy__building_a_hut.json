@@ -11,22 +11,24 @@
  "prompt_version": "9b4f9585d9db",
  "created": "2026-11-21T06:01:35Z",
  "content": {
-  "title_hi": "Ramu Kaka's New Hut",
-  "title_en": "Ramu Kaka's New Hut",
+  "title_hi": "Building a New House",
+  "title_en": "Building a New House",
   "theme": "building a hut",
-  "board_hi": "Draw a small hut in the middle of the board: four walls, a straw roof on top and a door. Next to the hut, write a list of things. Leave a blank space next to each thing for the number or the price:\n• Bamboo poles: ___\n• Bundles of straw: ___\n• Baskets of mud: ___\n• Bundles of rope: ___\n• Bricks: ___\nAt the bottom, write 'Total' and leave an empty line, so the numbers can be changed for each group's work.",
-  "narration_hi": "Look, Ramu Kaka is building a new hut for his family in the village. He needs bamboo, straw, mud and rope, and he has to count each thing and bring it. Today we will help Kaka and finish the hut by counting.",
-  "opening_question_hi": "What is the first thing we will need to build a hut? Tell me the name of one thing from the list on the board.",
-  "closing_question_hi": "How many things did we count today for Kaka's hut? Which thing did he need the most?",
+  "board_hi": "Draw a simple new house in the middle of the board: a triangular roof whose two sloping lines meet the tops of the two walls directly (with a clear top point), a rectangular wall, a rectangular door, a square window, and a small round ventilator above the door. In the yard beside the house, draw four small objects: a round ball, a round paint drum, a square wooden block with equal sides (cube), and a paper party cap (cone).",
+  "narration_hi": "Look, a brand-new house is being built in our street! The builders are making the walls, a square window, a rectangular door, and a triangular roof. Outside in the yard, there is a paint drum and a wooden block, along with a child's ball and a paper party cap. Today we will explore the shapes, corners, and boundary of this new house!",
+  "opening_question_hi": "Look around our classroom — which shape on our new house looks like our door, window, or clock?",
+  "closing_question_hi": "Which shape, corner, or solid from the new house did your group work on today? Trace it in the air with your finger and name it to your partner!",
   "materials_hi": [
-   "Chalk or a board pen",
-   "The picture of the hut and the list of things on the board (draw them before the class)"
+   "Board and white chalk",
+   "Duster",
+   "Children's slates",
+   "A square of scrap paper to roll into a cone (if available)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +38,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "566eecf16243",
+  "source_sha": "46fba2ebf516",
   "cost_usd": 0.008
  }
 }

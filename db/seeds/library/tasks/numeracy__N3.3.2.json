@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोर्ड पर पहली बोरी पर लिखें: 'गेहूँ: 503 किलो'। बैलगाड़ी के पास लिखें: 'बाज़ार में बेचा: 265 किलो'। बच्चों से कहें: 'कितना गेहूँ बचा? 503 − 265 स्लेट पर हल करें। ध्यान दें, दहाई में 0 है, तो उधार सैकड़ा से लेना होगा।' दो बच्चों से पूछें कि उन्होंने उधार कैसे लिया।",
+    "task_hi": "बोर्ड पर लिखें: 'मंडी में सुबह आया गेहूँ: 503 किलो'। ठेले के पास लिखें: 'दोपहर तक बिका: 265 किलो'। बच्चों से कहें: 'अब मंडी में कितना गेहूँ बचा? 503 − 265 स्लेट पर हल करें। ध्यान दें, दहाई में 0 है, तो उधार सैकड़ा से लेना होगा।' दो बच्चों से पूछें कि उन्होंने उधार कैसे लिया।",
     "answer_hi": "238 किलो"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0166,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

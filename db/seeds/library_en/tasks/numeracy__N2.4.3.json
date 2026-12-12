@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__kite_making",
-    "task_hi": "Write the prices in the shop: kite 5 rupees, thread reel 10 rupees, pinwheel 2 rupees. Draw coins on the board: 1, 2, 5, 10. Ask the children: 'A pinwheel costs 2 rupees. How many 1-rupee coins will we give?' Then ask: 'How many 5-rupee coins do we need for the thread reel?' The children show the answer on their fingers.",
-    "answer_hi": "Pinwheel: 2 coins of 1 rupee; thread reel: 2 coins of 5 rupees"
+    "task_hi": "Write the prices in the shop: kite ₹5, thread spool ₹10, paper tail ₹2. Draw coins on the board: ₹1, ₹2, ₹5, ₹10. Ask the children: 'A paper tail costs ₹2. How many ₹1 coins will we give?' Then ask: 'How many ₹5 coins do we need for the thread spool?' The children show the answer on their fingers.",
+    "answer_hi": "Paper tail: 2 coins of ₹1; thread spool: 2 coins of ₹5"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__kite_making",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "0ac4640e53da",
+  "source_sha": "2e68200cc4a0",
   "cost_usd": 0.0127
  }
 }

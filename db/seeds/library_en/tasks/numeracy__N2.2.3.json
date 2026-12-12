@@ -46,7 +46,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write on the board under the sacks: wheat 638 kg, rice 683 kg, maize 638 kg. Ask: 'Which sign goes in wheat ○ rice?' Then ask: 'Which sign goes in wheat ○ maize?' Each time, the children write the sign on their slates.",
+    "task_hi": "Write today's wholesale market totals on the board: wheat 638 kg, rice 683 kg, potatoes 638 kg. Ask: 'Which sign goes in wheat ○ rice?' Then ask: 'Which sign goes in wheat ○ potatoes?' Each time, the children write the sign on their slates.",
     "answer_hi": "638 < 683; 638 = 638"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ac7454da186f",
+  "source_sha": "5b6d3eb966b1",
   "cost_usd": 0.0084
  }
 }

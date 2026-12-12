@@ -16,7 +16,7 @@
    },
    {
     "setting": "numeracy__kite_making",
-    "task_hi": "दुकान के डिब्बों में लिखें: लाल पतंगें 8, पीली पतंगें 7, धागे की चरखियाँ 3, पूँछ के रिबन 9। बच्चों से पूछें: 'लाल और पीली पतंगें मिलाकर कुल कितनी हैं? अपनी स्लेट पर लिखें।' इसके बाद पूछें: 'चरखियाँ और रिबन मिलाकर कुल कितने हैं?'",
+    "task_hi": "दुकान के डिब्बों में लिखें: बड़ी पतंगें 8, छोटी पतंगें 7, धागे की चरखियाँ 3, कागज़ की पूँछें 9। बच्चों से पूछें: 'बड़ी और छोटी पतंगें मिलाकर कुल कितनी हैं? अपनी स्लेट पर लिखें।' इसके बाद पूछें: 'चरखियाँ और पूँछें मिलाकर कुल कितनी हैं?'",
     "answer_hi": "8 + 7 = 15; 3 + 9 = 12"
    }
   ]
@@ -33,7 +33,7 @@
  "cost_usd": 0.015,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__kite_making",
  "settings": [
   "numeracy__bus_journey",
   "numeracy__kite_making"

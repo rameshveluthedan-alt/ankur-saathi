@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__tailor_s_shop",
-    "task_hi": "Write on the board next to the kurta: 'Cloth for the kurta: 2 m'. Ask the children: 'Tailor uncle needs 2 metres of cloth for the kurta. How many centimetres is this?' Then ask: 'We need 50 cm of cloth for a handkerchief. Is this less than 1 metre or more?' The children write the answers on the slate.",
+    "task_hi": "Tell the children: 'Since everyone's handspan is a different size, the tailor uses a measuring tape or metre rod for exact lengths.' Write next to the kurta on the board: 'Cloth for the kurta: 2 m'. Ask: 'The tailor needs 2 metres of cloth for the kurta. How many centimetres is this?' Then ask: 'We need 50 cm of cloth for a handkerchief. Is this less than 1 metre or more?' Children write the answers on their slates.",
     "answer_hi": "200 cm; less than 1 metre"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__tailor_s_shop",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "6292f026f04c",
+  "source_sha": "1a33a2797b3d",
   "cost_usd": 0.0088
  }
 }

@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write potatoes, wheat, onions and maize on the sacks next to the bullock cart. Say the number for each sack: 'The potato sack has 6 bags, the wheat sack has 9, the onion sack has 2, the maize sack has 1.' Tell the children: 'Listen and write the number for each sack on your slate.' When the children have written them, write the numbers in the empty space below each sack.",
-    "answer_hi": "Potatoes: 6, wheat: 9, onions: 2, maize: 1"
+    "task_hi": "Write wheat, rice, potatoes, and onions on the four sacks next to the cart. Say the number of sacks for each crop: 'There are 6 sacks of wheat, 9 of rice, 2 of potatoes, and 1 of onions.' Tell the children: 'Listen and write each number on your slate.' Once the children have written them, the teacher writes the numbers in the empty boxes below.",
+    "answer_hi": "Wheat: 6, rice: 9, potatoes: 2, onions: 1"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "655efa2ba99c",
+  "source_sha": "4c04f29f229b",
   "cost_usd": 0.0082
  }
 }

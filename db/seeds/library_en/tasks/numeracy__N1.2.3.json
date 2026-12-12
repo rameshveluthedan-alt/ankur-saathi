@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write the numbers in the empty boxes under the four sacks: potatoes 36, wheat 63, rice 90, maize 9. Ask the children: 'Which number is on the wheat sack? Read it.' After this, say: 'Ramu uncle has forty-two more sacks. Write this number on your slate.'",
+    "task_hi": "Write 'Sacks that came to the market today' above the sacks, and write the number of sacks in the empty box under each: potatoes 36, wheat 63, rice 90, onions 9. Ask the children: 'Which number is on the wheat sack? Read it.' After this, say: 'Uncle Ramu has forty-two more sacks. Write this number on your slate.'",
     "answer_hi": "Wheat: sixty-three; on the slate: 42"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ec576e071066",
+  "source_sha": "ea260bebe8f0",
   "cost_usd": 0.0087
  }
 }

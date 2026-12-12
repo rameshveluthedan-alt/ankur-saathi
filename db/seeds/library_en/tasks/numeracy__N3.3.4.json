@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "On the board, below each sack, write: 'One sack has 26 kilos of wheat'. Ask the children: 'There are 3 such sacks on the bullock cart. How many kilos of wheat are there altogether? Solve 26 × 3 on your slate.' Then ask: 'One sack has 13 kilos of rice. How many kilos are there in 7 such sacks?' Ask two children about the carry.",
-    "answer_hi": "26 × 3 = 78 kilos; 13 × 7 = 91 kilos"
+    "task_hi": "On the board, below each sack, write: 'One sack has 25 kg of wheat'. Ask the children: 'There are 3 such sacks on the cart. How many kg of wheat are there altogether? Solve 25 × 3 on your slate.' Then ask: 'One sack has 25 kg of rice. How many kg are there in 7 such sacks?' Ask two children about the carry.",
+    "answer_hi": "25 × 3 = 75 kg; 25 × 7 = 175 kg"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "3c4524c3ded1",
+  "source_sha": "e17f2c867462",
   "cost_usd": 0.009
  }
 }

@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "Point to the roof in the picture of the hut: 'What shape is the roof like? 1) triangle 2) square.' Then point to the door: 'What shape is the door like? 1) circle 2) rectangle.' Each time, the children show 1 or 2 on their fingers.",
-    "answer_hi": "Roof: triangle; door: rectangle"
+    "task_hi": "Point to the roof in the picture of the new house: 'What shape is the roof like? 1) triangle 2) square.' Then point to the door: 'What shape is the door like? 1) circle 2) rectangle.' Then point to the round ventilator: 'What shape is the ventilator like? 1) circle 2) square.' Each time, the children show 1 or 2 on their fingers.",
+    "answer_hi": "Roof: 1 (triangle); door: 2 (rectangle); ventilator: 1 (circle)"
    },
    {
     "setting": "numeracy__kite_making",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "fe75666cd780",
+  "source_sha": "807293ea7ca5",
   "cost_usd": 0.0079
  }
 }

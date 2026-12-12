@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "बोर्ड पर लाल चूड़ियों के डंडे के नीचे लिखें: 'लाल चूड़ियाँ: 48'। बच्चों से कहें: 'दुकान में 48 लाल चूड़ियाँ थीं। मेले में 25 लाल चूड़ियाँ बिक गईं। अब कितनी लाल चूड़ियाँ बचीं? स्लेट पर 48 - 25 हल करें।' फिर बोर्ड पर 'लाल चूड़ियाँ: ___' में उत्तर लिखें।",
+    "task_hi": "बोर्ड पर ट्रे 1 (बड़ी चूड़ियाँ) के नीचे लिखें: 'बड़ी चूड़ियाँ: 48'। बच्चों से कहें: 'दुकान में 48 बड़ी चूड़ियाँ थीं। मेले में 25 चूड़ियाँ बिक गईं। अब कितनी चूड़ियाँ बचीं? स्लेट पर 48 - 25 हल करें।' फिर बोर्ड पर खाली जगह में उत्तर लिखें।",
     "answer_hi": "23 चूड़ियाँ"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0164,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

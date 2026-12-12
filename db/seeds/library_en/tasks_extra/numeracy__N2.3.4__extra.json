@@ -23,7 +23,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write on the sacks: wheat 63, rice 45, maize 81, dal 36. Ask the children: 'The wheat sack has 63 kg. 28 kg was sold. Solve 63 − 28 on your slate.' Then ask: 'The maize sack has 81 kg. 47 kg was sold. What is 81 − 47?' Remind the children: 'If the ones digit on top is smaller, borrow one ten from the tens column.'",
+    "task_hi": "Write the crop weights: wheat 63 kg, rice 45 kg, potatoes 81 kg, onions 36 kg. Ask the children: 'Out of 63 kg of wheat, 28 kg was sold. Solve 63 − 28 on your slate.' Then ask: 'Out of 81 kg of potatoes, 47 kg was sold. What is 81 − 47?' Remind them: 'If the top ones digit is smaller, borrow one ten from the tens column.'",
     "answer_hi": "63 − 28 = 35; 81 − 47 = 34"
    }
   ]
@@ -31,7 +31,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -41,7 +41,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "c386e1b21016",
+  "source_sha": "4e4557e5cfcf",
   "cost_usd": 0.0071
  }
 }

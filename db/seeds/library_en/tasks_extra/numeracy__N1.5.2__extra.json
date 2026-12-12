@@ -17,15 +17,15 @@
   "tasks": [
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "On the board, near the hut, draw pictures of four things in the list of things: a round water pot, a wooden log, a square box like a brick and a pointed heap of straw. Ask the children: 'What shape is the log? Sphere, cube, cylinder or cone?' Then ask the same for the other three things. Each time, the children write the name of the shape or draw a small picture of it on the slate and show it. At the end, ask: 'Which things can roll and which cannot?'",
-    "answer_hi": "Log: cylinder; pot: sphere; box: cube; heap of straw: cone. The pot and the log can roll, the box cannot."
+    "task_hi": "Point to the four objects in the yard: the round ball, the round paint drum, the square wooden block (all sides equal), and the paper party cap. Ask for each one: 'What 3D shape is this — 1) sphere, 2) cube, 3) cylinder, or 4) cone?' Children show 1 to 4 on their fingers. At the end, ask: 'Which of these can roll, and which one can only slide?'",
+    "answer_hi": "Ball: 1 (sphere); wooden block: 2 (cube); paint drum: 3 (cylinder); paper party cap: 4 (cone). The ball, drum, and cap (on its curved side) can roll; the wooden cube only slides."
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut",
  "checks": {
   "ok": true,
   "fatal": []
@@ -35,7 +35,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "27c5818ca968",
+  "source_sha": "88394d70032e",
   "cost_usd": 0.0077
  }
 }

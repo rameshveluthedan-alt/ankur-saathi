@@ -16,7 +16,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोरियों के नीचे लिखें: 'आलू: 63', 'प्याज़: 36', 'गेहूँ: 58', 'चना: 58'। बोर्ड पर दो जोड़ियाँ लिखें: 63 ○ 36 और 58 ○ 58। बच्चों से कहें: 'हर गोले के लिए सही निशान, >, < या =, अपनी स्लेट पर लिखें।'",
+    "task_hi": "बोरियों के ऊपर लिखें 'मंडी में आज आई बोरियाँ' और नीचे बोरियों की गिनती लिखें: 'आलू: 63', 'प्याज़: 36', 'गेहूँ: 58', 'चावल: 58'। बोर्ड पर दो जोड़ियाँ लिखें: 63 ○ 36 और 58 ○ 58। बच्चों से कहें: 'हर गोले के लिए सही निशान, >, < या =, अपनी स्लेट पर लिखें।'",
     "answer_hi": "63 > 36, 58 = 58"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0159,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

@@ -11,22 +11,23 @@
  "prompt_version": "a565cc7317ec",
  "created": "2026-11-21T06:06:23Z",
  "content": {
-  "title_hi": "Ramu Kaka's Farm Harvest",
-  "title_en": "Ramu Kaka's Farm Harvest",
+  "title_hi": "Harvest Day at the Market",
+  "title_en": "Harvest Day at the Market",
   "theme": "farm harvest",
-  "board_hi": "Draw a simple farm in the middle of the board: the sun at the top, a bullock cart at the bottom.\nDraw four sacks near the bullock cart. Write the name of its thing on each sack, and below it leave an empty box for the number:\n• Sack of wheat: ___ kg\n• Sack of potatoes: ___ kg\n• Sack of onions: ___ kg\n• Sack of maize: ___ cobs\nOn the right, write 'Market' and draw a small shop with two empty boxes: 'Sold: ___' and 'Price: ₹___'.\nKeep the boxes empty, so that the numbers can be changed for each group's work.",
-  "narration_hi": "Look, the crop on Ramu Uncle's farm is ripe and the harvest is done. Today we will count the sacks in his bullock cart and help him with the sums all the way to the market. Listen carefully, there is something hidden in every sack.",
-  "opening_question_hi": "Ask the children: 'Which crops come from the fields in your home or village?'",
-  "closing_question_hi": "Ask the children: 'What did you learn today from the sums about Ramu Uncle's sacks?' Then say: 'We did very good work today.'",
+  "board_hi": "Draw a simple handcart or mini-truck on the board with 4 sacks beside it. Label the sacks clearly: 'Wheat', 'Rice', 'Potatoes', 'Onions'. Leave an empty box under each sack for counts or weights.",
+  "narration_hi": "Fresh harvest has arrived and been packed into sacks! Uncle Ramu needs to count and weigh the sacks of wheat, rice, potatoes, and onions before loading the cart for the wholesale market. Let us help him keep everything organised today.",
+  "opening_question_hi": "Which of these four foods do you eat at home every week? Call out one name!",
+  "closing_question_hi": "Which of the four sacks did your group work with today? Tell your partner one thing you noticed about it.",
   "materials_hi": [
-   "Chalk and board",
-   "A duster to write and change the numbers in the boxes"
+   "Board and white chalk",
+   "Duster",
+   "Children's slates"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +37,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ff682edf4de1",
+  "source_sha": "5a8ae63eaef3",
   "cost_usd": 0.0088
  }
 }

@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write on four sacks: 'Wheat: 125 kilos', 'Rice: 140 kilos', 'Gram: 85 kilos', 'Maize: 60 kilos'. Ask the children: 'Ramu Kaka put the wheat and the rice on the bullock cart to sell at the market. On the way, he left 50 kilos of rice at his uncle's house. How many kilos are left on the bullock cart now?' The children write the answer on the slate.",
-    "answer_hi": "125 + 140 = 265, 265 - 50 = 215 kilos"
+    "task_hi": "Write the four crop loads for the market: 'Wheat: 125 kg', 'Rice: 140 kg', 'Potatoes: 85 kg', 'Onions: 60 kg'. Ask the children: 'Uncle Ramu loaded the wheat and rice on his cart. On the way, he dropped 50 kg of rice at a shop. How many kg are left on the cart now?' The children write the answer on their slates.",
+    "answer_hi": "125 + 140 = 265, 265 - 50 = 215 kg"
    },
    {
     "setting": "numeracy__train_station",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "6a02c2431b09",
+  "source_sha": "0753b93ce175",
   "cost_usd": 0.0122
  }
 }

@@ -16,8 +16,8 @@
    },
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "झोपड़ी के चित्र में छत की ओर इशारा करें: 'छत किस आकृति जैसी है? 1) त्रिभुज 2) वर्ग।' फिर दरवाज़े की ओर इशारा करें: 'दरवाज़ा किस आकृति जैसा है? 1) वृत्त 2) आयत।' बच्चे हर बार उँगलियों पर 1 या 2 दिखाएँ।",
-    "answer_hi": "छत: त्रिभुज; दरवाज़ा: आयत"
+    "task_hi": "नए घर के चित्र में छत की ओर इशारा करें: 'छत किस आकृति जैसी है? 1) त्रिभुज 2) वर्ग।' फिर दरवाज़े की ओर इशारा करें: 'दरवाज़ा किस आकृति जैसा है? 1) वृत्त 2) आयत।' फिर गोल रोशनदान की ओर इशारा करें: 'रोशनदान किस आकृति जैसा है? 1) वृत्त 2) वर्ग।' बच्चे हर बार उँगलियों पर 1 या 2 दिखाएँ।",
+    "answer_hi": "छत: 1 (त्रिभुज); दरवाज़ा: 2 (आयत); रोशनदान: 1 (वृत्त)"
    },
    {
     "setting": "numeracy__kite_making",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0157,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

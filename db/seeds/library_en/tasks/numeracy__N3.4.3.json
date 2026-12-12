@@ -41,8 +41,8 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write the weights on the board under the sacks: sack of wheat 25 kg, sack of rice 18 kg, sack of potatoes 30 kg. Then ask the children: 'Which sack is the heaviest? Write its weight on your slate.' After that, ask: 'Will we say the weight of a sack in grams or in kilograms?'",
-    "answer_hi": "The sack of potatoes, 30 kg; in kilograms"
+    "task_hi": "Write realistic sack weights on the board under the sacks: sack of wheat 25 kg, sack of rice 50 kg, sack of potatoes 30 kg. Then ask the children: 'Which sack is the heaviest? Write its weight on your slate.' After that, ask: 'Do we measure the weight of a sack in grams or in kilograms?'",
+    "answer_hi": "The sack of rice, 50 kg; in kilograms"
    },
    {
     "setting": "numeracy__kitchen_and_cooking",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ee15023db851",
+  "source_sha": "31b9ef6e6dba",
   "cost_usd": 0.0098
  }
 }

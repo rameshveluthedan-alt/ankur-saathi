@@ -41,8 +41,8 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, draw bangles on a stick in this order: red, green, red, green, red, ___. Ask the children: 'Look, in what order are the bangles? What colour will the next bangle be?' After this, draw on another stick: yellow, red, red, yellow, red, red, yellow, ___. Ask: 'Now what colour will the next bangle be?' The children raise a finger and answer by turns, or draw a circle of that colour on the slate.",
-    "answer_hi": "First stick: green bangle; second stick: red bangle"
+    "task_hi": "On the line below the table, draw front-facing bangles in this order: big (◯), small (o), big (◯), small (o), big (◯), ___. Ask the children: 'Which bangle comes next — big or small?' After this, draw a second row: kada (◎), small (o), small (o), kada (◎), small (o), small (o), kada (◎), ___. Ask: 'Which bangle comes next now?' Children answer aloud or draw that circle on their slates.",
+    "answer_hi": "First row: small bangle (o); second row: small bangle (o)"
    },
    {
     "setting": "numeracy__train_station",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "d6eede560435",
+  "source_sha": "64a84e73a047",
   "cost_usd": 0.0111
  }
 }

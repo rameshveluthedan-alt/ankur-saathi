@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोरियों के नीचे लिखें: गेहूँ 352, चावल 407। बच्चों से पूछें: 'गेहूँ की बोरी की संख्या में कितने सैकड़े, कितनी दहाई और कितनी इकाई हैं?' इसके बाद पूछें: 'चावल की संख्या में दहाई के स्थान पर कौन-सा अंक है?' बच्चे स्लेट पर लिखें।",
+    "task_hi": "मंडी में आज आए अनाज का कुल भार लिखें: गेहूँ 352 किग्रा, चावल 407 किग्रा। बच्चों से पूछें: 'गेहूँ की संख्या में कितने सैकड़े, कितनी दहाई और कितनी इकाई हैं?' इसके बाद पूछें: 'चावल की संख्या 407 में दहाई के स्थान पर कौन-सा अंक है?' बच्चे स्लेट पर लिखें।",
     "answer_hi": "352: 3 सैकड़े, 5 दहाई, 2 इकाई; 407 में दहाई का अंक 0"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0156,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

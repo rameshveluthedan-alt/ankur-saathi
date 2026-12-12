@@ -18,8 +18,8 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, bangles from 1 to 10 are drawn on a red bangle stand. Write on the board: 41, 42, 43, ___, ___, ___. Tell the children: 'Today we will count with bangles. Start counting the bangles on the green stand from 41, and stop at 46.' Then ask: 'The yellow stand starts at 87. Say the next three numbers after 87.' The children write the answers in digits on their slates.",
-    "answer_hi": "44, 45, 46; 88, 89, 90"
+    "task_hi": "On the board, write next to Tray 1: 41, 42, 43, ___, ___, ___. Tell the children: 'Today we will recite numbers with the bangle trays. Start counting from 41 at Tray 1 and take turns counting up to 50.' Then write 87 next to Tray 2 and ask: 'Say the next three numbers after 87 aloud together.' Repeat the missing numbers orally at the end.",
+    "answer_hi": "44, 45, 46 (counting to 50); 88, 89, 90"
    },
    {
     "setting": "numeracy__bird_watching",
@@ -31,7 +31,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bird_watching",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bird_watching | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -41,7 +41,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "daa54a6980c3",
+  "source_sha": "d98f25fd0cef",
   "cost_usd": 0.0086
  }
 }

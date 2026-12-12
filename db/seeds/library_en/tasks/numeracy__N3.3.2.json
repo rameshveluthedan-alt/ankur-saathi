@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "On the board, write on the first sack: 'Wheat: 503 kg'. Next to the bullock cart write: 'Sold in the market: 265 kg'. Tell the children: 'How much wheat is left? Solve 503 − 265 on your slate. Be careful: the tens column has 0, so you must borrow from the hundreds.' Ask two children how they borrowed.",
+    "task_hi": "Write on the board: 'Wheat arrived at the market this morning: 503 kg'. Next to the cart write: 'Sold by afternoon: 265 kg'. Tell the children: 'How much wheat is left at the market? Solve 503 − 265 on your slate. Be careful: the tens column has 0, so borrow from the hundreds.' Ask two children how they borrowed.",
     "answer_hi": "238 kg"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "be07b8c13f13",
+  "source_sha": "b255968919a2",
   "cost_usd": 0.0101
  }
 }

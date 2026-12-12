@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "In the empty box under the sack of wheat near the bullock cart, write: 4,725 kg. Tell the children: 'Read this number. Then each child writes on the slate how many thousands, hundreds, tens and ones it has.' After that, say: 'The sack of paddy has three thousand eight hundred six kg of paddy. Write this in numbers on your slate.'",
+    "task_hi": "Write 'Today's wholesale market total' above the sacks and write under wheat: 4,725 kg. Tell the children: 'Read this number, then write on your slate how many thousands, hundreds, tens, and ones it has.' After that, say: 'Today three thousand eight hundred six kg of rice arrived at the market. Write this in digits on your slate.'",
     "answer_hi": "four thousand seven hundred twenty-five; 4 thousands, 7 hundreds, 2 tens, 5 ones; 3806"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__village_fair | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "3a507129e7c7",
+  "source_sha": "11991358eaf5",
   "cost_usd": 0.0101
  }
 }

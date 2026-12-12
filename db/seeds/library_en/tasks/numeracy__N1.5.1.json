@@ -41,13 +41,13 @@
   "tasks": [
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "Show the door of the hut drawn on the board, and draw a square window next to it. Ask the children: 'How many sides does the window have? How many corners does it have?' The children write the number on the slate or show it on their fingers. Then draw a triangle part on top of the roof and ask the same two questions.",
-    "answer_hi": "Window: 4 sides, 4 corners; triangle roof: 3 sides, 3 corners"
+    "task_hi": "Point to the square window of the new house on the board. Ask the children: 'How many sides does the window have? How many corners does it have?' The children write the number on their slates or show it on their fingers. Then ask the same two questions for the triangular roof, and finally ask how many corners the round ventilator has.",
+    "answer_hi": "Window: 4 sides, 4 corners; triangular roof: 3 sides, 3 corners; round ventilator: 0 corners"
    },
    {
     "setting": "numeracy__kite_making",
-    "task_hi": "Point to the kite drawn in the shop boxes and make it a kite with four sides (like a square). Draw a round pinwheel next to it. Ask the children: 'How many corners does the kite have?' Then ask: 'How many corners does the round pinwheel have?' The children show it on their fingers or write it on the slate.",
-    "answer_hi": "Kite: 4 corners; round pinwheel: no corners (0)"
+    "task_hi": "Point to the square kite drawn in the workshop, and then point to the round thread reel next to it. Ask the children: 'How many corners does the square kite have?' Then ask: 'How many corners does the round thread reel have?' The children show it on their fingers or write it on their slates.",
+    "answer_hi": "Square kite: 4 corners; round thread reel: no corners (0)"
    },
    {
     "setting": "numeracy__village_fair",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__kite_making",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "46fe8e6c1832",
+  "source_sha": "ee97d81828a2",
   "cost_usd": 0.0091
  }
 }

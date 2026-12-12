@@ -17,7 +17,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write these numbers below the four sacks: wheat 245, rice 308, maize 570, dal 199. Point to the wheat sack and ask the children: 'Which number is written on this sack? Read it and tell me.' Then ask them to read the number on the rice sack. Next, say: 'Ramu uncle filled a new sack of maize. Four hundred six grains were counted in it. Write this number on your slate.'",
+    "task_hi": "Write 'Today's wholesale market total' above the four sacks, and below write: wheat 245 kg, rice 308 kg, potatoes 570 kg, onions 199 kg. Ask children to read the wheat and rice numbers. Then say: 'Four hundred six kg more onions arrived at the market. Write this number on your slate.'",
     "answer_hi": "Wheat: two hundred forty-five; rice: three hundred eight; on the slate: 406"
    }
   ]
@@ -25,7 +25,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -35,7 +35,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "2ecb197481e9",
+  "source_sha": "a94362b50aa9",
   "cost_usd": 0.0089
  }
 }

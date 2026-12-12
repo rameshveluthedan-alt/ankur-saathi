@@ -16,8 +16,8 @@
    },
    {
     "setting": "numeracy__building_a_hut",
-    "task_hi": "बोर्ड पर झोपड़ी के फ़र्श को एक वर्ग बनाकर दिखाएँ, हर भुजा 5 मीटर। बच्चों से कहें: 'रामू काका फ़र्श के चारों ओर रस्सी बाँधेंगे। कितने मीटर रस्सी चाहिए?' इसके बाद छत के तिकोने हिस्से की भुजाएँ लिखें: 3 मीटर, 4 मीटर, 5 मीटर, और पूछें: 'इस त्रिभुज का परिमाप कितना है?'",
-    "answer_hi": "वर्ग: 20 मीटर; त्रिभुज: 12 मीटर"
+    "task_hi": "बोर्ड पर नए घर के फ़र्श को एक वर्ग बनाकर दिखाएँ, हर भुजा 5 मीटर। बच्चों से कहें: 'मिस्त्री फ़र्श के चारों ओर रस्सी बाँधेंगे। कितने मीटर रस्सी चाहिए?' इसके बाद छत के तिकोने हिस्से की भुजाएँ लिखें: 4 मीटर, 4 मीटर, 5 मीटर, और पूछें: 'इस त्रिभुज का परिमाप कितना है?'",
+    "answer_hi": "वर्ग: 20 मीटर; त्रिभुज: 13 मीटर"
    },
    {
     "setting": "numeracy__school_sports_day",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0162,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__building_a_hut",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "चारों बोरियों के नीचे लिखें: गेहूँ 58, चावल 53, मक्का 92, चना 29। बच्चों से कहें: 'बोरियों की संख्याओं को छोटी से बड़ी के क्रम में स्लेट पर लिखें।' इसके बाद पूछें: 'अब इन्हीं को बड़ी से छोटी के क्रम में लिखें।'",
+    "task_hi": "चारों बोरियों के ऊपर लिखें 'मंडी में आज आई बोरियाँ' और नीचे बोरियों की गिनती लिखें: गेहूँ 58, चावल 53, आलू 92, प्याज़ 29। बच्चों से कहें: 'बोरियों की संख्याओं को छोटी से बड़ी के क्रम में स्लेट पर लिखें।' इसके बाद पूछें: 'अब इन्हीं को बड़ी से छोटी के क्रम में लिखें।'",
     "answer_hi": "बढ़ता क्रम: 29, 53, 58, 92; घटता क्रम: 92, 58, 53, 29"
    }
   ]
@@ -40,7 +40,7 @@
  "cost_usd": 0.0152,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

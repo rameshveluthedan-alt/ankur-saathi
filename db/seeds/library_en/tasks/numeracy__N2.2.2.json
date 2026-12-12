@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write under the sacks: wheat 352, rice 407. Ask the children: 'How many hundreds, how many tens and how many ones are there in the number on the wheat sack?' Then ask: 'Which digit is in the tens place in the rice number?' The children write on their slates.",
+    "task_hi": "Write today's wholesale market totals: wheat 352 kg, rice 407 kg. Ask the children: 'How many hundreds, tens, and ones are in the wheat number?' Then ask: 'Which digit is in the tens place in 407?' The children write on their slates.",
     "answer_hi": "352: 3 hundreds, 5 tens, 2 ones; in 407 the tens digit is 0"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "414047f22a23",
+  "source_sha": "9e476d4055e2",
   "cost_usd": 0.0085
  }
 }

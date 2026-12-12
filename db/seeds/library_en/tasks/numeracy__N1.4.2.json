@@ -41,8 +41,8 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "On the board, draw three pictures near the sun: 1) Kaka cuts the crop in the field, 2) Kaka puts the sacks on the bullock cart, 3) Kaka sleeps at home at night. Mix up the pictures and write them on the board in this order: 3, 1, 2. Ask the children: 'What happened first? What happened after that? What happened last? Write the numbers in the right order on your slate.'",
-    "answer_hi": "1, 2, 3 (cutting the crop, putting the sacks, sleeping at night)"
+    "task_hi": "On the board, draw three small pictures at the top: 1) Uncle Ramu cuts the crop in the field, 2) Uncle Ramu loads the sacks on the cart, 3) Uncle Ramu sleeps at home at night. Mix up the pictures and write them on the board in this order: 3, 1, 2. Ask the children: 'What happened first? What happened after that? What happened last? Write the numbers in the right order on your slate.'",
+    "answer_hi": "1, 2, 3 (cutting the crop, loading the sacks, sleeping at night)"
    },
    {
     "setting": "numeracy__water_from_the_well",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "e219549a8c86",
+  "source_sha": "bb41dadb35de",
   "cost_usd": 0.0094
  }
 }

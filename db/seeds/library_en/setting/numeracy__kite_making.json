@@ -11,22 +11,24 @@
  "prompt_version": "2158123ccbbc",
  "created": "2026-11-21T06:02:47Z",
  "content": {
-  "title_hi": "The Kite Shop",
-  "title_en": "The Kite Shop",
+  "title_hi": "The Kite Workshop",
+  "title_en": "The Kite Workshop",
   "theme": "kite making",
-  "board_hi": "Draw a small kite shop on the board. Write at the top: 'Ramu Uncle's Kite Shop'. Below it, draw four things in separate boxes, and leave an empty space next to each one to write a number or a price:\n• Red kite: ___ rupees\n• Yellow kite: ___ rupees\n• Thread spool: ___ rupees\n• Coloured paper tail: ___ rupees\nDraw a basket next to the shop and write: 'Kites in the basket: ___'. The numbers can be changed to suit the work of each group.",
-  "narration_hi": "Makar Sankranti is coming, and all the children in the village are getting ready to fly kites. Look, Ramu Uncle's shop has colourful kites, thread spools and paper tails. Today we will count and work out prices at this shop.",
-  "opening_question_hi": "Who among you has ever flown a kite or seen one flying? What do we need to make a kite?",
-  "closing_question_hi": "What sums did we do at the shop today? When you buy a kite or something else at home, how will you work it out?",
+  "board_hi": "Draw a kite workshop on the board with 4 white-chalk items: a tall diamond-shaped kite (clear sharp top/bottom and wide side corners), a small square kite, a round thread reel, and a triangular paper tail. Leave space under each.",
+  "narration_hi": "It is a lovely windy day and children are getting ready to fly kites! At Uncle's kite workshop, kites of different shapes, round thread reels, and paper tails are lined up. Today we will explore their shapes, angles, string lengths, and coin prices.",
+  "opening_question_hi": "What flies or sways when a strong wind blows? Have you ever seen a kite flying high in the sky?",
+  "closing_question_hi": "Did you look at shapes, angles, string lengths, or coins at the kite workshop today? Trace a kite in the air and tell your partner one thing you found.",
   "materials_hi": [
-   "Board and chalk (white and coloured)",
-   "A paper kite or a picture of one to show (if available)"
+   "Board and white chalk",
+   "Duster",
+   "Children's slates",
+   "A square of scrap paper to fold for symmetry (if available)"
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +38,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "c8112c4715ca",
+  "source_sha": "605c68992485",
   "cost_usd": 0.0083
  }
 }

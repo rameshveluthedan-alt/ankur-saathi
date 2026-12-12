@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write in the blanks under the sacks: wheat 4523 kg, rice 4532 kg, maize 3987 kg, bajra 4508 kg. Ask the children: 'Which sack has the most grain? Write its name on your slate.' Then say: 'Now write all four numbers in order from smallest to biggest.'",
+    "task_hi": "Write today's wholesale market totals for the four crops: wheat 4523 kg, rice 4532 kg, potatoes 3987 kg, onions 4508 kg. Ask the children: 'Which crop arrived in the largest amount at the market today? Write its name on your slate.' Then say: 'Now write all four numbers from smallest to biggest.'",
     "answer_hi": "Most: rice; order: 3987, 4508, 4523, 4532"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__train_station",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__train_station | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "774ccabb638b",
+  "source_sha": "dbca313f71bd",
   "cost_usd": 0.0106
  }
 }

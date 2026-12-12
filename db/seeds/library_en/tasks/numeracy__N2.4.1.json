@@ -46,8 +46,8 @@
    },
    {
     "setting": "numeracy__tailor_s_shop",
-    "task_hi": "Write on the board, next to the shop: 'Tailor uncle measured the cloth with his hand span: the cloth for the kurta is 6 hand spans, the cloth for the dupatta is 9 hand spans.' Ask the children: 'Which cloth is longer?' Then ask: 'If a child's hand span is smaller, will the kurta cloth be more than 6 hand spans or less?'",
-    "answer_hi": "The dupatta cloth; more hand spans"
+    "task_hi": "Tell the children: 'Measure the edge of your slate or desk with your own handspan.' Then write on the board: 'The tailor measured with her handspan: kurta cloth 10 handspans, dupatta cloth 12 handspans.' Ask: 'Which cloth is longer? If a child's handspan is smaller, will the same kurta cloth be more than 10 handspans or less?'",
+    "answer_hi": "The dupatta cloth; more handspans"
    },
    {
     "setting": "numeracy__school_garden",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__tailor_s_shop",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "5d00c03412bb",
+  "source_sha": "5771a222f00b",
   "cost_usd": 0.0085
  }
 }

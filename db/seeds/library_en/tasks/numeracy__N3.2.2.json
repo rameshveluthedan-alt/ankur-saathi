@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Draw a sack on the board and write under it: 'Wheat: 5000 + 600 + 0 + 8 grains.' Say to the children: 'Write this as one number on your slate.' Then ask: 'Which digit is in the tens place?'",
+    "task_hi": "Write 'Today's wholesale market total' above the sacks and write under wheat: '5000 + 600 + 0 + 8 kg.' Say to the children: 'Write this as one number on your slate.' Then ask: 'Which digit is in the tens place?'",
     "answer_hi": "5608; 0 in the tens place"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "4928d4e23167",
+  "source_sha": "954631c64136",
   "cost_usd": 0.011
  }
 }

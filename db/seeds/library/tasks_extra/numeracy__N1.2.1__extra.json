@@ -11,8 +11,8 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "बोर्ड पर लाल चूड़ियों के डंडे पर 1 से 10 तक की चूड़ियाँ बनी हैं। बोर्ड पर लिखें: 41, 42, 43, ___, ___, ___। बच्चों से कहें: 'आज हम चूड़ियों के साथ गिनती बोलेंगे। हरे डंडे की चूड़ियाँ 41 से गिनना शुरू करें, और 46 पर रुकें।' इसके बाद पूछें: 'पीले डंडे की गिनती 87 से शुरू है। 87 के बाद अगली तीन संख्याएँ बोलें।' जवाब बच्चे स्लेट पर अंकों में लिखें।",
-    "answer_hi": "44, 45, 46; 88, 89, 90"
+    "task_hi": "बोर्ड पर ट्रे 1 के पास लिखें: 41, 42, 43, ___, ___, ___। बच्चों से कहें: 'आज हम चूड़ियों की ट्रे के साथ गिनती बोलेंगे। ट्रे 1 से 41 से गिनना शुरू करें और बारी-बारी से 50 तक बोलें।' इसके बाद ट्रे 2 के पास 87 लिखें और पूछें: '87 के बाद अगली तीन संख्याएँ एक साथ बोलें।' अंत में खाली जगह की संख्याएँ मौखिक दोहराएँ।",
+    "answer_hi": "44, 45, 46 (50 तक गिनती); 88, 89, 90"
    },
    {
     "setting": "numeracy__bird_watching",
@@ -33,7 +33,7 @@
  "cost_usd": 0.0166,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bird_watching",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__bird_watching | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching"

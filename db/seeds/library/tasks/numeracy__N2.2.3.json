@@ -16,7 +16,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोर्ड पर बोरियों के नीचे लिखें: गेहूँ 638 किलो, चावल 683 किलो, मक्का 638 किलो। पूछें: 'गेहूँ ○ चावल में कौन-सा निशान आएगा?' फिर पूछें: 'गेहूँ ○ मक्का में कौन-सा निशान आएगा?' बच्चे हर बार स्लेट पर निशान लिखें।",
+    "task_hi": "बोर्ड पर मंडी में आज आया कुल भार लिखें: गेहूँ 638 किलो, चावल 683 किलो, आलू 638 किलो। पूछें: 'गेहूँ ○ चावल में कौन-सा निशान आएगा?' फिर पूछें: 'गेहूँ ○ आलू में कौन-सा निशान आएगा?' बच्चे हर बार स्लेट पर निशान लिखें।",
     "answer_hi": "638 < 683; 638 = 638"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0159,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

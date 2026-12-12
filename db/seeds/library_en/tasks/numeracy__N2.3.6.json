@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "Show four sticks on the board and draw 3 bangles on each stick. Ask the children: 'There are 3 bangles on each stick and there are 4 sticks. Write this as an addition and tell how many bangles there are in all.' Write on the board: 3 + 3 + 3 + 3 = ___ and 4 × 3 = ___. The children write the answer on their slates.",
+    "task_hi": "On the board, draw 4 small boxes near the table with 3 small bangles (o) in each box. Ask the children: 'There are 3 bangles in each box and there are 4 boxes. Write this as an addition and tell how many bangles there are in all.' Write on the board: 3 + 3 + 3 + 3 = ___ and 4 × 3 = ___. The children write the answer on their slates.",
     "answer_hi": "3 + 3 + 3 + 3 = 12, 4 × 3 = 12"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "aebd163219ad",
+  "source_sha": "976afa1116f1",
   "cost_usd": 0.0109
  }
 }

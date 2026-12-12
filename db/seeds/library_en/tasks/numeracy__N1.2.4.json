@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, under the stand of red bangles, write: 34. Ask the children: 'The bangles are tied in sets of ten. In 34 bangles, how many sets of ten and how many loose bangles are there?' The children write on their slates: how many tens and how many ones. Then write 52 under the green bangles and ask the same.",
+    "task_hi": "On the board, under Tray 1 (big bangles), write: 34. Ask the children: 'The bangles are packed in boxes of ten. In 34 big bangles, how many boxes of ten and how many loose bangles are there?' The children write on their slates: how many tens and how many ones. Then write 52 under Tray 2 (small bangles) and ask the same.",
     "answer_hi": "34: 3 tens, 4 ones; 52: 5 tens, 2 ones"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "9d1ac1eb6184",
+  "source_sha": "feb110013760",
   "cost_usd": 0.0095
  }
 }

@@ -19155,6 +19155,7 @@
    "cost_usd": 0.0185,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19163,7 +19164,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N0.1.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N0.1.3": {
    "cost_usd": 0.0144,
@@ -19239,6 +19240,7 @@
    "cost_usd": 0.0171,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19247,7 +19249,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N0.2.4",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N0.2.4__extra": {
    "cost_usd": 0.0178,
@@ -19267,6 +19269,7 @@
    "cost_usd": 0.0157,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19275,12 +19278,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N0.5.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.1.1": {
    "cost_usd": 0.0172,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19289,7 +19293,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.1.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.1": {
    "cost_usd": 0.016,
@@ -19309,7 +19313,7 @@
    "cost_usd": 0.0166,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -19318,7 +19322,7 @@
    "prompt_version": "a38542f6689e",
    "skill_id": "N1.2.1",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.2": {
    "cost_usd": 0.0158,
@@ -19338,6 +19342,7 @@
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19346,12 +19351,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.2.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.4": {
    "cost_usd": 0.0169,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19360,12 +19366,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.2.4",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.5": {
    "cost_usd": 0.0159,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19374,12 +19381,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.2.5",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.2.6": {
    "cost_usd": 0.0152,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19388,7 +19396,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.2.6",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.3.1": {
    "cost_usd": 0.0158,
@@ -19408,6 +19416,7 @@
    "cost_usd": 0.015,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -19416,7 +19425,7 @@
    "prompt_version": "13e5b5911ef4",
    "skill_id": "N1.3.1",
    "status": "ok",
-   "updated": "2026-11-21T07:21:57Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.3.2": {
    "cost_usd": 0.0174,
@@ -19465,6 +19474,7 @@
    "cost_usd": 0.0173,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19473,12 +19483,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.4.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.5.1": {
    "cost_usd": 0.0173,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19487,7 +19498,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.5.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N1.5.2": {
    "cost_usd": 0.0165,
@@ -19507,6 +19518,7 @@
    "cost_usd": 0.0123,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -19515,7 +19527,7 @@
    "prompt_version": "374bd8024909",
    "skill_id": "N1.5.2",
    "status": "ok",
-   "updated": "2026-11-21T07:22:02Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.1": {
    "cost_usd": 0.02,
@@ -19536,6 +19548,7 @@
    "cost_usd": 0.019,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -19544,12 +19557,13 @@
    "prompt_version": "80e7823df2a4",
    "skill_id": "N2.2.1",
    "status": "ok",
-   "updated": "2026-11-21T07:22:10Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.2": {
    "cost_usd": 0.0156,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19558,7 +19572,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.2.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.2__extra": {
    "cost_usd": 0.0108,
@@ -19579,6 +19593,7 @@
    "cost_usd": 0.0159,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19587,12 +19602,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.2.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.2.4": {
    "cost_usd": 0.017,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19601,7 +19617,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.2.4",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.1": {
    "cost_usd": 0.0198,
@@ -19636,6 +19652,7 @@
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19644,7 +19661,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.3.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.4": {
    "cost_usd": 0.0158,
@@ -19664,6 +19681,7 @@
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks_extra",
    "length": null,
    "mistake_id": null,
@@ -19672,7 +19690,7 @@
    "prompt_version": "8f9d59227abf",
    "skill_id": "N2.3.4",
    "status": "ok",
-   "updated": "2026-11-21T07:22:18Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.3.5": {
    "cost_usd": 0.0167,
@@ -19693,6 +19711,7 @@
    "cost_usd": 0.0173,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19701,12 +19720,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.3.6",
    "status": "ok",
-   "updated": "2026-11-21T06:30:07Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.4.1": {
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19715,7 +19735,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.4.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.4.2": {
    "cost_usd": 0.0159,
@@ -19749,6 +19769,7 @@
    "cost_usd": 0.0185,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19757,7 +19778,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.4.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N2.5.1": {
    "cost_usd": 0.0187,
@@ -19791,7 +19812,7 @@
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19800,12 +19821,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.2.1",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.2.2": {
    "cost_usd": 0.0149,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19814,13 +19836,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.2.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.2.3": {
    "cost_usd": 0.0168,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board)",
+   "hand_fix": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19829,7 +19851,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.2.3",
    "status": "ok",
-   "updated": "2026-12-11T15:56:20Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.1": {
    "cost_usd": 0.0182,
@@ -19850,6 +19872,7 @@
    "cost_usd": 0.0166,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19858,12 +19881,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.3.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.3": {
    "cost_usd": 0.016,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19872,12 +19896,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.3.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.4": {
    "cost_usd": 0.0175,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19886,7 +19911,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.3.4",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.5": {
    "cost_usd": 0.0174,
@@ -19906,6 +19931,7 @@
    "cost_usd": 0.0169,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19914,7 +19940,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.3.6",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.3.6__extra": {
    "cost_usd": 0.0161,
@@ -19934,6 +19960,7 @@
    "cost_usd": 0.0169,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19942,7 +19969,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.4.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.4.2": {
    "cost_usd": 0.0178,
@@ -19962,6 +19989,7 @@
    "cost_usd": 0.0167,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19970,12 +19998,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.4.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.5.1": {
    "cost_usd": 0.0162,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19984,12 +20013,13 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.5.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.5.2": {
    "cost_usd": 0.0162,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19998,7 +20028,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N3.5.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__N3.6.1": {
    "cost_usd": 0.0185,
@@ -20033,7 +20063,7 @@
    "cost_usd": 0.0105,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20042,7 +20072,7 @@
    "prompt_version": "446206131ebf",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__bird_watching": {
    "cost_usd": 0.0097,
@@ -20062,6 +20092,7 @@
    "cost_usd": 0.0089,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20070,7 +20101,7 @@
    "prompt_version": "9b4f9585d9db",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-11-21T06:01:35Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__bus_journey": {
    "cost_usd": 0.0198,
@@ -20118,6 +20149,7 @@
    "cost_usd": 0.0096,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20126,7 +20158,7 @@
    "prompt_version": "a565cc7317ec",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-11-21T06:06:23Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__festival_sweets": {
    "cost_usd": 0.0084,
@@ -20176,6 +20208,7 @@
    "cost_usd": 0.0091,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20184,7 +20217,7 @@
    "prompt_version": "2158123ccbbc",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-11-21T06:02:47Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__milk_collection": {
    "cost_usd": 0.0093,
@@ -20292,7 +20325,7 @@
    "cost_usd": 0.0103,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20301,7 +20334,7 @@
    "prompt_version": "34726dccffec",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-12T05:41:22Z"
   },
   "numeracy__train_station": {
    "cost_usd": 0.0108,

@@ -41,8 +41,8 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, draw bangles on a stick in this order: red, green, red, green, red, ___. Ask the children: 'What colour will the next bangle be?' Then draw on another stick: red, green, yellow, red, green, ___. Ask the children: 'Now which bangle will come next?' The children write the first letter of the colour on their slates, or draw a circle of that colour.",
-    "answer_hi": "First stick: green bangle; second stick: yellow bangle"
+    "task_hi": "On the first row, draw: big (◯), big (◯), small (o), big (◯), big (◯), ___. Ask: 'Which comes next?' On the second row, draw: big (◯), small (o), kada (◎), big (◯), small (o), ___. Children draw the next bangle (◎) on their slates. Then say: 'Now create your own new pattern (like AAB or ABB) on your slate using big (◯), small (o), and kada (◎).'",
+    "answer_hi": "First row: small (o); second row: kada (◎); plus student's own created pattern"
    },
    {
     "setting": "numeracy__train_station",
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "ddc8d33949dd",
+  "source_sha": "892719a80c28",
   "cost_usd": 0.0281
  }
 }

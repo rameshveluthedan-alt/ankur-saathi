@@ -11,7 +11,7 @@
   "tasks": [
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "बोरियों के नीचे खाली जगह में लिखें: गेहूँ 4523 किलो, चावल 4532 किलो, मक्का 3987 किलो, बाजरा 4508 किलो। बच्चों से पूछें: 'किस बोरी में सबसे ज़्यादा अनाज है? स्लेट पर उसका नाम लिखें।' फिर कहें: 'अब चारों संख्याएँ छोटी से बड़ी के क्रम में लिखें।'",
+    "task_hi": "मंडी में आज आए चारों फ़सलों का कुल भार लिखें: गेहूँ 4523 किलो, चावल 4532 किलो, आलू 3987 किलो, प्याज़ 4508 किलो। बच्चों से पूछें: 'आज मंडी में सबसे ज़्यादा क्या आया? स्लेट पर नाम लिखें।' फिर कहें: 'अब चारों संख्याएँ छोटी से बड़ी के क्रम में लिखें।'",
     "answer_hi": "सबसे ज़्यादा: चावल; क्रम: 3987, 4508, 4523, 4532"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0168,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__train_station",
+ "review_notes": "hand fix 11 Dec 2026 (realistic numbers / no colour; fitted to today's board): numeracy__train_station | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

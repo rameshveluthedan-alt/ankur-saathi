@@ -41,12 +41,12 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, draw pairs of bangles on a bangle stand of red bangles, 2 bangles in each pair, 6 pairs in all. Tell the children: 'Put your finger on each pair and count in 2s.' The children write the count on their slates: 2, 4, 6, ... up to the last number. Then ask: 'How many bangles are there altogether?'",
+    "task_hi": "On the board, draw 6 pairs of big bangles on Tray 1, with 2 bangles in each pair. Tell the children: 'Point to each pair and count by 2s.' The children write the skip-count on their slates: 2, 4, 6, ... up to the last number. Then ask: 'How many bangles are there altogether?'",
     "answer_hi": "2, 4, 6, 8, 10, 12; 12 bangles altogether"
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "On the board, draw 7 sacks next to a bullock cart and write 10 on each sack: '10 kg of wheat in each sack'. Tell the children: 'Count in 10s and tell how many kg of wheat there are in the 7 sacks altogether.' The children write the count on their slates: 10, 20, ... and draw a circle around the last number.",
+    "task_hi": "On the board, draw 7 small wheat bags next to the cart and write 10 on each bag: '10 kg of wheat in each small bag'. Tell the children: 'Count by 10s and tell how many kg of wheat there are in the 7 bags altogether.' The children write the skip-count on their slates: 10, 20, ... and circle the last number.",
     "answer_hi": "10, 20, 30, 40, 50, 60, 70; 70 kg altogether"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall | hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "1ebe0f6cab46",
+  "source_sha": "75999d3f8bd3",
   "cost_usd": 0.0107
  }
 }

@@ -41,7 +41,7 @@
   "tasks": [
    {
     "setting": "numeracy__bangle_stall",
-    "task_hi": "On the board, under the stand of red bangles, write: '6 bangles in each box, 4 boxes'. Ask the children: 'There are 6 bangles in each box and there are 4 boxes. How many bangles in all? Remember the table of 6 and write on your slate.' Then ask: 'And if there are 7 boxes?'",
+    "task_hi": "On the board, under Tray 3 (thick kadas), write: '6 kadas in each box, 4 boxes'. Ask the children: 'There are 6 kadas in each box and there are 4 boxes. How many kadas in all? Recall the table of 6 and write on your slate.' Then ask: 'And if there are 7 boxes?'",
     "answer_hi": "6 × 4 = 24; 6 × 7 = 42"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "dfa590096197",
+  "source_sha": "7903cef8662f",
   "cost_usd": 0.0092
  }
 }

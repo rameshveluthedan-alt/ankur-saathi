@@ -23,7 +23,7 @@
    },
    {
     "setting": "numeracy__kite_making",
-    "task_hi": "Write in the shop boxes: red kites 8, yellow kites 7, thread reels 3, tail ribbons 9. Ask the children: 'How many red and yellow kites are there altogether? Write it on your slate.' After this, ask: 'How many reels and ribbons are there altogether?'",
+    "task_hi": "Write in the shop boxes: big kites 8, small kites 7, thread spools 3, paper tails 9. Ask the children: 'How many big and small kites are there altogether? Write it on your slate.' After this, ask: 'How many spools and paper tails are there altogether?'",
     "answer_hi": "8 + 7 = 15; 3 + 9 = 12"
    }
   ]
@@ -31,7 +31,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__kite_making",
  "checks": {
   "ok": true,
   "fatal": []
@@ -41,7 +41,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "397c5c0f51da",
+  "source_sha": "99e1708ac788",
   "cost_usd": 0.006
  }
 }

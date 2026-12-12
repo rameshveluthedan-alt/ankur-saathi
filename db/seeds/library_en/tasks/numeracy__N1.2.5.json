@@ -46,7 +46,7 @@
    },
    {
     "setting": "numeracy__farm_harvest",
-    "task_hi": "Write under the sacks: 'Potatoes: 63', 'Onions: 36', 'Wheat: 58', 'Chana: 58'. Write two pairs on the board: 63 ○ 36 and 58 ○ 58. Tell the children: 'For each circle, write the right sign, >, < or =, on your slate.'",
+    "task_hi": "Write 'Sacks that came to the market today' above the sacks, and write the number of sacks under them: 'Potatoes: 63', 'Onions: 36', 'Wheat: 58', 'Rice: 58'. Write two pairs on the board: 63 ○ 36 and 58 ○ 58. Tell the children: 'For each circle, write the right sign, >, <, or =, on your slate.'",
     "answer_hi": "63 > 36, 58 = 58"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__farm_harvest",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "c93c0d15d90c",
+  "source_sha": "66be2b6d0521",
   "cost_usd": 0.0084
  }
 }
