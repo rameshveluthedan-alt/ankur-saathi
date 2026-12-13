@@ -17,7 +17,7 @@ The demo holds **fictional data only**, so its passwords are published. Everyone
 
 ## If the AI limit is reached
 The AI is paid for from a small prepaid balance, so its use is capped (`docs/AI_BUDGET.md`), each cap per India day (the day changes at midnight India time):
-- **Each demo account has its own allowance** of about 6 to 9 AI plans a day (MPT101 to MPT106 and MPA101, USD 1 each). Reviewers who share one account share its allowance, so use one account each, as above.
+- **The demo accounts work without AI** (MPT101 to MPT106 and MPA101, since 13 Dec 2026): every plan is a quick plan, built in seconds from the ready-made lesson pieces, for any skill the library covers. Worksheet photos are not read; the Review still works by a tap per child and by the reading count. This keeps a public demo free to run.
 - **The whole app has about 20 AI plans a day** between all accounts, the pilot teachers included.
 
 **Reaching a limit is not a fault.** You still get a complete plan (a recorded sample plan or the quick plan, as below), and the AI allowance starts again the next day. When a limit is reached, or the AI is switched off:

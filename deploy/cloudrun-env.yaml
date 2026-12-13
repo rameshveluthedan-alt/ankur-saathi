@@ -36,7 +36,8 @@ AI_ENABLED: "true"
 AI_CAP_GLOBAL_DAILY_USD: "3"
 AI_CAP_SCHOOL_DAILY_USD: "99"
 AI_CAP_TEACHER_DAILY_USD: "1"
-AI_CAP_SHARED_DEMO_DAILY_USD: "1"
+# 13 Dec 2026: the public demo accounts (fixed password) make quick plans only, with no AI; 0 = no AI for them, and the app says so plainly
+AI_CAP_SHARED_DEMO_DAILY_USD: "0"
 # each call is priced by its model (backend/app/services/model_prices.py); these four are the fallback for a model not in that table.
 # To correct a model's prices without a code change: AI_MODEL_PRICES: '{"claude-sonnet-5-5": [2, 10, 0.1, 2.5]}'
 AI_PRICE_INPUT_PER_MTOK: "2"

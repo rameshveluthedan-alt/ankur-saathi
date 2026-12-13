@@ -15,7 +15,7 @@ All caps are per **India day** (the day changes at midnight India time) and per 
 | Whole app, all users together | `AI_CAP_GLOBAL_DAILY_USD` $3 | The kill switch for the day: no AI plans for anyone |
 | School | `AI_CAP_SCHOOL_DAILY_USD` 99 (none) | Stops that school only. **0 would block everything**: use a large number for "no cap" |
 | Teacher | `AI_CAP_TEACHER_DAILY_USD` $1 | Stops that teacher only (about 7 AI plans) |
-| Each shared demo account (fixed password: MPT101 to MPT106, MPA101) | `AI_CAP_SHARED_DEMO_DAILY_USD` $1 | Stops that demo account only; each has its own |
+| Each shared demo account (fixed password: MPT101 to MPT106, MPA101) | `AI_CAP_SHARED_DEMO_DAILY_USD` **0** (since 13 Dec 2026; was $1) | 0 = **no AI for the public demo accounts**: every plan is a quick plan from the ready-made pieces, worksheet photos are not read, and the app says so plainly (reason `demo_no_ai`). A positive value gives each demo account that allowance again |
 | Switch | `AI_ENABLED=false` | Every live call stops (recorded plans are still served) |
 | Operator mode (the batch run) | | Skips the daily caps |
 

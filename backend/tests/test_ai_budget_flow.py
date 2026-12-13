@@ -138,6 +138,12 @@ async def main():
         check("the same spending is allowed for a shared demo account", await reason(A) is None)
         await db.execute("UPDATE teachers SET pin_fixed = FALSE WHERE id = $1", A)
         check("...and refused for an ordinary account", await reason(A) == "teacher_daily")
+        reset_settings(ai_cap_teacher_daily_usd=1000, ai_cap_shared_demo_daily_usd=0)
+        await db.execute("UPDATE teachers SET pin_fixed = TRUE WHERE id = $1", A)
+        check("a shared demo account with a 0 allowance makes no AI call, and is told so plainly (not 'try tomorrow')",
+              await reason(A) == "demo_no_ai" and "without AI" in b.MESSAGES["demo_no_ai"] and "tomorrow" not in b.MESSAGES["demo_no_ai"])
+        await db.execute("UPDATE teachers SET pin_fixed = FALSE WHERE id = $1", A)
+        check("...while an ordinary teacher keeps her AI (the 0 is for shared demo accounts only)", await reason(A) is None)
 
         print("4. the school cap and the global cap")
         reset_settings(ai_cap_teacher_daily_usd=1000, ai_cap_school_daily_usd=0.999 * await b._spent(db, "school_id = (SELECT school_id FROM teachers WHERE id = $1) AND created_at >= $2", A, since()))

@@ -33,6 +33,8 @@ MESSAGES = {
     "global_daily": "आज के लिए डेमो की AI सीमा पूरी हो गई, कल फिर चलेगा। (The demo has reached its AI limit for today. It resets tomorrow.)",
     "school_daily": "आज के लिए आपके स्कूल की AI सीमा पूरी हो गई। (Your school has reached today's AI limit.)",
     "teacher_daily": "आज के लिए आपकी AI सीमा पूरी हो गई, कल फिर कोशिश करें। (You have reached today's AI limit. Please try again tomorrow.)",
+    "demo_no_ai": "यह डेमो खाता AI के बिना चलता है: योजनाएँ तैयार हिस्सों से बनती हैं, और वर्कशीट की फ़ोटो नहीं पढ़ी जाती। "
+                  "(This demo account works without AI: plans are made from the ready-made pieces, and worksheet photos are not read.)",
 }
 
 
@@ -179,6 +181,8 @@ async def check(db, teacher_id, kind: str = "plan"):
         if who:
             if await _spent(db, "school_id = $1 AND created_at >= $2 AND kind <> 'library'", who["school_id"], since) >= s.ai_cap_school_daily_usd:
                 raise AICapReached("school_daily")
+            if who["pin_fixed"] and s.ai_cap_shared_demo_daily_usd <= 0:
+                raise AICapReached("demo_no_ai")      # a public demo account with no AI allowance (13 Dec 2026): quick plans from the library only, said plainly, never 'try tomorrow'
             cap = s.ai_cap_shared_demo_daily_usd if who["pin_fixed"] else s.ai_cap_teacher_daily_usd
             if await _spent(db, "teacher_id = $1 AND created_at >= $2 AND kind <> 'library'", teacher_id, since) >= cap:
                 raise AICapReached("teacher_daily")
