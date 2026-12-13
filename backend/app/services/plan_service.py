@@ -943,7 +943,7 @@ async def get_curriculum_week_for_competency(db, state_id: str, domain_id: str, 
     """
     row = await db.fetchrow("""
         SELECT cw.week_number, cw.topic_title_en, cw.topic_title_hi,
-               cw.competency_ids, cw.notes
+               cw.competency_ids, cw.notes, cp.version AS plan_version
         FROM curriculum_weeks cw
         JOIN curriculum_plans cp ON cw.plan_id = cp.id
         WHERE cp.state_id = $1 AND cp.is_active = TRUE
@@ -957,8 +957,8 @@ async def get_curriculum_week_for_competency(db, state_id: str, domain_id: str, 
 async def get_curriculum_week(db, state_id: str, grade_level: str, domain_id: str, week_number: int) -> Optional[dict]:
     """Get the curriculum week for the recommended Lakshya highlight."""
     row = await db.fetchrow("""
-        SELECT cw.week_number, cw.topic_title_en, cw.topic_title_hi, 
-               cw.competency_ids, cw.notes
+        SELECT cw.week_number, cw.topic_title_en, cw.topic_title_hi,
+               cw.competency_ids, cw.notes, cp.version AS plan_version
         FROM curriculum_weeks cw
         JOIN curriculum_plans cp ON cw.plan_id = cp.id
         WHERE cp.state_id = $1 AND cp.is_active = TRUE
@@ -967,6 +967,16 @@ async def get_curriculum_week(db, state_id: str, grade_level: str, domain_id: st
         LIMIT 1
     """, state_id, grade_level, domain_id, week_number)
     return dict(row) if row else None
+
+
+def _week_notes(week_info: Optional[dict]) -> Optional[str]:
+    """The week's note for the AI and the resources item, or None. The weekly plan loaded today is one WE drafted (version 'representative_v1',
+    docs/KNOWN_ISSUES.md): its notes ('Proficients start patterns') were never checked by an educator, so they are not given to the AI as the state's
+    guidance (13 Dec 2026). A real state plan (any other version) is used as before, with no code change. The week's topic is still used."""
+    if not week_info or str(week_info.get("plan_version") or "").startswith("representative"):
+        return None
+    notes = week_info.get("notes")
+    return english_week_note(notes) if plan_language.is_english() else notes
 
 
 FEEDBACK_LOOKBACK_DAYS = 7
@@ -1423,7 +1433,7 @@ async def _generate_dainik_yojana(
         reteach_competencies=reteach_competencies,
         reteach_groups=decided_groups,
         group_skill_ids={"beginner": beginner_target_id, "progressor": competency_id, "proficient": proficient_comp.id},
-        week_notes=english_week_note((week_info or {}).get('notes')) if plan_language.is_english() else (week_info or {}).get('notes'),
+        week_notes=_week_notes(week_info),
         intervention_mode=intervention_mode,
         group_skills=group_skills,
         stick_policy=stick_policy,

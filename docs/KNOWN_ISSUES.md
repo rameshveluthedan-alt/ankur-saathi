@@ -129,4 +129,6 @@ At 45 minutes the teach blocks are 15, 7 and 7 minutes, but the prompt still ass
 
 **What would need a change:** the item shows a note only when it contains no Devanagari, and only in the English text. A real plan's notes are likely in Hindi, so they would drop out of that item (the AI would still see them). Plans already stored keep the note they were made with; only new plans pick up the new one.
 
+**13 Dec 2026:** while the active plan's version starts with `representative`, its week notes (never checked by an educator) are no longer given to the AI or shown as "State plan note" (`plan_service._week_notes`); the week's topic still is. A real state plan's notes are used again with no code change.
+
 **Status for this submission:** not changed. The evaluator guide says the plan is representative. Loading the SCERT's own plan, and showing Hindi notes, are on the roadmap (`docs/ROADMAP.md`, section 9).

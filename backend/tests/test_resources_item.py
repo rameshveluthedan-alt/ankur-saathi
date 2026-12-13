@@ -98,6 +98,10 @@ def unit():
     check("an English note: in the English text only, as a line before the codes", lines(en_note, "en")[-3] == "**State plan note:** Use concrete objects before symbols." and "Use concrete objects" not in en_note["body_hi"])
     hi_note = build_resources_item(ctx(week_notes="ठोस वस्तुओं से शुरू करें।"), 99)
     check("a note already in Hindi is not copied into the English text", "State plan note" not in hi_note["body_en"] and "ठोस वस्तुओं" not in hi_note["body_en"])
+    rep = {"week_number": 3, "topic_title_hi": "पूर्व-संख्या: वर्गीकरण", "notes": "Revision/remediation for Beginners. Proficients start patterns.", "plan_version": "representative_v1"}
+    check("the plan we drafted ('representative_v1'): its unchecked notes go neither to the AI nor into the item (13 Dec 2026)", plan_service._week_notes(rep) is None)
+    check("...a real state plan's notes are used as before, with no code change", plan_service._week_notes({**rep, "plan_version": "scert_2026_27"}) == rep["notes"])
+    check("...and no week at all gives no note", plan_service._week_notes(None) is None)
 
     print("\nwhen the facts differ")
     for q, word_hi, word_en in (("related", "जुड़े हुए कौशल", "a related skill"), ("topic_area", "जुड़े हुए कौशल", "a related skill"),
