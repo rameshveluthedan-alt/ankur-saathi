@@ -188,6 +188,26 @@ check("a child inside QUOTES is not a story (it may be the sentence the children
 check("a question about the structure or purpose of a paragraph is dropped; punctuation and 'what happened first' are kept", story("अनुच्छेद का पहला वाक्य किस काम के लिए होता है?") != [] and story("अनुच्छेद में 'परिचय' और 'निष्कर्ष' में से क्या पहले आता है?") != [] and story("अनुच्छेद के अंत में कौन-सा चिह्न लगेगा?") == [] and story("कहानी में पहले क्या हुआ: 1 या 2?") == [])
 check("two show-me questions per group (a lesson has no time for more: eight in a block cost 5 to 7 minutes of 27)", cfu.MAX_ITEMS == 2 and cfu.MIN_ITEMS == 2)
 
+print("white chalk only (11 Dec 2026: many government schools have no coloured chalk)")
+colour = lambda q_: " ".join(story(q_))
+check("a question that needs a colour SEEN on the board is dropped, with the reason",
+      all("white chalk" in colour(q_) for q_ in ("बोर्ड पर बना है: लाल पत्ता, हरा पत्ता, लाल पत्ता। इन्हें रंग से छाँटना है। लाल पत्ते कितने हैं?",
+                                                  "बोर्ड पर बना है: बड़ा लाल गोला, छोटा नीला गोला। बड़े कितने हैं?",
+                                                  "Look at the board: a red leaf, a green leaf, a red leaf. How many red leaves?")))
+check("...the same sorting by size or shape is kept", colour("बोर्ड पर बना है: बड़ा गोला, छोटा गोला, बड़ा गोला। बड़े गोले कितने हैं?") == ""
+      and colour("बोर्ड पर बना है: गोला, तिकोन, गोला। गोले कितने हैं?") == "")
+check("a colour word QUOTED as text to read is kept (white chalk can write it), and so is colour with real objects, not the board",
+      "white chalk" not in colour("बोर्ड पर लिखा है: 'लाल पतंग सबसे ऊँची है।' इसमें कितने शब्द हैं?")
+      and "white chalk" not in colour("अपने बस्ते से एक लाल चीज़ निकालो और ऊपर उठाओ।"))
+check("the IDEA of colour needs nothing drawn in colour: 'is the rule colour or shape?' about a round and a square is kept",
+      "white chalk" not in colour("बोर्ड पर दो चीज़ें बनाएँ: एक गोल और एक चौकोर। पूछें: 'छाँटने का नियम क्या है, रंग या आकृति?'")
+      and "white chalk" not in colour("Look at the board: a circle and a square. Is the rule colour or shape?"))
+check("'हर' (every) is not हरा, and an orange (the fruit) on the board is not a colour",
+      "white chalk" not in colour("बोर्ड पर हर पेड़ के नीचे 3 फल हैं। कुल कितने?") and "white chalk" not in colour("Look at the board: an orange and 3 mangoes. How many fruits?"))
+check("the top-up request (its own short system prompt) carries the content rules: white chalk, realistic quantities, respectful Hindi",
+      all(w in cfu_prompt.render_topup({"beginner": {"competency_id": "X", "name_en": "x", "name_hi": "x", "mistakes": []}}, {}, {"beginner": {"need": 1}})
+          for w in ("White chalk only", "Realistic quantities", "दीदी पूजा करती हैं")))
+
 print("cleaning a whole plan")
 KB = {"progressor": {"competency_id": "X", "name_en": "Adds with regrouping", "name_hi": "x", "mistakes": [
           {"id": "X-M1", "name_hi": "हासिल भूलना", "diagnostic_indicator": "Answer is exactly 10 less than correct"}, {"id": "X-M2", "name_hi": "पूरा योग लिखना", "diagnostic_indicator": "Three digits where two expected"}]},

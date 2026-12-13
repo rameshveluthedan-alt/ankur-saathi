@@ -9,7 +9,8 @@ Everything is therefore checked here and anything wrong is DROPPED, never repair
     spot_error (the worked line really IS wrong, and the expected answer gives the real result), and any worked line written in an expected answer is right;
   * mistake IDs: only IDs the knowledge base lists for THAT group's skill; the mistake's Hindi name is added from the knowledge base, not from the model;
   * no reuse: no operation (58 + 27) that a talking point or a worksheet problem of the same group already uses;
-  * the skill's own rule: a skill "without regrouping" gets no question that needs a carry, "without borrowing" none that needs a borrow.
+  * the skill's own rule: a skill "without regrouping" gets no question that needs a carry, "without borrowing" none that needs a borrow;
+  * white chalk only: no question that needs a colour to be seen on the board (a colour word quoted as text to read is fine).
 
 A question with no valid mistake ID is allowed only if it says what a right answer shows (shows_hi): that is how skills with no recorded mistakes are covered, and the screen says so.
 See docs/CFU.md. Pure functions, no database, no AI.
@@ -336,6 +337,20 @@ _PARAGRAPH_WORDS = ("अनुच्छेद", "पैराग्राफ")
 _ABSTRACT = ("परिचय", "निष्कर्ष", "विषय से बाहर", "विषय से अलग", "विषय से हट", "विषय से जुड़", "किस काम", "मुख्य विचार", "सुसंगत", "विषय पर")
 
 
+_DEVA = "ऀ-ॣ०-ॿ"            # Devanagari letters and signs, not the danda: a colour word is matched as a WHOLE word (हर is not हरा)
+# a NAMED colour, or 'coloured': the bare word रंग / colour is the idea ('is the rule colour or shape?'), which needs nothing drawn in colour. Not नारंगी: also the fruit
+_COLOUR_HI = re.compile(rf"(?<![{_DEVA}])(?:रंगीन|लाल|पीला|पीली|पीले|हरा|हरी|हरे|नीला|नीली|नीले|गुलाबी|बैंगनी|भूरा|भूरी|भूरे)(?![{_DEVA}])")
+_COLOUR_EN = re.compile(r"\b(?:colou?red|red|yellow|green|blue|pink|purple|brown)\b|(?<!\ban )\borange\b", re.I)                                # 'an orange' is the fruit
+_BOARD = re.compile(r"बोर्ड|ब्लैकबोर्ड|श्यामपट|\bboard\b|\bblackboard\b", re.I)
+
+
+def _colour_on_board(q: str) -> bool:
+    """A question that needs a COLOUR to be seen on the board (white chalk only, 11 Dec 2026: many government schools have no coloured chalk),
+    e.g. 'बोर्ड पर बना है: लाल पत्ता, हरा पत्ता...'. A colour word inside quotes is text the children READ ('लाल पतंग सबसे ऊँची है'), which white chalk can write: allowed."""
+    outside = _QUOTED_SPAN.sub(" ", q)
+    return bool(_BOARD.search(outside)) and bool(_COLOUR_HI.search(outside) or _COLOUR_EN.search(outside))
+
+
 def _style_problems(q: str) -> list:
     """What the teachers' review ruled out, whatever the skill: (1) a question TOLD AS A STORY about a child ('एक बच्चे ने ... लिखा'): it adds reading and listening load for Class 1 and 2: write what is ON THE BOARD instead
     ('बोर्ड पर देखो: 34 + 28 = 52 लिखा है। क्या यह सही है?'). Text inside quotes is exempt: it may be a sentence the children read. (2) a question about the STRUCTURE or PURPOSE of a paragraph (introduction, conclusion,
@@ -347,6 +362,8 @@ def _style_problems(q: str) -> list:
         out.append("it is told as a story about a child: write what is on the board instead (Look at the board: ...)")
     if any(w in q for w in _ABSTRACT) and (any(w in q for w in _PARAGRAPH_WORDS) or "वाक्य" in q):
         out.append("a question about the structure or purpose of a paragraph is too abstract for Class 2 and 3: ask about punctuation, sequence or a missing full stop")
+    if _colour_on_board(q):
+        out.append("it needs a colour on the board, but many schools have only white chalk: use size, shape, or plain, dotted and striped marks instead")
     return out
 
 

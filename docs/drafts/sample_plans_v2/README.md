@@ -1,5 +1,13 @@
 # Recorded plans, prompt v2: drafts for the education lead (22 Nov 2026)
 
+**13 Dec 2026: the content rules (white chalk, respectful Hindi, realistic prices) applied to the drafts by hand,** each in the file's
+`_edits_before_review`: N0.1.1's three show-me questions that drew colour on the board now use real lids and buttons the teacher holds up
+(the lesson's own colour sorting); L2.5.1's Class 2 passage and question say 'माँ … हैं'; N2.3.2's prices say what they buy (तीन केले ₹18,
+आधा लीटर दूध ₹36, एक किलो चावल ₹45, आधा किलो गुड़ ₹27; the sums are unchanged). The plans IN USE are left as signed: the app now drops a
+show-me question that needs colour on the board (backend/app/services/cfu.py), so N0.1.1 in use loses four, and its Proficient group has
+none until this draft is signed and promoted; L2.7.2 in use still dictates 'दीदी पूजा करती है' (the draft does not). Promote both soon after
+signing.
+
 New versions of the six recorded plans (`db/seeds/sample_plans`: N2.3.2, N2.2.1, N0.1.1, L2.7.2, L2.5.1, L2.3.1), made with prompt v2 at 90
 minutes (Sonnet 5.5, $0.79 for the six) through the app's own pipeline and checks. **The six in use were read and signed by Vaishnavi**
 (26 Oct to 15 Nov), so they stay in use; a draft replaces one only after she has read and signed it.

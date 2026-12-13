@@ -843,8 +843,8 @@
       "grounded": false,
       "shows_hi": "बच्चा रंग देखकर चीज़ को सही ढेर में पहचान लेता है",
       "listen_for": [],
-      "expected_hi": "1) गेंद",
-      "question_hi": "बोर्ड पर एक लाल गेंद और एक नीला ढक्कन बनाएँ। पूछें: 'लाल ढेर में कौन-सी चीज़ जाएगी: 1) गेंद 2) ढक्कन?'"
+      "expected_hi": "1) पहला",
+      "question_hi": "पहले एक लाल ढक्कन ऊपर उठाकर सबको दिखाएँ, फिर एक नीला ढक्कन। पूछें: 'लाल ढेर में कौन-सा ढक्कन जाएगा: 1) पहला 2) दूसरा?'"
      },
      {
       "kind": "answer",
@@ -909,7 +909,7 @@
       "shows_hi": "बच्चा रंग का नियम लगाकर सही गिनती कर लेता है",
       "listen_for": [],
       "expected_hi": "2",
-      "question_hi": "बोर्ड पर एक लाल ढक्कन, एक नीला ढक्कन और एक लाल बटन बनाएँ। पूछें: 'रंग के नियम से लाल ढेर में कितनी चीज़ें होंगी? उँगलियों से दिखाएँ।'"
+      "question_hi": "एक लाल ढक्कन, एक नीला ढक्कन और एक लाल बटन एक-एक करके ऊपर उठाकर सबको दिखाएँ। पूछें: 'रंग के नियम से लाल ढेर में कितनी चीज़ें होंगी? उँगलियों से दिखाएँ।'"
      },
      {
       "kind": "choose",
@@ -974,7 +974,7 @@
       "shows_hi": "बच्चा नियम के अनुसार ढेरों की संख्या समझता है",
       "listen_for": [],
       "expected_hi": "1) 2",
-      "question_hi": "बोर्ड पर 2 लाल गोले और 2 नीले चौकोर बनाएँ। पूछें: 'रंग से छाँटें तो कितने ढेर बनेंगे: 1) 2 या 2) 4?'"
+      "question_hi": "मेज़ पर 2 लाल ढक्कन और 2 नीले बटन रखकर सबको दिखाएँ। पूछें: 'रंग से छाँटें तो कितने ढेर बनेंगे: 1) 2 या 2) 4?'"
      },
      {
       "kind": "answer",
@@ -1047,6 +1047,30 @@
    "was": " यह लगभग 12 मिनट का काम है।",
    "now": "",
    "why": "a length other than the blocks it runs beside (22 minutes)"
+  },
+  {
+   "where": "show-me question / passage text",
+   "was": "बोर्ड पर एक लाल गेंद और एक नीला ढक्कन बनाएँ। पूछें: 'लाल ढेर में कौन-सी चीज़ जाएगी: 1) गेंद 2) ढक्कन?'",
+   "now": "पहले एक लाल ढक्कन ऊपर उठाकर सबको दिखाएँ, फिर एक नीला ढक्कन। पूछें: 'लाल ढेर में कौन-सा ढक्कन जाएगा: 1) पहला 2) दूसरा?'",
+   "why": "white chalk only (11 Dec 2026): the colour is shown with real objects the teacher holds up, not drawn on the board"
+  },
+  {
+   "where": "show-me question / passage text",
+   "was": "\"expected_hi\": \"1) गेंद\"",
+   "now": "\"expected_hi\": \"1) पहला\"",
+   "why": "white chalk only (11 Dec 2026): the colour is shown with real objects the teacher holds up, not drawn on the board"
+  },
+  {
+   "where": "show-me question / passage text",
+   "was": "बोर्ड पर एक लाल ढक्कन, एक नीला ढक्कन और एक लाल बटन बनाएँ। पूछें:",
+   "now": "एक लाल ढक्कन, एक नीला ढक्कन और एक लाल बटन एक-एक करके ऊपर उठाकर सबको दिखाएँ। पूछें:",
+   "why": "white chalk only (11 Dec 2026): the colour is shown with real objects the teacher holds up, not drawn on the board"
+  },
+  {
+   "where": "show-me question / passage text",
+   "was": "बोर्ड पर 2 लाल गोले और 2 नीले चौकोर बनाएँ। पूछें:",
+   "now": "मेज़ पर 2 लाल ढक्कन और 2 नीले बटन रखकर सबको दिखाएँ। पूछें:",
+   "why": "white chalk only (11 Dec 2026): the colour is shown with real objects the teacher holds up, not drawn on the board"
   }
  ]
 }

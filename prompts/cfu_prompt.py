@@ -9,6 +9,13 @@ that test the key idea, and the plan says so. The code (backend/app/services/cfu
 See docs/CFU.md.
 """
 
+from hindi_style import CONTENT_RULES
+
+# The top-up request (render_topup) is sent with a short system prompt of its own, not the plan's style sections: it gets the same content rules (11 Dec 2026)
+TOPUP_CONTENT_RULES = ("\n### CONTENT RULES (every question)\n" + CONTENT_RULES +
+                       "- Respectful Hindi: an elder or a person addressed with respect takes the plural form (दादी दवा पीती हैं, दीदी पूजा करती हैं, काका खेत जाते हैं), "
+                       "also inside a sentence the children read or write.\n")
+
 _FREQ = {"very_common": 0, "common": 1, "uncommon": 2, "rare": 3}
 _SEV = {"critical": 0, "moderate": 1, "minor": 2}
 MAX_MISTAKES_PER_GROUP = 4
@@ -115,7 +122,8 @@ def render_cfu_section(cfu_kb: dict, detected: dict = None, rules: bool = True) 
 def render_topup(cfu_kb: dict, detected: dict, needs: dict) -> str:
     """The request for the questions a block is MISSING (the model skipped them, or too many were rejected). needs[group] = {"need": n, "existing": [question texts already valid],
     "avoid": ["6 x 4", ...] (the group's lesson examples), "why": [reasons earlier questions were rejected]}. Only the groups named are asked for."""
-    out = [render_cfu_section({g: cfu_kb[g] for g in needs if g in cfu_kb}, detected), "\n### WHAT IS MISSING: write the questions below, for the groups named, and nothing else."]
+    out = [render_cfu_section({g: cfu_kb[g] for g in needs if g in cfu_kb}, detected), TOPUP_CONTENT_RULES,
+           "\n### WHAT IS MISSING: write the questions below, for the groups named, and nothing else."]
     for g, n in needs.items():
         out.append(f"\nGROUP {g.upper()}: write exactly {n['need']} NEW questions.")
         if n.get("existing"):
