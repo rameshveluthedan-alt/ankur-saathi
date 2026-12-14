@@ -20169,7 +20169,7 @@
    "cost_usd": 0.0084,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes); hand fix 14 Dec 2026 (education lead: खाली खाना for the price boxes, देखिए बच्चों in the stories)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20178,13 +20178,13 @@
    "prompt_version": "ecf86c23d351",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-14T05:38:43Z"
+   "updated": "2026-12-14T05:52:55Z"
   },
   "numeracy__fishing_pond": {
    "cost_usd": 0.0093,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes); hand fix 14 Dec 2026 (education lead: खाली खाना for the price boxes, देखिए बच्चों in the stories)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20193,7 +20193,7 @@
    "prompt_version": "998bff213d3d",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-14T05:38:43Z"
+   "updated": "2026-12-14T05:52:55Z"
   },
   "numeracy__kitchen_and_cooking": {
    "cost_usd": 0.0074,
@@ -21653,7 +21653,7 @@
    "cost_usd": 0.0099,
    "domain_id": "r1_literacy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes); hand fix 14 Dec 2026 (education lead: खाली खाना for the price boxes, देखिए बच्चों in the stories)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -21662,7 +21662,7 @@
    "prompt_version": "075eb5908b59",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-14T05:38:43Z"
+   "updated": "2026-12-14T05:52:55Z"
   },
   "r1_literacy__the_lost_kitten": {
    "cost_usd": 0.0092,

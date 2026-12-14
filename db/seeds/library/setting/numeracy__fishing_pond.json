@@ -12,7 +12,7 @@
   "title_en": "The Village Fishing Pond",
   "theme": "fishing pond",
   "board_hi": "बोर्ड पर एक बड़ा गोल तालाब बनाएँ, किनारे पर एक पेड़ और एक छोटी नाव। तालाब में तीन तरह की मछलियाँ बनाएँ: बड़ी मछली, छोटी मछली और धारी वाली मछली (शरीर पर तीन-चार सीधी धारियाँ)। हर तरह की मछली के पास एक खाली गोला बनाएँ, जिसमें गिनती लिखी जा सके। किनारे पर दो टोकरियाँ बनाएँ: 'रामू काका की टोकरी' और 'मीना दीदी की टोकरी', हर टोकरी के नीचे एक खाली गोला गिनती के लिए। तालाब के पास एक छोटी दुकान बनाएँ, जिस पर लिखें: 'मछली का दाना' और 'जाल', हर एक के आगे ₹ ___ लिखकर खाली जगह छोड़ें, ताकि आप दाम बदल सकें।",
-  "narration_hi": "देखो बच्चों, यह हमारे गाँव का तालाब है, इसमें बड़ी-छोटी मछलियाँ तैर रही हैं। सुबह-सुबह रामू काका और मीना दीदी मछली पकड़ने आए हैं। आज हम तालाब और टोकरियों की मछलियाँ गिनेंगे और उन पर सवाल हल करेंगे।",
+  "narration_hi": "देखिए बच्चों, यह हमारे गाँव का तालाब है, इसमें बड़ी-छोटी मछलियाँ तैर रही हैं। सुबह-सुबह रामू काका और मीना दीदी मछली पकड़ने आए हैं। आज हम तालाब और टोकरियों की मछलियाँ गिनेंगे और उन पर सवाल हल करेंगे।",
   "opening_question_hi": "बताइए, तालाब में आपको कैसी-कैसी मछलियाँ दिख रही हैं?",
   "closing_question_hi": "आज तालाब में सबसे ज़्यादा कौन-सी मछलियाँ थीं: बड़ी, छोटी या धारी वाली? उँगली से उस मछली की तरफ़ दिखाएँ।",
   "materials_hi": [
@@ -32,5 +32,5 @@
  "cost_usd": 0.0093,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)"
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes); hand fix 14 Dec 2026 (education lead: खाली खाना for the price boxes, देखिए बच्चों in the stories)"
 }

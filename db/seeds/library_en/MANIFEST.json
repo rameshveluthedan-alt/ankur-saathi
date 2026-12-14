@@ -5641,13 +5641,13 @@
    "cost_usd": 0.0079,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes); hand fix 14 Dec 2026 (education lead: खाली खाना for the price boxes, देखिए बच्चों in the stories)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "a6b4664df0ec",
+   "source_sha": "e48ed59f3563",
    "status": "ok",
-   "updated": "2026-12-14T05:38:43Z"
+   "updated": "2026-12-14T05:52:55Z"
   },
   "numeracy__fishing_pond": {
    "cost_usd": 0.0086,
@@ -5657,7 +5657,7 @@
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "e005885e46ab",
+   "source_sha": "36caf0addab8",
    "status": "ok",
    "updated": "2026-12-14T05:38:43Z"
   },
