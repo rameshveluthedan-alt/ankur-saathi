@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "Write numbers on the three fish: 1 on the red fish, 6 on the yellow fish, 9 on the blue fish. Ask: 'Which number is on the yellow fish?' Then say: 'Tell me the colour of the fish with 9 written on it.'",
-    "answer_hi": "6 is on the yellow fish; 9 is on the blue fish"
+    "task_hi": "Write numbers on the three fish: 1 on the big fish, 6 on the small fish, 9 on the striped fish. Ask: 'Which number is on the small fish?' Then say: 'Which fish has 9 written on it?'",
+    "answer_hi": "6 is on the small fish; 9 is on the striped fish"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "6a3d08582b9e",
+  "source_sha": "ebe2c59e12c0",
   "cost_usd": 0.0103
  }
 }

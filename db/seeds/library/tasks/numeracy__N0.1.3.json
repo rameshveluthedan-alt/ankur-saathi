@@ -21,8 +21,8 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "तालाब में 2 लाल मछली और 5 पीली मछली बनाएँ। बच्चों से पूछें: 'कौन सी मछली कम हैं? लाल के लिए 1 उँगली, पीली के लिए 2 उँगलियाँ दिखाएँ।'",
-    "answer_hi": "लाल मछली कम (1)"
+    "task_hi": "तालाब में 2 बड़ी मछलियाँ और 5 छोटी मछलियाँ बनाएँ। बच्चों से पूछें: 'कौन-सी मछलियाँ कम हैं? बड़ी के लिए 1 उँगली, छोटी के लिए 2 उँगलियाँ दिखाएँ।'",
+    "answer_hi": "बड़ी मछलियाँ कम (1)"
    }
   ]
  },
@@ -38,7 +38,7 @@
  "cost_usd": 0.0144,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

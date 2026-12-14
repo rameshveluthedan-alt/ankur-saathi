@@ -51,15 +51,15 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "Draw 2 red fish and 5 yellow fish in a pond. Ask the children: 'Which fish are fewer? Show 1 finger for red and 2 fingers for yellow.'",
-    "answer_hi": "Fewer red fish (1)"
+    "task_hi": "Draw 2 big fish and 5 small fish in a pond. Ask the children: 'Which fish are fewer? Show 1 finger for big and 2 fingers for small.'",
+    "answer_hi": "Fewer big fish (1)"
    }
   ]
  },
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "8ff7ad14f959",
+  "source_sha": "b40989c13cc9",
   "cost_usd": 0.0083
  }
 }

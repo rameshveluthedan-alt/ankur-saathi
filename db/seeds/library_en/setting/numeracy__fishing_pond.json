@@ -14,10 +14,10 @@
   "title_hi": "The Village Fishing Pond",
   "title_en": "The Village Fishing Pond",
   "theme": "fishing pond",
-  "board_hi": "Draw a big round pond on the board, with a tree and a small boat at the edge. In the pond, draw three kinds of fish: red fish, yellow fish and blue fish. Next to each kind of fish, leave an empty circle where a number can be written. At the edge of the pond, draw two baskets: 'Ramu Kaka's basket' and 'Meena Didi's basket', with an empty circle under each basket for the number. Near the pond, draw a small shop and write on it: 'Fish food' and 'Net', with a blank ₹ ___ next to each one, so that the teacher can change the prices.",
-  "narration_hi": "Look, this is the pond in our village. Fish of many colours are swimming in it. Early in the morning, Ramu Kaka and Meena Didi have come to catch fish. Today we will count the fish and the baskets at this pond and solve their sums.",
-  "opening_question_hi": "Tell me, what colours of fish can you see in the pond?",
-  "closing_question_hi": "Today, which colour of fish was there the most in the pond? Point with your finger at a fish of that colour.",
+  "board_hi": "Draw a big round pond on the board, with a tree and a small boat at the edge. In the pond, draw three kinds of fish: a big fish, a small fish and a striped fish (three or four straight stripes on its body). Next to each kind of fish, leave an empty circle where a number can be written. At the edge of the pond, draw two baskets: 'Ramu Kaka's basket' and 'Meena Didi's basket', with an empty circle under each basket for the number. Near the pond, draw a small shop and write on it: 'Fish food' and 'Net', with a blank ₹ ___ next to each one, so that the teacher can change the prices.",
+  "narration_hi": "Look, this is the pond in our village. Big and small fish are swimming in it. Early in the morning, Ramu Kaka and Meena Didi have come to catch fish. Today we will count the fish and the baskets at this pond and solve their sums.",
+  "opening_question_hi": "Tell me, which fish can you see in the pond: big, small or striped?",
+  "closing_question_hi": "Today, which fish were there the most in the pond: big, small or striped? Point with your finger at that fish.",
   "materials_hi": [
    "Board and chalk",
    "A duster to clean the board, so that the numbers in the circles and the prices can be changed"
@@ -26,7 +26,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "b166fa6d99b5",
+  "source_sha": "0d85ccd38065",
   "cost_usd": 0.0086
  }
 }

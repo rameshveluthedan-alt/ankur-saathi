@@ -4845,12 +4845,13 @@
    "cost_usd": 0.0083,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.1.3",
-   "source_sha": "8ff7ad14f959",
+   "source_sha": "b40989c13cc9",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N0.2.1": {
    "cost_usd": 0.0089,
@@ -4889,12 +4890,13 @@
    "cost_usd": 0.0103,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N0.2.3",
-   "source_sha": "6a3d08582b9e",
+   "source_sha": "ebe2c59e12c0",
    "status": "ok",
-   "updated": "2026-12-02T08:10:55Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N0.2.4": {
    "cost_usd": 0.0082,
@@ -5030,12 +5032,13 @@
    "cost_usd": 0.006,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N1.3.1",
-   "source_sha": "61922a610c0b",
+   "source_sha": "d08f39bd5c00",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N1.3.1__extra": {
    "cost_usd": 0.006,
@@ -5229,13 +5232,13 @@
    "cost_usd": 0.0094,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.3.3",
-   "source_sha": "5ad60dba319d",
+   "source_sha": "d9229087d81f",
    "status": "ok",
-   "updated": "2026-12-12T05:41:22Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N2.3.4": {
    "cost_usd": 0.0071,
@@ -5300,12 +5303,13 @@
    "cost_usd": 0.0055,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.4.2",
-   "source_sha": "c27b8148325a",
+   "source_sha": "5a05d40c336a",
    "status": "ok",
-   "updated": "2026-12-02T08:10:54Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N2.4.2__extra": {
    "cost_usd": 0.0055,
@@ -5345,12 +5349,13 @@
    "cost_usd": 0.0118,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "model": "claude-opus-5-5",
    "skill_id": "N2.6.1",
-   "source_sha": "a4bc88b779fe",
+   "source_sha": "e2a1979977ed",
    "status": "ok",
-   "updated": "2026-12-02T08:10:56Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N3.2.1": {
    "cost_usd": 0.0101,
@@ -5636,25 +5641,25 @@
    "cost_usd": 0.0079,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "882b6a61a2f5",
+   "source_sha": "4995aed7cb86",
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__fishing_pond": {
    "cost_usd": 0.0086,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "setting",
    "model": "claude-opus-5-5",
    "skill_id": null,
-   "source_sha": "b166fa6d99b5",
+   "source_sha": "0d85ccd38065",
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__kitchen_and_cooking": {
    "cost_usd": 0.0073,

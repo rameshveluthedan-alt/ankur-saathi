@@ -21,8 +21,8 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "तीनों मछलियों पर अंक लिखें: लाल मछली पर 1, पीली मछली पर 6, नीली मछली पर 9। पूछें: 'पीली मछली पर कौन-सा अंक है?' फिर कहें: 'जिस मछली पर 9 लिखा है, उसका रंग बताएँ।'",
-    "answer_hi": "पीली मछली पर 6; अंक 9 नीली मछली पर"
+    "task_hi": "तीनों मछलियों पर अंक लिखें: बड़ी मछली पर 1, छोटी मछली पर 6, धारी वाली मछली पर 9। पूछें: 'छोटी मछली पर कौन-सा अंक है?' फिर कहें: 'जिस मछली पर 9 लिखा है, वह कौन-सी मछली है?'",
+    "answer_hi": "छोटी मछली पर 6; अंक 9 धारी वाली मछली पर"
    }
   ]
  },
@@ -38,7 +38,7 @@
  "cost_usd": 0.0392,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

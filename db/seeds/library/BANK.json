@@ -14,6 +14,7 @@
   "numeracy__village_fair",
   "numeracy__building_a_hut",
   "numeracy__tailor_s_shop",
+  "numeracy__fishing_pond",
   "r1_literacy__school_garden",
   "r1_literacy__the_class_picnic",
   "r1_literacy__the_village_well",
@@ -29,14 +30,17 @@
   "r1_literacy__the_cricket_match",
   "r1_literacy__the_honey_bees",
   "r1_literacy__making_rotis",
-  "r1_literacy__the_friendly_elephant"
+  "r1_literacy__the_friendly_elephant",
+  "r1_literacy__the_kite_contest"
  ],
  "restored": [
   "r1_literacy__the_post_office",
   "r1_literacy__the_cricket_match",
   "r1_literacy__the_honey_bees",
   "r1_literacy__making_rotis",
-  "r1_literacy__the_friendly_elephant"
+  "r1_literacy__the_friendly_elephant",
+  "numeracy__fishing_pond",
+  "r1_literacy__the_kite_contest"
  ],
  "hands_on_ai_templates": [
   "ANC-N-006",

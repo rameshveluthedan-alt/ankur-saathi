@@ -46,7 +46,7 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "On the board, next to the yellow fish, write: 'Yellow fish: 67'. Tell the children: 'There are 67 yellow fish in the pond. The boatman uncle caught 34 yellow fish. How many yellow fish are in the pond now? Solve 67 - 34 on your slate.' Then ask: 'How many are left in the ones, and how many in the tens?'",
+    "task_hi": "On the board, next to the small fish, write: 'Small fish: 67'. Tell the children: 'There are 67 small fish in the pond. The boatman uncle caught 34 small fish. How many small fish are in the pond now? Solve 67 - 34 on your slate.' Then ask: 'How many are left in the ones, and how many in the tens?'",
     "answer_hi": "33 fish"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall; hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "5ad60dba319d",
+  "source_sha": "d9229087d81f",
   "cost_usd": 0.0094
  }
 }

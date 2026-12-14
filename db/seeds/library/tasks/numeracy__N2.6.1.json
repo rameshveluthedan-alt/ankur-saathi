@@ -16,8 +16,8 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "बोर्ड पर तालाब के पास चित्र-आलेख बनाएँ: हर मछली के आगे उतने छोटे मछली-चित्र।\n• लाल मछली: 4\n• पीली मछली: 6\n• नीली मछली: 2\nबच्चों से पूछें: 'किस मछली की गिनती सबसे कम है? पीली मछलियाँ कितनी हैं?' बच्चे स्लेट पर उत्तर लिखें।",
-    "answer_hi": "नीली मछली; पीली 6"
+    "task_hi": "बोर्ड पर तालाब के पास चित्र-आलेख बनाएँ: हर मछली के आगे उतने छोटे मछली-चित्र।\n• बड़ी मछली: 4\n• छोटी मछली: 6\n• धारी वाली मछली: 2\nबच्चों से पूछें: 'किस मछली की गिनती सबसे कम है? छोटी मछलियाँ कितनी हैं?' बच्चे स्लेट पर उत्तर लिखें।",
+    "answer_hi": "धारी वाली मछली; छोटी 6"
    },
    {
     "setting": "numeracy__school_garden",
@@ -38,7 +38,7 @@
  "cost_usd": 0.0162,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

@@ -1,5 +1,5 @@
 """
-The anchor bank (db/seeds/library/BANK.json, 30 Nov 2026): quick plans use only its 28 settings. This checks that the list is sound before a teacher meets it:
+The anchor bank (db/seeds/library/BANK.json, 30 Nov 2026): quick plans use only its 30 settings (28 from 30 Nov; the fishing pond and the kite contest came back on 14 Dec, redrawn without colour). This checks that the list is sound before a teacher meets it:
 every key is a setting of the library that passed its checks, every skill has 2 or more bank settings with a task for it, the quick plan's index holds only
 bank settings, the library's version changes with the bank (so phones prepare their offline plans again), and, with the database, that every lesson day
 (the three groups' skills) has a bank setting with a task for all three. No model.
@@ -39,10 +39,10 @@ bank = json.loads((LIB / "BANK.json").read_text(encoding="utf-8"))
 keys = bank["quick_plan_settings"]
 man = json.loads((LIB / "MANIFEST.json").read_text(encoding="utf-8"))["pieces"]
 print("the list")
-check("28 settings, no repeats", len(keys) == 28 and len(set(keys)) == 28, len(keys))
+check("30 settings, no repeats", len(keys) == 30 and len(set(keys)) == 30, len(keys))
 missing = [k for k in keys if not (LIB / "setting" / f"{k}.json").is_file() or (man.get(k) or {}).get("status") != "ok"]
 check("every key is a library setting that passed its checks", not missing, missing)
-check("12 Maths and 16 Hindi", sum(k.startswith("numeracy__") for k in keys) == 12 and sum(k.startswith("r1_literacy__") for k in keys) == 16)
+check("13 Maths and 17 Hindi", sum(k.startswith("numeracy__") for k in keys) == 13 and sum(k.startswith("r1_literacy__") for k in keys) == 17)
 
 skills_of = collections.defaultdict(set)
 for kind in ("tasks", "tasks_extra"):

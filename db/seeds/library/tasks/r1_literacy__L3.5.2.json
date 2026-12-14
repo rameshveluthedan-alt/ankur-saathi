@@ -21,8 +21,8 @@
    },
    {
     "setting": "r1_literacy__the_kite_contest",
-    "task_hi": "बोर्ड पर पतंगों के नीचे लिखें: 'देखें, लाल पतंग सबसे ऊपर है!' बच्चों से कहें: 'इसे ऐसे पढ़ें जैसे मैदान में खड़े होकर दोस्त को दिखा रहे हों।' फिर पूछें: 'किस शब्द पर सबसे ज़्यादा ज़ोर देना है? 1) लाल 2) है' बच्चे उँगली पर 1 या 2 दिखाएँ।",
-    "answer_hi": "1 (लाल)"
+    "task_hi": "बोर्ड पर पतंगों के नीचे लिखें: 'देखें, बड़ी पतंग सबसे ऊपर है!' बच्चों से कहें: 'इसे ऐसे पढ़ें जैसे मैदान में खड़े होकर दोस्त को दिखा रहे हों।' फिर पूछें: 'किस शब्द पर सबसे ज़्यादा ज़ोर देना है? 1) बड़ी 2) है' बच्चे उँगली पर 1 या 2 दिखाएँ।",
+    "answer_hi": "1 (बड़ी)"
    }
   ]
  },
@@ -38,7 +38,7 @@
  "cost_usd": 0.0175,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": null,
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

@@ -16,7 +16,7 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "बोर्ड पर पीली मछली के पास लिखें: 'पीली मछली: 67'। बच्चों से कहें: 'तालाब में 67 पीली मछलियाँ हैं। नाव वाले चाचा ने 34 पीली मछलियाँ पकड़ लीं। अब तालाब में कितनी पीली मछलियाँ हैं? स्लेट पर 67 - 34 हल करें।' इसके बाद पूछें: 'इकाई में कितनी बचीं और दहाई में कितनी?'",
+    "task_hi": "बोर्ड पर छोटी मछली के पास लिखें: 'छोटी मछलियाँ: 67'। बच्चों से कहें: 'तालाब में 67 छोटी मछलियाँ हैं। नाव वाले चाचा ने 34 छोटी मछलियाँ पकड़ लीं। अब तालाब में कितनी छोटी मछलियाँ हैं? स्लेट पर 67 - 34 हल करें।' इसके बाद पूछें: 'इकाई में कितनी बचीं और दहाई में कितनी?'",
     "answer_hi": "33 मछलियाँ"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0164,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall",
+ "review_notes": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections): numeracy__bangle_stall; hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

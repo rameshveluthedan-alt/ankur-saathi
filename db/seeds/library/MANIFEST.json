@@ -19170,6 +19170,7 @@
    "cost_usd": 0.0144,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19178,7 +19179,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N0.1.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N0.2.1": {
    "cost_usd": 0.0158,
@@ -19226,6 +19227,7 @@
    "cost_usd": 0.0392,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19234,7 +19236,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N0.2.3",
    "status": "ok",
-   "updated": "2026-11-21T06:30:15Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N0.2.4": {
    "cost_usd": 0.0171,
@@ -19402,6 +19404,7 @@
    "cost_usd": 0.0158,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19410,7 +19413,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N1.3.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N1.3.1__extra": {
    "cost_usd": 0.015,
@@ -19652,7 +19655,7 @@
    "cost_usd": 0.0164,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections)",
+   "hand_fix": "hand fix 12 Dec 2026 (scene redrawn for white chalk / realistic numbers; reviewed v2 + corrections); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19661,7 +19664,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.3.3",
    "status": "ok",
-   "updated": "2026-12-12T05:41:22Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N2.3.4": {
    "cost_usd": 0.0158,
@@ -19741,6 +19744,7 @@
    "cost_usd": 0.0159,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19749,7 +19753,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.4.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:07Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N2.4.2__extra": {
    "cost_usd": 0.0111,
@@ -19798,6 +19802,7 @@
    "cost_usd": 0.0162,
    "domain_id": "numeracy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -19806,7 +19811,7 @@
    "prompt_version": "dc764d165f0f",
    "skill_id": "N2.6.1",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__N3.2.1": {
    "cost_usd": 0.0164,
@@ -20164,7 +20169,7 @@
    "cost_usd": 0.0084,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20173,13 +20178,13 @@
    "prompt_version": "ecf86c23d351",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__fishing_pond": {
    "cost_usd": 0.0093,
    "domain_id": "numeracy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -20188,7 +20193,7 @@
    "prompt_version": "998bff213d3d",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "numeracy__kitchen_and_cooking": {
    "cost_usd": 0.0074,
@@ -21047,6 +21052,7 @@
    "cost_usd": 0.0168,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -21055,7 +21061,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L2.5.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:05Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "r1_literacy__L2.6.1": {
    "cost_usd": 0.0166,
@@ -21260,6 +21266,7 @@
    "cost_usd": 0.0175,
    "domain_id": "r1_literacy",
    "fatal": [],
+   "hand_fix": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "tasks",
    "length": null,
    "mistake_id": null,
@@ -21268,7 +21275,7 @@
    "prompt_version": "675988b7236a",
    "skill_id": "L3.5.2",
    "status": "ok",
-   "updated": "2026-11-21T06:30:06Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "r1_literacy__L3.6.1": {
    "cost_usd": 0.0168,
@@ -21646,7 +21653,7 @@
    "cost_usd": 0.0099,
    "domain_id": "r1_literacy",
    "fatal": [],
-   "hand_fix": "hand fix 11 Dec 2026 (white chalk only)",
+   "hand_fix": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
    "kind": "setting",
    "length": null,
    "mistake_id": null,
@@ -21655,7 +21662,7 @@
    "prompt_version": "075eb5908b59",
    "skill_id": null,
    "status": "ok",
-   "updated": "2026-12-11T15:54:45Z"
+   "updated": "2026-12-14T01:28:34Z"
   },
   "r1_literacy__the_lost_kitten": {
    "cost_usd": 0.0092,

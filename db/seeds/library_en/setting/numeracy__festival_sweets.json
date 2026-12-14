@@ -11,13 +11,13 @@
  "prompt_version": "ecf86c23d351",
  "created": "2026-11-21T05:58:26Z",
  "content": {
-  "title_hi": "The Diwali Sweet Shop",
-  "title_en": "The Diwali Sweet Shop",
+  "title_hi": "The Festival Sweet Shop",
+  "title_en": "The Festival Sweet Shop",
   "theme": "festival sweets",
-  "board_hi": "Draw a small sweet shop on the board. At the top, write 'Ramu Kaka's Sweet Shop'. Below it, draw four plates and write the name of one sweet on each plate: laddoo, jalebi, barfi, peda. Under each plate, draw an empty slip where a price or a count can be written and changed (for example, laddoo ₹12, jalebi ₹15). Draw a diya in one corner of the shop, and leave two empty plates on the right side for new sweets.",
-  "narration_hi": "Look, Diwali is here and Ramu Kaka's sweet shop is all decorated. Everyone in the village is coming to buy sweets. Today we will count the sweets at Kaka's shop and look at their prices.",
+  "board_hi": "Draw a small sweet shop on the board. At the top, write 'Ramu Kaka's Sweet Shop'. Below it, draw four plates and write the name of one sweet on each plate: laddoo, jalebi, barfi, peda. Under each plate, draw an empty slip where a price or a count can be written and changed (for example, laddoo ₹12, jalebi ₹15). Draw a string of leaves hanging over the shop, and leave two empty plates on the right side for new sweets.",
+  "narration_hi": "Look, a festival is coming and Ramu Kaka's sweet shop is all decorated. Everyone in the village is coming to buy sweets. Today we will count the sweets at Kaka's shop and look at their prices.",
   "opening_question_hi": "Look at the board: how many kinds of sweets are there in Kaka's shop?",
-  "closing_question_hi": "Which sweet would you like to buy for your home this Diwali, and what is its price?",
+  "closing_question_hi": "Which sweet would you like to buy for your home for a festival, and what is its price?",
   "materials_hi": [
    "Chalk",
    "Empty slips drawn on the board, where the price or the count can be changed"
@@ -26,7 +26,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 11 Dec 2026 (white chalk only)",
+ "review_notes": "hand fix 11 Dec 2026 (white chalk only); hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -36,7 +36,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:55Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "882b6a61a2f5",
+  "source_sha": "4995aed7cb86",
   "cost_usd": 0.0079
  }
 }
