@@ -16,7 +16,7 @@
    },
    {
     "setting": "numeracy__festival_sweets",
-    "task_hi": "दुकान के ऊपर एक छोटा कैलेंडर का पन्ना बनाएँ: 'नवंबर', पहली पंक्ति में 1 से 7 तक तारीखें, ऊपर दिनों के नाम रविवार से शनिवार तक। तारीख 4 पर एक छोटी झंडी बनाएँ और लिखें: मेला। बच्चों से पूछें: 'गाँव का मेला किस तारीख को है? उस दिन कौन-सा वार है? मेले से अगला दिन कौन-सी तारीख है?'",
+    "task_hi": "दुकान के ऊपर कैलेंडर का एक छोटा पन्ना बनाएँ: 'नवंबर', पहली लाइन में 1 से 7 तक तारीखें, ऊपर दिनों के नाम रविवार से शनिवार तक। 4 तारीख पर एक छोटी झंडी बनाएँ और लिखें: मेला। बच्चों से पूछें: 'गाँव का मेला किस तारीख को है? उस तारीख को कौन-सा दिन है? मेले के अगले दिन कौन-सी तारीख है?'",
     "answer_hi": "4 नवंबर; बुधवार; 5 नवंबर"
    },
    {
@@ -38,7 +38,7 @@
  "cost_usd": 0.0159,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

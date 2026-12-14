@@ -46,7 +46,7 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "Draw a picture graph near the pond on the board: next to each fish, draw that many small fish pictures.\n• Big fish: 4\n• Small fish: 6\n• Striped fish: 2\nAsk the children: 'Which fish has the smallest count? How many small fish are there?' The children write the answers on their slates.",
+    "task_hi": "Draw a small chart near the pond on the board: next to the name of each kind of fish, draw that many small fish.\n• Big fish: 4\n• Small fish: 6\n• Striped fish: 2\nAsk the children: 'Which fish are the fewest? How many small fish are there?' The children write the answers on their slates.",
     "answer_hi": "Striped fish; small 6"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:56Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "e2a1979977ed",
+  "source_sha": "a96ce0595009",
   "cost_usd": 0.0118
  }
 }

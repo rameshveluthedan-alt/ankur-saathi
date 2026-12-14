@@ -21,7 +21,7 @@
    },
    {
     "setting": "r1_literacy__the_kite_contest",
-    "task_hi": "बोर्ड पर लिखें: 'बड़ी पतंग सबसे ऊँची है। तुम्हारी पतंग कौन-सी है? वाह, कितनी सुंदर पतंगें हैं!' बच्चों से कहें: 'जिस वाक्य को पूछते हुए पढ़ना है, उसकी संख्या उँगलियों पर दिखाएँ।' इसके बाद जिस वाक्य को खुशी से पढ़ना है, उसकी संख्या दिखाने को कहें।",
+    "task_hi": "बोर्ड पर नंबर डालकर तीन वाक्य लिखें: '1) बड़ी पतंग सबसे ऊपर उड़ रही है। 2) तुम्हारी पतंग कौन-सी है? 3) वाह, कितनी सुंदर पतंगें हैं!' बच्चों से पूछें: 'किस वाक्य में सवाल पूछा जा रहा है? उसका नंबर उँगलियों पर दिखाएँ।' इसके बाद पूछें: 'अब बताइए, किस वाक्य को खुशी से पढ़ना है? उसका नंबर दिखाएँ।'",
     "answer_hi": "पूछना: 2; खुशी: 3"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0168,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "settings": [
   "r1_literacy__a_letter_from_grandmother",
   "r1_literacy__a_new_classmate",

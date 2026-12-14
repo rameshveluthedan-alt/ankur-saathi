@@ -21,7 +21,7 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "तालाब में 8 बड़ी मछलियाँ और 6 छोटी मछलियाँ बनाएँ। बच्चों से कहें: 'बड़ी और छोटी मछलियाँ मिलाकर कितनी हैं? 8 + 6 जोड़ें।' इसके बाद 3 धारी वाली मछलियाँ बनाएँ और पूछें: 'छोटी और धारी वाली मिलाकर कितनी? 6 + 3'",
+    "task_hi": "तालाब में 8 बड़ी मछलियाँ और 6 छोटी मछलियाँ बनाएँ। बच्चों से कहें: 'बड़ी और छोटी मछलियाँ कुल मिलाकर कितनी हुईं? 8 + 6 जोड़ें।' इसके बाद 3 धारी वाली मछलियाँ बनाएँ और पूछें: 'छोटी और धारी वाली मिलाकर कितनी हुईं? 6 + 3 जोड़ें।'",
     "answer_hi": "14; 9"
    }
   ]
@@ -38,7 +38,7 @@
  "cost_usd": 0.0158,
  "review_status": "ai_drafted",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "settings": [
   "numeracy__bangle_stall",
   "numeracy__bird_watching",

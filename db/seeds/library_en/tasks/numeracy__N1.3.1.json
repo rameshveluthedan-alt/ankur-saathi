@@ -51,7 +51,7 @@
    },
    {
     "setting": "numeracy__fishing_pond",
-    "task_hi": "Draw 8 big fish and 6 small fish in a pond. Tell the children: 'How many big and small fish are there altogether? Add 8 + 6.' After this, draw 3 striped fish and ask: 'How many small and striped fish altogether? 6 + 3'",
+    "task_hi": "Draw 8 big fish and 6 small fish in a pond. Tell the children: 'How many big and small fish are there altogether? Add 8 + 6.' After this, draw 3 striped fish and ask: 'How many small and striped fish altogether? Add 6 + 3.'",
     "answer_hi": "14; 9"
    }
   ]
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "d08f39bd5c00",
+  "source_sha": "5f6b4b70be36",
   "cost_usd": 0.006
  }
 }

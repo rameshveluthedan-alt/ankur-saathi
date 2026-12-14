@@ -46,7 +46,7 @@
    },
    {
     "setting": "numeracy__festival_sweets",
-    "task_hi": "Draw a small calendar page above the shop: 'November', with the dates 1 to 7 in the first row and the names of the days from Sunday to Saturday on top. Draw a small flag on the date 4 and write: Fair. Ask the children: 'On which date is the village fair? Which day of the week is it on that day? What is the date on the day after the fair?'",
+    "task_hi": "Draw a small calendar page above the shop: 'November', with the dates 1 to 7 in the first row and the names of the days from Sunday to Saturday on top. Draw a small flag on the date 4 and write: Fair. Ask the children: 'On which date is the village fair? What day is it on that date? What is the date on the day after the fair?'",
     "answer_hi": "4 November; Wednesday; 5 November"
    },
    {
@@ -59,7 +59,7 @@
  "medium": "en",
  "review_status": "ai_translated",
  "reviewed_by": null,
- "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival)",
+ "review_notes": "hand fix 14 Dec 2026 (education lead's anchor review: no colour, any festival); hand fix 14 Dec 2026 (Hindi wording review of the three scenes)",
  "checks": {
   "ok": true,
   "fatal": []
@@ -69,7 +69,7 @@
   "effort": "low",
   "created": "2026-12-02T08:10:54Z",
   "attempt": "batch (re-applied)",
-  "source_sha": "5a05d40c336a",
+  "source_sha": "64cf5150c26b",
   "cost_usd": 0.0055
  }
 }
